@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 5 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 5 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 5: హై-ఫ్రక్టోజ్ మరియు లివర్ ఫ్యాట్ – క్యాలరీ-కి-క్యాలరీ భ్రమ</h1>
+    <p class="lesson-meta">Schwarz JM, Noworolski SM, Wen MJ, Dyachenko A, Prior JL, Weinberg ME, Herraiz LA, Tai VW, Bergeron N, Bersot TP, Rao MN, Schambelan M, Mulligan K · <em>Journal of Clinical Endocrinology & Metabolism</em> · PMID 25825943</p>
+  </header>
+
+  <blockquote class="key-quote">కాలేయం అన్ని కార్బోహైడ్రేట్లను ఒకేలా ప్రాసెస్ చేయదు. కేవలం 9 రోజులలో, క్యాలరీలు సమానంగా ఉన్న గ్లూకోజ్ డైట్‌తో పోలిస్తే, హై-ఫ్రక్టోజ్ డైట్ వల్ల హెపాటిక్ డి నోవో లిపోజెనిసిస్ (DNL)—అంటే కాలేయం చక్కెరను కొవ్వుగా మార్చే ప్రక్రియ—ఏకంగా 3 రెట్లు పెరిగింది. రెండు డైట్లలో మొత్తం క్యాలరీలు, కార్బోహైడ్రేట్లు, కొవ్వు మరియు ప్రోటీన్లు పూర్తిగా సమానంగా ఉన్నప్పటికీ, ఫ్రక్టోజ్ ఎక్కువగా ఉన్న ఆహారం నేరుగా కాలేయంలో కొవ్వును పెంచింది, ట్రైగ్లిజరైడ్లను హెచ్చించింది మరియు ఇన్సులిన్ సెన్సిటివిటీని దెబ్బతీసింది. కాలేయం ప్రతి ఒక్క క్యాలరీ యొక్క మెటబాలిక్ ప్రభావాన్ని విభిన్నంగా నమోదు చేస్తుంది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>దశాబ్దాలుగా, ప్రధాన స్రవంతి పోషకాహార శాస్త్రం ఒకే ఒక సూత్రంపై ఆధారపడింది: "క్యాలరీ అంటే క్యాలరీయే" (A calorie is just a calorie). ఒకసారి సాధారణ చక్కెరలుగా మారిన తర్వాత అన్ని కార్బోహైడ్రేట్లు శరీరంలో ఒకేలా ప్రవర్తిస్తాయని ప్రజలను నమ్మించారు. కార్బోహైడ్రేట్ అనేది అన్నం, రొట్టె వంటి పూర్తి ఆహారాల నుండి వచ్చినా, లేదా టేబుల్ షుగర్ (సుక్రోజ్), హై-ఫ్రక్టోజ్ కార్న్ సిరప్ మరియు ఫ్రూట్ జ్యూస్ కాన్సెంట్రేట్ల నుండి వచ్చినా, అది ఒకే రకమైన ఇంధనంగా పరిగణించబడింది. మెటబాలిక్ లోపాలు మరియు కాలేయంలో కొవ్వు చేరడం అనేవి నిర్దిష్ట కార్బోహైడ్రేట్ మార్గాల (Pathways) వల్ల కాకుండా, కేవలం మొత్తం క్యాలరీల అసమతుల్యత వల్లనే జరుగుతాయని భావించారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2015లో, కాలిఫోర్నియా విశ్వవిద్యాలయం (UCSF) కి చెందిన డాక్టర్ జీన్-మార్క్ స్క్వార్ట్జ్ మరియు ఆయన క్లినికల్ రీసెర్చ్ బృందం ప్రతిష్టాత్మక జర్నల్ <em>Journal of Clinical Endocrinology & Metabolism</em> లో ఒక కఠినమైన, క్రాస్-ఓవర్ కంట్రోల్డ్ ఫీడింగ్ అధ్యయనాన్ని ప్రచురించి ఈ సిద్ధాంతాన్ని సవాలు చేశారు. వారు రీసెర్చ్ కిచేన్ ద్వారా ఆహారంలోని ప్రతి ఒక్క గ్రామును కచ్చితంగా లెక్కించే ఒక కఠినమైన మెటబాలిక్-వార్డ్ సెట్టింగ్‌లో ఎనిమిది మంది ఊబకాయం లేదా ఎక్కువ బరువు ఉన్న పురుషులను ఉంచారు.</p>
+      <p>ప్రతి పాల్గొనే వ్యక్తి రెండు వేర్వేరు 9 రోజుల ఆహార దశలను పూర్తి చేశారు. రెండు దశల్లోనూ మొత్తం క్యాలరీలు, కార్బోహైడ్రేట్లు, కొవ్వు మరియు ప్రోటీన్ల నిష్పత్తిని పూర్తిగా సమానంగా ఉంచారు. ఇందులో ఉన్న ఏకైక తేడా ప్రాథమిక చక్కెర (Sugar) వనరు మాత్రమే: ఒక దశలో ఫ్రక్టోజ్ ప్రధాన కార్బోహైడ్రేట్ కాగా, రెండవ దశలో గ్లూకోజ్ ఉపయోగించబడింది.</p>
+      <p>కొవ్వు సంశ్లేషణను బయోకెమికల్‌గా ట్రాక్ చేయడానికి అల్ట్రా-సరియైన డ్యూటెరియేటెడ్-వాటర్ ట్రేసర్ సాంకేతికతను (Deuterated-water tracer technique) మరియు ఎమ్ఆర్ఐ (MRI) ని ఉపయోగించి కాలేయ కణజాలాల (Tissues) లోపల నేరుగా మార్పులను కొలిచారు. ఫలితాలు స్పష్టంగా ఉన్నాయి: ఫ్రక్టోజ్ ఎక్కువగా ఉన్న ఆహారాన్ని తీసుకున్నప్పుడు, గ్లూకోజ్ దశతో పోలిస్తే హెపాటిక్ డి నోవో లిపోజెనిసిస్ (DNL) రేటు వెంటనే 3 రెట్లు పెరిగింది. సమాన క్యాలరీల లోడ్ ఉన్నప్పటికీ, కేవలం ఫ్రక్టోజ్ ఉన్న చక్కెర మాత్రమే కాలేయంలో కొవ్వు పేరుకుపోవడాన్ని తీవ్రంగా ప్రేరేపించింది, రక్తంలో ట్రైగ్లిజరైడ్లను పెంచింది మరియు ఇన్సులిన్ సెన్సిటివిటీని దెబ్బతీసింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>గ్లూకోజ్ మరియు ఫ్రక్టోజ్ ల విభిన్న ఫలితాలు నేరుగా మానవ శరీరధర్మ శాస్త్రం ద్వారా వాటి నిర్దిష్ట శారీరక మరియు ఎంజైమాటిక్ రాౌటింగ్ (Enzymatic routing) కి సంబంధించినవి:</p>
+      <ul><li><strong>సిస్టమిక్ వర్సెస్ లివర్-కేంద్రిత ఉపయోగం:</strong> గ్లూకోజ్ శరీరంలోని దాదాపు ప్రతి కణం (కండరాలు, మెదడు మరియు ఇతర కణజాలాలు) ద్వారా నేరుగా శక్తిగా ఉపయోగించబడుతుంది. కాలేయం కేవలం మిగిలిపోయిన అదనపు గ్లూకోజ్‌ను మాత్రమే ప్రాసెస్ చేస్తుంది. దీనికి విరుద్ధంగా, ఫ్రక్టోజ్ శరీరంలోని ఇతర కణాల ద్వారా నేరుగా ఉపయోగించబడదు. కాలేయం తన మొదటి పాస్ (First pass) లోనే దాదాపు 70% లేదా అంతకంటే ఎక్కువ డైటరీ ఫ్రక్టోజ్‌ను నిర్వహిస్తుంది.</li><li><strong>అనియంత్రిత గ్లైకోలైటిక్ ప్రవాహం:</strong> గ్లూకోజ్ కాలేయ కణాలలోక ప్రవేశించినప్పుడు, దాని విచ్ఛిన్నం <em>ఫాస్ఫోఫ్రక్టోకైనెస్</em> (Phosphofructokinase) అనే మెటబాలిక్ చెక్‌పాయింట్ ఎంజైమ్ ద్వారా కఠినంగా నియంత్రించబడుతుంది. ఇది శక్తి అవసరం తీరినప్పుడు కాలేయం ఓవర్‌లోడ్ అవ్వకుండా నిరోధించే ఒక రక్షణ బ్రేక్‌గా పనిచేస్తుంది. ఫ్రక్టోజ్ ఈ ఎంజైమ్‌ను పూర్తిగా బైపాస్ చేస్తుంది. ఇది ఎటువంటి అంతర్గత నియంత్రణ లేదా శారీరక అడ్డంకులు లేకుండా కాలేయం యొక్క మెటబాలిక్ పాత్‌веలోకి వరదలా ప్రవేశిస్తుంది.</li><li><strong>డి నోవో లిపోజెనిసిస్ (DNL):</strong> కణం యొక్క ప్రాథమిక నియంత్రణ ద్వారాన్ని దాటవేయడం వల్ల, ఫ్రక్టోజ్ కార్బన్ల భారీ ప్రవాహం వేగంగా మరియు ప్రధానంగా డి నోవో లిపోజెనిసిస్ (DNL) మార్గంలోక నెట్టబడుతుంది. కాలేయం ఈ షుగర్ లోడ్ నుండి నేరుగా కొత్త ఫ్యాటీ యాసిడ్లను తయారు చేయడానికి (Synthesize) శారీరకంగా నిర్బంధించబడుతుంది. ఈ కొత్త ఫ్యాటీ యాసిడ్లు ట్రైగ్లిజరైడ్లుగా మారి, కాలేయ కణాల లోపల చేరి ఫ్యాటీ లివర్ (Steatosis) సమస్యకు కారణమవుతాయి లేదా VLDL కణాలుగా రక్తప్రవాహంలోక విడుదలవుతాయి, ఇవి ఎథెరోజెనిక్ స్మాల్-దెన్స్ LDL మరియు మెటబాలిక్ లోపాలను పెంచుతాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>స్క్వార్ట్జ్ 2015 డేటా మెటబాలిక్ డిస్‌ఫంక్షన్-అసోసియేటెడ్ స్టీయాటోటిక్ లివర్ డిసీజ్ (MASLD / ఫ్యాటీ లివర్) యొక్క ప్రపంచవ్యాప్త వ్యాప్తికి ఒక లోతైన విధానాన్ని అందిస్తుంది. అదనపు చక్కెరల సాంద్రీకృత వనరులు—అంటే సోడా, తీపి జ్యూస్‌లు, హై-ఫ్రక్టోజ్ కార్న్ సిరప్ మరియు పారిశ్రామిక స్వీట్లు—కాలేయంపై పూర్తి మెటబాలిక్ ఓవర్‌లోడ్‌ను కలిగిస్తాయి, ఇవి అన్నం, రొట్టె వంటి పూర్తి-ఆహార పిండిపదార్థాలు (Whole-food starches) క్యాలరీ-కి-క్యాలరీ ప్రాతిపదికన చేయవు. కాలేయం మరియు కణాల ఆరోగ్యాన్ని కాపాడుకోవడానికి న్యూట్రిషన్ లేబుల్ పై ఉన్న మొత్తం క్యాలరీల లెక్కింపు కంటే ముందుకు చూడాలి మరియు కాలేయ పనితీరును దెబ్బతీసే రిఫైన్డ్ ఫ్రక్టోజ్ లోడ్లను పూర్తిగా తొలగించడంపై దృష్టి పెట్టాలి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>సాంద్రీకృత షుగర్ డ్రింక్స్ పూర్తిగా బంద్ చేయండి:</strong> మీ దినచర్య నుండి రెగ్యులర్ సోడా, తీపి కమర్షియల్ ఫ్రూట్ జ్యూస్‌లు, ఎనర్జీ డ్రింక్స్ మరియు విపరీతమైన తీపి టీలను తొలగించండి. వీటి స్థానంలో స్వచ్ఛమైన నీరు లేదా చక్కెర లేని ప్రత్యామ్నాయాలను వాడటం కాలేయ రక్షణకు మరియు DNL తగ్గించడానికి అత్యంత ప్రభావవంతమైన చర్యలలో ఒకటి.</li><li><strong>దాగి ఉన్న ఫ్రక్టోజ్ లోడ్ల కోసం లేబుల్స్ తనిఖీ చేయండి:</strong> ప్యాక్ చేసిన ఆహార పదార్థాలపై ఉన్న లేబుళ్లను జాగ్రత్తగా చదవండి మరియు దాగి ఉన్న ఫ్రక్టోజ్ వనరులను గుర్తించి వాటికి దూరంగా ఉండండి, ఇందులో హై-ఫ్రక్టోజ్ కార్న్ సిరప్ (HFCS), సుక్రోజ్ (టేబుల్ షుగర్), అగారే నెక్టార్, తేనె మరియు ఫ్రూట్-జ్యూస్ కాన్సెంట్రేట్లు ఉన్నాయి.</li><li><strong>పూర్ణ పండు మరియు లిక్విడ్ ఫ్రక్టోజ్ మధ్య తేడాను గుర్తించండి:</strong> పూర్తి పండ్లను పరిమిత మరియు సరైన మోతాదులో తీసుకోండి. పూర్తి పండులోని సహజ ఫ్రక్టోజ్ అనేది డైటరీ ఫైబర్, నీరు మరియు అవసరమైన ఫైటోకెమికల్స్ యొక్క సహజ వలయంలో బంధించబడి ఉంటుంది, ఇది దాని శోషణను (Absorption) చాలా నెమ్మదిస్తుంది మరియు కాలేయాన్ని హఠాత్తుగా వచ్చే మెటబాలిక్ లోడ్ నుండి రక్షిస్తుంది. ఇది ఫ్రూట్ జ్యూస్ లేదా ఫ్రూట్ కాన్సెంట్రేట్లు తాగడం కంటే పూర్తిగా భిన్నమైనది.</li><li><strong>క్లినికల్ పర్యవేక్షణ నిర్ధారించుకోండి:</strong> మీకు ఫ్యాటీ లివర్, టైప్ 2 మధుమేహం లేదా మెటబాలిక్ సిండ్రోమ్ ఉన్నట్లు తేలితే, ఒక అర్హత గల వైద్యునితో (గ్యాస్ట్రోఎంటరాలజిస్ట్ లేదా ఎండోక్రినాలజిస్ట్) కలిసి పనిచేయండి. కాలేయ ఆరోగ్యం మరియు ఇన్సులిన్ సెన్సిటివిటీకి ప్రాధాన్యత ఇవ్వడానికి ఫైబ్రోస్కాన్ (FibroScan), లివర్ ఎంజైమ్‌లు మరియు మెటబాలిక్ మార్కర్ల వంటి అధునాతన క్లినికల్ డయాగ్నోస్టిక్స్ ఉపయోగించండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Effect of a High-Fructose Weight-Maintaining Diet on Lipogenesis and Liver Fat</div>
+        <div class="evidence-meta">Schwarz JM, Noworolski SM, Wen MJ, Dyachenko A, Prior JL, Weinberg ME, Herraiz LA, Tai VW, Bergeron N, Bersot TP, Rao MN, Schambelan M, Mulligan K · <em>Journal of Clinical Endocrinology & Metabolism</em> · 2015 · PMID 25825943</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/25825943/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

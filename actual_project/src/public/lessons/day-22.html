@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 22 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 22 · Heal From The Root</div>
+    <h1 class="lesson-title">Dietary Fat Travels Through the Lymphatic System, Bypassing the Liver — Anatomy That Matters</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">Liver fat accumulation (fatty liver / MASLD) is the central metabolic problem covered in Lessons 5-7. If you ask "what is the liver actually being exposed to from the diet, and in what concentrations?", an anatomical question emerges: do dietary fats and dietary carbohydrates reach the liver the same way? Schmid-Schönbein's 1990 review of microlymphatic anatomy and lymph flow provides part of the answer.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• Dietary Fat Travels Through the Lymphatic System, Bypassing the Liver — Anatomy That Matters</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• What Schmid-Schönbein synthesised</span>
+      <p>Geert W. Schmid-Schönbein — bioengineering and microcirculation researcher at the University of California, San Diego — published a comprehensive review of microlymphatic physiology and lymph flow in Physiological Reviews in 1990. Physiological Reviews is one of the most rigorous review journals in physiology; an invited review there represents the field's accepted understanding.</p>
+      <p>The paper synthesised the anatomy, physiology, and biophysics of how the lymphatic system functions at the microvascular level: how lymph forms in tissues, how it is propelled through lymphatic vessels back to the bloodstream, and how the system interfaces with intestinal absorption.</p>
+      <p>The specific anatomical detail relevant to nutrition: the intestinal lymphatic system (called the lacteals) is the absorption route for dietary long-chain fats. After fat digestion, long-chain fatty acids and monoglycerides are reassembled in intestinal cells into chylomicrons — large lipid-protein particles too big to enter the small blood capillaries serving the gut. The chylomicrons instead enter the lacteals, travel through the intestinal lymphatics, and eventually empty into the bloodstream via the thoracic duct at the base of the neck.</p>
+      <p>This is anatomically distinct from how dietary carbohydrates and small molecules (glucose, amino acids, short- and medium-chain fats) are absorbed. Those go directly into the portal venous blood, which carries them straight to the liver for first-pass processing.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Why the lymphatic route matters for liver biology</span>
+      <p>The implications of this anatomical difference are significant when you think about what the liver "sees" from the diet:</p>
+      <p>This anatomical asymmetry helps explain why refined-carbohydrate intake drives fatty liver more aggressively than dietary fat intake at the population level — exactly the pattern documented mechanistically in Schwarz 2015 (L5) and clinically in Tendler 2007 (L7) and the MASLD renaming consensus (L6, Rinella 2023).</p>
+      <p>The lymphatic anatomy is foundational. It is not new — it has been understood for decades. But it is rarely emphasised in popular discussions of dietary fat and liver health, where the implicit assumption is often that "fat in food = fat in liver." The anatomy says otherwise.</p>
+      <ul><li>Dietary carbohydrates (rice, wheat, breads, sugars, fruit juices, starches) get broken down to glucose, fructose, and other small monosaccharides, which absorb directly into portal blood. The liver is the first major tissue to receive them, at full concentration. The liver decides what to do with the load — store as glycogen, use for energy, or convert to fat through De Novo Lipogenesis (see L5).</li><li>Dietary long-chain fats (ghee, butter, coconut oil, mustard oil, sesame oil, fatty fish, eggs, meat fats) are absorbed via the lymphatic system into chylomicrons. These travel through the lymph, enter the bloodstream above the heart (via the thoracic duct), and circulate through the body before reaching the liver. The liver receives dietary fat only after it has been diluted in systemic circulation, with peripheral tissues already extracting fatty acids along the way.</li><li>Short- and medium-chain fats (a small fraction of dietary fats) do go directly to the portal vein and hit the liver first — but they are a minority of typical fat intake.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• For thinking about fatty liver and dietary fat</span>
+      <p>The Schmid-Schönbein anatomy is one of the under-appreciated pieces of basic physiology that informs modern thinking about MASLD and dietary fat. Practical implications:</p>
+      <p>Anatomy is not a fashion. The lymphatic route of fat absorption has been documented for over a century and synthesised authoritatively by Schmid-Schönbein in 1990. It deserves to be part of how we think about dietary fat and the liver today.</p>
+      <ul><li>"Eating fat does not directly equal accumulating liver fat" — the lymphatic route means dietary fats do not arrive at the liver first or in concentrated form. Liver fat accumulation is driven primarily by the liver's own conversion of excess carbohydrates and other substrates into fat (De Novo Lipogenesis).</li><li>The fatty-liver problem is largely a carbohydrate-driven problem, not a dietary-fat problem. This is the through-line of the MASLD evidence covered in L5-L7.</li><li>Traditional fats — ghee, butter, coconut oil, mustard oil, sesame oil — used in modest amounts in home cooking, do not directly load the liver. They travel through the lymphatic system, are distributed to peripheral tissues, and reach the liver only secondarily.</li><li>However, total caloric balance still matters: any energy surplus over time can promote weight gain and the associated metabolic dysfunction. Dietary fat is calorie-dense (9 kcal/g vs 4 kcal/g for carbs/protein), so portion awareness is reasonable.</li><li>For individuals with specific medical conditions — fatty liver disease, lipid disorders, pancreatic disease, malabsorption syndromes — dietary fat decisions are appropriately individualised with a physician's input.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Read the paper</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/2204324/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

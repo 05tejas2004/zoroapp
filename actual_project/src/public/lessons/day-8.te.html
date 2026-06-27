@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 8 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 8 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 8: రోజుకు ఒక గుడ్డు వరకు తినడం – కోరోనరీ లేదా స్ట్రోక్ ప్రమాదంతో సంబంధం లేదు</h1>
+    <p class="lesson-meta">Rong Y, Chen L, Zhu T, et al · PMID 23295181</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాలుగా, కోడిగుడ్డు లోపలి పచ్చసొన (Egg Yolk) దానిలో ఉండే కొలెస్ట్రాల్ కారణంగా గుండెకు ఎంతో ప్రమాదకరమైనదిగా పరిగణించబడింది. చాలా మంది పచ్చసొనను పూర్తిగా తీసివేసి కేవలం తెల్లసొనను మాత్రమే తినడం లేదా వారానికి కొన్ని గుడ్లు మాత్రమే తినేలా పరిమితం చేసుకున్నారు. కానీ 2010 నాటికి, గుడ్డు వినియోగానికి మరియు గుండె జబ్బుల సంఘటనలకు మధ్య ఉన్న సంబంధాన్ని పరిశీలించిన అనేక పెద్ద అధ్యయనాలు సేకరించబడ్డాయి. 31 లక్షల పర్సన్-ఇయర్స్ (Person-years) ఫాలో-అప్‌ను విశ్లేషించిన ఒక చారిత్రాత్మక మెటా-అనాలిసిస్, రోజుకు ఒక గుడ్డు వరకు తినడం వల్ల సాధారణ జనాభాలో ఎటువంటి గుండె జబ్బుల ప్రమాదం పెరగదని నిరూపించింది. పచ్చసొన పట్ల ఉన్న భయం కేవలం 1970ల నాటి ఒక అంచనాపై ఆధారపడి ఉంది, కానీ అది వాస్తవ జనాభా డేటా ముందు నిలబడలేకపోయింది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>దశాబ్దాలుగా, గుడ్డులోని పచ్చసొనను దాని కొలెస్ట్రాల్ కంటెంట్ కారణంగా విస్తృతంగా కార్డియోవాస్కులర్ ముప్పుగా చిత్రీకరించారు. ప్రజలు తమ గుండెను రక్షించుకోవడానికి పచ్చసొనను పూర్తిగా పారవేయడం లేదా వారానికి గుడ్ల వినియోగాన్ని పరిమితం చేయడం అలవాటు చేసుకున్నారు. ఒక పూర్తి తరం అంతా కఠినమైన "ఎగ్-వైట్-ఓన్లీ" (కేవలం తెల్లసొన మాత్రమే) యుగంలో పెరిగింది, ఇది చివరికి పోషకాహార కోణంలో భారీ నష్టాన్ని మిగిల్చింది. ఈ విస్తృతమైన భయం 1970ల నాటి ఒక ఊహ నుంచి పుట్టిందే కానీ, దీర్ఘకాలిక క్లినికల్ లేదా జనాభా డేటాపై ఆధారపడినది కాదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2013లో, యింగ్ రంగ్ మరియు హువాఝాంగ్ యూనివర్సిటీ ఆఫ్ సైన్స్ అండ్ టెక్నాలజీ నాయకత్వంలోని ఒక బహుళ-సంస్థ చైనీస్ పరిశోధనా బృందం ప్రతిష్టాత్మక జర్నల్ <em>BMJ (British Medical Journal)</em> లో ఒక సిస్టమాటిక్ రివ్యూ మరియు డోస్-రెస్పాన్స్ మెటా-అనాలిసిస్‌ను ప్రచురించారు. ఈ బృందం 17 ప్రొస్పెక్టివ్ కోహోర్ట్ అధ్యయనాలను (Prospective Cohort Studies) విశ్లేషించింది, ఇందులో పెద్దల రోజువారీ గుడ్డు వినియోగాన్ని రికార్డ్ చేసి, నిజమైన కోరోనరీ హార్ట్ డిసీజ్ (CHD) మరియు స్ట్రోక్ సంఘటనలను ట్రాక్ చేయడానికి సంవత్సరాల పాటు ఫాలో-అప్ చేశారు. మొత్తంమీద, ఈ డేటా 31 లక్షల పర్సన్-ఇయర్స్ ఫాలో-అప్‌ను ప్రతిబింబించింది, ఇందులో 5,800 కంటే ఎక్కువ CHD సంఘటనలు మరియు 4,800 కంటే ఎక్కువ స్ట్రోక్ సంఘటనలు నమోదయ్యాయి.</p>
+      <p>కేవలం గుడ్లు తినేవాళ్ళను తిననివాళ్లతో పోల్చడానికి బదులుగా, ఈ బృందం ఒక కచ్చితమైన డోస్-రెస్పాన్స్ విశ్లేషణను నిర్వహించింది, దీనిలో వివిధ స్థాయిల వినియోగం వల్ల వచ్చే ప్రమాదాల ప్రొఫైల్ ఎలా మారుతుందో మోడల్ చేశారు. నిర్దిష్ట ఆహార పరిమితులు మరియు సంబంధాలను వెలికితీయడానికి ఈ పద్ధతి అత్యంత ప్రభావవంతమైనది. వారి పరిశోధనలలో తేలింది ఏంటంటే, రోజుకు ఒక గుడ్డు వరకు తినడం వల్ల సాధారణ జనాభాలో కోరోనరీ హార్ట్ డిసీజ్ లేదా స్ట్రోక్ వచ్చే ప్రమాదం ఏమాత్రం పెరగదు. రెండు క్లినికల్ ఎండ్‌పాయింట్లకు సంబంధించిన ఉమ్మడి సాపేక్ష ప్రమాదాలు (Relative risks) పూర్తిగా తటస్థంగా (Neutral) ఉన్నాయి.</p>
+      <p>పరిశోధకులు ఒక నిర్దిష్ట ఉపసమూహం (Subgroup) లో మాత్రం కొంత సంబంధాన్ని గమనించారు: మధుమేహం (Diabetes) ఉన్న రోగుల అధ్యయనాలలో, ఎక్కువ గుడ్లు తినడం అనేది CHD సంకేతాలలో స్వల్ప పెరుగుదలతో ముడిపడి ఉంది. అయితే, ఇది చిన్న మరియు అంత బలమైన ఆధారం లేని ఉపసమూహ ముగింపు, దీనిపై మరిన్ని శాస్త్రీయ అధ్యయనాలు జరగాల్సి ఉంది. సాధారణ, మధుమేహం లేని జనాభా విషయానికొస్తే, పూర్తి గుడ్లు తినడానికి వ్యతిరేకంగా ఉన్న పాత హెచ్చరికలను జనాభా స్థాయి డేటా సమర్థించలేదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>కొలెస్ట్రాల్-వ్యతిరేక సాంప్రదాయ కథనం ఒక సరళమైన కానీ లోపభూయిష్టమైన తర్కంపై ఆధారపడి ఉంది: ఆహారంలో ఉండే కొలెస్ట్రాల్ నేరుగా రక్తంలో కొలెస్ట్రాల్‌గా, ధమనులలో కొలెస్ట్రాల్‌గా మరియు చివరికి గుండెపోటుగా మారుతుందని భావించారు. ఈ సూత్రం మానవ శరీరధర్మ శాస్త్రం యొక్క ఒక ప్రాథమిక నిజాన్ని విస్మరించింది: శరీరం తన రోజువారీ కొలెస్ట్రాల్‌ అవసరాలలో దాదాపు 80% భాగాన్ని తానే స్వయంగా తయారు చేసుకుంటుంది, మరియు ఒక స్థిరమైన బేస్‌లైన్‌ను నిర్వహించడానికి కాలేయం (Liver) ద్వారా అంతర్గత కొలెస్ట్రాల్ ఉత్పత్తి కఠినంగా నియంత్రించబడుతుంది. మనం ఆహారం ద్వారా కొలెస్ట్రాల్‌ను ఎక్కువగా తీసుకున్నప్పుడు, కాలేయం తన సొంత ఉత్పత్తిని తగ్గించుకుంటుంది; ఆహారంలో కొలెస్ట్రాల్ తగ్గినప్పుడు, కాలేయం ఉత్పత్తిని పెంచుతుంది. మెజారిటీ ఆరోగ్యవంతులలో, ఈ వ్యవస్థ శరీర అంతర్గత సమతుల్యతను (Homeostasis) విజయవంతంగా కాపాడుతుంది.</p>
+      <p>అంతేకాకుండా, పచ్చసొనను వదిలివేయడం వల్ల భారీ పోషకాహార నష్టం జరుగుతుంది. ఒకే ఒక్క పూర్తి గుడ్డు అధిక నాణ్యత గల ప్రోటీన్ (దాదాపు 6 గ్రాములు), కోలిన్ (మెదడు మరియు కాలేయ పనితీరుకు కీలకమైనది), బి-విటమిన్లు, స్వల్ప పరిమాణంలో విటమిన్ డి, సెలీనియం, లుటీన్ మరియు జియాక్సంతిన్‌లను అందిస్తుంది. ఈ అవసరమైన సూక్ష్మపోషకాలన్నీ (Micronutrients) దాదాపు పూర్తిగా పచ్చసొనలోనే కేంద్రీకృతమై ఉంటాయి, కాబట్టి దానిని పారవేయడం వల్ల ఆహారంలోని అత్యంత పోషకమైన భాగాన్ని కోల్పోతాము. ఫ్యామిలియల్ హైపర్ కొలెస్ట్రోలేమియా (Familial hypercholesterolaemia) లేదా ఆహారానికి తీవ్రంగా స్పందించే అతికొద్ది మంది క్లినికల్ మినహాయింపులను పక్కన పెడితే, ఆధునిక ఆధారాలు పూర్తి గుడ్లను రోజువారీ ఆహారంలో చేర్చుకోవడాన్ని గట్టిగా సమర్థిస్తున్నాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>పూర్తి గుడ్లను సురక్షితంగా చేర్చుకోండి:</strong> సాధారణ వయోజన జనాభా కోసం రోజుకు ఒక పూర్తి గుడ్డు వరకు తినడాన్ని జనాభా స్థాయి ఆధారాలు పూర్తిగా సమర్థిస్తున్నాయని గ్రహించండి.</li><li><strong>పోషకాల కోసం పచ్చసొనను ఉంచండి:</strong> వంట తయారీ సమయంలో పచ్చసొనను అలాగే ఉంచండి, ఎందుకంటే గుడ్డులోని కోలిన్, విటమిన్ డి మరియు రక్షణనిచ్చే కెరోటినాయిడ్స్ వంటి కీలకమైన సూక్ష్మపోషకాలన్నీ దానిలోనే ఉంటాయి.</li><li><strong>సురక్షితమైన వంట పద్ధతులకు ప్రాధాన్యత ఇవ్వండి:</strong> మీ గుడ్లను ఉడకబెట్టడం, పోచ్ చేయడం, స్క్రాంబుల్ చేయడం లేదా సాంప్రదాయ భారతీయ వంటకాలు (వెజిటబుల్ ఆమ్లెట్, ఎగ్ కర్రీ లేదా అండా బుర్జీ వంటివి) తక్కువ పరిమాణంలో వెన్న లేదా నెయ్యి ఉపయోగించి సురక్షితమైన పద్ధతులలో తయారు చేసుకోండి.</li><li><strong>అధిక వేడితో శుద్ధి చేసిన నూనెలలో డీప్-ఫ్రై చేయకండి:</strong> విపరీతంగా ప్రాసెస్ చేసిన పారిశ్రామిక నూనెలలో (Industrial Seed Oils) గుడ్లను డీప్-ఫ్రై చేయడం తగ్గించండి, ఎందుకంటే ఇది రక్తనాళాలకు హాని చేసే ట్రాన్స్-ఫ్యాట్ మరియు లిపిడ్ ఆక్సీకరణ సమస్యలను తెచ్చిపెడుతుంది.</li><li><strong>మధుమేహం మరియు అధిక ప్రమాదం ఉన్నవారు జాగ్రత్త వహించండి:</strong> మీకు మధుమేహం ఉన్నట్లు తేలితే, ముందే ఏదైనా తీవ్రమైన లిపిడ్ రుగ్మత ఉంటే, లేదా చిన్న వయసులోనే గుండె జబ్బులు వచ్చిన కుటుంబ చరిత్ర ఉంటే, మీ వ్యక్తిగత గుడ్డు వినియోగాన్ని అంచనా వేయడానికి నేరుగా మీ వైద్యుడిని సంప్రదించండి.</li><li><strong>శాకాహారులు ఇతర ప్రత్యామ్నాయాలు చూసుకోండి:</strong> మీరు సాంస్కృతిక, మతపరమైన లేదా వ్యక్తిగత కారణాల వల్ల గుడ్లు తినకపోతే, మీ పోషకాహారంలో లోపించే పూర్తి ప్రోటీన్లు, కోలిన్, బి12 మరియు విటమిన్ డి వంటి వాటిని ఇతర సురక్షిత వనరుల ద్వారా డైటీషియన్ మార్గదర్శకత్వంలో క్రమబద్ధంగా పొందేలా చూసుకోండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Egg consumption and risk of coronary heart disease and stroke: dose-response meta-analysis of prospective cohort studies</div>
+        <div class="evidence-meta">Rong Y, Chen L, Zhu T, et al · PMID 23295181</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/23295181/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

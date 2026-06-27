@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 11 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 11 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 11: PURE अध्ययन – उच्च कार्बोहाइड्रेट सेवन उच्च मृत्यु दर से जुड़ा, फैट कम मृत्यु दर से जुड़ा</h1>
+    <p class="lesson-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · PMID 28864332</p>
+  </header>
+
+  <blockquote class="key-quote">आधी सदी तक, वैश्विक पोषण दिशानिर्देशों ने पुरानी बीमारियों को रोकने के लिए फैट को कम करने और कार्बोहाइड्रेट को बढ़ाने की सिफारिश की। PURE अध्ययन, जिसने पांच महाद्वीपों के 135,000 से अधिक व्यक्तियों पर नज़र रखी, ने इस प्रतिमान को पूरी तरह से उलट दिया। 2017 में <em>The Lancet</em> में प्रकाशित इस अध्ययन से पता चला कि उच्च कार्बोहाइड्रेट सेवन (कुल ऊर्जा का 60% से अधिक) कुल मृत्यु दर के बढ़ते जोखिम से महत्वपूर्ण रूप से जुड़ा था। इसके विपरीत, कुल फैट और व्यक्तिगत प्रकार के फैट का अधिक सेवन कम मृत्यु दर से जुड़ा था। डाइटरी फैट के खिलाफ वैश्विक अभियान का कोई अनुभवजन्य (Empirical) आधार नहीं था।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>जनता को व्यवस्थित बताया गया कि पुरानी बीमारियों से मुक्त एक लंबा जीवन जीने के लिए, उन्हें कम फैट और उच्च कार्बोहाइड्रेट वाले आहार पैटर्न को अपनाना चाहिए। सैचुरेटेड फैट को मृत्यु और हृदय रोग के प्राथमिक चालक के रूप में बदनाम किया गया, जिसके कारण पारंपरिक वसा के स्थान पर रिफाइंड अनाज, औद्योगिक स्टार्च और अत्यधिक प्रोसेस्ड "लो-फैट" उत्पादों का बड़े पैमाने पर प्रतिस्थापन हुआ। कुल फैट के सेवन को सीमित कर दिया गया, जबकि अत्यधिक कार्बोहाइड्रेट सेवन के प्रणालीगत (Systemic) परिणामों की कोई जांच नहीं की गई।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2017 में, डॉ. महशीद देहघन, डॉ. एंड्रयू मेंटे, डॉ. सलीम यूसुफ और PURE (Prospective Urban Rural Epidemiology) अध्ययन के शोधकर्ताओं ने <em>The Lancet</em> जर्नल में एक ऐतिहासिक संभावित कोहोर्ट अध्ययन (Prospective Cohort Study) प्रकाशित किया। पिछले पोषण संबंधी कोहोर्ट्स के विपरीत, जो मुख्य रूप से अमीर पश्चिमी देशों तक सीमित थे, PURE ने पांच महाद्वीपों के 18 देशों के 35-70 वर्ष की आयु के 135,335 व्यक्तियों—जिसमें उच्च, मध्यम और निम्न-आय वाले क्षेत्र शामिल थे—पर औसतन 7.4 वर्षों तक नज़र रखी।</p>
+      <p>इस महामारी विज्ञान (Epidemiological) के डेटा ने लंबे समय से चले आ रहे पोषण संबंधी सिद्धांतों को ध्वस्त कर दिया। कार्बोहाइड्रेट के उच्चतम सेवन वाले प्रतिभागियों में न्यूनतम सेवन वाले लोगों की तुलना में <strong>कुल मृत्यु दर का जोखिम 28% अधिक</strong> था। इसके बिल्कुल विपरीत, उच्चतम कुल फैट सेवन वाले लोगों में <strong>कुल मृत्यु दर का जोखिम 23% कम</strong> पाया गया।</p>
+      <p>इसके अलावा, सैचुरेटेड फैट, मोनोअनसैचुरेटेड फैट और पॉलीअनसैचुरेटेड फैट सहित व्यक्तिगत फैट्स के अधिक सेवन का संबंध मृत्यु दर के कम जोखिम से देखा गया। महत्वपूर्ण रूप से, अधिक सैचुरेटेड फैट के सेवन ने कार्डियोवैस्कुलर बीमारी की घटनाओं के साथ कोई संबंध नहीं दिखाया और वास्तव में यह <strong>स्ट्रोक के जोखिम को काफी कम</strong> करने से जुड़ा था।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ इसका जैविक तंत्र (The Mechanism)</span>
+      <p>PURE अध्ययन के निष्कर्षों का शारीरिक स्पष्टीकरण पुराने समय से चली आ रही कार्बोहाइड्रेट की अधिकता बनाम फैट मेटाबॉलिज्म के प्रणालीगत परिणामों पर केंद्रित है:</p>
+      <ul><li><strong>ग्लूकोज-इंसुलिन का अत्यधिक प्रवाह:</strong> उच्च कार्बोहाइड्रेट वाले आहार, विशेष रूप से रिफाइंड अनाज, मैदा और एडेड शुगर से भरपूर भोजन, ब्लड ग्लूकोज और सर्कुलेटिंग इंसुलिन में लगातार वृद्धि का कारण बनते हैं। यह क्रॉनिक हाइपरइंसुलिनिमिया (Insulin excess) इंसुलिन रेजिस्टेंस, विसरल फैट (पेट की चर्बी) के संचय और सिस्टमिक मेटाबॉलिक सिंड्रोम का मूल कारण है।</li><li><strong>हेपेटिक लिपोजेनेसिस ओवरड्राइव:</strong> जब कार्बोहाइड्रेट का सेवन तत्काल ऊर्जा और ग्लाइकोजन भंडारण क्षमता से अधिक हो जाता है, तो लिवर <em>डी नोवो लिपोजेनेसिस</em> (DNL) के माध्यम से अतिरिक्त ग्लूकोज को पाल्मिटिक एसिड (एक सैचुरेटेड फैट) में बदल देता है। विडंबना यह है कि कम फैट और उच्च रिफाइंड कार्बोहाइड्रेट वाला आहार खाने से शरीर को अपना आंतरिक फैट बनाने के लिए मजबूर होना पड़ता है, जिससे रक्त में ट्राइग्लिसराइड्स बढ़ते हैं और सुरक्षात्मक HDL कम होता है।</li><li><strong>पोषक तत्व घनत्व और सेलुलर अखंडता:</strong> प्राकृतिक डाइटरी फैट्स वसा में घुलनशील विटामिन (A, D, E, K) के लिए आवश्यक वाहन हैं और सभी कोशिका झिल्लियों (Cell Membranes) के महत्वपूर्ण संरचनात्मक घटक के रूप में कार्य करते हैं। पोषक तत्व-रहित रिफाइंड स्टार्च के पक्ष में उन्हें सीमित करने से कोशिकाएं आवश्यक संरचनात्मक सामग्रियों से वंचित हो जाती हैं, जिससे पूरे शरीर में सूजन (Inflammation) और सेलुलर गिरावट को बढ़ावा मिलता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>PURE अध्ययन ने आधुनिक चिकित्सा के लिए एक अभूतपूर्व वैश्विक वास्तविकता की जांच प्रदान की। इसने प्रदर्शित किया कि पारंपरिक लो-फैट, हाई-कार्बोहाइड्रेट नुस्खा जनसंख्या के स्तर पर मेटाबॉलिक रूप से खतरनाक है। वास्तविक स्वास्थ्य सुधार के लिए "फैट खराब है" के अतिसरलीकृत आख्यान से आगे देखने, रिफाइंड कार्बोहाइड्रेट को कड़ाई से सीमित करने और दैनिक खाने के पैटर्न में पोषक तत्वों से भरपूर, पारंपरिक संपूर्ण-खाद्य वसा का वापस स्वागत करने की आवश्यकता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>रिफाइंड कार्बोहाइड्रेट के सेवन को सीमित करें:</strong> अपने आहार को रिफाइंड स्टार्च, सफेद चावल, मैदा और चीनी पर अत्यधिक निर्भरता से दूर ले जाएं, यह सुनिश्चित करें कि कार्बोहाइड्रेट आपके कुल दैनिक ऊर्जा सेवन पर हावी न हों।</li><li><strong>प्राकृतिक संपूर्ण-खाद्य वसा को अपनाएं:</strong> ऊर्जा और संरचनात्मक स्थिरता के स्थिर स्रोतों के रूप में साबुत अंडे, फुल-फैट डेयरी, नट्स, बीज और पारंपरिक खाना पकाने के फैट्स (जैसे शुद्ध गाय का घी या कोल्ड-प्रेस्ड तेल) को शामिल करें।</li><li><strong>"लो-फैट" के जाल से बचें:</strong> "लो-फैट" या "फैट-फ्री" लेबल वाले कमर्शियल उत्पादों के बजाय संपूर्ण, असंसाधित खाद्य पदार्थों को प्राथमिकता दें, जो आमतौर पर गायब स्वाद की भरपाई के लिए अतिरिक्त चीनी, स्टार्च और रासायनिक बनावट एजेंटों से भरे होते हैं।</li><li><strong>व्यापक मेटाबॉलिक पैनलों की निगरानी करें:</strong> केवल एक अलग कुल कोलेस्ट्रॉल या LDL संख्या द्वारा अपनी स्वास्थ्य स्थिति का न्याय करने के बजाय मेटाबॉलिक स्वास्थ्य के मार्कर—जैसे HbA1c, फास्टिंग इंसुलिन, ट्राइग्लिसराइड्स और ट्राइग्लिसराइड-टू-HDL अनुपात—को ट्रैक करें।</li><li><strong>व्यक्तिगत क्लीनिकल लक्ष्यों के अनुसार ढालें:</strong> एक ऐसे मैक्रोन्यूट्रिएंट अनुपात को डिजाइन करने के लिए एक साक्ष्य-आधारित विशेषज्ञ के साथ काम करें जो आपके विशिष्ट मेटाबॉलिक बेसलाइन, शारीरिक गतिविधि स्तर और क्लीनिकल इतिहास से मेल खाता हो।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Associations of fats and carbohydrate intake with cardiovascular disease and mortality in 18 countries from five continents (PURE): a prospective cohort study</div>
+        <div class="evidence-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · 2017 · PMID 28864332</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/28864332/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

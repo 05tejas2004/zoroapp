@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 13 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 13 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 13: ఆంకాలజీలో అనుబంధ పరిశోధనా అంశంగా కార్బోహైడ్రేట్-పరిమిత ఆహారాల పరిశీలన</h1>
+    <p class="lesson-meta">Klement RJ, Kämmerer U · PMID 22029671</p>
+  </header>
+
+  <blockquote class="key-quote">పాఠాలు 10-12 మూడు పునాదులను నిరూపించాయి: క్యాన్సర్ కణాలు ప్రాధాన్యంగా గ్లూకోజ్‌ను వినియోగిస్తాయి (వార్బర్గ్ 1956), మార్చబడిన జీవక్రియ క్యాన్సర్ యొక్క ముఖ్య లక్షణం (హనహన్ & వైన్‌బర్గ్ 2011), మరియు దీర్ఘకాలిక వాపు క్యాన్సర్ అభివృద్ధికి దోహదం చేస్తుంది (కజిన్స్ & వెర్బ్ 2002). దీని తర్వాత ఒక సహజమైన పరిశోధనా ప్రశ్న ఉద్భవించింది: ప్రామాణిక ఆంకాలజీ చికిత్సతో పాటు ఒక అనుబంధ పరిశోధనా రంగంగా—ఆహారంలో కార్బోహైడ్రేట్లను ఉద్దేశపూర్వకంగా తగ్గించడం ద్వారా క్యాన్సర్ కణాలు వాడుకునే మెటబాలిక్ వాతావరణాన్ని మార్చవచ్చా? క్లెమెంట్ మరియు కామెరర్ 2011లో ఈ ఆధారాలను సమీక్షించారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ప్రత్యామ్నాయ ఆరోగ్య కథనాలు మరియు పాపులర్ మీడియా తరచుగా మెటబాలిక్ ఆంకాలజీని అతి సరళీకృతం చేశాయి. "చక్కెర క్యాన్సర్‌కు ఆహారం ఇస్తుంది" కనుక, రోగులు కార్బోహైడ్రేట్లను పూర్తిగా దూరం పెట్టడం ద్వారా లేదా సొంతంగా కఠినమైన కీటోజెనిక్ ఆహారాన్ని పాటించడం ద్వారా ట్యూమర్లను పూర్తిగా ఆకలితో అలమటించేలా చేయవచ్చని లేదా నయం చేయవచ్చని వైరల్ ప్రచారాలు చేశాయి. ఈ అంచనాలు తరచుగా రోగులను సాంప్రదాయ, ఆధారాలు ఉన్న ఆంకాలజికల్ చికిత్సలకు బదులుగా ప్రత్యామ్నాయ ఆహార మార్గాలను ఎంచుకునేలా ప్రేరేపించాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2011లో, రైనర్ జె. క్లెమెంట్ (రేడియేషన్ ఆంకాలజీ, జర్మనీ) మరియు ఉల్రికే కామెరర్ (బయోకెమిస్ట్రీ మరియు క్లినికల్ రీసెర్చ్, యూనివర్శిటీ హాస్పిటల్ ఆఫ్ వుర్జ్‌బర్గ్, జర్మనీ) <em>Nutrition & Metabolism</em> జర్నల్‌లో ఒక సమగ్ర పరిశోధనా సమీక్షను ప్రచురించారు, దానికి <em>"Is there a role for carbohydrate restriction in the treatment and prevention of cancer?"</em> (క్యాన్సర్ చికిత్స మరియు నివారణలో కార్బోహైడ్రేట్ పరిమితికి పాత్ర ఉందా?) అని పేరు పెట్టారు.</p>
+      <p>ఈ పత్రం స్పష్టంగా ఒక శాస్త్రీయ సాహిత్య సమీక్ష (Literature Review) మాత్రమే, క్లినికల్ ట్రయల్ సిఫార్సు కాదు. ఇది క్యాన్సర్ కణాలలో గ్లూకోజ్ వినియోగం యొక్క బయోకెమిస్ట్రీ, జంతు నమూనాల అన్వేషణలు మరియు చిన్న మానవ పైలట్ అధ్యయనాల నుండి ప్రారంభ సాధ్యత డేటాను సంశ్లేషణ చేసింది. ముఖ్యంగా, కీటోజెనిక్ ఆహారం క్యాన్సర్‌ను నయం చేస్తుందని రచయితలు ఎక్కడా పేర్కొనలేదు. బదులుగా, స్థిరపడిన మెటబాలిక్ లక్షణాల ఆధారంగా, కఠినమైన క్లినికల్ పర్యవేక్షణలో ప్రామాణిక చికిత్సతో పాటు ఒక <em>అనుబంధ</em> (Adjunctive) పరిశోధనా రంగంగా కార్బోహైడ్రేట్ పరిమితిని పరిశీలించడం తదుపరి క్లినికల్ పరిశోధనలకు శాస్త్రీయంగా సహేతుకమైన దిశ అని వారు జాగ్రత్తగా వాదించారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>ఈ పరిశోధనా ప్రశ్నకు జీవసంబంధమైన ఆధారం ఆరోగ్యకరమైన మరియు క్యాన్సర్ కణాల మధ్య ఉన్న మెటబాలిక్ అసమతుల్యత (Metabolic Asymmetry) పై ఆధారపడి ఉంటుంది:</p>
+      <ul><li><strong>మెటబాలిక్ ఇన్‌ఫ్లెక్సిబిలిటీ (సమర్థత లేకపోవడం):</strong> అనేక క్యాన్సర్ కణాలు బయోమాస్ మరియు శక్తి కోసం గ్లూకోజ్ ఆధారిత వేగవంతమైన గ్లైకోలిసిస్ (వార్బర్గ్ ప్రభావం) పై ఎక్కువగా ఆధారపడతాయి, ఇది తరచుగా మారిన సంకేతాలు లేదా మైటోకాండ్రియల్ లోపాల వల్ల జరుగుతుంది. ఇది వాటిని మెటబాలిక్ పరంగా కఠినంగా (Rigid) మారుస్తుంది.</li><li><strong>కణ ఇంధన అనుకూలత:</strong> దీనికి విరుద్ధంగా, చాలా ఆరోగ్యకరమైన మానవ కణజాలాలు మెటబాలిక్ ఫ్లెక్సిబిలిటీని (నమ్యతను) కలిగి ఉంటాయి, ఇవి రక్తంలో గ్లూకోజ్ తగ్గినప్పుడు శక్తి కోసం ఫ్యాటీ యాసిడ్లను మరియు కీటోన్ బాడీలను సులభంగా ఉపయోగించుకోగలవు.</li><li><strong>ఊహించిన ఒత్తిడి వాతావరణం:</strong> సిద్ధాంతపరంగా, శారీరక కీటోసిస్‌ను ప్రేరేపించడానికి ఆహార కార్బోహైడ్రేట్లను తగినంతగా పరిమితం చేసినప్పుడు, రక్తంలో గ్లూకోజ్ మరియు ఇన్సులిన్ లాంటి గ్రోత్ ఫ్యాక్టర్లు (IGF) తగ్గుతాయి. ఇది ఆరోగ్యకరమైన కణాలు సులభంగా సర్దుబాటు చేసుకునేలా చేస్తూ, మార్పు చెందని ట్యూమర్ కణాలపై మెటబాలిక్ ఒత్తిడిని కలిగిస్తుందని ఊహించబడింది.</li><li><strong>కాషెక్సియా ప్రమాద సరిహద్దు:</strong> క్లెమెంట్ మరియు కామెరర్ ఈ జీవసంబంధమైన అంశాన్ని తీవ్రమైన క్లినికల్ వాస్తవాలతో సమతుల్యం చేశారు. క్యాన్సర్ సంబంధిత కాషెక్సియా (కండరాలు మరియు బరువు వేగంగా తగ్గడం) అనేది ముదిరిన క్యాన్సర్లలో మరణాలకు ప్రాథమిక కారణం. పర్యవేక్షణ లేని కఠినమైన ఆహార పరిమితులు కాషెక్సియాను ప్రమాదకరంగా వేగవంతం చేస్తాయి, పోషకాహార లోపాలను పెంచుతాయి, చికిత్సను తట్టుకునే శక్తిని తగ్గిస్తాయి మరియు కీమోథెరపీ సమయంలో ప్రతికూల ఔషధ-పోషక పరస్పర చర్యలను ప్రేరేపిస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>క్లెమెంట్ & కామెరర్ సమీక్ష కచ్చితమైన శాస్త్రీయ చట్రానికి ఒక నమూనా. క్యాన్సర్ కణాల మెటబాలిక్ తేడాలు కొనసాగుతున్న క్లినికల్ ట్రయల్స్‌కు బలమైన మార్గాన్ని అందిస్తున్నప్పటికీ, ఆహార మార్పు ఎప్పటికీ ఒంటరి నివారణ కాదు. నిజమైన క్లినికల్ భద్రత మరియు ఆప్టిమైజేషన్ కోసం ఎలాంటి పోషకాహార సర్దుబాటైనా ద్వితీయమైనదిగా ఉండాలి, ఇది ప్రామాణిక ఆంకాలజీ చికిత్సతో పాటు నిశితంగా పర్యవేక్షించబడే అనుబంధ వ్యూహంగా మాత్రమే పనిచేయాలి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>పరిమిత ఆహారాలను సొంతంగా నిర్ణయించుకోవద్దు:</strong> ఆన్‌లైన్ కథనాలు లేదా సరళీకృత "క్యాన్సర్‌ను ఆకలితో చంపండి" అనే క్లెయిమ్‌ల ఆధారంగా స్వతంత్రంగా కఠినమైన లో-కార్బ్ లేదా కీటోజెనిక్ ప్రోటోకాల్‌లను ఎప్పుడూ అమలు చేయవద్దు.</li><li><strong>ప్రామాణిక చికిత్సను ఎప్పుడూ ఆపవద్దు:</strong> సర్జరీ, కీమోథెరపీ, రేడియేషన్, ఇమ్యునోథెరపీ లేదా టార్గెటెడ్ థెరపీలతో సహా మీ వైద్య బృందం సూచించిన ప్రామాణిక ఆంకాలజీ చికిత్సలోని ప్రతి ఒక్క భాగాన్ని నిర్దేశించినట్లు ఖచ్చితంగా కొనసాగించండి.</li><li><strong>మీ ఆంకాలజీ బృందాన్ని నేరుగా సంప్రదించండి:</strong> మీ నిర్దిష్ట క్యాన్సర్ రకం యొక్క మాలిక్యులర్ పారామితులను అర్థం చేసుకునే మీ ఆంకాలజిస్ట్ మరియు సర్టిఫైడ్ క్లినికల్ డైటీషియన్‌తో మాత్రమే ఉద్దేశించిన పోషకాహార మార్పుల గురించి ఎల్లప్పుడూ చర్చించండి.</li><li><strong>కెలరీలు మరియు ప్రోటీన్ సమృద్ధికి ప్రాధాన్యత ఇవ్వండి:</strong> మీ ఆహారం కాషెక్సియా, లీన్ కండరాల క్షీణత మరియు చికిత్స వల్ల వచ్చే రోగనిరోధక అణచివేత నుండి రక్షించడానికి తగినంత ప్రోటీన్ మరియు మొత్తం శక్తిని అందిస్తుందని నిర్ధారించుకోండి.</li><li><strong>మెటబాలిక్ ఆరోగ్యాన్ని కాపాడుకోండి:</strong> సాధారణ దీర్ఘకాలిక వ్యాధుల నివారణ కోసం, ఇన్సులిన్ ప్రొఫైల్‌లను స్థిరీకరించడానికి మరియు సాధారణ మెటబాలిక్ స్థితిస్థాపకతను నిర్వహించడానికి అధికంగా రిఫైన్ చేసిన పిండి పదార్థాలు మరియు అదనపు చక్కెరలను తగ్గించడం ఒక బలమైన వ్యూహంగా కొనసాగుతుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Is there a role for carbohydrate restriction in the treatment and prevention of cancer?</div>
+        <div class="evidence-meta">Klement RJ, Kämmerer U · PMID 22029671</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/22029671/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

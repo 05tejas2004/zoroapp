@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 45 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 45 · Heal From The Root</div>
+    <h1 class="lesson-title">milk thistle से प्राप्त silymarin के अनेक यकृत-स्थितियों में दर्ज यकृत-रक्षक (hepatoprotective) प्रभाव हैं</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">Milk thistle (Silybum marianum) — लिवर समस्याओं के लिए Greco-Roman समय से पारंपरिक यूरोपीय चिकित्सा में इस्तेमाल। 20वीं सदी के अंत तक, आधुनिक pharmacology ने इसके सक्रिय भाग पहचाने, कठोर परीक्षण शुरू किए। संश्लेषित आधुनिक प्रमाण सच में क्या दिखाते हैं? Abenavoli (अबेनावोली), सहयोगियों ने milk thistle को लिवर रोग में अतीत, वर्तमान, भविष्य की समीक्षा की।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• milk thistle से प्राप्त silymarin के अनेक यकृत-स्थितियों में दर्ज यकृत-रक्षक (hepatoprotective) प्रभाव हैं</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Abenavoli टीम ने milk thistle प्रमाण कैसे संश्लेषित किए</span>
+      <p>milk thistle सदियों से यकृत की शिकायतों के लिए बेची और इस्तेमाल की जाती रही है। आधुनिक नैदानिक शोध इस पारंपरिक उपयोग का समर्थन करता है या नहीं — और किस हद तक — यह एक समेकित समीक्षा के बिना स्पष्ट नहीं था।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Silymarin लिवर कोशिकाओं की रक्षा कैसे करता है</span>
+      <p>Abenavoli (अबेनावोली) की समीक्षा ने silymarin पर दशकों के शोध को समेटा। Silybin (सबसे अधिक अध्ययन किया गया घटक) यकृत-कोशिकाओं को अनेक रासायनिक और जैविक विषों से बचाता है — सबसे प्रसिद्ध रूप से Amanita phalloides विषाक्तता में, जहाँ नस के ज़रिए दिया जाने वाला silibinin यूरोपीय आपात-चिकित्सा में एक मानक विषहर (antidote) है। नैदानिक शोध ने मद्यजनित यकृत रोग, viral hepatitis, NAFLD, दवा-जनित यकृत क्षति, और cirrhosis की जाँच की है — मिले-जुले परिणामों के साथ। क्रियाविधि — antioxidant क्रिया, hepatocyte की झिल्ली का स्थिरीकरण, ऊतक-सहायक प्रभाव, fibrosis-रोधी प्रभाव, और hepatocyte के पुनर्जनन में सहारा। सुरक्षा-स्वरूप अनुकूल है; मुख्य सीमा मानक silymarin की कमज़ोर जैव-उपलब्धता (bioavailability) है, जिसे phospholipid से संयोजित सूत्रीकरणों ने आंशिक रूप से दूर किया है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• लिवर समस्याएँ वालों के लिए — milk thistle कहाँ, कैसे चर्चा करें</span>
+      <p>किसी भी यकृत रोग में silymarin चिकित्सकीय देखभाल का विकल्प नहीं है। viral hepatitis, autoimmune hepatitis, मद्यजनित यकृत रोग, यकृत में चर्बी (फैटी लिवर) का रोग, दवा-जनित यकृत क्षति, और cirrhosis — इन सभी के लिए विशेषज्ञ का मूल्यांकन और उपचार ज़रूरी है। जिनके यकृत-enzymes बढ़े हुए हों, उनके लिए पहले सही जाँच-पड़ताल आती है। कारण पहचानने और प्राथमिक उपचार शुरू होने के बाद, silymarin को इलाज करने वाले चिकित्सक से चर्चा करके एक सहायक के रूप में लिया जा सकता है। दवा-अंतःक्रियाएँ मौजूद हैं (silymarin कुछ cytochrome P450 enzymes को रोकता है जो warfarin, statins, और कुछ मानसिक-रोग की दवाओं को प्रभावित करते हैं)।</p>
+      <ul><li>यकृत-enzymes बढ़े हों, तो कोई भी पूरक जोड़ने से पहले सही जाँच-पड़ताल के लिए इलाज करने वाले चिकित्सक के साथ काम कीजिए। कारण पहचानना मायने रखता है।</li><li>NAFLD/MASLD के लिए, बुनियादी देखभाल है वज़न-प्रबंधन, घटे हुए रिफाइंड कार्बोहाइड्रेट और मिलाई गई शर्करा, बढ़ी हुई गतिविधि, और साथ जुड़ी स्थितियों का उपचार। silymarin को इलाज करने वाले चिकित्सक से सहायक के रूप में चर्चा की जा सकती है।</li><li>यदि आप warfarin, statins, मुख से ली जाने वाली गर्भनिरोधक गोलियाँ, या CYP2C9 के ज़रिए चयापचय होने वाली अन्य दवाएँ ले रहे हैं, तो चिकित्सकीय मार्गदर्शन के बिना silymarin से बचिए। दवा-अंतःक्रियाएँ वास्तविक हैं। रुचि हो तो Abenavoli 2010 समीक्षा को Phytotherapy Research में पढ़िए।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• यह शोध-पत्र पढ़ें</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/20564545/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

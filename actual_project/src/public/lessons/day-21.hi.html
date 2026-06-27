@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 21 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 21 · Heal From The Root</div>
+    <h1 class="lesson-title">व्यायाम और टाइप-2 मधुमेह (डायबिटीज) — ACSM/ADA संयुक्त स्थिति प्रकटन (Colberg et al. 2010)</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">2010 तक, type 2 diabetes में व्यायाम क्यों मदद करता है — इसकी अंदरूनी biochemistry मज़बूती से स्थापित हो चुकी थी (पाठ 20)। अगला नैदानिक प्रश्न specific था — विभिन्न प्रकार के व्यायाम (aerobic, resistance, मिश्रित) में glycaemic control पर क्या प्रभाव हैं, और नैदानिक सिफ़ारिश क्या होनी चाहिए? Colberg (कोलबर्ग) की बहु-सोसायटी panel ने यह उत्तर संश्लेषित किया।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• व्यायाम और टाइप-2 मधुमेह (डायबिटीज) — ACSM/ADA संयुक्त स्थिति प्रकटन (Colberg et al. 2010)</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Colberg panel ने व्यायाम-diabetes प्रमाण कैसे संश्लेषित किए</span>
+      <p>टाइप-2 मधुमेह (डायबिटीज) में दवाइयाँ ही असली काम करती हैं — व्यायाम थोड़ा-बहुत मदद कर सकता है, पर "असली" इलाज तो prescription ही है। अगर व्यायाम सचमुच काम करता, तो दवा के बजाय बस व्यायाम ही कर लेते न।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Aerobic vs resistance training — शरीर में दोनों कैसे अलग-अलग काम करते हैं</span>
+      <p>2010 का Colberg ACSM/ADA संयुक्त स्थिति प्रकटन दर्ज करता है — aerobic और resistance training, दोनों अलग-अलग और विशेष रूप से साथ मिलकर, रक्त-शर्करा (ब्लड शुगर) नियंत्रण को बेहतर करते हैं; HbA1c में आमतौर पर 0.5-1.0% की कमी आती है — यह चिकित्सकीय रूप से सार्थक है और कुछ glucose घटाने वाली दवाइयों की मात्रा के बराबर है। पर व्यायाम निर्धारित चिकित्सा देखभाल के साथ खड़ा एक स्तंभ है, उसका विकल्प नहीं। कुछ विशेष जटिलताओं के लिए (हृदय-रक्तनाली रोग, autonomic neuropathy, retinopathy, peripheral neuropathy, गुर्दा रोग) आपके इलाज कर रहे डॉक्टर और उपयुक्त विशेषज्ञों के साथ व्यक्तिगत योजना ज़रूरी है। व्यायाम शुरू करने के आधार पर निर्धारित मधुमेह दवाइयों को कभी अपने-आप कम या बंद न कीजिए।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• रोज़ चलना + सप्ताह में 2-3 बार ताक़त-व्यायाम — व्यवहार में कैसे करें</span>
+      <p>मधुमेह अनेक कारकों से बनता है। जीन, शरीर-संरचना, खान-पान के ढंग, नींद, तनाव, दवाइयाँ और गति — सब आपस में एक-दूसरे को प्रभावित करते हैं। व्यायाम सार्थक रूप से योगदान देता है, पर चिकित्सा देखभाल का विकल्प नहीं बनता। इलाज कर रहे डॉक्टर का व्यायाम-पूर्व मूल्यांकन अनिवार्य है — विशेष रूप से insulin या sulfonylurea लेने वालों के लिए (hypoglycaemia का जोखिम), हृदय-रक्तनाली जटिलता वालों के लिए, मधुमेह neuropathy वालों के लिए (पैरों की देखभाल बेहद ज़रूरी), proliferative retinopathy वालों के लिए, या गुर्दा रोग वालों के लिए। पुस्तक की case studies (मीनाक्षी HbA1c 15.9→8.9, राजेश 14.3→6.2) दिखाती हैं कि जब खाना, गति, नींद और तनाव — सब चिकित्सा देखभाल के साथ, सही चिकित्सकीय निगरानी में एक साथ सधते हैं, तब क्या संभव हो जाता है।</p>
+      <ul><li>अगर आप टाइप-2 मधुमेह (डायबिटीज) के साथ जी रहे हैं, तो व्यायाम शुरू करने या उसे काफ़ी बढ़ाने से पहले अपने इलाज कर रहे डॉक्टर के साथ एक योजना-बातचीत तय कीजिए। यह सवाल साथ ले जाइए — "मेरी विशेष स्थिति में, मेरी मौजूदा दवाइयों को ध्यान में रखते हुए, किस तरह का व्यायाम, कितना, किस निगरानी के साथ सुरक्षित और उपयोगी है?" वह एक बातचीत आगे की हर चीज़ को अधिक सुरक्षित और अधिक असरदार बना देती है।</li><li>हफ़्तों और महीनों में — दिनों में नहीं — ACSM/ADA के लक्ष्यों की ओर बढ़िए: हफ़्ते में लगभग 150 मिनट मध्यम-तीव्रता का aerobic, साथ में हफ़्ते में 2-3 दिन resistance का काम। पर इन्हें पास/फेल की तरह नहीं, दिशा की तरह समझिए। ज़्यादातर दिन 20 मिनट, साथ में घर का सरल resistance (शरीर-भार के squats, pushups, resistance bands) अधिकांश लोगों की पहुँच में ही है। जहाँ जीवन इजाज़त दे वहीं से शुरू कीजिए और धीरे-धीरे बढ़ाइए।</li><li>देर तक एक ही जगह बैठे रहने को तोड़िए। Colberg प्रकटन निष्क्रिय व्यवहार (sedentary behaviour) को एक अलग जोखिम-कारक के रूप में विशेष रूप से नाम देता है। काम के दिन में हर 30 मिनट पर 2-3 मिनट की छोटी सैर अधिकांश वयस्कों के लिए सबसे आसान बदलावों में से एक है — और यह दिनभर में सार्थक संकुचन-मार्ग सक्रियता के रूप में जुड़ता जाता है।</li><li>अगर आप चाहें तो Colberg 2010 का मूल पत्र सीधे पढ़िए — "Exercise and Type 2 Diabetes" PubMed पर उपलब्ध है (PMID: 21115758)। यह विस्तृत चिकित्सकीय पठन है। अगर आप मधुमेह के साथ जी रहे व्यक्ति हैं, तो अगली मुलाक़ात में यही मूल पत्र अपने इलाज कर रहे डॉक्टर के साथ साझा करना एक उपयोगी बातचीत की शुरुआत बन सकता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• यह शोध-पत्र पढ़ें</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/21115758/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

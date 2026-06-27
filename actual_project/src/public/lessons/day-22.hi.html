@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 22 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 22 · Heal From The Root</div>
+    <h1 class="lesson-title">लसीका (lymphatic) मार्ग का बचाव — आहार-वसा पहले यकृत (लिवर) तक क्यों नहीं पहुँचती (Schmid-Schönbein 1990)</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">लिवर में वसा जमा होना (fatty liver / MASLD) — पाठ 5-7 में दिखाई गई केंद्रीय चयापचय समस्या। "आहार से लिवर तक वास्तव में क्या पहुँचता है, और किस मात्रा में?" अगर पूछा जाए — एक शारीरिक प्रश्न उठता है: आहार-वसा, आहार-कार्बोहाइड्रेट लिवर तक एक ही तरह से पहुँचते हैं क्या? Schmid-Schönbein (श्मिड-शोनबाइन) 1990 microlymphatic anatomy समीक्षा इस उत्तर का हिस्सा देती है।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• लसीका (lymphatic) मार्ग का बचाव — आहार-वसा पहले यकृत (लिवर) तक क्यों नहीं पहुँचती (Schmid-Schönbein 1990)</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Schmid-Schönbein ने लसीका anatomy पर क्या उजागर किया</span>
+      <p>जब आप घी, मक्खन या नारियल तेल खाते हैं, तो वह वसा सीधे आपके यकृत (लिवर) में जाकर यकृत में चर्बी (फैटी लिवर) की बीमारी पैदा करती है — इसीलिए आहार-वसा ही NAFLD/MASLD की वजह है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• वसा vs carbs — शरीर में अलग मार्ग क्यों</span>
+      <p>Schmid-Schönbein (श्मिड-शोनबाइन) 1990 (Physiological Reviews) वसा-अवशोषण की स्थापित शरीर-रचना दर्ज करता है — लंबी-शृंखला (long-chain) वाली आहार-वसा आँत की कोशिकाओं में chylomicrons के रूप में फिर से जुड़ती है, lacteals (आँत की villi के भीतर की लसीका केशिकाओं) में प्रवेश करती है, लसीका वृक्ष से ऊपर thoracic duct तक जाती है, और बाएँ subclavian शिरा के संगम पर रक्तप्रवाह में मिलती है — पहले चक्र में यकृत (लिवर) को छोड़कर निकल जाती है। इसके विपरीत, कार्बोहाइड्रेट portal vein के रक्त में अवशोषित होकर सीधे यकृत तक पहुँचता है। किसी भी भोजन में यकृत का पहला-चक्र संपर्क उसी से भरा रहता है जो portal vein से आया — कार्बोहाइड्रेट, प्रोटीन, छोटी/मध्यम-शृंखला वाली वसा — न कि लंबी-शृंखला वाली आहार-वसा से।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• लिवर स्वास्थ्य के लिए — कौन-सा आहार, किस रूप में</span>
+      <p>यह यकृत में चर्बी (फैटी लिवर) की बीमारी के कार्बोहाइड्रेट-चालित तंत्र (पाठ 5-7) को सहारा देने वाला शरीर-रचना और शरीर-धर्म का आधार है। यकृत आहार-वसा को, जब वह अवशोषित हो रही होती है, सीधे ग्रहण नहीं करता। बल्कि यकृत पर अधिक आहार-कार्बोहाइड्रेट का भार De Novo Lipogenesis (DNL) को सक्रिय करता है — जहाँ यकृत glucose और fructose से नई वसा बनाकर अपनी ही कोशिकाओं में जमा करता है। पर शरीर-रचना सिर्फ़ एक परत है — किसी भी व्यक्ति में असली यकृत-चर्बी रोग अनेक कारकों से बनता है (जीन, कैलोरी-संतुलन, शराब, दवाइयाँ, insulin प्रतिरोध, आँत का स्वास्थ्य, नींद, सक्रियता, इत्यादि)। शरीर-रचना जनसंख्या-स्तर के निष्कर्ष को सहारा देती है; व्यक्तिगत आहार-निर्णय योग्य डॉक्टरों के हाथ में रहते हैं।</p>
+      <ul><li>शरीर-रचना के तथ्य और व्यावहारिक निर्णय को अलग-अलग रखिए। लसीका-मार्ग के बचाव वाली शरीर-रचना जनसंख्या-स्तर पर एक विशेष साक्ष्य-आधारित निष्कर्ष को सहारा देती है: आहार-वसा यकृत में चर्बी (फैटी लिवर) की प्राथमिक वजह नहीं है। फिर भी आपके आहार-निर्णय आपकी व्यक्तिगत स्थिति, आपके डॉक्टर के मार्गदर्शन, आपके प्रयोगशाला (lab) आँकड़ों और चयापचय स्वास्थ्य के व्यापक चित्र पर निर्भर रहते हैं।</li><li>जहाँ लोकप्रिय दावे और शरीर-रचना का साक्ष्य अलग-अलग दिशा में जाएँ, वहाँ रुककर असली शोध को देखिए। पाठ 3 (पारंपरिक वसा), 4 (trans fats), 5 (De Novo Lipogenesis), 6 (MASLD पुनर्नामकरण) और 7 (चिकित्सकीय पुनरुद्धार) — सभी इसी तरह की साक्ष्य-आधारित ज़मीन पर खड़े हैं, और यहाँ देखी गई शरीर-रचना के साथ आपस में जुड़ते हैं।</li><li>आहार-ढंग को लेकर किसी भी निर्णय के लिए, एक योग्य डॉक्टर के साथ काम कीजिए। विशेष रूप से अगर आपको यकृत में चर्बी (फैटी लिवर) की बीमारी, चयापचय सिंड्रोम, मधुमेह (डायबिटीज), dyslipidaemia या कोई जटिल स्थिति है। शरीर-रचना आपको ढाँचा देती है; आपके इलाज कर रहे डॉक्टर उसे आपके विशेष मामले पर लागू करते हैं।</li><li>अगर आप चाहें तो Schmid-Schönbein 1990 का पत्र सीधे पढ़िए — "Microlymphatics and lymph flow" PubMed पर उपलब्ध है (PMID: 2204324)। यह घना, शास्त्रीय शरीर-धर्म है — पर आधुनिक MASLD तर्क के पीछे की शरीर-रचना को लेकर जिज्ञासु किसी भी व्यक्ति के लिए यह मूल आधार-ग्रंथ है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• यह शोध-पत्र पढ़ें</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/2204324/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

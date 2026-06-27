@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 20 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 20 · Heal From The Root</div>
+    <h1 class="lesson-title">व्यायाम insulin प्रतिरोध को bypass करता है — गतिविधि के दौरान मांसपेशियाँ बिना insulin के glucose लेती हैं (Holloszy 2005)</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">Insulin resistance — type 2 diabetes, लिवर वसा (MASLD), metabolic syndrome — सबमें केंद्रीय समस्या: मांसपेशियाँ, अन्य ऊतक insulin संकेत को सही से प्रतिक्रिया देना बंद कर देते हैं, glucose नहीं ले सकते। क्या बिगड़े insulin संकेत के बावजूद — उस बिगड़े मार्ग पर निर्भर न होते हुए — मांसपेशी में glucose लेने का कोई और तरीक़ा है? Holloszy (हालोज़ी) ने अपनी पूरी ज़िंदगी यह प्रश्न का जवाब ढूँढा।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• व्यायाम insulin प्रतिरोध को bypass करता है — गतिविधि के दौरान मांसपेशियाँ बिना insulin के glucose लेती हैं (Holloszy 2005)</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Holloszy ने मांसपेशी में glucose सेवन पर कौन-सा तंत्र खोजा</span>
+      <p>व्यायाम सिर्फ़ वज़न घटाने के लिए उपयोगी है, और यदि मुझे मधुमेह (डायबिटीज) या insulin प्रतिरोध है, तो मेरा शरीर एक स्वस्थ शरीर की तरह व्यायाम से सच में लाभ नहीं उठा सकता — क्योंकि insulin संकेत टूटा हुआ है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Insulin बिना व्यायाम glucose को मांसपेशी में कैसे ले जाता है</span>
+      <p>Holloszy 2005 की समीक्षा उस आणविक तंत्र को दर्ज करती है जिससे मांसपेशी संकुचन के दौरान insulin से स्वतंत्र होकर glucose लेती है — संकुचन-प्रेरित संकेतन (AMPK, calcium) से सक्रिय होने वाले GLUT-4 ट्रांसलोकेशन के ज़रिए। जब insulin प्रतिरोध ने आराम-अवस्था के glucose-ग्रहण मार्ग को बिगाड़ दिया हो, तब भी संकुचन-मार्ग काम करता रहता है। इसी कारण पुस्तक का 7वाँ अध्याय व्यायाम को "कमी रह गया संकेत" के रूप में दर्शाता है — मांसपेशी की गतिविधि glucose को मांसपेशी में पहुँचने का एक वैकल्पिक, समानांतर रास्ता देती है, जिससे अग्न्याशय (pancreas) और insulin-संकेत-तंत्र को सार्थक राहत मिलती है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Insulin resistance वालों के लिए — रोज़ चलना, ताक़त-व्यायाम क्यों ज़रूरी</span>
+      <p>गतिविधि अलग-अलग जीवनों में अलग-अलग दिखती है। यहाँ बताया गया जीवविज्ञान किसी भी प्रकार के सार्थक मांसपेशी-संकुचन पर लागू होता है — चलना, घर का काम, बागवानी, योग, नृत्य, ताई ची, बच्चों की देखभाल, प्रतिरोध व्यायाम (resistance training), साइक्लिंग, तैराकी। कोई एक "सही" व्यायाम नहीं होता। प्रयास मायने रखता है; दिशा मायने रखती है; पूर्णता नहीं। जो लोग insulin या sulfonylureas लेते हैं, उनमें व्यायाम hypoglycaemia पैदा कर सकता है; व्यायाम शुरू करने या उसमें बड़ा बदलाव करने से पहले इलाज कर रहे डॉक्टर का मार्गदर्शन ज़रूरी है। व्यायाम शुरू करने के आधार पर मधुमेह की दवाएँ कभी कम या बंद न करें — दवा में बदलाव इलाज कर रहे डॉक्टर का क्षेत्र है।</p>
+      <ul><li>अपने मौजूदा जीवन के लिए सबसे सुलभ गतिविधि का एक रूप चुनिए — और उसके लिए रोज़ का एक छोटा-सा समय सुरक्षित रखिए। अधिकतर दिनों में बीस से तीस मिनट, जिस भी रूप में आपको ठीक लगे — चलना, सीढ़ियाँ चढ़ना, बागवानी, घर का काम, नृत्य, योग, resistance band, body-weight squats और pushups। शरीर किसी ख़ास branded तरीके पर नहीं, बल्कि मांसपेशी-संकुचन पर ही प्रतिक्रिया करता है।</li><li>यदि मधुमेह आपके जीवन का हिस्सा है, तो व्यायाम शुरू करने या उसे काफ़ी बढ़ाने से पहले अपने डॉक्टर से बात कीजिए। ख़ासकर यदि आप insulin या sulfonylureas लेते हैं। व्यायाम के दौरान या बाद में hypoglycaemia वास्तविक है और रोकी जा सकती है। glucose-मीटर का समय, दवा का समायोजन, और भोजन-समय की रणनीतियाँ — इन सबको इलाज कर रहे डॉक्टर के साथ एक छोटी-सी योजना-वार्ता से लाभ मिलता है।</li><li>जहाँ संभव हो सप्ताहभर में अलग-अलग तरीकों को मिलाइए — पर जो आपको ठीक बैठे उसी पर ज़ोर दीजिए। Holloszy का जीवविज्ञान और व्यापक व्यायाम-शरीरक्रिया-विज्ञान का डेटा समय के साथ प्रतिरोध और aerobic काम के मेल का समर्थन करते हैं। पर कोई एक सही अनुपात नहीं होता। मुख्यतः चलने वाला व्यक्ति जो कभी-कभी body-weight काम जोड़ता है, अच्छा कर रहा है। मुख्यतः योग करने वाला व्यक्ति जो छोटी सैर जोड़ता है, अच्छा कर रहा है। किसी एक सप्ताह की पूर्णता से अधिक मायने रखता है समय के साथ बना रहने वाला मेल।</li><li>यदि आप चाहें तो Holloszy 2005 का शोध-पत्र सीधे पढ़िए — "Exercise-induced increase in muscle insulin sensitivity" PubMed पर है (PMID: 15705728)। यह व्यायाम-वैज्ञानिकों के लिए लिखी गई एक तकनीकी समीक्षा है; सार और चित्रों पर सरसरी नज़र डालने से भी यह स्पष्ट हो जाता है कि व्यायाम की चयापचयी भूमिका की आधुनिक समझ के लिए यह काम कितना बुनियादी है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• यह शोध-पत्र पढ़ें</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/15705728/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

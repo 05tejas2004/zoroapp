@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 69 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 69 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 69: NMN (నికోటినమైడ్ మోనోన్యూక్లియోటైడ్) మరియు రక్తనాళాల వృద్ధాప్య తిప్పికొట్టడం — వృద్ధాప్య కణజాలాలలో NAD+ ప్రికర్సర్లు కణ శక్తిని ఎలా పునరుద్ధరిస్తాయి</h1>
+    <p class="lesson-meta">de Picciotto NE, Gano LB, Johnson LC, et al · PMID 26970090</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాలుగా, రక్తనాళాల వృద్ధాప్యం (Vascular Aging) అనేది వయస్సుతో పాటు తప్పనిసరిగా వచ్చే, చికిత్స లేని ఒక అనివార్య ప్రగతిశీల క్షీణతగా భావించేవారు. అయితే, <em>Aging Cell</em> జర్నల్‌లో డి పిస్సియోట్టో మరియు బృందం ప్రచురించిన ఒక నమూనా మార్పు (Paradigm Shift) అధ్యయనం (<strong>de Picciotto et al. 2016</strong>), కేవలం 8 వారాల పాటు NAD+ యొక్క ప్రత్యక్ష ప్రికర్సర్ అయిన <strong>NMN (Nicotinamide Mononucleotide)</strong> ను సప్లిమెంట్ చేయడం వల్ల వృద్ధ ఎలుకలలో వయస్సు-సంబంధిత రక్తనాళాల దౌర్బల్యం మరియు ఆక్సిడేటివ్ ఒత్తిడి పూర్తిగా తిప్పికొట్టబడ్డాయని నిరూపించింది. దీని కార్యవిధానం: పునరుద్ధరించబడిన NAD+ స్థాయిలు సిర్టుయిన్ ఎంజైమ్‌లను (<strong>SIRT1, SIRT3</strong>) పునరుత్తేజపరిచాయి, సూపర్ ఆక్సైడ్ ఉత్పత్తిని తగ్గించాయి మరియు ఎండోథీలియల్ నైట్రిక్ ఆక్సైడ్ సంకేతాలను పునరుద్ధరించాయి — వృద్ధాప్యం లోని కణాల శక్తి క్షీణత అనేది బయోకెమికల్ గా తిప్పికొట్టగల శారీరక సత్యమని ఇది ఖచ్చితంగా నిరూపించింది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>మానవ రక్తనాళాలు గట్టిపడటం, ధమనుల స్థితిస్థాపకత తగ్గడం మరియు రక్తప్రసరణ వేగం మందగించడం అనేది వయస్సు పెరిగే కొద్దీ ప్రతి ఒక్కరిలోనూ సహజంగా జరిగే ఒక అనివార్యమైన కాలక్రమ పతనం అని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. ప్రధాన స్రవంతి క్లినికల్ మార్గదర్శకాలు మరియు వాణిజ్య వైద్య ప్రచారాలు వృద్ధాప్యంలో వచ్చే గుండె మరియు నాళాల బలహీనతను కేవలం చివరి దశల్లో వాడే రక్తపోటు ఔషధాల ద్వారా తాత్కాలికంగా నియంత్రించగలరే తప్ప, నాళాల లోపలి కణాలను మళ్లీ యవ్వన స్థితికి తీసుకురావడం అసాధ్యమని పేర్కొన్నాయి. లక్షలాది మంది వృద్ధులు మరియు మధ్యవయస్కులు క్రోనిక్ అలసట, జ్ఞాపకశక్తి మందగించడం మరియు గుండె పనితీరు క్షీణతను ఎదుర్కొన్నప్పుడు, వారికి కేవలం కాల గమనంతో రాజీపడమని సలహా ఇచ్చారు. కానీ కణాల అంతర్గత ఇంధన క్షీణత (Cellular Energy Depletion) వల్లనే రక్తనాళాలు ముసలివిగా మారుతున్నాయనే శారీరక సత్యాన్ని మరియు సరైన పోషక అణువుల ద్వారా ఈ అంతర్గత బయో-సాఫ్ట్‌వేర్‌ను మళ్లీ రీసెట్ చేయవచ్చనే వాస్తవాన్ని ప్రజల నుండి సంపూర్ణంగా దాచిపెట్టారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>2016లో, <em>Aging Cell</em> నియతకాలికలో ప్రచురితమైన ఒక అద్భుతమైన క్లినికల్ మరియు జైవిక సమీక్ష, కణాల అంతర్గత NAD+ క్షీణత మరియు రక్తనాళాల ముడతలు పడటం వెనుక ఉన్న ఖచ్చితమైన మాలిక్యులర్, ఎంజైమాటిక్ మరియు మైటోకాండ్రియల్ యంత్రాంగాన్ని బయటపెట్టింది. దీనినే క్లినికల్ గా <strong>NAD+ క్షీణత-ప్రేరిత వాస్కులర్ సెనెసెన్స్ మరియు సిర్టుయిన్ పక్షవాతం (NAD+ Depletion-Induced Vascular Senescence and Sirtuin Paralysis)</strong> అని గుర్తిస్తున్నారు. ఈ పరిశోధన వృద్ధాప్యం అనేది తిప్పికొట్టలేని ఒక నిరంతర క్షీణత అనే పాత వైద్య సిద్ధాంతాన్ని ధ్వంసం చేసింది, సరైన సమయములో కణాల మాస్టర్ కో-ఎంజైమ్ స్థాయిలను పెంచడం ద్వారా రక్తనాళాల ఎండోథీలియల్ గోడలను మళ్లీ సంపూర్ణ స్థితిస్థాపకత కలిగిన యవ్వన స్థితికి తీసుకురావచ్చని నిరూపించింది.</p>
+      <p>ఈ క్లినికల్ డేటా సాంప్రదాయ గెరియాట్రిక్ (Geriatric) కల్పనలను పూర్తిగా తలకిందులు చేసే ఒక అత్యంత కఠినమైన సెల్యులార్ పరిదృశ్యాన్ని వెల్లడించింది. మన శరీరంలోని రక్తనాళాల అంతర్గత పొర (Endothelium) సక్రమంగా పనిచేయడానికి మరియు నాళాలు సాగే గుణాన్ని కలిగి ఉండటానికి <strong>నైట్రిక్ ఆక్సైడ్ (NO)</strong> అనే అణువు నిరంతరం విడుదల కావాలి. కానీ వయస్సుతో పాటు కణాలలో <strong>NAD+ (Nicotinamide Adenine Dinucleotide)</strong> అనే కీలక అణువు లభ్యత 50% కంటే ఎక్కువగా పడిపోతుంది. NAD+ లేనప్పుడు, కణాల రక్షణ కాపలాదారులైన <strong>సిర్టుయిన్ (Sirtuin)</strong> ఎంజైమ్‌లు స్తంభించిపోతాయి, దీనితో మైటోకాండ్రియా నుండి టాక్సిక్ సూపర్ ఆక్సైడ్ రాడికల్స్ ఉప్పెనలా దూసుకువచ్చి నైట్రిక్ ఆక్సైడ్ ను నాశనం చేస్తాయి. ఈ పరిశోధన NMN సప్లిమెంటేషన్ ద్వారా ఈ మొత్తం వినాశకర చక్రాన్ని షార్ట్-सर्క్యూట్ చేయవచ్చని నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>NMN సప్లిమెంటేషన్ రక్తనాళాల వృద్ధాప్యాన్ని తిప్పికొట్టే మరియు కణాల శక్తిని పునరుద్ధరించే ఖచ్చితమైన మాలిక్యులర్, బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు అత్యంత నిర్దిష్టమైనవి:</p>
+      <ul><li><strong>NAD+ సింథసిస్ కల్వర్ట్ మరియు SIRT1 పునరుత్తేజం:</strong> కణాల లోపలికి చేరిన NMN, <strong>NAMPT</strong> మార్గాన్ని దాటి నేరుగా అత్యంత వేగంగా <strong>NAD+</strong> గా రూపాంతరం చెందుతుంది. పెరిగిన ఈ NAD+ స్థాయిలు కణ కేంద్రకంలో మరియు సైటోప్లాజంలో నిద్రాణంగా ఉన్న <strong>SIRT1 (Sirtuin 1)</strong> ఎంజైమ్‌ను బలవంతంగా సక్రియం చేస్తాయి. సక్రియ SIRT1 వెంటనే నాళాల లోపలి పొరను దెబ్బతీసే ఇన్‌ఫ్లమేటరీ కారకాలను (NF-κB వంటివి) డీఎసిటైలేట్ (Deacetylate) చేసి శాంతపరుస్తుంది, ఆ రకంగా కణాల అకాల మరణాన్ని అడ్డుకుంటుంది.</li><li><strong>eNOS అన్‌కప్లింగ్ నివారణ మరియు నైట్రిక్ ఆక్సైడ్ పునరుద్ధరణ:</strong> వృద్ధాప్య నాళాలలో NAD+ లేకపోవడం వల్ల <strong>ఎండోథీలియల్ నైట్రిక్ ఆక్సైడ్ సింథేస్ (eNOS)</strong> అనే ఎంజైమ్ విచ్ఛిన్నానికి (Uncoupling) గురవుతుంది. దీనివల్ల అది నైట్రిక్ ఆక్సైడ్ కు బదులుగా మరింత వినాశకరమైన పెరాక్సీనైట్రైట్ ను ఉత్పత్తి చేస్తుంది. NMN ద్వారా లభించే సమృద్ధి NAD+, eNOS ఎంజైమ్ యొక్క నిర్మాణ సమగ్రతను మళ్లీ జోడిస్తుంది (Coupling), దీనితో నాళాల గోడల నుండి నైట్రిక్ ఆక్సైడ్ ఉత్ప్రేరకం మళ్లీ జలపాతంలా ప్రవహించి ధమనుల గట్టిదనాన్ని (Arterial Stiffness) తక్షణమే కరిగిస్తుంది.</li><li><strong>SIRT3 యాక్టివేషన్ మరియు మైటోకాండ్రియల్ సూపర్ ఆక్సైడ్ అణిచివేత:</strong> సమాంతరంగా, మైటోకాండ్రియా లోపలి భాగంలో NAD+ పెరగడం వల్ల <strong>SIRT3</strong> ఎంజైమ్ యాక్టివేట్ అవుతుంది. సక్రియ SIRT3 నేరుగా మైటోకాండ్రియల్ యాంటీఆక్సిడెంట్ అయిన <strong>సూపర్ ఆక్సైడ్ డిస్‌ముటేస్ (MnSOD)</strong> ను యాక్టివేట్ చేస్తుంది. ఈ ఎంజైమ్ కణాల లోపల సృష్టించబడే వృద్ధాప్య ఆక్సిడేటివ్ తుప్పును (Superoxide Radicals) క్షణాలలో నీరుగా మారుస్తుంది, దీనితో కణాల శక్తి కేంద్రాలైన మైటోకాండ్రియాలు మళ్లీ అధిక వేగంతో ATP శక్తిని ఉత్పత్తి చేయడం ప్రారంభిస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు परिణామాలు</span>
+      <p>ఆధునిక మానవ జనాభాలో ధమనులు అకాలంగా ముడుచుకుపోవడం, దీర్ఘకాలిక అవయవ శక్తి క్షీణత మరియు అకాల కార్డియోవాస్కులర్ పతనానికి సంపూర్ణ మూల కారణం కణాల లోపలి అంతర్గత NAD+ నిధులను పారిశ్రామిక ఆహారాలు మరియు క్రోనిక్ ఒత్తిడి ద్వారా క్రూరంగా క్షీణింపజేయడమే.</p>
+      <ul><li><strong>పరిశ్రమల ఎమర్జెన్సీ శక్తి దివాలా:</strong> ఈ వృద్ధాప్య సంక్షోభానికి ప్రాథమిక కారణం ఆధునిక జీవనశైలిలోని అలిమిలి శుద్ధి చేసిన కార్బోహైడ్రేట్లు, టాక్సిక్ గింజల నూనెలు మరియు నిరంతర బ్లూ-లైట్ నాడీ కిరికిరి. ఈ కారకాలు కణాల లోపల <strong>PARP</strong> మరియు <strong>CD38</strong> అనే ఎంజైమ్‌లను విపరీతంగా యాక్టివేట్ చేస్తాయి. ఈ ఎంజైమ్‌లు కణాల మరమ్మతుల పేరుతో శరీరంలోని విలువైన NAD+ నిధులను కరువు కాలపు నీటిలా ఆఖరు బొట్టు వరకు తాగేస్తాయి, దీనితో కణాలు వయస్సు కంటే ముందే అంతర్గత శక్తి దివాలా లోనికి నెట్టబడి వృద్ధాప్య కవచాన్ని కోల్పోతాయి.</li><li><strong>క్యాలెండర్ వయస్సు యొక్క భ్రమ:</strong> సాంప్రదాయ వైద్య విధానం ఒక వ్యక్తి యొక్క ఆరోగ్య స్థితిని కేవలం వారి పుట్టిన తేదీ లేదా సాధారణ పైపై రక్తపోటు రీడింగుల ద్వారా మాత్రమే అంచనా వేయడం వల్ల, కణాల లోపలి మైటోకాండ్రియల్ పతనం దశాబ్దాల తరబడి మరుగునపడి ఉంటుంది. ఒక వ్యక్తి క్యాలెండర్ ప్రకారం 40 ఏళ్ల వయస్సులోనే ఉండవచ్చు, కానీ <strong>వారి కణాల లోపలి NAD+ స్థాయిలు తీవ్రంగా పడిపోవడం వల్ల వారి రక్తనాళాల వయస్సు నిర్మాణపరంగా 60 ఏళ్ల వృద్ధుడి నాళాలలా మారిపోయి ఉంటుంది</strong>, ఇది హఠాత్తుగా మల్టీ-ఆర్గన్ వైఫల్యానికి మరియు అకాల స్ట్రోక్ ప్రమాదాలకు కారణమవుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ కణాల అంతర్గత మైటోకాండ్రియల్ భట్టీలలో ప్రధాస కో-ఎంజైమ్ అయిన NAD+ నిధులు కరవైపోతున్నంత కాలం మీరు కేవలం పైపై యాంటీ-ఏజింగ్ క్రీములు పూయడం ద్వారా లేదా రసాయన ఔషధాల బ్యాండ్-ఎయిడ్ల ద్వారా నిజమైన కణాల పునరుజ్జీవనాన్ని, లోతైన ధమనుల నమ్యతను లేదా జీవితకాల జీవక్రియ చురుకుదనాన్ని సాధించడం అసాధ్యమనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ జీవకోశాలు క్యాలెండర్ సంవత్సరాలను లెక్కించవు; అవి కేవలం <strong>NAD+ లభ్యత, సిర్టుయిన్ సంకేతాలు మరియు మైటోకాండ్రియల్ శక్తి వేగాన్ని</strong> మాత్రమే ఆలకిస్తాయి. సంస్కరించని పూర్వీకుల ఆహారాల రక్షణను వదిలేసి, నిరంతర మానసిక ఒత్తిడి మరియు టాక్సిక్ పారిశ్రామిక ఇన్‌పుట్లతో మీ అంతర్గత రసాయన శాస్త్రాన్ని నింపినప్పుడు, మీరు మీ స్వంత కణాల ఎక్స్‌పైరీ తేదీని వేగవంతం చేస్తారు. నిజమైన దీర్ఘాయువు కోసం మన అంతర్గత శక్తి ఇంజిన్లను ఆक्रामकంగా రీఛార్జ్ చేసుకోవడం అవసరం. మన గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, కణాల NAD+ నిధులను NMN మరియు సాంప్రదాయ పోషకాల ద్వారా భద్రపరచడం ద్వారా, మరియు మన వేగల్ బ్రేక్‌లను యాక్టివేట్ చేయడం ద్వారా, మనం సిర్టుయిన్ కాపలాదారులను జాగృతం చేస్తాము, రక్తనాళాల తుప్పును కడిగివేస్తాము, మరియు జీవితాంతం ఒక బలమైన, యవ్వన జైవిక చట్రాన్ని సురక్షితం చేసుకుంటాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ Practical Actions</span>
+      <ol class="actions-list"><li><strong>RBC NAD+ స్థాయిలను కొలిచే అధునాతన సెల్యులార్ ఎనర్జీ అసెస్‌మెంట్‌ను నిర్వహించండి:</strong> కేవలం సాధారణ రక్త నివేదికలపై ఆధారపడటం మానేయండి. మీ కణాల నిజమైన అంతర్గత వయస్సును మరియు శక్తి లభ్యతను తెలుసుకోవడానికి <strong>రెడ్ బ్లడ్ సెల్ (RBC) NAD+</strong> స్థాయిలను కొలిచే అధునాతన టెస్ట్ లేదా అంతర్గత ఆక్సిడేటివ్ ఒత్తిడిని సూచించే <strong>8-OHdG</strong> మార్కర్ పరీక్షను నిర్వహించండి. మీ రక్తనాళాల నిజమైన జైవిక వయస్సును మరియు జీనోమిక్ స్థిరత్వాన్ని మ్యాప్ చేయడానికి ఈ బేస్‌లైన్‌ను ట్రాక్ చేయడం ప్రారంభించండి.</li><li><strong>అధిక శుద్ధత కలిగిన, క్లినికల్లీ వాలిడేటెడ్ NMN సప్లిమెంటేషన్‌ను అమలు చేయండి:</strong> నాళాల ఎండోథీలియల్ కణాల మరమ్మతు కోసం మరియు సిర్టుయిన్ ఎంజైమ్‌లను మేల్కొల్పడానికి రోజువారీగా <strong>250 నుండి 500 మిగ్రా అత్యంత స్వచ్ఛమైన, మైక్రోనైజ్డ్ NMN</strong> ను మీ ఉదయపు ప్రోటోకాల్ లో చేర్చండి. NMN యొక్క స్థిరత్వాన్ని మరియు జీవ లభ్యతను కాపాడటానికి దీనిని ఎల్లప్పుడూ ఉదయం పరగడుపున సబ్‌లింగ్యువల్ (నోటి పొరల ద్వారా శోషించబడే) రూపంలో లేదా చల్లని నీటితో సేవించడం ఉత్తమం.</li><li><strong>CD38 మరియు PARP ద్వారా జరిగే NAD+ వృధాను అడ్డుకోవడానికి పాలిఫెనాల్స్ ను మోహరించండి:</strong> శరీరం లోపల యాక్టివేట్ అయిన CD38 మరియు PARP ఎంజైమ్‌లు మీ NAD+ నిధులను దొంగిలించకుండా నిరోధించడానికి నైసర్గిక పాలిఫెనాల్స్ యొక్క రక్షణ కవచాన్ని జత చేయండి. మీ దైనందిన చట్రంలో సహజ <strong>అపిజెనిన్ (Apigenin)</strong> సమృద్ధిగా ఉండే చామంతి టీ (Chamomile Tea), మరియు <strong>క్వెర్సిటిన్ (Quercetin)</strong> కలిగిన సాంప్రదాయ చేదు కూరగాయలు లేదా ఉల్లిపాయల సారం ఉండేలా చూసుకోండి. ఇవి ఆ దొంగ ఎంజైమ్‌లను బంధించి మీ అంతర్గత NAD+ ను సురక్షితంగా ఉంచుతాయి.</li><li><strong>మైటోకాండ్రియల్ క్రెబ్స్ చక్రాన్ని ఇంధనంతో నింపడానికి మెగ్నీషియం మరియు కోఎన్‌జైమ్ Q10 ని జోడించండి:</strong> NMN ద్వారా పెరిగిన NAD+ అణువులు కణాలలో సమర్థవంతంగా ATP శక్తిని ఉత్పత్తి చేయడానికి, వాటిని కచ్చితంగా <strong>మెగ్నీషియం మాలేట్</strong> (పాఠం 66 లో చూసినట్లు) మరియు <strong>కోఎన్‌జైమ్ Q10 (Ubiquinol)</strong> తో జత చేయండి. ఈ పోషకాల సమన్వయం మైటోకాండ్రియా లోపలి ఎలక్ట్రాన్ రవాణా గొలుసును (ETC) అత్యంత వేగవంతం చేసి, నాళాల కణాలకు అపారమైన శక్తిని అందిస్తుంది.</li><li><strong>రక్తనాళాల నైట్రిక్ ఆక్సైడ్ వేగాన్ని పెంచడానికి సాంప్రదాయ నైట్రేట్-సమృద్ధి ఆహారాలను ఎంచుకోండి:</strong> మీ నాళాల లోపలి eNOS ఎంజైమ్ సంపూర్ణంగా పనిచేయడానికి మరియు నైట్రిక్ ఆక్సైడ్ ప్రవాహాన్ని పెంచడానికి దైనందిన ఆహార మ్యాట్రిక్స్ లో నైసర్గిక నైట్రేట్లు దట్టంగా ఉండే మునగాకు, తోటకూర, పచ్చటి ఆకుకూరలు మరియు స్థానిక ఎర్ర దుంపల (Beetroot) రసాన్ని క్రమంతప్పకుండా చేర్చండి. ఇవి మీ రక్తనాళాల వ్యాకోచ సామర్థ్యాన్ని పెంచి, గుండెపై భారాన్ని నాటకీయంగా తగ్గిస్తాయి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 The Evidence</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Nicotinamide mononucleotide supplementation reverses vascular dysfunction and oxidative stress with aging in mice</div>
+        <div class="evidence-meta">de Picciotto NE, Gano LB, Johnson LC, et al · PMID 26970090</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/26970090/" target="_blank" rel="noopener">Open on PubMed →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

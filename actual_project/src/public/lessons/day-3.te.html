@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 3 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 3 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 3: సంతృప్త కొవ్వుల (Saturated Fat) పై చర్చ – 3,50,000 మంది రోగుల విశ్లేషణ ఏం వెల్లడించింది?</h1>
+    <p class="lesson-meta">Siri-Tarino PW, Sun Q, Hu FB, Krauss RM · PMID 20071648</p>
+  </header>
+
+  <blockquote class="key-quote">నాలుగు దశాబ్దాల పాటు, ప్రజారోగ్య సందేశాలు సంతృప్త కొవ్వును (Saturated Fat) గుండె జబ్బులకు ప్రధాన విలన్‌గా చిత్రీకరించాయి. 2010 నాటికి, లక్షలాది మంది ప్రజలను పరిశీలించిన పెద్ద అధ్యయనాలు సేకరించబడ్డాయి. 3,47,747 మంది పెద్దలపై 23 సంవత్సరాల పాటు జరిపిన 21 కఠినమైన కోహోర్ట్ అధ్యయనాల (Cohort Studies) డేటాను కలిపి ఒక చారిత్రాత్మక మెటా-అనాలిసిస్ చేయబడింది. ఈ విశ్లేషణ ఒక స్పష్టమైన ప్రశ్నను అడిగింది: ఆహారంలో ఉండే సంతృప్త కొవ్వు నిజంగా గుండె జబ్బుల ప్రమాదాన్ని పెంచుతుందా? దీని ముఖ్యమైన ముగింపు స్పష్టంగా ఉంది—ఆహారంలో సంతృప్త కొవ్వు తీసుకోవడానికి空间 మరియు కోరోనరీ హార్ట్ డిసీజ్, స్ట్రోక్ లేదా మొత్తం గుండె జబ్బుల (CVD) ప్రమాదానికి మధ్య ఎటువంటి ముఖ్యమైన సంబంధం లేదు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>దాదాపు అర్ధ శతాబ్దం పాటు, ప్రధాన స్రవంతి పోషకాహార ప్రధాన సూత్రం చాలా సరళంగా ఉండేది: మీ గుండెను రక్షించుకోవడానికి ఆహారం నుండి సంతృప్త కొవ్వును పూర్తిగా తొలగించండి. భారతదేశంలో మరియు ప్రపంచవ్యాప్తంగా ఉన్న కోట్లాది కుటుంబాలు ఈ నమ్మకం ఆధారంగానే తమ వంట అలవాట్లను పూర్తిగా మార్చుకున్నాయి. స్వచ్ఛమైన ఆవు నెయ్యి, వెన్న, పాలు, గుడ్డులోని పచ్చసొన వంటి సాంప్రదాయ ఆహారాలను క్రమపద్ధతిలో లక్ష్యంగా చేసుకుని ప్రమాదకరమైనవిగా ముద్ర వేశారు. సూపర్ మార్కెట్ షెల్ఫ్‌లు రిఫైన్డ్ పారిశ్రామిక వనస్పతి నూనెలతో మరియు లో-ఫ్యాట్ ప్రాసెస్డ్ ఆహారాలతో నిండిపోయాయి, వీటిలో సహజ కొవ్వు స్థానాన్ని భర్తీ చేయడానికి అదనపు కార్బోహైడ్రేట్లను కలిపారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2010లో, పరిశోధకులు ప్యాటీ డబ్ల్యూ. సిరి-తారినో, చీ సున్, ఫ్రాంక్ బి. హు మరియు రోనాల్డ్ ఎమ్. క్రాస్ పోషకాహార శాస్త్రంలో ప్రతిష్టాత్మకమైన జర్నల్ <em>American Journal of Clinical Nutrition (AJCN)</em> లో ఒక సమగ్ర సిస్టమాటిక్ రివ్యూ మరియు మెటా-అనాలిసిస్‌ను ప్రచురించారు. వారు 21 స్వతంత్ర కోహోర్ట్ అధ్యయనాల డేటాను విశ్లేషించారు, ఇందులో 3,47,747 మంది పెద్దల ఆరోగ్యాన్ని 5 నుండి 23 సంవత్సరాల పాటు నిశితంగా గమనించారు.</p>
+      <p>గుండెపోటు (Heart Attacks), స్ట్రోక్ మరియు గుండె జబ్బుల వల్ల వచ్చే మరణాలు వంటి క్లినికల్ ఎండ్‌పాయింట్లను పరిశీలించినప్పుడు, ఎక్కువ సంతృప్త కొవ్వు తీసుకునే సమూహాలలో, తక్కువ సంతృప్త కొవ్వు తీసుకునే సమూహాల కంటే ఎటువంటి అదనపు ప్రమాదం లేదని పరిశోధకులు కనుగొన్నారు. సహజ సంతృప్త కొవ్వులకు వ్యతిరేకంగా దశాబ్దాలుగా ఉన్న ప్రపంచవ్యాప్త హెచ్చరికలకు దీర్ఘకాలిక శాస్త్రీయ డేటా మద్దతు లభించలేదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు సెల్యులార్ మెకానిజం</span>
+      <p>కొవ్వు-వ్యతిరేక మూల పరికల్పన ఒక సరళమైన తర్కంపై ఆధారపడి ఉంది: సంతృప్త కొవ్వు రక్తంలో కొలెస్ట్రాల్‌ను పెంచుతుంది, కొలెస్ట్రాల్ వల్ల ధమనులలో అడ్డంకులు (Plaque) ఏర్పడతాయి, కాబట్టి సంతృప్త కొవ్వు వల్ల గుండె జబ్బులు వస్తాయి. ఆధునిక లిపిడ్ రీసెర్చ్ (Lipid Research) చాలా భిన్నమైన మరియు శాస్త్రీయ విధానాన్ని వెల్లడిస్తుంది:</p>
+      <ul><li><strong>Small, Dense LDL పార్టికల్స్:</strong> సంతృప్త కొవ్వులు పెద్ద, తేలియాడే (Large, Buoyant) LDL కణాలను పెంచుతాయి, ఇవి మెటబాలిక్‌గా హాని చేయనివి మరియు ధమనులను దెబ్బతీయవు.</li><li><strong>అసలి గుణగారాలు:</strong> రిఫైన్డ్ కార్బోహైడ్రేట్లు మరియు అదనపు చక్కెరలు (Added Sugars) చిన్న, దట్టమైన (Small, Dense) LDL కణాల నిర్మాణాన్ని ప్రోత్సహిస్తాయి, ఇవి సులభంగా ఆక్సీకరణం చెంది ధమనులలో ప్లాక్ ఏర్పడే ప్రక్రియను ప్రారంభిస్తాయి.</li><li><strong>HDL మద్దతు:</strong> సహజ సంతృప్త కొవ్వులు HDL ("మంచి" కొలెస్ట్రాల్) ను కూడా పెంచుతాయి, దీనివల్ల మొత్తం లిపిడ్ ప్రొఫైల్ సమతుల్యంగా ఉంటుంది.</li></ul>
+      <p>లో-ఫ్యాట్ యుగంలో సాంప్రదాయ కొవ్వుల స్థానాన్ని ఆక్రమించిన రిఫైన్డ్ కార్బోహైడ్రేట్లు మరియు అదనపు చక్కెరలే మెటబాలిక్ లోపాలు, ఇన్సులిన్ రెసిస్టెన్స్, ఫ్యాటీ లివర్ మరియు టైప్ 2 మధుమేహానికి అసలు కారణాలని డేటా స్పష్టంగా నిర్ధారిస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>కేవలం సంతృప్త కొవ్వు ఉండటం వల్లే ఒక సాంప్రదాయ కొవ్వు వనరు ఆరోగ్యానికి సురక్షితం కాదని చెప్పలేము. తరతరాలుగా ఆవు నెయ్యి, కోల్డ్-ప్రెస్డ్ నూనెలు మరియు సహజ ఆహారాలను (Whole Foods) ఉపయోగిస్తున్న కుటుంబాలకు ఈ విజ్ఞానం ఒక పెద్ద నిరూపణ. గుండె జబ్బుల ప్రమాదాన్ని తగ్గించడానికి ఇన్సులిన్ రెసిస్టెన్స్‌ను నయం చేయడం, రిఫైన్డ్ కార్బోహైడ్రేట్లను తగ్గించడం, నిద్రను మెరుగుపరచడం మరియు దీర్ఘకాలిక వాపును (Chronic Inflammation) నిర్వహించడం అత్యంత ప్రభావవంతమైన మార్గాలు—అంతే కానీ సహజ సంతృప్త కొవ్వులను ఒక్కొక్క గ్రాము తగ్గించడం కాదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>సాంప్రదాయ కొవ్వులను పునఃపరిశీలించండి:</strong> స్వచ్ఛమైన ఆవు నెయ్యి, కొబ్బరి నూనె, ఆవ నూనె లేదా వెన్న వంటి సహజ కొవ్వులు కేవలం తమ సంతృప్త కొవ్వు ప్రొఫైల్ కారణంగా స్వభావసిద్ధంగా ప్రమాదకరమైనవి కావు అని గ్రహించండి.</li><li><strong>నిజమైన ఆరోగ్యంపై దృష్టి పెట్టండి:</strong> పాత కాలపు, ఒంటరి టోటల్ కొలెస్ట్రాల్ రీడింగుల కంటే మీ మొత్తం కార్డియోవాస్కులర్ armamentarium మరియు మెటబాలిక్ ఆరోగ్య ప్రమాణాలను (ఇన్సులిన్ సెన్సిటివిటీ మరియు ట్రైగ్లిజరైడ్స్ వంటివి) చూడండి.</li><li><strong>రిఫైన్డ్ కార్బోహైడ్రేట్లపై దృష్టి పెట్టండి:</strong> మీ ఆహారంలో అదనపు చక్కెరలు, తీపి పానీయాలు మరియు రిఫైన్డ్ ధాన్యాలను వీలైనంత తగ్గించడంపై దృష్టి పెట్టండి, ఇవి నేరుగా ప్లాక్ మరియు ఇన్సులిన్ రెసిస్టెన్స్‌ను పెంచుతాయి.</li><li><strong>మీ వైద్యుడిని సంప్రదించండి:</strong> మీ ఆహార అలవాట్లలో ఎలాంటి పెద్ద మార్పులు చేసే ముందైనా ఎల్లప్పుడూ మీ బ్లడ్ ప్రొఫైల్, కుటుంబ చరిత్ర మరియు వ్యక్తిగత క్లినికల్ బేస్‌లైన్‌ను ఒక అర్హత గల వైద్యునితో సమీక్షించండి, ప్రత్యేకంగా మీకు ముందే ఏదైనా లిపిడ్ లేదా మెటబాలిక్ సమస్య ఉంటే.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Meta-analysis of prospective cohort studies evaluating the association of saturated fat with cardiovascular disease</div>
+        <div class="evidence-meta">Siri-Tarino PW, Sun Q, Hu FB, Krauss RM · PMID 20071648</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20071648/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

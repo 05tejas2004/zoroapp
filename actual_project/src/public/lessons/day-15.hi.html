@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 15 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 15 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 15: वीमेन हेल्थ इनिशिएटिव (WHI) — कम वसा वाले आहार ने स्तन कैंसर के जोखिम को कम नहीं किया</h1>
+    <p class="lesson-meta">Prentice RL, Caan B, Chlebowski RT, et al · <em>JAMA</em> · PMID 16467232</p>
+  </header>
+
+  <blockquote class="key-quote">दशकों तक, कम वसा (Low-fat) वाला आहार सार्वजनिक स्वास्थ्य सलाह का स्वर्ण मानक था, विशेष रूप से कैंसर की रोकथाम के संबंध में. वीमेन हेल्थ इनिशिएटिव (WHI) आहार संशोधन परीक्षण पोषण विज्ञान में अब तक किए गए सबसे बड़े और सबसे महंगे रैंडमाइज्ड कंट्रोल्ड ट्रायल्स में से एक है. जब इसके परिणाम 2006 में <em>JAMA</em> जर्नल में प्रकाशित हुए, तो निष्कर्षों ने सभी को चौंका दिया: एक ऐसा हस्तक्षेप, जिसने कुल वसा सेवन को सफलतापूर्वक कम किया और सब्जियों, फलों और अनाज के सेवन को बढ़ाया, वह 8.1 वर्षों के औसत फॉलो-अप में इनवेसिव स्तन कैंसर की घटनाओं में कोई सांख्यिकीय रूप से महत्वपूर्ण कमी नहीं दिखा सका.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>जनता से बार-बार आग्रह किया गया कि वे कैंसर की रोकथाम की प्राथमिक रणनीति के रूप में कम वसा वाले आहार पैटर्न को अपनाएं. मुख्य संदेश यह था कि कुल वसा सेवन को कम करके और फलों, सब्जियों व साबुत अनाज के सेवन को बढ़ाकर, महिलाएं स्तन कैंसर के विकास के अपने जीवनभर के जोखिम को काफी कम कर सकती हैं. सार्वजनिक नीति और मीडिया दोनों में "लो-फैट" का मतलब "स्वस्थ" और "कैंसर-रोधी" हो गया, जिसने वर्षों तक लाखों लोगों की खरीदारी की आदतों को प्रभावित किया.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>वीमेन हेल्थ इनिशिएटिव (WHI) नेशनल इंस्टीट्यूट ऑफ हेल्थ (NIH) द्वारा वित्त पोषित एक विशाल, दीर्घकालिक राष्ट्रीय स्वास्थ्य अध्ययन था. आहार संशोधन परीक्षण (Dietary Modification Trial) घटक में 48,835 पोस्टमेनोपॉज़ल महिलाएं शामिल थीं, जिन्हें दो समूहों में रैंडमाइज किया गया था. इंटरवेंशन समूह को कुल वसा सेवन को कैलोरी के 20% तक कम करने और सब्जियों, फलों व अनाज के सेवन को बढ़ाने के लिए गहन परामर्श दिया गया. नियंत्रण समूह ने अपना सामान्य आहार सेवन जारी रखा.</p>
+      <p>8.1 वर्षों के गहन फॉलो-अप के बाद, शोधकर्ताओं ने दोनों समूहों में इनवेसिव स्तन कैंसर की घटनाओं का विश्लेषण किया. हालांकि इंटरवेंशन समूह ने कम कुल वसा सेवन प्राप्त किया और उसे बनाए रखा, लेकिन अध्ययन में दोनों समूहों के बीच स्तन कैंसर की दर में कोई महत्वपूर्ण अंतर नहीं पाया गया. इस बड़े क्लीनिकल परीक्षण ने उस समय उपलब्ध सबसे सटीक डेटा प्रदान किया, यह प्रदर्शित करते हुए कि केवल कुल वसा को कम करना—कार्बोहाइड्रेट की गुणवत्ता या आहार के सूजन संबंधी प्रोफाइल (Inflammatory profile) को संबोधित किए बिना—पोस्टमेनोपॉज़ल महिलाओं में स्तन कैंसर के लिए एक निवारक उपाय के रूप में अप्रभावी था.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 मूल कारण और दुष्परिणाम</span>
+      <p>परीक्षण के निष्कर्षों ने उजागर किया कि स्तन कैंसर का जोखिम बहुआयामी है और यह कुल आहार वसा जैसे एक एकल मैक्रोन्यूट्रिएंट द्वारा निर्धारित नहीं होता है.</p>
+      <ul><li><strong>वसा पर अत्यधिक जोर:</strong> केवल कुल वसा में कमी पर ध्यान केंद्रित करके, WHI परीक्षण परिष्कृत कार्बोहाइड्रेट (Refined carbohydrates), इंसुलिन स्पाइक्स और क्रॉनिक इन्फ्लेमेशन की भूमिका को ध्यान में रखने में विफल रहा—ये वे कारक हैं जिन्हें आधुनिक साक्ष्य कैंसर जीवविज्ञान में बहुत बड़ी भूमिका निभाते हुए बताते हैं.</li><li><strong>"स्वस्थ आहार" की गलत धारणा:</strong> वसा को अत्यधिक संसाधित, कम वसा वाले परिष्कृत कार्बोहाइड्रेट (जो अक्सर इंटरवेंशन समूह में हुआ) के साथ बदलने से वह चयापचय सुरक्षा प्रदान नहीं हुई जिसका "लो-फैट" प्रतिमान द्वारा सैद्धांतिक रूप से वादा किया गया था.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>WHI आहार संशोधन परीक्षण पोषण विज्ञान में एक महत्वपूर्ण मोड़ था, जिसने हमें सिखाया कि "कम वसा" का मतलब अपने आप "कम कैंसर" नहीं होता है. स्तन कैंसर की रोकथाम एक एकल मैक्रोन्यूट्रिएंट की सतही कमी के बजाय जटिल हार्मोनल और चयापचय गतिशीलता में गहराई से निहित है. जैसे-जैसे हम आगे बढ़ रहे हैं, हमारा ध्यान प्रतिबंधात्मक, एकल-मैक्रोन्यूट्रिएंट-केंद्रित नियमों से हटकर चयापचय स्थिरता, हार्मोनल संतुलन और समग्र पोषण घनत्व की ओर स्थानांतरित होना चाहिए.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>"लो-फैट" लेबल से आगे बढ़ें:</strong> "स्वस्थ" खाद्य पदार्थों को चुनने के लिए अपने प्राथमिक फिल्टर के रूप में वसा सामग्री का उपयोग करना बंद करें. एक कम वसा वाला प्रोसेस्ड कुकी या मीठा पेय, नट्स या एवोकैडो जैसे वसा के पूर्ण खाद्य स्रोत से अधिक स्वस्थ नहीं है.</li><li><strong>चयापचय स्वास्थ्य को प्राथमिकता दें:</strong> आहार की गुणवत्ता के माध्यम से स्थिर रक्त ग्लूकोज और इंसुलिन के स्तर को बनाए रखने पर ध्यान दें. अल्ट्रा-प्रोसेस्ड चीनी और स्टार्च को कम करते हुए फाइबर युक्त सब्जियों, पर्याप्त प्रोटीन और स्वस्थ वसा को प्राथमिकता दें.</li><li><strong>कैंसर के जोखिम का समग्र मूल्यांकन करें:</strong> कैंसर की रोकथाम केवल भोजन के बारे में नहीं है. अपने पोषण संबंधी विकल्पों के साथ-साथ नियमित स्क्रीनिंग, शारीरिक गतिविधि, पर्यावरणीय विषाक्त पदार्थों से बचाव और स्वस्थ नींद की आदतों को प्राथमिकता दें.</li><li><strong>अपने चिकित्सक के साथ पोषण रणनीति पर चर्चा करें:</strong> यदि आपको स्तन कैंसर के जोखिम के बारे में कोई चिंता है, तो सामान्यीकृत लो-फैट सिफारिशों पर भरोसा करने के बजाय, अपने चिकित्सक के साथ अपने व्यक्तिगत जोखिम प्रोफाइल—जिसमें पारिवारिक इतिहास और चयापचय स्वास्थ्य शामिल हैं—पर चर्चा करें.</li><li><strong>पोषण घनत्व पर ध्यान दें:</strong> क्या कम करना है, इस पर ध्यान केंद्रित करने के बजाय, इस पर ध्यान केंद्रित करें कि क्या जोड़ना है: पोषक तत्वों से भरपूर, एंटीऑक्सीडेंट से भरपूर साबुत खाद्य पदार्थ जो समग्र शारीरिक लचीलेपन का समर्थन करते हैं.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Low-Fat Dietary Pattern and Risk of Invasive Breast Cancer: The Women's Health Initiative Randomized Controlled Dietary Modification Trial</div>
+        <div class="evidence-meta">Prentice RL, Caan B, Chlebowski RT, et al · <em>JAMA</em> · 2006 · PMID 16467232</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/16467232/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

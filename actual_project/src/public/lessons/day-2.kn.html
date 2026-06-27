@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 2 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 2 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 2: ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳಿಲ್ಲದ ಮಾರ್ಗಸೂಚಿಗಳು – ಕ್ಲಿನಿಕಲ್ ಟ್ರಯಲ್ಸ್ ಇಲ್ಲದೆ ಬಿಡುಗಡೆ ಮಾಡಲಾದ ಆಹಾರ ನಿಯಮಗಳು</h1>
+    <p class="lesson-meta">Harcombe Z, Baker JS, DiNicolantonio JJ, et al · <em>Open Heart (BMJ)</em> · PMID 25685363</p>
+  </header>
+
+  <blockquote class="key-quote">1977 ರಲ್ಲಿ, ಅಮೇರಿಕಾ ಸರ್ಕಾರವು ಸಮಗ್ರ ಆಹಾರ ಮಾರ್ಗಸೂಚಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿ, ಕೋಟ್ಯಂತರ ಜನರಿಗೆ ತಮ್ಮ ದೈನಂದಿನ ಕ್ಯಾಲೊರಿಗಳಲ್ಲಿ ಒಟ್ಟು ಕೊಬ್ಬನ್ನು (Total Fat) 30% ಕ್ಕೆ ಮತ್ತು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬನ್ನು (Saturated Fat) 10% ಕ್ಕೆ ಕಡಿಮೆ ಮಾಡಲು ಆದೇಶಿಸಿತು. 1983 ರಲ್ಲಿ ಬ್ರಿಟನ್ (UK) ಕೂಡ ಇದೇ ಹಾದಿಯನ್ನು ಅನುಸರಿಸಿತು. ಈ ಮಾರ್ಗಸೂಚಿಗಳು ಮುಂದಿನ 50 ವರ್ಷಗಳ ಕಾಲ ಪ್ರಪಂಚದಾದ್ಯಂತದ ಅಡುಗೆಮನೆಗಳ ಸ್ವರೂಪವನ್ನೇ ಬದಲಾಯಿಸಿದವು. ಆದರೆ 2015 ರಲ್ಲಿ, ಜೊ ಹಾರ್ಕೋಂಬ್ ಮತ್ತು ಅವರ ತಂಡವು <em>Open Heart (BMJ)</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ವ್ಯವಸ್ಥಿತ ಮೆಟಾ-ಅನಾಲಿಸಿಸ್ ಅನ್ನು ಪ್ರಕಟಿಸಿ ಒಂದು ಮೂಲಭೂತ ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳಿದರು: ಆ ಸಮಯದಲ್ಲಿ ಈ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ಬೆಂಬಲಿಸಲು ಯಾವ 'ರpreference ನಿಯಂತ್ರಿತ ಪ್ರಯೋಗಗಳು' (Randomised Controlled Trial - RCT) ಲಭ್ಯವಿದ್ದವು? ಅವರ ಸಂಶೋಧನೆಯಲ್ಲಿ ತಿಳಿದುಬಂದ ಸತ್ಯವೇನೆಂದರೆ—ಆಗ ಲಭ್ಯವಿದ್ದ ಯಾವುದೇ ಕ್ಲಿನಿಕಲ್ ಟ್ರಯಲ್ ಕೂಡ ಆಹಾರದಲ್ಲಿ ಕೊಬ್ಬನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ಹೃದಯ ಕಾಯಿಲೆಯ ಮರಣಗಳು ಕಡಿಮೆಯಾಗುತ್ತವೆ ಎಂದು ನಿರೂಪಿಸಿರಲಿಲ್ಲ. ಯಾವುದೇ ಕಟ್ಟುನಿಟ್ಟಾದ ವೈಜ್ಞಾನಿಕ ಆಧಾರವಿಲ್ಲದೆಯೇ ಜಗತ್ತಿಗೆ ಏನು ತಿನ್ನಬೇಕೆಂದು ನಿರ್ದೇಶಿಸಲಾಯಿತು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಯಿತು?</span>
+      <p>1977 ಮತ್ತು 1983 ರ ಸರ್ಕಾರಿ ಆದೇಶಗಳ ನಂತರ, ಆರೋಗ್ಯ ಸಂಸ್ಥೆಗಳ ಸಂದೇಶವು ಸ್ಪಷ್ಟವಾಗಿತ್ತು: ಕೊಬ್ಬಿನ ಬಳಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿ, ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ಬಗ್ಗೆ ಭಯ ಪಡಿ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಶುದ್ಧ ಆಹಾರಗಳ ಬದಲಿಗೆ ಫ್ಯಾಕ್ಟರಿಗಳಲ್ಲಿ ತಯಾರಾದ ಪ್ರತ್ಯಾಮ್ನಾಯಗಳನ್ನು ಬಳಸಿ. ವೈದ್ಯರು, ಡಯೆಟಿಷಿಯನ್‌ಗಳು ಮತ್ತು ಮಾಧ್ಯಮ ಜಾಹೀರಾತುಗಳು ಈ "ಲೋ-ಫ್ಯಾಟ್, ಹಾರ್ಟ್-ಹೆಲ್ತಿ" ಸಿದ್ಧಾಂತವನ್ನು ತೀವ್ರವಾಗಿ ಪ್ರಚಾರ ಮಾಡಿದವು. ಭಾರತ ಮತ್ತು ಪ್ರಪಂಚದಾದ್ಯಂತದ ಕುಟುಂಬಗಳು ತಮ್ಮ ಆರೋಗ್ಯದ ಹಿತದೃಷ್ಟಿಯಿಂದ ಅಡುಗೆ ಅಭ್ಯಾಸಗಳನ್ನು ಬದಲಾಯಿಸಿಕೊಂಡವು—ಹಸುವಿನ ತುಪ್ಪವನ್ನು ಕೈಬಿಟ್ಟವು, ಮೊಟ್ಟೆಯ ಹಳದಿ ಲೋಳೆಯನ್ನು ಎಸೆದವು ಮತ್ತು ಬೆಣ್ಣೆಯಿಂದ ದೂರವಿದ್ದವು. ಈ ನಿಯಮಗಳು ಸುಮಾರು ಅರ್ಧ ಶತಮಾನದವರೆಗೆ ಮುಖ್ಯವಾಹಿನಿಯ ಪೌಷ್ಟಿಕಾಂಶದ ಸಲಹೆಗಳ ಅವಿಭಾಜ್ಯ ಅಂಗವಾಗಿ ಉಳಿದುಕೊಂಡವು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2015 ರಲ್ಲಿ, ಸಂಶೋಧಕಿ ಜೊ ಹಾರ್ಕೋಂಬ್ ಮತ್ತು ಅವರ ಆರು ಸಹ-ಸಂಶೋಧಕರು ಬ್ರಿಟಿಷ್ ಮೆಡಿಕಲ್ ಜರ್ನಲ್ (BMJ) ನ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಜರ್ನಲ್ <em>Open Heart</em> ನಲ್ಲಿ ಒಂದು ಸಿಸ್ಟಮಾಟಿಕ್ ರಿವ್ಯೂ ಮತ್ತು ಮೆಟಾ-ಅನಾಲಿಸಿಸ್ ಅನ್ನು ಪ್ರಕಟಿಸಿದರು. ಅವರು 1977/1983 ಕ್ಕಿಂತ ಮೊದಲು ಪ್ರಕಟಿಸಲಾದ, ಆಹಾರದಲ್ಲಿ ಕೊಬ್ಬನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು ಮತ್ತು ಹೃದಯ ಕಾಯಿಲೆಯ ಮರಣ ಪ್ರಮಾಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಎಲ್ಲಾ ರಾಂಡಮೈಸ್ಡ್ ಕಂಟ್ರೋಲ್ಡ್ ಟ್ರಯಲ್ಸ್ (RCTs) ಅನ್ನು ಕೂಲಂಕಷವಾಗಿ ಪರಿಶೀಲಿಸಿದರು.</p>
+      <p>ಅವರು ಆ ಕಾಲದ 5 ಪ್ರಮುಖ ಅರ್ಹತಾ ಕ್ಲಿನಿಕಲ್ ಟ್ರಯಲ್ಸ್‌ಗಳನ್ನು (ಒಟ್ಟು 2,467 ಪುರುಷರು ಒಳಗೊಂಡ ಸಂಶೋಧನೆಗಳನ್ನು) ವಿಶ್ಲೇಷಿಸಿದರು, ಇದರಲ್ಲಿ <em>ಸಿಡ್ನಿ ಡಯಟ್-ಹಾರ್ಟ್ ಸ್ಟಡಿ</em>, <em>ಮಿನ್ನಿಸೋಟ ಕೊರೊನರಿ ಸರ್ವೆ</em>, ಮತ್ತು <em>ಫಿನ್ನಿಶ್ ಮೆಂಟಲ್ ಹಾಸ್ಪಿಟಲ್ ಟ್ರಯಲ್</em> ಸೇರಿವೆ. ಈ ಮೆಟಾ-ಅನಾಲಿಸಿಸ್ ಮೂಲಕ ತಿಳಿದುಬಂದಿದ್ದೇನೆಂದರೆ—<strong>ಈ ಟ್ರಯಲ್ಸ್ ಗಳಲ್ಲಿ ಯಾವುದೇ ಒಂದು (ಪ್ರತ್ಯೇಕವಾಗಿ ನೋಡಿದರೂ ಅಥವಾ ಒಟ್ಟಿಗೆ ಸೇರಿಸಿ ನೋಡಿದರೂ) ಆಹಾರದಲ್ಲಿ ಕೊಬ್ಬನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ಹೃದಯ ಕಾಯಿಲೆ ಅಥವಾ ಇತರ ಕಾರಣಗಳಿಂದ ಬರುವ ಮರಣ ಪ್ರಮಾಣ ಕಡಿಮೆಯಾಗುತ್ತದೆ ಎಂದು ಸಾಬೀತುಪಡಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</strong> ಸುಮಾರು 27.6 ಕೋಟಿ ಜನರ ಆಹಾರದ ಅಭ್ಯಾಸಗಳನ್ನು ಬದಲಾಯಿಸಿದ ಈ ನೀತಿಯ ಹಿಂದೆ, ಆಧುನಿಕ ವೈದ್ಯಕೀಯ ಮಾನದಂಡಗಳು ನಿರೀಕ್ಷಿಸುವ ಕನಿಷ್ಠ ವೈಜ್ಞಾನಿಕ ಪುರಾವೆ (RCT) ಇರಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ನಿಖರವಾದ ಕ್ಲಿನಿಕಲ್ ಟ್ರಯಲ್ಸ್ ಡೇಟಾ ಇಲ್ಲದೆ ರಾಷ್ಟ್ರೀಯ ಮಟ್ಟದಲ್ಲಿ ಇಂತಹ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದ್ದರಿಂದ ಮುಂದಿನ ದಶಕಗಳಲ್ಲಿ ಗಂಭೀರ ಆರೋಗ್ಯ ಪರಿಣಾಮಗಳು ಎದುರಾದವು:</p>
+      <ul><li><strong>ಆಧಾರಗಳಿಗಿಂತ ಮುಂಚಿತವಾಗಿ ಪಾಲಿಸಿಗಳು:</strong> ಕ್ಲಿನಿಕಲ್ ಟ್ರಯಲ್ಸ್ ನಿಂದ ದೀರ್ಘಕಾಲದ ಜೀವ ರಕ್ಷಣೆಗೆ ಸಂಬಂಧಿಸಿದ ಯಾವುದೇ ಗಟ್ಟಿ ಡೇಟಾ ಇಲ್ಲದೆಯೇ ಇಡೀ ಜನಸಂಖ್ಯೆಯ ಆಹಾರದ ಅಭ್ಯಾಸಗಳಲ್ಲಿ ಭಾರಿ ಬದಲಾವಣೆಗಳನ್ನು ಜಾರಿಗೆ ತರಲಾಯಿತು.</li><li><strong>ದೋಷಪೂರಿತ ಶೈಕ್ಷಣಿಕ ಪಠ್ಯಕ್ರಮ:</strong> ವೈದ್ಯಕೀಯ ಕಾಲೇಜುಗಳ ಪಠ್ಯಕ್ರಮ, ವೈದ್ಯರ ತರಬೇತಿ ಮತ್ತು ಕ್ಲಿನಿಕಲ್ ಗೈಡ್‌ಲೈನ್ಸ್‌ಗಳು ಈ ಆಧಾರರಹಿತ "ಲೋ-ಫ್ಯಾಟ್" ಚೌಕಟ್ಟಿನ ಮೇಲೆಯೇ ನಿರ್ಮಿಸಲ್ಪಟ್ಟವು. ಇದರಿಂದಾಗಿ ಇಂದಿಗೂ ಸಹಜ ಕೊಬ್ಬುಗಳನ್ನು ತಪ್ಪಾಗಿ ನೋಡುವ ಒಂದು ವ್ಯವಸ್ಥೆ ಮುಂದುವರಿದಿದೆ.</li><li><strong>ಹಾನಿಕಾರಕ ಪರ್ಯಾಯಗಳ ಆಗಮನ:</strong> ಸಹಜ ಕೊಬ್ಬುಗಳನ್ನು ಕೆಟ್ಟದ್ದೆಂದು ಬಿಂಬಿಸಿ ತೆಗೆದುಹಾಕಿದಾಗ, ಆಹಾರದಲ್ಲಿನ ರುಚಿಯನ್ನು ಕಾಪಾಡಲು ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು, ಹೈ-ಫ್ರಕ್ಟೋಸ್ ಕಾರ್ನ್ ಸಿರಪ್ ಮತ್ತು ರಾಸಾಯನಿಕಗಳಿಂದ ಹೊರತೆಗೆದ ರಿಫೈನ್ಡ್ ಎಣ್ಣೆಗಳ (Industrial Seed Oils) ಪ್ರವಾಹವೇ ಮಾರುಕಟ್ಟೆಗೆ ಬಂದು ಸೇರಿತು.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಮಾರ್ಗಸೂಚಿಗಳು ಯಾವಾಗಲೂ ಕಟ್ಟುನಿಟ್ಟಾದ ಮತ್ತು ಪೀರ್-ರಿವ್ಯೂಡ್ (Peer-reviewed) ವೈಜ್ಞಾನಿಕ ಆಧಾರಗಳ ಮೇಲೆ ಆಧಾರಿತವಾಗಿರಬೇಕು. 2015 ರ ಹಾರ್ಕೋಂಬ್ ಮೆಟಾ-ಅನಾಲಿಸಿಸ್ ಆಧುನಿಕ ವೈಜ್ಞಾನಿಕ ಮಾನದಂಡಗಳನ್ನು ಅಂದಿನ 1977 ಮತ್ತು 1983 ರ ನಿರ್ಧಾರಗಳಿಗೆ ಅನ್ವಯಿಸಿ, ಮೂಲ ಆಂಟಿ-ಫ್ಯಾಟ್ ಗೈಡ್‌ಲೈನ್ಸ್ ಯಾವುದೇ ಆಧಾರಗಳಿಲ್ಲದೆ ಸೃಷ್ಟಿಸಲ್ಪಟ್ಟಿದ್ದವು ಎಂದು ನಿರೂಪಿಸಿತು. ಇದರರ್ಥ ಆಧುನಿಕ ಪೌಷ್ಟಿಕಾಂಶದ ಸಲಹೆಗಳೆಲ್ಲವೂ ತಪ್ಪು ಎಂದಲ್ಲ; ನಮ್ಮ ಸಾಂಪ್ರದಾಯಿಕ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳ (Saturated Fats) ಬಗ್ಗೆ ನಮ್ಮ ಮನಸ್ಸುಗಳಲ್ಲಿ ಬಿತ್ತಲಾದ ಭಯವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಷ್ಪಕ್ಷಪಾತವಾಗಿ ಮತ್ತು ಕಟ್ಟುನಿಟ್ಟಾದ ವೈಜ್ಞಾನಿಕ ದೃಷ್ಟಿಕೋನದಿಂದ ಮರುಪರಿಶೀಲಿಸುವ ಅಗತ್ಯವಿದೆ ಎಂದು ಇದು ಸ್ಪಷ್ಟಪಡಿಸುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಸಹಜ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ಭಯವನ್ನು ಬಿಡಿ:</strong> ಸ್ವಚ್ಛ ಹಸುವಿನ ತುಪ್ಪ, ಮೊಟ್ಟೆಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಬೆಣ್ಣೆಯಂತಹ ಪದಾರ್ಥಗಳ ಮೇಲಿನ ನಿರ್ಬಂಧವು ಯಾವುದೇ ಕ್ಲಿನಿಕಲ್ ಟ್ರಯಲ್ಸ್ ಆಧಾರದ ಮೇಲಲ್ಲ, ಬದಲಿಗೆ ರಾಜಕೀಯ ಮತ್ತು ಉದ್ಯಮದ ಒತ್ತಡದಿಂದ ಉಂಟಾದ ಒಂದು ತಪ್ಪು ಅಭಿಪ್ರಾಯದ (Consensus) ಆಧಾರದ ಮೇಲೆ ನಡೆದಿತ್ತು ಎಂಬುದನ್ನು ಅರಿಯಿರಿ.</li><li><strong>ಟ್ರಯಲ್-ಆಧಾರಿತ ಪೋಷಣೆಗೆ ಆದ್ಯತೆ ನೀಡಿ:</strong> ನಿಮ್ಮ ಆಹಾರದ ಆಯ್ಕೆಗಳನ್ನು ಹಳೆಯ ಕಾಲದ, ನಿರೂಪಿಸಲ್ಪಡದ ಲೋ-ಫ್ಯಾಟ್ ಸೂತ್ರಗಳ ಆಧಾರದ ಮೇಲಲ್ಲದೆ, ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಮೆಟಬಾಲಿಕ್ ಆರೋಗ್ಯ ಮತ್ತು ಆಧುನಿಕ ಪೀರ್-ರಿವ್ಯೂಡ್ ಸಂಶೋಧನೆಗಳ ಆಧಾರದ ಮೇಲೆ ನಿರ್ಧರಿಸಿ.</li><li><strong>ನಿಮ್ಮ ಅಡುಗೆಮನೆಯನ್ನು ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಿ:</strong> ಲೋ-ಫ್ಯಾಟ್ ಕ್ರಾಂತಿಯ ಹೆಸರಿನಲ್ಲಿ "ಹೃದಯಕ್ಕೆ ಒಳ್ಳೆಯದು" ಎಂದು ನಂಬಿಸಿ ನಮ್ಮ ಮನೆಗಳಿಗೆ ಪ್ರವೇಶಿಸಿದ, ರಾಸಾಯನಿಕಗಳಿಂದ ಸಂಸ್ಕರಿಸಿದ ರಿಫೈನ್ಡ್ ಎಣ್ಣೆಗಳ ಬಳಕೆಯನ್ನು ಸಾಧ್ಯವಾದಷ್ಟು ಕಡಿಮೆ ಮಾಡಿ.</li><li><strong>ಅಸಲಿ ಡೇಟಾವನ್ನು ನೀವೇ ಪರಿಶೀಲಿಸಿ:</strong> ಈ ಐತಿಹಾಸಿಕ ಸಂಶೋಧನೆಯನ್ನು ನೀವು ಸ್ವತಃ ತಿಳಿದುಕೊಳ್ಳಲು ಬಯಸಿದರೆ, ಅದರ ಅಧಿಕೃತ ವಿಶಿಷ್ಟ ಡಿಜಿಟಲ್ ಗುರುತಿನ ಸಂಖ್ಯೆಯನ್ನು (PMID) ಬಳಸಿಕೊಂಡು PubMed ನಲ್ಲಿ 'Harcombe 2015' ಸ್ಟಡಿ ಎಂದು ನೇರವಾಗಿ ಹುಡುಕಿ ಓದಬಹುದು.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Evidence from randomised controlled trials did not support the introduction of dietary fat recommendations in 1977 and 1983: a systematic review and meta-analysis</div>
+        <div class="evidence-meta">Harcombe Z, Baker JS, DiNicolantonio JJ, et al · <em>Open Heart (BMJ)</em> · 2015 · PMID 25685363</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/25685363/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

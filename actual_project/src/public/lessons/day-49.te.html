@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 49 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 49 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 49: థైరాయిడ్ ఆటో ఇమ్యూనిటీ కొరకు ప్రత్యేక సెల్యులార్ వ్యూహాలు — సెలీనియం సూక్ష్మపోషకాలను దైహిక కార్యాచరణ ప్రోటోకాల్స్‌గా మార్చడం</h1>
+    <p class="lesson-meta">Negro R, Greco G, Mangieri T, et al · <em>Journal of Clinical Endocrinology & Metabolism</em> · PMID 17284630</p>
+  </header>
+
+  <blockquote class="key-quote">పాఠం 73 లో మనం చూసినట్లుగా, థైరాయిడ్ పెరాక్సిడేస్ ఆటోఆంటీబాడీలు (TPO-Ab) ఉన్న రోగులలో ప్రతిరోజూ 200 మైక్రోగ్రాముల సెలీనియం సప్లిమెంటేషన్ ఆటో ఇమ్యూన్ తీవ్రతను మరియు హైపోథైరాయిడిజం రేటును నాటకీయంగా తగ్గిస్తుందని క్లినికల్ ఆధారాలు నిరూపించాయి (Negro et al. 2007). అయితే, ఈ క్లినికల్ ఆస్తిని శాశ్వత జీవక్రియ రక్షణగా మార్చడానికి, థైరాయిడ్ కణజాలం లోపల నిరంతరం మండే ఆక్సిడేటివ్ మంటను మరియు పారిశ్రామిక టాక్సిన్ల దాడిని సంపూర్ణంగా నిలిపివేయడం అవసరం. సింథటిక్ హార్మొన్ మాత్రల ద్వారా కేవలం ఉపరితల మార్కర్లను (TSH) ముసుగు వేయడం వల్ల థైరాయిడ్ ఆరోగ్యం సిద్ధించదు; దానికి కణాల లోపలి శ్లేష్మ అవరోధాలను పునరుద్ధరించడం, అయోడిన్ మరియు సెలీనియంల నిష్పత్తిని మాలిక్యులర్ స్థాయిలో సమతుల్యం చేయడం మరియు ప్రేగుల లీకేజీని (Leaky Gut) కఠినంగా అడ్డుకోవడం అత్యంత అనివార్యం.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>థైరాయిడ్ ఆటో ఇమ్యూనిటీ (హషిమోటోస్ థైరాయిడిటిస్) అనేది ఒక అకస్మాత్ జన్యుపరమైన దురదృష్టమని, ఇక్కడ రోగనిరోధక వ్యవస్థ పిచ్చిదై తన స్వంత థైరాయిడ్ గ్రంధిని తానే నాశనం చేసుకుంటుందని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. ప్రధాన స్రవంతి వైద్య మార్గదర్శకాలు ఈ విధ్వంసాన్ని ఆపడం అసాధ్యమని పేర్కొంటూ, థైరాయిడ్ కణజాలం పూర్తిగా అంతరించిపోయే వరకు వేచి ఉండి, ఆపై జీవితకాలం కృత్రిమ హార్మొన్ రీప్లేస్‌మెంట్ (Levothyroxine) మాత్రలపై ఆధారపడటమే ఏకైక మార్గమని నమ్మబలికాయి. లక్షలాది మంది రోగులు ఈ మాత్రలు వాడుతున్నప్పటికీ — వారిలో మొండి బరువు పెరుగుదల, నిరంతర బ్రెయిన్ ఫాగ్, చర్మం పొడిబారడం, జుట్టు రాలడం మరియు తీవ్రమైన శారీరక అలసట అలాగే కొనసాగినప్పుడు, వారు కేవలం TSH రిపోర్టుల పరిధిలో "నార్మల్" గా ఉన్నారనే భ్రమను సృష్టించారు. కానీ కణాల అంతర్గత మైటోకాండ్రియల్ దివాలాను మరియు థైరాయిడ్ లోపలి రసాయన నిప్పును చల్లార్చడం ద్వారా మాత్రమే ఈ నాశనాన్ని ఆపవచ్చనే శారీరక సత్యాన్ని ప్రజల నుండి సంపూర్ణంగా దాచిపెట్టారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>నిజమైన శాస్త్రవిజ్ఞాన వాస్తవాల ప్రకారం, హషిమోటోస్ థైరాయిడిటిస్ అనేది కేవలం ఒక స్థానిక గ్రంధి సమస్య కాదు; అది ఒక లోతైన రోగనిరోధక మరియు జీవక్రియ సంక్షోభం, దీనిని క్లినికల్ గా థైరోసైట్ ఆక్సిడేటివ్ నెక్రోసిస్ మరియు సైటోకైన్-ప్రేరిత ఆటో ఇమ్యూన్ థైరాయిడిటిస్ (Thyrocyte Oxidative Necrosis and Cytokine-Mediated Autoimmune Thyroiditis) అని గుర్తిస్తున్నారు. సాధారణ థైరాయిడ్ హార్మొన్ (T4) ఉత్పత్తి ప్రక్రియలో, థైరాయిడ్ కణాలు సహజంగానే అత్యంత శక్తివంతమైన హైడ్రోజన్ పెరాక్సైడ్ (H2O2) అనే ఆక్సిడేటివ్ ఉప-ఉత్పత్తిని సృష్టిస్తాయి.</p>
+      <p>ఈ విషపూరిత రసాయనాన్ని తక్షణమే నీరుగా మార్చడానికి థైరాయిడ్ కణాల చుట్టూ సెలీనియంతో కూడిన 'సెలెనోప్రోటీన్' యాంటీఆక్సిడెంట్ కవచం అవసరం. ఆధునిక పారిశ్రామిక ఆహారాల వల్ల శరీరంలో సెలీనియం లోపం ఏర్పడినప్పుడు, ఈ హైడ్రోజన్ పెరాక్సైడ్ థైరాయిడ్ కణ త్వచాలను కాల్చివేస్తుంది. ఈ కణాల పతనం వల్ల లోపలి గుప్త ప్రోటీన్లు (TPO మరియు Tg) రక్తప్రవాహంలోకి లీక్ అవుతాయి. దీనితో రోగనిరోధక వ్యవస్థ యొక్క Th1 లింఫోసైట్లు వీటిని బాహ్య శత్రువులుగా భావించి, థైరాయిడ్ కణజాలంపై దండెత్తి, గ్రంధిని శాశ్వతంగా నిర్వీర్యం చేసే అంతర్గత యుద్ధాన్ని ప్రారంభిస్తాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>పారిశ్రామిక పర్యావరణ ఇన్‌పుట్లు థైరాయిడ్ నాశనానికి ఎలా కారణమవుతాయో, మరియు సెలీనియం అణువులు ఆటో ఇమ్యూన్ మంటను ఎలా శాంతపరుస్తాయో చెప్పే ఖచ్చితమైన మాలిక్యులర్ మార్గాలు ఇవి:</p>
+      <ul><li><strong>అయోడిన్ ఓవర్‌లోడ్ మరియు పెరాక్సైడ్ మంట ఉచ్చు:</strong> సెలీనియం లోపం ఉన్న శరీరంలోకి అధిక మోతాదులో సింథటిక్ అయోడిన్ లేదా శుద్ధి చేసిన పారిశ్రామిక ఉప్పు ప్రవేశించినప్పుడు, అది థైరాయిడ్ కణాల లోపల Duox ఎంజైమ్‌ను ప్రేరేపించి హైపర్-వేగంతో హైడ్రోజన్ పెరాక్సైడ్ (H2O2) ను ఉత్పత్తి చేస్తుంది. సెలీనియం లేకపోవడం వల్ల ఈ ఆక్సిడేటివ్ నిప్పు చల్లారక, కణాల లోపలి లిపిడ్ పెరాక్సిడేషన్‌ను వేగవంతం చేసి, థైరాయిడ్ కణాల అకాల మరణానికి (Apoptosis) కారణమవుతుంది.</li><li><strong>సెలెనోసిస్టీన్ సింథసిస్ మరియు GPx ఆర్మర్ ఆక్టివేషన్:</strong> మనం తీసుకునే ఉన్నత నాణ్యత కలిగిన ఎలిమెంటల్ సెలీనియం, కణాల లోపల సెలెనోసిస్టీన్ (Selenocysteine) అనే ప్రత్యేక అమైనో ఆసిడ్‌గా మారుతుంది. ఇది నేరుగా గ్లుటాథియోన్ పెరాక్సిడేస్ (GPx) ఎంజైమ్‌ల సక్రియ కేంద్రాలను బలోపేతం చేస్తుంది. ఈ యాంటీఆక్సిడెంట్ ఎంజైమ్ ఒక రక్షణ గోడలా మారి, దట్టమైన హైడ్రోజన్ పెరాక్సైడ్ అణువులను తక్షణమే హాని లేని నీరుగా మారుస్తుంది, ఆ రకంగా థైరాయిడ్ గ్రంధిని కణాల స్థాయిలోనే రక్షిస్తుంది.</li><li><strong>ఎపిటోప్ షెడ్డింగ్ నిరోధం మరియు ఆంటీబాడీ క్షీణత:</strong> సెలీనియం కవచం వల్ల థైరాయిడ్ కణాల నిర్మాణం స్థిరపడినప్పుడు, రక్తంలోకి థైరాయిడ్ పెరాక్సిడేస్ (TPO) ప్రోటీన్ శకలాల లీకేజీ (Epitope Shedding) సంపూర్ణంగా ఆగిపోతుంది. యాంటిజెన్-ప్రెజెంటింగ్ కణాలకు ఈ ప్రోటీన్లు లభించకపోవడం వల్ల, అవి Th1 మరియు Th17 రోగనిరోధక కణాల మోహరింపును నిలిపివేస్తాయి, దీని ఫలితంగా రక్తంలో ప్రసరించే TPO-Ab మరియు Tg-Ab ఆంటీబాడీల టైటర్లు నాటకీయంగా క్షీణిస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• బయోమార్కర్ కవచం</span>
+      <p>థైరాయిడ్ ఆటో ఇమ్యూనిటీ యొక్క దైహిక డ్రైవర్లను ఖచ్చితంగా మ్యాప్ చేయడానికి, కేవలం సాధారణ TSH నివేదికలపై మాత్రమే ఆధారపడటం మానేయండి. ఈ అధునాతన ఫంక్షనల్ బయోమార్కర్ మ్యాట్రిక్స్ ద్వారా సంపూర్ణ బేస్‌లైన్‌ను స్థాపించండి:</p>
+      <ul><li><strong>Thyroid Peroxidase Antibodies (TPO-Ab) & Thyroglobulin Antibodies (Tg-Ab):</strong> థైరాయిడ్ పై జరుగుతున్న అంతర్గత రోగనిరోధక దాడి యొక్క ఖచ్చితమైన వేగాన్ని కొలిచే ఆంటీబాడీ మార్కర్లు. ఇవి నిరంతరం క్షీణత వైపు సాగాలి.</li><li><strong>Free T3 & Reverse T3 (rT3):</strong> కణాల స్థాయిలోనే జరుగుతున్న హార్మొన్ పరివర్తన (Conversion) వేగాన్ని కొలిచే మార్కర్లు. క్రోనిక్ ఒత్తిడి వల్ల హార్మొన్ బ్లాక్ అయినప్పుడు Reverse T3 స్థాయిలు పెరుగుతాయి; దీనిని ఎల్లప్పుడూ నియంత్రణలో ఉంచాలి.</li><li><strong>High-Sensitivity C-Reactive Protein (hs-CRP):</strong> దైహిక వాపును కొలిచే కీలక మార్కర్. దీని స్థాయి ఖచ్చితంగా 0.5 mg/L కంటే తక్కువగా ఉండాలి; లేనిచో ఇది ఆటో ఇమ్యూన్ ఫ్లేర్లను తీవ్రం చేస్తుంది.</li><li><strong>Fasting Insulin:</strong> గ్లూకోజ్ జీవక్రియ యొక్క వేగాన్ని చూపే మార్కర్. ఇది 5 μIU/mL లోపు ఉండాలి. ఇన్సులిన్ రెసిస్టెన్స్ కాలేయంలో జరిగే T4 నుండి T3 పరివర్తన మార్గాలను పక్షవాతానికి గురిచేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• పూర్వీకుల ప్రోటోకాల్</span>
+      <p>``` [థైరాయిడ్ సెల్యులార్ రక్షణ ప్రోటోకాల్] | +-------------------------------+-------------------------------+ |                               |                               | [సెలెనోప్రోటీన్ ఆర్మర్]              [అయోడిన్ బ్యాలెన్స్]               [ప్రేగుల సంరక్షణ] |                               |                               | L-సెలెనోమెథియోనిన్                సింథటిక్ అయోడిన్ నిషేధం           గానుగ నూనెలు & A2 నెయ్యి (200mcg దైనందిన మోతాదు)             (ఆటో ఇమ్యూన్ ఫ్లేర్ నిరోధం)        (LPS ఎండోటాక్సిమియా అడ్డుకట్ట) |                                                               | జతచేయండి: మైయో-ఇనోసిటాల్ (600mg)                                    పునరుద్ధరణ: కరుడు మైక్రోబయోమ్ ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ప్రాయోగిక చర్యలు</span>
+      <ul><li><strong>కాలిబ్రేటెడ్ సెలెనోప్రోటీన్ ఆర్మర్ ప్రోటోకాల్ ను అమలు చేయండి:</strong> క్లినికల్ ట్రయల్స్‌లో నిరూపితమైన ఖచ్చితమైన రోగనిరోధక వేగాన్ని అందుకోవడానికి ప్రతిరోజూ 200 mcg ఉన్నత శుద్ధత కలిగిన సెలీనియం సప్లిమెంట్ ను మీ దినచర్యలో చేర్చండి. అకర్బన సోడియం సెలెనైట్ కాకుండా అత్యంత జైవ-లభ్యత కలిగిన L-సెలెనోమెథియోనిన్ (L-Selenomethionine) రూపాన్ని మాత్రమే ఎంచుకోండి. దీనిని మీ ఉదయపు పూర్వీకుల భోజనంతో పాటు తీసుకోవడం ద్వారా ప్రేగులలో దీని శోషణను గరిష్టం చేయండి.</li><li><strong>మైయో-ఇనోసిటాల్ సమన్వయ మార్గాన్ని మోహరించండి:</strong> మీ సెలీనియం ప్రోటోకాల్‌కు ప్రతిరోజూ 600 mg మైయో-ఇనోసిటాల్ (Myo-Inositol) ను జత చేయండి. క్లినికల్ సమన్వయం (Synergy) ప్రకారం, మైయో-ఇనోసిటాల్ మరియు L-సెలెనోమెథియోనిన్ ల కలయిక కేవలం సెలీనియం కంటే అత్యంత వేగంగా థైరాయిడ్ ఆటోఆంటీబాడీలను డౌన్-రెగ్యులేట్ చేస్తుంది, థైరాయిడ్ కణాల రద్దీని నివారిస్తుంది మరియు సున్నితమైన TSH రిసెప్టర్ల యొక్క సిగ్నలింగ్ వేగాన్ని తిరిగి పునరుద్ధరిస్తుంది.</li><li><strong>ఆటో ఇమ్యూన్ ఫ్లేర్ల సమయంలో అలిమిలి అయోడిన్ ఉచ్చులను నిషేధించండి:</strong> మీ TPO ఆంటీబాడీల సంఖ్య ఎక్కువగా ఉన్నప్పుడు, ఎటువంటి క్లినికల్ పర్యవేక్షణ లేకుండా అధిక మోతాదు సింథటిక్ అయోడిన్ సప్లిమెంట్లు, బజారు కెల్ప్ పౌడర్లు లేదా అయోడిన్ ద్రవాలను బ్లైండ్‌గా సేవించకండి. సెలీనియం లేని ఉద్వేగభరిత థైరాయిడ్ గ్రంధిలోకి అదనపు అయోడిన్‌ను కుమ్మరించడం వల్ల అది హైపర్-వేగంతో హైడ్రోజన్ పెరాక్సైడ్ విడుదలను ప్రేరేపించి, స్థానిక ఆటో ఇమ్యూన్ దాడిని మరింత భీకరంగా మారుస్తుంది.</li><li><strong>దైహిక ఎండోటాక్సిమియా మరియు ప్రేగుల లీకేజీని అడ్డుకోండి:</strong> థైరాయిడ్ వాపుకు మూల కారణమైన అన్ని రకాల పారిశ్రామిక శుద్ధి చేసిన గింజల నూనెలు (Seed Oils), మైదా, ప్యాకేజ్డ్ ఫాస్ట్ ఫుడ్స్ మరియు రసాయన ప్రిజర్వేటివ్స్ ను మీ ఆహార మ్యాట్రిక్స్ నుండి కఠినంగా వెడలగొట్టండి. మీ వంట చట్రాన్ని సంపూర్ణంగా నైసర్గిక, పచ్చిక మేసిన ఆవుల శుద్ధ A2 నెయ్యి లేదా గానుగ నూనెలకు మార్చండి. సాంప్రదాయకంగా ఇంట్లో తయారుచేసిన A2 పెరుగు లేదా మజ్జిగ ద్వారా కరుడు మైక్రోబయోమ్ సమగ్రతను రక్షించండి, ఇది రక్తంలోకి టాక్సిక్ LPS ఎండోటాక్సిన్లు లీక్ అవ్వకుండా నిరోధించి థైరాయిడ్ రక్షణ కవచాన్ని సురక్షితం చేస్తుంది.</li></ul>
+    </section>
+
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">The influence of selenium supplementation on postpartum thyroid status in pregnant women with thyroid peroxidase autoantibodies</div>
+        <div class="evidence-meta">Negro R, Greco G, Mangieri T, et al · <em>Journal of Clinical Endocrinology & Metabolism</em> · 2007 · PMID 17284630</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/17284630/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 17 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 17 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 17: ಡಬ್ಲ್ಯೂಎಚ್‌ಐ ಸಿವಿಡಿ ಅಧ್ಯಯನ (WHI CVD Study) — ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಆಹಾರ ಕ್ರಮವು ಹೃದಯ ಕಾಯಿಲೆಗಳ ಅಪಾಯವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ವಿಫಲವಾಗುವುದು</h1>
+    <p class="lesson-meta">Howard BV, Van Horn L, Hsia J, et al · <em>JAMA</em> · PMID 16467234</p>
+  </header>
+
+  <blockquote class="key-quote">ವೈದ್ಯಕೀಯ ಇತಿಹಾಸದಲ್ಲೇ ಅತ್ಯಂತ ದುಬಾರಿ ಮತ್ತು ಅತಿ ದೊಡ್ಡ ಕ್ಲಿನಿಕಲ್ ಟ್ರಯಲ್ಸ್‌ನಲ್ಲಿ ಒಂದಾದ ವುಮೆನ್ಸ್ ಹೆಲ್ತ್ ಇನಿಶಿಯೇಟಿವ್ (WHI) ಮೂಲಕ ಹೃದಯ ಕಾಯಿಲೆಗಳ ತಡೆಗಟ್ಟುವಿಕೆಗೆ ಸಂಬಂಧಿಸಿದ ಹಳೆಯ ನಂಬಿಕೆಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಸುಳ್ಳಾದವು. 2006 ರಲ್ಲಿ <em>JAMA (The Journal of the American Medical Association)</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಈ ಐತಿಹಾಸಿಕ ಅಧ್ಯಯನವು, ಸುಮಾರು 49,000 ಮಹಿಳೆಯರ ಮೇಲೆ ಎಂಟು ವರ್ಷಗಳಿಗೂ ಹೆಚ್ಚು ಕಾಲ ನಡೆಸಿದ ಸಂಶೋಧನೆಗಳ ಆಧಾರದ ಮೇಲೆ ಒಂದು ಆಘಾತಕಾರಿ ಸತ್ಯವನ್ನು ಹೊರಹಾಕಿತು: ಆಹಾರದಲ್ಲಿ ಕೊಬ್ಬನ್ನು (Dietary Fat) ಮತ್ತು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬನ್ನು (Saturated Fat) ಗಣನೀಯವಾಗಿ ಕಡಿಮೆ ಮಾಡಿ, ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಹೆಚ್ಚಿಸುವುದರಿಂದ ಹೃದಯಾಘಾತ, ಸ್ಟ್ರೋಕ್ ಅಥವಾ ಹೃದಯ ಕಾಯಿಲೆಗಳ ಅಪಾಯವು ಯಾವುದೇ ರೀತಿಯಲ್ಲಿ ಕಡಿಮೆಯಾಗುವುದಿಲ್ಲ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಯಿತು?</span>
+      <p>ಸುಮಾರು ಮೂರು ದಶಕಗಳ ಕಾಲ, ಪ್ರತಿಯೊಬ್ಬರೂ ಆರೋಗ್ಯವಾಗಿರಲು ಮತ್ತು ಹೃದಯ ಕಾಯಿಲೆಗಳಿಂದ ದೂರವಿರಲು ಆಹಾರದಲ್ಲಿನ ಕೊಬ್ಬನ್ನು, ವಿಶೇಷವಾಗಿ ಪ್ರಾಣಿಜನ್ಯ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಕಡಿಮೆ ಮಾಡಬೇಕು ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯಾಪಕವಾಗಿ ಪ್ರಚಾರ ಮಾಡಲಾಗಿತ್ತು. ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಆಹಾರಗಳು (Low-Fat Diets) ರಕ್ತನಾಳಗಳಲ್ಲಿ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಶೇಖರಣೆಯಾಗದಂತೆ ತಡೆಯುತ್ತವೆ ಮತ್ತು ಹೃದಯದ ಆರೋಗ್ಯವನ್ನು ಸುಧಾರಿಸುತ್ತವೆ ಎಂದು ವೈದ್ಯಕೀಯ ಸಂಸ್ಥೆಗಳು ಶಿಫಾರಸು ಮಾಡಿದ್ದವು. ಇದರಿಂದಾಗಿ ಜನರು ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬನ್ನು ತ್ಯಜಿಸಿ, ಕೈಗಾರಿಕಾ ಆಧಾರಿತ ಲೋ-ಫ್ಯಾಟ್ ಸಂಸ್ಕರಿಸಿದ ಆಹಾರಗಳು ಮತ್ತು ಪಿಷ್ಟ ಪದಾರ್ಥಗಳನ್ನು ಹೆಚ್ಚಾಗಿ ಸೇವಿಸಲು ಪ್ರಾರಂಭಿಸಿದರು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2006 ರಲ್ಲಿ, ಡಾ. ಹೊವಾರ್ಡ್ ಮತ್ತು ಅವರ ತಂಡದ ನೇತೃತ್ವದಲ್ಲಿ ಪ್ರಕಟವಾದ ಡಬ್ಲ್ಯೂಎಚ್‌ಐ (Women's Health Initiative) ಡಯಟರಿ ಮಾಡಿಫಿಕೇಶನ್ ಕ್ಲಿನಿಕಲ್ ಟ್ರಯಲ್ ಫಲಿತಾಂಶಗಳು ಈ ಹಳೆಯ "ಡಯಟ್-ಹಾರ್ಟ್ ಹೈಪೋಥೆಸಿಸ್" ಸಿದ್ಧಾಂತವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತಿರಸ್ಕರಿಸಿದವು. ಮುಟ್ಟು ನಿಂತ 48,835 ಮಹಿಳೆಯರ ಮೇಲೆ ಸರಾಸರಿ 8.1 ವರ್ಷಗಳ ಕಾಲ ನಡೆದ ಈ ಅತ್ಯುನ್ನತ ನಿಯಂತ್ರಿತ ಅಧ್ಯಯನದಲ್ಲಿ, ಒಂದು ಗುಂಪಿಗೆ ಕೊಬ್ಬಿನ ಬಳಕೆಯನ್ನು ಒಟ್ಟು ಕ್ಯಾಲೊರಿಗಳ 20% ಗೆ ಇಳಿಸಿ, ಧಾನ್ಯಗಳು ಮತ್ತು ತರಕಾರಿಗಳನ್ನು ಹೆಚ್ಚಿಸುವಂತೆ ಕಟ್ಟುನಿಟ್ಟಾದ ತರಬೇತಿ ನೀಡಲಾಗಿತ್ತು.</p>
+      <p>ಎಂಟು ವರ್ಷಗಳ ಸುದೀರ್ಘ ಮೇಲ್ವಿಚಾರಣೆಯ ನಂತರ ಡೇಟಾವನ್ನು ವಿಶ್ಲೇಷಿಸಿದಾಗ, ಕಡಿಮೆ ಕೊಬ್ಬು ಸೇವಿಸಿದ ಗುಂಪಿಗೆ ಮತ್ತು ಸಾಮಾನ್ಯ ಆಹಾರ ಸೇವಿಸಿದ ಗುಂಪಿಗೆ ಯಾವುದೇ ರೀತಿಯ ಕೋರೋನರಿ ಹಾರ್ಟ್ ಡಿಸೀಸ್ (CHD), ಸ್ಟ್ರೋಕ್ ಅಥವಾ ಒಟ್ಟು ಹೃದಯರಕ್ತನಾಳದ ಮರಣ ಪ್ರಮಾಣದಲ್ಲಿ ಯಾವುದೇ ಗಮನಾರ್ಹ ವ್ಯತ್ಯಾಸ ಕಂಡುಬರಲಿಲ್ಲ. ಕೊಬ್ಬನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ಹೃದಯಕ್ಕೆ ಯಾವುದೇ ವಿಶೇಷ ರಕ್ಷಣೆ ಲಭಿಸುವುದಿಲ್ಲ ಎಂಬುದನ್ನು ಈ ಬೃಹತ್ ಅಧ್ಯಯನವು ಸಾಬೀತುಪಡಿಸಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಆಹಾರದಲ್ಲಿ ಕೇವಲ ಕೊಬ್ಬನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ಹೃದಯದ ಆರೋಗ್ಯವು ಸುಧಾರಿಸದಿರಲು ಇರುವ ಶಾರೀರಿಕ ಕಾರಣಗಳು ಅತ್ಯಂತ ಸ್ಪಷ್ಟವಾಗಿವೆ:</p>
+      <ul><li><strong>ಎಚ್‌ಡಿಎಲ್ ಮತ್ತು ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳ ಅಸಮತೋಲನ:</strong> ಆಹಾರದಲ್ಲಿ ಕೊಬ್ಬನ್ನು ಕಡಿಮೆ ಮಾಡಿ, ಅವುಗಳ ಬದಲಿಗೆ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಹೆಚ್ಚಿಸಿದಾಗ, ಅದು ರಕ್ಷಣೆ ನೀಡುವ ಎಚ್‌ಡಿಎಲ್ (HDL) ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ರಕ್ತದಲ್ಲಿ ಫಾಸ್ಟಿಂಗ್ ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಇದು ಹೃದಯಕ್ಕೆ ಹೆಚ್ಚು ಅಪಾಯಕಾರಿ.</li><li><strong>ಸಣ್ಣ ದಟ್ಟವಾದ ಎಲ್‌ಡಿಎಲ್ ಕಣಗಳ ಹೆಚ್ಚಳ:</strong> ಕಡಿಮೆ ಕೊಬ್ಬು ಮತ್ತು ಹೆಚ್ಚಿನ ಪಿಷ್ಟವಿರುವ ಆಹಾರ ಶೈಲಿಯಿಂದಾಗಿ ಯಕೃತ್ತು ಸಣ್ಣ ಹಾಗೂ ದಟ್ಟವಾದ 'ಸ್ಮಾಲ್ ಡೆನ್ಸ್ ಎಲ್‌ಡಿಎಲ್' (Small, Dense LDL) ಕಣಗಳನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ, ಇವು ರಕ್ತನಾಳಗಳ ಗೋಡೆಗಳೊಳಗೆ ಸುಲಭವಾಗಿ ನುಗ್ಗಿ ಅಥೆರೋಸ್ಕ್ಲೆರೋಸಿಸ್ (Atherosclerosis) ಗೆ ದಾರಿಮಾಡಿಕೊಡುತ್ತವೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ಹೃದಯ ಕಾಯಿಲೆಗಳ ತಡೆಗಟ್ಟುವಿಕೆ ಎಂಬುದು ಕೇವಲ ಆಹಾರದಲ್ಲಿನ ಕೊಬ್ಬಿನ ಪ್ರಮಾಣವನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಸರಳ ಸಮೀಕರಣವಲ್ಲ ಎಂಬುದನ್ನು ಡಬ್ಲ್ಯೂಎಚ್‌ಐ ಅಧ್ಯಯನವು ನಿರೂಪಿಸಿದೆ. ನಿಜವಾದ ಚಯಾಪಚಯ ಆರೋಗ್ಯವು ಇನ್ಸುಲಿನ್ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಮತ್ತು ರಕ್ತದಲ್ಲಿನ ಗ್ಲೈಸೆಮಿಕ್ ಏರಿಳಿತಗಳನ್ನು ನಿಯಂತ್ರಿಸುವುದರ ಮೇಲೆಯೇ ಆಧಾರಿತವಾಗಿದೆ. ಹೃದಯವನ್ನು ರಕ್ಷಿಸಲು ನಾವು ಸಂಸ್ಕರಿಸಿದ ಲೋ-ಫ್ಯಾಟ್ ಆಹಾರಗಳನ್ನು ಬಿಟ್ಟು, ನೈಸರ್ಗಿಕ ಸಂಪೂರ್ಣ ಆಹಾರಗಳತ್ತ ಮುಖ ಮಾಡುವುದು ಅತ್ಯಗತ್ಯವಾಗಿದೆ.</p>
+    </section>
+
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Low-Fat Dietary Pattern and Risk of Cardiovascular Disease: The Women's Health Initiative Randomized Controlled Dietary Modification Trial</div>
+        <div class="evidence-meta">Howard BV, Van Horn L, Hsia J, et al · <em>JAMA</em> · 2006 · PMID 16467234</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/16467234/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

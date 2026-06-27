@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 23 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 23 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 23: మెదడులో ఇన్సులిన్ రెసిస్టెన్స్ (Insulin Resistance in the Brain) — మెటబాలిక్ లోపాలు న్యూరోడీజెనరేషన్ మరియు ఆల్జీమర్స్ (టైప్ 3 డయాబెటిస్) కు ఎలా దారితీస్తాయి</h1>
+    <p class="lesson-meta">de la Monte SM, Wands JR · PMID 19885299</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాలుగా, క్లినికల్ న్యూరాలజీ మరియు ప్రజల అవగాహన ఆల్జీమర్స్ వ్యాధిని కేవలం జన్యుపరమైన మరియు నిర్మాణపరమైన లోపంగా మాత్రమే చూశాయి. మెదడులో అమిలాయిడ్-బీటా పలకలు (Amyloid-Beta Plaques) మరియు టౌ టాంగిల్స్ (Tau Tangles) పేరుకుపోవడం వల్లే ఈ సమస్య వస్తుందని నమ్మేవి. అయితే, పరిశోధకులు నేరుగా మెదడు యొక్క ఇంధన మార్గాలపై దృష్టి సారించినప్పుడు ఒక పెద్ద మెటబాలిక్ మార్పు వచ్చింది. 2005-2009 రకాల విస్తృత పరిశోధనలు, ఆల్జీమర్స్ అనేది ప్రాథమికంగా ఒక మెటబాలిక్ సంక్షోభం (Metabolic Crisis) అని నిరూపించాయి. కేంద్ర నాడీ వ్యవస్థ లోపల ఏర్పడే తీవ్రమైన ఇన్సులిన్ రెసిస్టెన్స్‌ను గుర్తించడం ద్వారా, మెదడు కణాలు శక్తిని ఉపయోగించుకోలేకపోవడం వల్లే నాడీ క్షీణత జరుగుతుందని పరిశోధకులు నిరూపించారు. దీనికే వైద్య ప్రపంచంలో ఒక ఖచ్చితమైన పదాన్ని ఇచ్చారు: "టైప్ 3 డయాబెటిస్" (Type 3 Diabetes).</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ఆల్జీమర్స్ వ్యాధి మరియు మానసిక సామర్థ్యం తగ్గడం అనేది వయస్సు పెరగడం వల్ల వచ్చే సాధారణ మార్పులని, లేదా కేవలం జన్యుపరమైన దురదృష్టం (APOE4 జన్యువును కలిగి ఉండటం లాంటివి) వల్లే వస్తుందని ప్రజలకు క్రమబద్ధంగా చెప్పబడింది. ఇన్సులిన్ రెసిస్టెన్స్ లేదా టైప్ 2 మధుమేహం గురించి మాట్లాడినప్పుడు, దానిని కేవలం మెడ కింద ఉన్న శరీర భాగానికి మాత్రమే పరిమితం చేశారు—అది కేవలం ప్యాంక్రియాస్, కండరాలు మరియు లివర్ సమస్య అని, దానికి మెదడు ఆరోగ్యంతో ఎటువంటి సంబంధం లేదని నమ్మించారు. మెదడు ఆరోగ్యం మన దైనందిన పోషకాహార ఎంపికలతో మరియు ఇన్సులిన్ నిర్వహణతో సంబంధం లేకుండా పనిచేస్తుందనే తప్పుడు నమ్మకంలో ప్రజలను ఉంచారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>వైద్య పరిశోధనలు "టైప్ 3 డయాబెటిస్" అనే భావనను పరిచయం చేయడం ద్వారా నాడీ క్షీణతను (Neurodegeneration) పూర్తిగా పునర్నిర్వచించాయి. ఇన్సులిన్ అనేది కేవలం బ్లడ్ షుగర్‌ను నియంత్రించే హార్మోన్ మాత్రమే కాదని; ఇది మెదడు కణాలు బ్రతకడానికి, సినాప్టిక్ ప్లాస్టిసిటీకి మరియు జ్ఞాపకశక్తి నిర్మాణానికి అవసరమైన ఒక ముఖ్యమైన న్యూరోప్రొటెక్టివ్ మాస్టర్ సిగ్నలింగ్ అణువు అని నిరూపించబడింది.</p>
+      <p>వివిధ స్థాయిలలో నాడీ క్షీణత ఉన్న రోగుల మెదడు కణజాలాలను విశ్లేషించడం ద్వారా, పరిశోధకులు మెదడు లోపల ఇన్సులిన్ రిసెప్టర్లు మరియు ఇన్సులిన్ సిగ్నలింగ్ సామర్థ్యం తీవ్రంగా మరియు క్రమంగా పడిపోవడాన్ని కనుగొన్నారు. ఈ క్షీణత ముఖ్యంగా హిప్పోకాంపస్ మరియు సెరిబ్రల్ కార్టెక్స్ ప్రాంతాలలో కనుగొనబడింది—ఇవి జ్ఞాపకశక్తి మరియు అభ్యాసానికి ప్రధాన కేంద్రాలు. అన్నింటికంటే ముఖ్యమైన విషయం ఏమిటంటే, ఈ కేంద్ర ఇన్సులిన్ రెసిస్టెన్స్ అనేది క్లినికల్ టైప్ 2 మధుమేహం లేదా ఊబకాయం లేని వ్యక్తులలో కూడా కనుగొనబడింది. మెదడు కణాలు ఇన్సులిన్‌కు ప్రతిఘటన చూపించినప్పుడు, అవి తీవ్రమైన శక్తి క్షామంలోకి ప్రవేశిస్తాయని, ఇది నేరుగా కణాల క్షీణతకు, ఆలోచనా సామర్థ్యం తగ్గడానికి మరియు ఆల్జీమర్స్ యొక్క నిర్మాణపరమైన లక్షణాలకు దారితీస్తుందని ఈ అధ్యయనాలు నిరూపించాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>మెదడులోని ఇన్సులిన్ రెసిస్టెన్స్ నాడీ నిర్మాణాన్ని నాశనం చేసే మాలిక్యులర్ మార్గాలు అత్యంత నిర్దిష్టమైనవి మరియు ప్రమాదకరమైనవి:</p>
+      <ul><li><strong>న్యూరో-బయోఎనర్జిటిక్ సంక్షోభం:</strong> మెదడు కణాలు సినాప్టిక్ సమాచార మార్పిడిని నిర్వహించడానికి నిరంతరం భారీ మొత్తంలో శక్తిని ఉపయోగించుకోవాలి. ఇన్సులిన్ సిగ్నలింగ్ నేరుగా మెదడులోని గ్లూకోజ్ ట్రాన్స్‌పోర్టర్ల (GLUT4 వంటివి) లభ్యతను నియంత్రిస్తుంది. మెదడు కణాలు ఇన్సులిన్-రెసిస్టెంట్ అయినప్పుడు, అవి ఏటీపీ (ATP)ని ఉత్పత్తి చేసే సామర్థ్యాన్ని కోల్పోతాయి, దీనివల్ల మెదడు కణాలు దీర్ఘకాలిక శక్తి క్షామాన్ని మరియు మెటబాలిక్ వైఫల్యాన్ని అనుభవిస్తాయి.</li><li><strong>GSK-3β యాక్టివేషన్ మరియు టౌ హైపర్ఫాస్ఫోరైలేషన్:</strong> ఆరోగ్యకరమైన స్థితిలో, సామాన్య ఇన్సులిన్ సిగ్నలింగ్ గ్లైకోజెన్ సింథేస్ కినేస్-3 బీటా (GSK-3β) అనే ఎంజైమ్‌ను అదుపులో ఉంచుతుంది. ఇన్సులిన్ రెసిస్టెన్స్ వల్ల ఈ మార్గం దెబ్బతిన్నప్పుడు, GSK-3β ప్రమాదకరంగా అతిగా యాక్టివేట్ అవుతుంది. ఈ యాక్టివేషన్ నేరుగా టౌ (Tau) ప్రొటీన్ల అసాధారణ మార్పులకు దారితీస్తుంది, దీనివల్ల అవి కణాల అస్థిపంజరం నుండి విడిపోయి న్యూరోఫిబ్రిల్లరీ టాంగిల్స్‌గా మారి, న్యూరాన్ యొక్క నిర్మాణాన్ని నాశనం చేస్తాయి.</li><li><strong>IDE కొరత వల్ల అమిలాయిడ్-బీటా పేరుకుపోవడం:</strong> ఇన్సులిన్ మరియు అమిలాయిడ్-బీటా రెండూ ఒకే రకమైన క్లియరింగ్ మెకానిజం ద్వారా విచ్ఛిన్నం చేయబడతాయి: అదే ఇన్సులిన్-డిగ్రేడింగ్ ఎంజైమ్ (IDE). ఇన్సులిన్ రెసిస్టెన్స్ కారణంగా రక్తంలో మరియు మెదడులో ఇన్సులిన్ స్థాయిలు నిరంతరం ఎక్కువగా ఉన్నప్పుడు, IDE మొత్తం అదనపు ఇన్సులిన్‌ను క్లియర్ చేయడంలోనే పూర్తిగా బిజీ అయిపోతుంది. ఫలితంగా, అమిలాయిడ్-బీటా అణువులు క్లియర్ కాకుండా ఉండిపోయి, అవి ఒకదానికొకటి కలిసిపోయి సినాప్సులను ఊపిరాడకుండా చేసే టాక్సిక్ ప్లేక్‌లను (Toxic Plaques) ఏర్పరుస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఇన్సులిన్‌ను వేగంగా పెంచే ఆహారాలను దీర్ఘకాలికంగా తీసుకోవడం మరియు శారీరక శ్రమ లేకపోవడమే టైప్ 3 డయాబెటిస్‌కు మూల కారణం.</p>
+      <ul><li><strong>シナప్టిక్ సంబంధాలు తెగిపోవడం:</strong> మెదడు స్కాన్‌లలో నిర్మాణపరమైన పలకలు (Plaques) కనిపించడానికి చాలా కాలం ముందే, ఇన్సులిన్ రెసిస్టెన్స్ కొత్త జ్ఞాపకాలను సృష్టించే సెల్యులార్ ప్రక్రియను (Long-term Potentiation) దెబ్బతీస్తుంది, దీనివల్ల ప్రారంభ లక్షణాలుగా బ్రెయిన్ ఫాగ్ (Brain Fog), మరుపు మరియు మాటలు త్వరగా గుర్తుకు రాకపోవడం వంటి సమస్యలు వస్తాయి.</li><li><strong>సాంప్రదాయ చికిత్సల లోపం:</strong> డిమెన్షియా కోసం ఇచ్చే ప్రామాణిక మందులు కేవలం న్యూరోట్రాన్స్మిటర్ స్థాయిలను మార్చడంపై లేదా పలకలను తొలగించడంపై మాత్రమే దృష్టి పెడతాయి. కానీ, అంతర్గత మెదడు కణాలు మెటబాలిక్ ఇంధనం లేకపోవడం వల్ల ఆకలితో చనిపోతున్నాయనే అసలైన వాస్తవాన్ని అవి పూర్తిగా విస్మరిస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ మెదడు ఆరోగ్యం అనేది మీ మెటబాలిక్ ఎంపికల యొక్క ప్రత్యక్ష ప్రతిబింబం అని ఈ పరిశోధన మనకు స్పష్టం చేస్తోంది. ఆలోచనా సామర్థ్యం తగ్గడం అనేది వయస్సు పెరగడం వల్ల వచ్చే అనివార్యమైన ఫలితం కాదు; అది దీర్ఘకాలికంగా పరిష్కరించబడని మెటబాలిక్ మంట యొక్క చివరి నాడీ-వినాశకరమైన ఫలితం. బ్లడ్-బ్రెయిన్ బారియర్ (Blood-Brain Barrier) కూడా అధిక-కార్బోహైడ్రేట్ మరియు ఇన్సులిన్ పెంచే జీవనశైలి వల్ల వచ్చే హార్మోన్ల నష్టం నుండి మీ మనస్సును రక్షించలేదు. నిజమైన దీర్ఘాయువు మరియు మానసిక చురుకుదనం కోసం మనం మన మెదడు యొక్క ఇంధన మార్గాలను రక్షించుకోవాలి. ఇన్సులిన్‌ను తక్కువగా ఉంచడం ద్వారా మరియు మెటబాలిక్ సున్నితత్వాన్ని పెంచడం ద్వారా, మన మెదడు జీవితాంతం ఆలాచించడానికి మరియు గుర్తుంచుకోవడానికి అవసరమైన శక్తిని కలిగి ఉండేలా చూసుకోవచ్చు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>మెటబాలిక్ ఆరోగ్యాన్ని ముందుగానే ఆప్టిమైజ్ చేసుకోండి:</strong> మెదడు ఆరోగ్యాన్ని కాపాడుకోవడానికి మానసిక లక్షణాలు కనిపించే వరకు వేచి ఉండకండి. మీ ఫాస్టింగ్ ఇన్సులిన్ (6 µIU/mL కంటే తక్కువ) మరియు మీ HbA1c (5.3% కంటే తక్కువ) స్థాయిలను ఖచ్చితంగా ఆప్టిమైజ్ చేసుకోండి, తద్వారా మీ ఇన్సులిన్ సున్నితత్వం నాడీ వ్యవస్థను రక్షించగలదు.</li><li><strong>మెదడును ఆకలితో మార్చే రిఫైన్డ్ కార్బ్స్ ఆపండి:</strong> ప్రాసెస్ చేసిన పిండి పదార్థాలు, మైదా మరియు చక్కెరల వినియోగాన్ని కఠినంగా పరిమితం చేయండి. ఇవి రక్తంలో గ్లూకోజ్ హెచ్చుతగ్గులకు కారణమై బ్లడ్-బ్రెయిన్ బారియర్‌ను దెబ్బతీస్తాయి మరియు కేంద్ర నాడీ వ్యవస్థలో ఇన్సులిన్ రెసిస్టెన్స్‌ను పెంచుతాయి.</li><li><strong>న్యూరో-ప్రొటెక్టివ్ మీడియం-చైన్ కొవ్వులను చేర్చండి:</strong> మెదడుకు ప్రత్యామ్నాయ ఇంధన వనరులను అందించగల ఆరోగ్యకరమైన కొవ్వులను మీ ఆహారంలో చేర్చండి. ఎక్స్‌ట్రా వర్జిన్ కొబ్బరి నూనె లేదా నాణ్యమైన C8 MCT ఆయిల్ వంటి కొవ్వులను ఉపయోగించడం వల్ల కీటోన్లు (Ketones) ఉత్పత్తి అవుతాయి, వీటిని ఇన్సులిన్-రెసిస్టెంట్ మెదడు నేరుగా శక్తి కోసం ఉపయోగించుకోగలదు.</li><li><strong>తీవ్రమైన మెటబాలిక్ వ్యాయామాలు చేయండి:</strong> క్రమం తప్పకుండా శారీరక శ్రమ చేయండి, ఇందులో స్ట్రెంత్ ట్రైనింగ్ మరియు జోన్ 2 ఏరోబిక్ వ్యాయామాలు (తేలికపాటి నడక లేదా సైక్లింగ్ వంటివి) రెండూ ఉండేలా చూసుకోండి. వ్యాయామం నేరుగా బ్రెయిన్-డెరైవ్డ్ న్యూరోట్రోఫిక్ ఫ్యాక్టర్ (BDNF) విడుదలను ప్రేరేపిస్తుంది మరియు శరీరం మరియు మెదడు రెండింటిలోనూ ఇన్సులిన్ సున్నితత్వాన్ని పెంచుతుంది.</li><li><strong>గ్లింఫాటిక్ స్లీప్ విండోను రక్షించండి:</strong> రాత్రి వేళల్లో ఖచ్చితంగా 7 నుండి 8 గంటల నిద్ర దినచర్యను పాటించండి. గ్లింఫాటిక్ సిస్టమ్ (Glymphatic System)—మెదడు యొక్క అంతర్గత వ్యర్థాల నిర్వహణ నెట్‌వర్క్—గాఢ నిద్రలో చురుగ్గా పనిచేస్తూ పేరుకుపోయిన అమిలాయిడ్-బీటా మరియు టౌ ప్రొటీన్లను శుభ్రం చేస్తుంది. సాయంత్రం వేళల్లో ఇన్సులిన్ స్థాయిలు ఎక్కువగా ఉంటే ఈ ప్రక్రియ తీవ్రంగా దెబ్బతింటుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Alzheimer's disease is type 3 diabetes—evidence reviewed</div>
+        <div class="evidence-meta">de la Monte SM, Wands JR · PMID 19885299</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/19885299/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

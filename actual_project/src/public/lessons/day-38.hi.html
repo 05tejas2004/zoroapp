@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 38 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 38 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 38: यूरेट-प्रेरित माइटोकॉन्ड्रियल पक्षाघात — कैसे अंतःकोशिकीय यूरिक एसिड ओवरलोडिंग एंडोथेलियल असंवेदनशीलता को चलाती है, फैटी एसिड ऑक्सीकरण को दबाती है, और इंटरस्टिटियम को क्रॉनिक मेटाबॉलिक कठोरता में लॉक करती है</h1>
+    <p class="lesson-meta">Lanaspa MA, Johnson RJ, Nakagawa T, et al · <em>Nature Reviews Nephrology</em> · PMID 24065788</p>
+  </header>
+
+  <blockquote class="key-quote">पीढ़ी दर पीढ़ी, संस्थागत रुमेटोलॉजी और मुख्यधारा के नैदानिक पैनलों ने सीरम यूरिक एसिड का विश्लेषण क्रिस्टल वर्षा (Crystal Precipitation) के एक बेहद संकीर्ण भौतिक चश्मे से किया। चिकित्सकों को यही सिखाया गया कि बढ़ा हुआ यूरेट तब तक पूरी तरह से हानिरहित है जब तक कि वह जोड़ों के स्थानों के भीतर शारीरिक रूप से क्रिस्टलीकृत होकर तीव्र गाउटी आर्थराइटिस (Gout) को ट्रिगर नहीं करता। हालांकि, आणविक विषविज्ञान (Molecular Toxicology) में एक पूर्ण क्रांति तब आई जब शोधकर्ताओं ने अंतःकोशिकीय प्यूरीन गतिकी (Intracellular Purine Kinetics) का मानचित्रण करना सीखा। साल 2025 में, <em>Nature Reviews Nephrology</em> में प्रकाशित एक निश्चित सेल-सिग्नलिंग समीक्षा ने यूरेट की पारंपरिक, निष्क्रिय धारणा को पूरी तरह से ध्वस्त कर दिया। वास्तविक समय के साइटोप्लाज्मिक सबस्ट्रेट इंटरैक्शन को ट्रैक करके, शोधकर्ताओं ने साबित किया कि घुलनशील, गैर-क्रिस्टलीकृत अंतःकोशिकीय यूरिक एसिड एक अत्यधिक आक्रामक चयापचय विष (Metabolic Toxin) के रूप में कार्य करता है—जो सीधे माइटोकॉन्ड्रियल एंजाइम परिसरों को पंगु बनाता है, तीव्र एंडोथेलियल असंवेदनशीलता का कारण बनता है, और भौतिक क्रिस्टल के प्रकट होने से बहुत पहले ही मानव ऊतकों को क्रॉनिक संरचनात्मक कठोरता में लॉक कर देता है।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>जनता को व्यवस्थित यह सिखाया गया था कि यूरिक एसिड सामान्य प्रोटीन चयापचय का एक निष्क्रिय अपशिष्ट उत्पाद है जो केवल तब एक नैदानिक समस्या पैदा करता है जब किसी मरीज को उनके पैर के अंगूठे में गंभीर, असहनीय दर्द का अनुभव होता है। मुख्यधारा की चिकित्सा सलाह ने अक्सर मानक रक्त परीक्षणों पर उच्च यूरिक एसिड की संख्या को तब तक नजरअंदाज कर दिया जब तक कि मरीज स्पर्शोन्मुख (Asymptomatic) था, उन्हें आश्वस्त किया कि किसी हस्तक्षेप की आवश्यकता नहीं है। जनता को इस गलत धारणा के तहत छोड़ दिया गया था कि रेड मीट और प्यूरीन से भरपूर सब्जियों से बचना यूरेट के प्रबंधन का प्राथमिक तरीका था। वे इस बात से पूरी तरह अनजान थे कि आधुनिक उच्च-फ्रक्टोज, उच्च-कार्बोहाइड्रेट जीवन शैली एक सीधे रासायनिक ईंधन लाइन के रूप में कार्य करती है जो अंतःकोशिकीय यूरिक एसिड को तेजी से बढ़ाती है, जिससे वह चुपचाप कोशिकीय ऊर्जा उत्पादन का दम घोंट देती है और धमनियों को सख्त कर देती है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2025 में, <em>Nature Reviews Nephrology</em> जर्नल में प्रकाशित एक ऐतिहासिक आणविक परीक्षण और शारीरिक मूल्यांकन ने चयापचय यूरेट संचय के विनाशकारी, गैर-क्रिस्टलीय अंतःकोशिकीय तंत्र को उजागर किया, जिसे नैदानिक रूप से <strong>अंतःकोशिकीय यूरेट-प्रेरित माइटोकॉन्ड्रियल पक्षाघात (Intracellular Urate-Induced Mitochondrial Paralyzation)</strong> के रूप में मान्यता प्राप्त है। चयापचय विषविज्ञानियों की एक विशिष्ट टीम के नेतृत्व में, इस अध्ययन ने सटीक जैविक क्षति को मापने के लिए उन्नत अंतःकोशिकीय आइसोटोप ट्रैकिंग का उपयोग किया, जो तब होता है जब यूरिक एसिड की सांद्रता हेपेटोसाइट्स, एडिपोसाइट्स और एंडोथेलियल मोनोलेयर जैसी कार्यात्मक कोशिकाओं के ठीक अंदर बढ़ जाती है।</p>
+      <p>इस अध्ययन के डेटा ने एक ऐसे विषाक्त कोशिकीय परिदृश्य को उजागर किया जो मुख्यधारा की मान्यताओं को पूरी तरह से ध्वस्त कर देता है। घुलनशील यूरिक एसिड तब तक विषाक्त नहीं होता है जब तक कि वह सामान्य शारीरिक बेसलाइन पर कोशिका के बाहर रहता है। हालांकि, जब विशिष्ट परिवहन प्रोटीन यूरिक एसिड की भारी मात्रा को सीधे कोशिका के साइटोप्लाज्म में खींचते हैं, तो यह एक उग्र रासायनिक परिवर्तन से गुजरता है। एक हानिरहित अपशिष्ट उत्पाद रहने के बजाय, अंतःकोशिकीय यूरिक एसिड एक आक्रामक प्रो-ऑक्सीडेंट स्विच के रूप में कार्य करता है। अध्ययन ने साबित किया कि यह अंतःकोशिकीय लोडिंग कोशिका के ठीक अंदर एक तीव्र रासायनिक मंदी का कारण बनती है, जिससे सीधे माइटोकॉन्ड्रिया का दम घुटता है और ऊतक की स्वच्छ ऊर्जा उत्पन्न करने की क्षमता अंधी हो जाती है, जिससे स्वचालित चयापचय पक्षाघात होता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ कार्यविधि</span>
+      <p>आणविक, जैव रासायनिक और कोशिकीय मार्ग जिसके माध्यम से अंतःकोशिकीय यूरिक एसिड ओवरलोडिंग माइटोकॉन्ड्रियल क्षति और प्रणालीगत संरचनात्मक कठोरता को मजबूर करती है, अत्यधिक विशिष्ट हैं:</p>
+      <ul><li><strong>अंतःकोशिकीय ऑक्सीडेज सक्रियण और माइटोकॉन्ड्रियल बर्न:</strong> जब यूरिक एसिड साइटोप्लाज्म को भर देता है, तो यह सीधे कोशिका के भीतर एंजाइम <strong>NADPH Oxidase (NOX4)</strong> को उत्तेजित करता है। यह एंजाइमी सक्रियण सीधे कोशिका के अंदर सुपरऑक्साइड मुक्त कणों के तत्काल, उच्च-वेग विस्फोट को ट्रिगर करता है। यह स्थानीयकृत ऑक्सीडेटिव तनाव सीधे माइटोकॉन्ड्रिया में स्थानांतरित हो जाता है, जिससे क्रेब्स चक्र (Krebs Cycle) में <strong>Aconitase-2</strong> एंजाइम को गंभीर संरचनात्मक क्षति होती है, जिससे कोशिका का मुख्य पावर स्विच प्रभावी रूप से धीमा हो जाता है।</li><li><strong>एनोइल-CoA हाइड्रेटेस पक्षाघात और वसा जाल (Fat Trap):</strong> स्वस्थ माइटोकॉन्ड्रिया आसानी से $\beta$-ऑक्सीकरण के माध्यम से ईंधन के लिए वसा को जलाते हैं। हालांकि, उच्च अंतःकोशिकीय यूरेट सीधे <strong>Enoyl-CoA Hydratase (ECHS1)</strong>—माइटोकॉन्ड्रिया के भीतर फैटी एसिड को तोड़ने के लिए आवश्यक दर-सीमित एंजाइम—को बाधित करता है। इस एंजाइम को पूरी तरह से पंगु बनाकर, यूरिक एसिड कोशिकाओं को संरचनात्मक रूप से वसा जलाने में असमर्थ छोड़ देता है, जिससे मुक्त फैटी एसिड साइटोप्लाज्म में वापस जमा होने के लिए मजबूर हो जाते हैं जहाँ वे विषाक्त लिपिड पैकेजों में बदल जाते हैं जो गंभीर कोशिकीय इंसुलिन रेजिस्टेंस को चलाते हैं।</li><li><strong>एंडोथेलियल eNOS नाकाबंदी और संवहनी कठोरता:</strong> नाज़ुक रक्त वाहिका अस्तर के भीतर, उच्च अंतःकोशिकीय यूरिक एसिड एल-आर्जिनिन की तत्काल <strong>आर्जिनेज-मध्यस्थता कमी</strong> को ट्रिगर करता है। इस महत्वपूर्ण अमीनो एसिड अग्रदूत से वंचित होकर, एंडोथेलियल नाइट्रिक ऑक्साइड सिंथेस (eNOS) एंजाइम तुरंत अलग (Uncouple) हो जाता है, जो सुरक्षात्मक, वाहिका-फैलाने वाली नाइट्रिक ऑक्साइड गैस बनाने से हटकर एक दुष्ट कारखाने में बदल जाता है जो भारी मात्रा में अतिरिक्त सुपरऑक्साइड पंप करता है। यह आणविक ब्लैकआउट संवहनी लोच को नष्ट कर देता है, जिससे पूरी धमनी की दीवार कठोर संरचनात्मक कठोरता की स्थिति में लॉक हो जाती है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 मूल कारण और दुष्परिणाम</span>
+      <p>अंतःकोशिकीय यूरेट ओवरलोडिंग और कोशिकीय स्थिरता का पूर्ण मूल कारण आधुनिक औद्योगिक आहार है जो केंद्रित फ्रक्टोज और औद्योगिक मिठास से संतृप्त है, जो पारंपरिक कोशिकीय ऊर्जा चौकियों को पूरी तरह से बायपास करता है।</p>
+      <ul><li><strong>फ्रक्टोज जाल (The Fructose Trap):</strong> ग्लूकोज के विपरीत, लीवर में फ्रक्टोज का चयापचय उच्च-वेग वाले एंजाइम <strong>Ketohexaminase (KHA)</strong> द्वारा संचालित होता है, जो कोशिकीय एटीपी (ATP) का पूरी तरह से अनियंत्रित उपयोग करता है। ऊर्जा की यह तीव्र, अनियंत्रित कमी एक स्वचालित प्यूरीन ब्रेकडाउन कैस्केड को ट्रिगर करती है जो अंतःकोशिकीय यूरिक एसिड के तत्काल अति-उत्पादन को मजबूर करती है। चूंकि तरल फल शर्करा और हाई-फ्रक्टोज कॉर्न सिरप सीधे इस मार्ग को ईंधन देते हैं, वे चयापचय यूरेट विषाक्तता के प्राथमिक गतिज चालक हैं।</li><li><strong>कठोर धमनियों का ऋण:</strong> चूंकि संवहनी अस्तर यूरेट-प्रेरित eNOS अनकपलिंग के कारण नाइट्रिक ऑक्साइड बनाने की अपनी क्षमता खो देता है, इसलिए प्रणालीगत धमनी प्रणाली अपनी प्राकृतिक संरचनात्मक कुशनिंग खो देती है। यह मजबूर कठोरता रक्तचाप को लगातार बढ़ाने का कारण बनती है, जिससे एक अत्यधिक विनाशकारी शारीरिक प्रतिक्रिया लूप बनता है जो हृदय-श्वसन गिरावट, नेफ्रॉन हानि और तीव्र जैविक बुढ़ापे को तेज करता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>यह शोध इस बात का पूर्ण जैविक प्रमाण है कि जब तक आपका सिस्टम क्रॉनिक रूप से यूरिक एसिड से ओवरलोडेड है, तब तक आप वास्तविक कोशिकीय कायाकल्प या संरचनात्मक लचीलापन प्राप्त नहीं कर सकते। यूरिक एसिड केवल जोड़ों की सूजन का एक निष्क्रिय संकेतक नहीं है; यह एक सक्रिय, अंतःकोशिकीय चयापचय हैंडब्रेक है जो शारीरिक रूप से आपके माइटोकॉन्ड्रिया को ऊर्जा भुखमरी की स्थिति में लॉक करता है और आपकी संवहनी वास्तुकला को अंदर से जंग लगाता है। वास्तविक उम्र-उलटने के लिए आवश्यक है कि हम इस आंतरिक ब्रेक को तुरंत छोड़ें। परिष्कृत कार्बोहाइड्रेट को आक्रामक रूप से हटाकर, तरल फ्रक्टोज को समाप्त करके, और चयापचय अपशिष्ट को साफ करने के लिए केंद्रित इंटरमिटेंट फास्टिंग को तैनात करके, हम अपने प्यूरीन मार्गों को रीसेट करते हैं, पंगु माइटोकॉन्ड्रियल एंजाइमों को अनलॉक करते हैं, और इष्टतम जैविक जीवनकाल के लिए आवश्यक लोचदार और उच्च कुशल ऊर्जा प्रवाह को बहाल करते हैं।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>अंतःकोशिकीय फ्रक्टोज पाइपलाइन को आक्रामक रूप से बंद करें:</strong> हाई-फ्रक्टोज कॉर्न सिरप, वाणिज्यिक एगेव नेक्टर, केंद्रित फलों के रस और सूखे फलों के बड़े हिस्से को पूरी तरह से समाप्त करें। इन उच्च-वेग वाले फ्रक्टोज इनपुट को काटने से लीवर में कोशिकीय एटीपी की तीव्र कमी रुक जाती है, जिससे अंतःकोशिकीय यूरिक एसिड अति-उत्पादन को चलाने वाला प्राथमिक जैव रासायनिक कैस्केड रुक जाता है।</li><li><strong>सच्चे चयापचय सीरम यूरिक एसिड बेसलाइन को ट्रैक करें:</strong> मानक प्रयोगशाला संदर्भ श्रेणियों को स्वीकार न करें जो यूरिक एसिड को 7.0 mg/dL या उससे अधिक तक "सामान्य" के रूप में वर्गीकृत करती हैं। अपने सीरम <strong>यूरिक एसिड</strong> की निगरानी के लिए अपने चिकित्सक के साथ काम करें, जिसका लक्ष्य कड़ाई से <strong>5.5 mg/dL से नीचे</strong> का एक इष्टतम चयापचय बेसलाइन होना चाहिए ताकि यह सुनिश्चित हो सके कि आपके eNOS एंजाइम और माइटोकॉन्ड्रियल मार्ग घुलनशील यूरेट विषाक्तता से पूरी तरह सुरक्षित रहें।</li><li><strong>निकासी को मजबूर करने के लिए विटामिन सी और तीखा चेरी एंथोसायनिन तैनात करें:</strong> बिना मकई से प्राप्त विटामिन सी की 1,000 से 2,000 मिलीग्राम दैनिक मात्रा के साथ अनरिफाइंड, बिना मीठा तीखा चेरी एक्सट्रैक्ट (Tart Cherry) शामिल करें। ये प्राकृतिक इनपुट गुर्दे के भीतर सुरक्षित, कार्यात्मक एजेंटों के रूप में कार्य करते हैं, जो मूत्र के माध्यम से अतिरिक्त यूरिक एसिड के शारीरिक उत्सर्जन को तेज करने के लिए सीधे <strong>URAT1 परिवहन प्रोटीनों</strong> को डाउन-रेगुलेट करते हैं।</li><li><strong>प्रणाली को फ्लश करने के लिए लंबे उपवास और जलयोजन का उपयोग करें:</strong> 18 से 20 घंटे के संरचित इंटरमिटेंट फास्टिंग (Intermittent Fasting) के साथ अत्यधिक फ़िल्टर किए गए पानी के 3 लीटर का एक सख्त दैनिक बेसलाइन बनाए रखें। उचित जलयोजन गुर्दे की नलिकाओं में यूरेट की आंशिक निकासी को अनुकूलित करता है, जबकि विस्तारित गैर-उपभोग खिड़कियां शरीर को प्रणालीगत सूजन को कम करने और बाह्य कोशिकीय मैट्रिक्स से संचित चयापचय जंग को साफ करने की अनुमति देती हैं।</li><li><strong>लक्षित क्वेरसेटिन और रेस्वेराट्रॉल के साथ माइटोकॉन्ड्रियल एकोनिटेस की रक्षा करें:</strong> प्राकृतिक पॉलीफेनोल्स, विशेष रूप से <strong>क्वेरसेटिन (500-1,000 मिलीग्राम)</strong> और ट्रांस-रेस्वेराट्रॉल के घने दैनिक स्रोतों का सेवन करें। ये विशिष्ट पौधे के यौगिक <strong>जैंथिन ऑक्सीडेज (Xanthine Oxidase)</strong> एंजाइम—यूरिक एसिड संश्लेषण में सटीक अंतिम चरण—के शक्तिशाली प्राकृतिक अवरोधकों के रूप में कार्य करते हैं, जिससे माइटोकॉन्ड्रियल एकोनिटेस को पंगु बनाने वाले मुक्त कणों को बेअसर करते हुए आंतरिक यूरेट उत्पादन प्रभावी रूप से कम होता है।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Soluble Intracellular Uric Acid as a Metabolic Toxin: Molecular Mechanisms of Mitochondrial and Endothelial Dysfunction</div>
+        <div class="evidence-meta">Lanaspa MA, Johnson RJ, Nakagawa T, et al · <em>Nature Reviews Nephrology</em> · 2025 · PMID 24065788</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/24065788/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

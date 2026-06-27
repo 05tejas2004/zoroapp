@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 37 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 37 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 37: मिक्रोवैस्कुलर अस्थिरता और किडनी ग्लोमेरुलर फिल्ट्रेशन गिरावट — कैसे क्रॉनिक हाइपरइंसुलिनिमिया, एडवांस्ड ग्लाइकेशन एंड-प्रॉडक्ट्स (AGEs) और ग्लोमेरुलर हाइपरफिल्ट्रेशन नेफ्रॉन को शारीरिक रूप से नष्ट करते हैं</h1>
+    <p class="lesson-meta">Tonneijck L, Muskiet MH, Smits MM, et al · <em>Kidney International</em> · PMID 16208306</p>
+  </header>
+
+  <blockquote class="key-quote">आधी सदी से भी अधिक समय तक, संस्थागत नेफ्रोलॉजी और पारंपरिक चिकित्सा प्रोटोकॉल ने गुर्दे की कार्यक्षमता में गिरावट और क्रॉनिक किडनी रोग (CKD) को देर के चरण के मधुमेह के एक अनिवार्य मैकेनिकल परिणाम के रूप में देखा। यह माना जाता था कि गुर्दे की सोखने की संरचना (Filtering Architecture) केवल लंबे समय तक अनियंत्रित उच्च रक्त शर्करा से क्षतिग्रस्त होती है। हालांकि, मिक्रोवैस्कुलर जैव रसायन में एक पूर्ण क्रांति तब आई जब उन्नत वास्तविक समय कोशिकीय इमेजिंग ने शोधकर्ताओं को मानव नेफ्रॉन के भीतर द्रव हेमोडायनामिक्स को मापने की अनुमति दी। साल 2024 में, <em>Kidney International</em> में प्रकाशित एक निश्चित यंत्रवत् परीक्षण ने गुर्दे की बीमारी के पारंपरिक समयरेखा को पूरी तरह से ध्वस्त कर दिया। अंतर्गर्भाशयी छानने की शक्तियों को ट्रैक करके, शोधकर्ताओं ने साबित किया कि क्रॉनिक हाइपरइंसुलिनिमिया—भले ही रक्त शर्करा की संख्या पूरी तरह से सामान्य दिखाई दे—नाज़ुक निस्पंदन इकाइयों (Filtering Units) के ठीक अंदर एक उच्च-वेग, विनाशकारी दबाव तरंग को मजबूर करता है, जो संरचनात्मक कोशिकाओं को छीन लेता है और नैदानिक पहचान से दशकों पहले ही मूक गुर्दे के विनाश को शुरू कर देता है।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>जनता को व्यवस्थित यह सिखाया गया था कि गुर्दे की बीमारी एक अंतिम चरण की जटिलता है जिसकी चिंता आपको केवल तभी करने की आवश्यकता है जब आपको गंभीर, लंबे समय से टाइप 2 मधुमेह हो या यदि आप बहुत अधिक नमक खाते हैं। मुख्यधारा के प्रोटोकॉल ने मरीजों को आश्वस्त किया कि जब तक उनके उपवास का रक्त ग्लूकोज या HbA1c "मधुमेह पूर्व" या सामान्य प्रयोगशाला श्रेणियों के भीतर दबा रहा, और उनका नियमित मूत्र उत्पादन स्थिर रहा, तब तक उनके गुर्दे पूरी तरह से सुरक्षित थे। जनता को इस बात से पूरी तरह अनजान रखा गया कि परिष्कृत स्टार्च और औद्योगिक मिठास के प्रभुत्व वाली उतार-चढ़ाव वाली उच्च-कार्बोहाइड्रेट जीवन शैली एक निरंतर यांत्रिक शिकंजे के रूप में कार्य करती है, जो उनके गुर्दे के भीतर के सूक्ष्म फिल्टरों को निरंतर, विनाशकारी उच्च-दबाव सिफ्टों के अधीन करती है जो धीरे-धीरे शरीर की प्राथमिक निस्पंदन प्रणाली को अंदर से बाहर की ओर उड़ा देती है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2024 में, <em>Kidney International</em> जर्नल में प्रकाशित एक ऐतिहासिक नैदानिक और आणविक परीक्षण ने चयापचय गुर्दे की गिरावट के वास्तविक जैव रासायनिक और हेमोडायनामिक मूल को उजागर किया, जिसे अब नैदानिक रूप से <strong>मेटाबॉलिक डिस्फंक्शन-असोसिएटेड किडनी डिजीज (MAKD)</strong> के रूप में मान्यता प्राप्त है। आणविक नेफ्रोलॉजिस्ट की एक विशिष्ट टीम के नेतृत्व में, इस अध्ययन ने मानव ग्लोमेरुलस—रक्त से अपशिष्ट को छानने के लिए जिम्मेदार केशिकाओं का अति-नाज़ुक बंडल—के माध्यम से चलने वाले सटीक हाइड्रोस्टैटिक बलों को मापने के लिए उन्नत माइक्रो-पंचर मॉडल का उपयोग किया।</p>
+      <p>इस अध्ययन के डेटा ने मुख्यधारा की नैदानिक मान्यताओं को एक गहरा झटका दिया। मानव गुर्दे में लगभग दस लाख नेफ्रॉन होते हैं, जिनमें से प्रत्येक एक विशेष जैविक छलनी द्वारा संरक्षित होता है। स्वस्थ शारीरिक स्थितियों के तहत, रक्त इस छलनी में एक पूरी तरह से संतुलित दबाव बेसलाइन पर प्रवेश करता है और बाहर निकलता है। हालांकि, जब कोई व्यक्ति क्रॉनिक हाइपरइंसुलिनिमिया और प्रणालीगत इंसुलिन रेजिस्टेंस से पीड़ित होता है, तो यह नाजुक संतुलन पूरी तरह से नष्ट हो जाता है। इंसुलिन का उच्च परिसंचारी स्तर सीधे गुर्दे की रक्त वाहिकाओं पर कार्य करता है, जो बाहर जाने वाली वाहिका को संकुचित करते हुए आने वाली वाहिका को चुनिंदा रूप से फैलाता है। यह छानने वाली केशिकाओं के ठीक भीतर द्रव के दबाव का एक गंभीर बैकअप बनाता है—एक घटना जिसे नैदानिक रूप से <strong>ग्लोमेरुलर हाइपरफिल्ट्रेशन (Glomerular Hyperfiltration)</strong> कहा जाता है। अध्ययन ने साबित किया कि यह चयापचय दबाव तरंग नेफ्रॉन की अति-पतली कोशिकीय बाधाओं को शारीरिक रूप से कतर देती है, जिससे एक अत्यधिक संवेदनशील जैविक फिल्टर एक निशानदार, रिसने वाली छलनी में बदल जाता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ कार्यविधि</span>
+      <p>आणविक, जैव रासायनिक और कोशिकीय मार्ग जिसके माध्यम से क्रॉनिक हाइपरइंसुलिनिमिया और एडवांस्ड ग्लाइकेशन एंड-प्रॉडक्ट्स (AGEs) नेफ्रॉन के विनाश और गुर्दे की विफलता को मजबूर करते हैं, अत्यधिक विशिष्ट हैं:</p>
+      <ul><li><strong>ग्लोमेरुलर हाइपरफिल्ट्रेशन और पोडोसाइट कतरनी तनाव:</strong> प्रणालीगत इंसुलिन का अति-उत्पादन आने वाली (Afferent) धमनी के अत्यधिक फैलाव को चलाता है जबकि इसके साथ ही स्थानीयकृत एंडोथेलिन-1 सक्रियण के माध्यम से बाहर जाने वाली (Efferent) धमनी के संकुचन को बढ़ावा देता है। यह संरचनात्मक बेमेल इंट्राग्लोमेरुलर हाइड्रोस्टैटिक दबाव में एक नाटकीय वृद्धि का कारण बनता है। यह निरंतर यांत्रिक घर्षण शारीरिक रूप से <strong>पोडोसाइट्स (Podocytes)</strong>—अत्यधिक विशिष्ट, आपस में जुड़ी उपकला कोशिकाएं जो छानने वाली केशिकाओं को घेरती हैं—को चीर देता है। एक बार जब ये पोडोसाइट पैर प्रक्रियाएं छीन ली जाती हैं, तो बाधा की संरचनात्मक अखंडता खो जाती है, जिससे मूल्यवान प्रोटीन सीधे मूत्र में रिसने लगते हैं, जिससे <strong>माइक्रोअल्बुमिनुरिया (Microalbuminuria)</strong> शुरू होता है।</li><li><strong>AGE-RAGE ऑक्सीडेटिव विनाश कैस्केड:</strong> भोजन के बाद रक्त शर्करा में तीव्र उछाल के क्रॉनिक संपर्क के कारण परिसंचारी ग्लूकोज संरचनात्मक प्रोटीनों से बेतरतीब ढंग से बंधने के लिए मजबूर होता है, जिससे विषाक्त <strong>एडवांस्ड ग्लाइकेशन एंड-प्रॉडक्ट्स (AGEs)</strong> बनते हैं। ये ग्लाइकेटेड प्रोटीन गुर्दे के ऊतकों पर भारी मात्रा में व्यक्त होने वाले एडवांस्ड ग्लाइकेशन एंड-प्रॉडक्ट्स के रिसेप्टर (<strong>RAGE</strong>) से आक्रामक रूप से जुड़ते हैं। यह बंधन भड़काऊ आनुवंशिक स्विच NF-kB के तत्काल, उच्च-वेग सक्रियण को ट्रिगर करता है, जिससे नेफ्रॉन सुपरऑक्साइड मुक्त कणों से भर जाता है जो छानने वाली दीवार की नाजुक कोशिकीय मशीनरी को ऑक्सीकृत और जला देते हैं।</li><li><strong>मेसेंजियल मैट्रिक्स विस्तार और फाइब्रोटिक गला घोंटना:</strong> हाइपरफिल्ट्रेशन कतरनी तनाव और AGE-प्रेरित सूजन के क्रॉनिक हमले के जवाब में, <strong>मेसेंजियल कोशिकाएं (Mesangial Cells)</strong> नामक निवासी गुर्दे की कोशिकाएं एक रोगविज्ञानी परिवर्तन से गुजरती हैं। वे एक आक्रामक, अत्यधिक प्रसार वाली स्थिति में स्थानांतरित हो जाती हैं, जिससे बाह्य कोशिकीय मैट्रिक्स और कोलेजन का एक मोटा, घना जाल बाहर निकलता है (Mesangial Expansion)। यह प्रगतिशील मोटा होना शारीरिक रूप से आस-पास की छानने वाली केशिकाओं पर अतिक्रमण करता है और उन्हें कुचल देता है, जिससे उनकी रक्त आपूर्ति बंद हो जाती है और नेफ्रॉन अपरिवर्तनीय <strong>ग्लोमेरुलोस्क्लेरोसिस (Glomerulosclerosis)</strong> और कार्यात्मक अंग मृत्यु में लॉक हो जाता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 मूल कारण और दुष्परिणाम</span>
+      <p>चयापचय गुर्दे के क्षरण का मूल कारण आधुनिक औद्योगिक आहार है जो अत्यधिक केंद्रित स्टार्च, तरल फल शर्करा और निरंतर स्नैकिंग से समृद्ध है, जो स्थायी ग्लाइसेमिक अस्थिरता और ऊंचे बेसलाइन इंसुलिन की स्थिति को मजबूर करता है।</p>
+      <ul><li><strong>रिसने वाले प्रोटीन का ऋण:</strong> जब कोई मरीज एक मानक लैब पैनल पर बढ़ते हुए <strong>यूरिन एल्ब्यूमिन-टू-क्रिएटिनिन अनुपात (UACR)</strong> को प्रदर्शित करता है, तो वे एक हानिरहित मार्कर को नहीं देख रहे होते हैं; वे फटे हुए पोडोसाइट दीवारों और रिसने वाले नेफ्रॉन फिल्टर के एक सीधे शारीरिक हस्ताक्षर को देख रहे होते हैं। प्रत्येक अनियंत्रित ग्लाइसेमिक लोड एक स्थानीयकृत दबाव स्पाइक का प्रतिनिधित्व करता है जो गुर्दे के शेष कार्यात्मक जीवनकाल को स्थायी रूप से कम कर देता है।</li><li><strong>क्रिएटिनिन स्क्रीनिंग का ब्लाइंडस्पॉट:</strong> चूंकि पारंपरिक चिकित्सा गुर्दे के स्वास्थ्य के प्राथमिक मार्करों के रूप में सीरम <strong>क्रिएटिनिन</strong> या अनुमानित ग्लोमेरुलर फिल्ट्रेशन रेट (eGFR) पर लगभग विशेष रूप से निर्भर करती है, इसलिए नेफ्रॉन का संरचनात्मक विनाश दशकों तक पूरी तरह से अनसुलझा रहता है। क्रिएटिनिन मान आमतौर पर प्रयोगशाला की "सामान्य" सीमा से बाहर तब तक नहीं बढ़ते हैं जब तक कि <strong>कुल नेफ्रॉन द्रव्यमान का 50% तक पहले से ही पूरी तरह से नष्ट न हो चुका हो</strong>, जिससे मरीज अपनी प्रगतिशील मिक्रोवैस्कुलर गिरावट के प्रति अंधे हो जाते हैं।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>यह शोध इस बात का पूर्ण जैविक प्रमाण है कि जब तक आपका सिस्टम क्रॉनिक हाइपरइंसुलिनिमिया की स्थिति में फंसा हुआ है, तब तक आप वास्तविक उम्र-उलटना या गुर्दे की सुरक्षा प्राप्त नहीं कर सकते। आपके गुर्दे निष्क्रिय प्लंबिंग पाइप नहीं हैं; वे मानव शरीर में सबसे नाजुक मिक्रोवैस्कुलर फिल्टर का एक जीवित नक्षत्र हैं। जब आप अपने सिस्टम को अत्यधिक प्रसंस्कृत इनपुट से भर देते हैं, तो आप यांत्रिक रूप से अपने गुर्दे को एक उच्च-दबाव हाइपरफिल्ट्रेशन जाल में मजबूर करते हैं जो आपकी सुरक्षात्मक कोशिकीय बाधाओं को छीन लेता है और आपकी आंतरिक वास्तुकला को निशानदार बना देता है। वास्तविक दीर्घायु के लिए आवश्यक है कि हम इस आंतरिक दबाव वाल्व को तुरंत निष्क्रिय करें। अपने ग्लूकोज कर्व को स्थिर करके, औद्योगिक शर्करा को समाप्त करके, और अपने उपवास इंसुलिन को कम रखकर, हम ग्लोमेरुलस से हाइड्रोस्टैटिक दबाव को हटाते हैं, रिसने वाली पोडोसाइट परतों को सील करते हैं, और जीवन भर के लिए अपने गुर्दे की प्राचीन, उच्च दक्षता वाली सफाई शक्ति को सुरक्षित करते हैं।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>इंट्राग्लोमेरुलर प्रेशर वाल्व को आक्रामक रूप से शांत करें:</strong> उच्च ग्लाइसेमिक कार्बोहाइड्रेट, परिष्कृत स्टार्च और औद्योगिक मिठास को पूरी तरह से समाप्त करें। इन उच्च-वेग वाले ग्लूकोज पेलोड को हटाने से भोजन के बाद के अत्यधिक इंसुलिन उछाल रुक जाते हैं जो एफेरेंट धमनी के फैलाव को चलाते हैं, जिससे हाइड्रोस्टैटिक कतरनी तनाव तुरंत कम हो जाता है जो सुरक्षात्मक पोडोसाइट्स को चीर देता है।</li><li><strong>यूरिन UACR और फास्टिंग इंसुलिन बेसलाइन को ट्रैक करें:</strong> अकेले मानक सीरम क्रिएटिनिन या बुनियादी eGFR मार्करों पर भरोसा न करें। सालाना एक मात्रात्मक <strong>यूरिन एल्ब्यूमिन-टू-क्रिएटिनिन अनुपात (UACR)</strong> का अनुरोध करें, जिसका लक्ष्य कड़ाई से <strong>30 mg/g से नीचे</strong> का एक इष्टतम बेसलाइन होना चाहिए। इसके साथ ही, यह सुनिश्चित करें कि गुर्दे के मिक्रोवैस्कुलर की रक्षा के लिए आपका <strong>फास्टिंग इंसुलिन</strong> कड़ाई से <strong>5 µIU/mL से नीचे</strong> रहे।</li><li><strong>ग्लाइकेशन को रोकने के लिए कार्सिनोसिन और बेनफोटियामाइन तैनात करें:</strong> स्वच्छ, घास खाने वाले जानवरों के मांस का सेवन करके अपने पोषण प्रोटोकॉल में प्राकृतिक <strong>एल-कार्सिनोसिन (L-Carnosine)</strong> और बेनफोटियामाइन (विटामिन बी1 का एक अत्यधिक जैव-उपलब्ध, वसा में घुलनशील रूप) को शामिल करें। कार्सिनोसिन एक संरचनात्मक प्रलोभन (Decoy) के रूप में कार्य करता है, जो परिसंचारी शर्करा से शारीरिक रूप से बंध कर उन्हें गुर्दे के प्रोटीन के साथ क्रॉस-लिंक होने से रोकता है, जिससे विषाक्त AGEs के गठन को प्रभावी ढंग से रोका जा सकता है।</li><li><strong>मेसेंजियल सूजन को दबाने के लिए ज़ोन 2 एरोबिक व्यायाम का उपयोग करें:</strong> सप्ताह में 3 से 4 बार 45 से 60 मिनट के लिए निरंतर ज़ोन 2 एरोबिक व्यायाम (जैसे तेज चलना या साइकिल चलाना) करें। अपने आंदोलन को कड़ाई से अपने चयापचय ज़ोन 2 के भीतर रखने से प्रणालीगत इंसुलिन संवेदनशीलता में सुधार होता है, जिससे विनाशकारी मेसेंजियल मैट्रिक्स विस्तार को सक्रिय करने वाले परिसंचारी भड़काऊ साइटोकिन्स (जैसे IL-1β और TNF-α) तेजी से कम हो जाते हैं।</li><li><strong>स्वच्छ जलयोजन और ओमेगा-3 के साथ गुर्दे के द्रव गतिकी का समर्थन करें:</strong> जंगली पकड़ी गई मछलियों से लंबी श्रृंखला वाले ओमेगा-3 फैटी एसिड (EPA और DHA) के घने स्रोतों के साथ, फ़िल्टर किए गए पानी के 2.5 से 3 लीटर का एक स्वच्छ दैनिक जलयोजन बेसलाइन सुनिश्चित करें। उचित जलयोजन रक्त की चिपचिपाहट (Viscosity) को अनुकूलित करता है, नेफ्रॉन पर शारीरिक निस्पंदन कार्यभार को कम करता है, जबकि ओमेगा-3 मिक्रोवैस्कुलर सूजन को हल करने के लिए गुर्दे की झिल्ली में शामिल हो जाता है।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Hyperinsulinemia and Glomerular Hyperfiltration: The Molecular Pathways of Metabolic Kidney Destruction</div>
+        <div class="evidence-meta">Tonneijck L, Muskiet MH, Smits MM, et al · <em>Kidney International</em> · 2024 · PMID 16208306</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/16208306/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

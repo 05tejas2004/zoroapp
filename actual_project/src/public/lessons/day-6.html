@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 6 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 6 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 6: When Fatty Liver Disease Was Officially Renamed to Name Its Real Cause</h1>
+    <p class="lesson-meta">Rinella ME, Lazarus JV, Ratziu V, et al · <em>Journal of Hepatology</em> · PMID 37363821</p>
+  </header>
+
+  <blockquote class="key-quote">For four decades, fatty liver disease was called Non-Alcoholic Fatty Liver Disease (NAFLD)—a name defined by what the disease was NOT (alcohol-related), rather than what was actually driving it. In 2023, a multinational consortium of liver-disease experts moved nomenclature into alignment with underlying science. The single biggest conceptual change: "non-alcoholic" was retired, and "metabolic dysfunction" was placed at the centre of the disease's name, establishing Metabolic dysfunction-Associated Steatotic Liver Disease (MASLD) as the official diagnosis.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• The Historical Context</span>
+      <p>In 1980, naming a liver condition by what it was not—"non-alcoholic"—was a clinical compromise that made sense because alcohol-related fatty liver was well understood, while a similar-looking condition was being recognized in people who did not consume alcohol. At that time, the underlying cause of the condition was not yet clear, so the only available distinction was the negative alcohol status.</p>
+      <p>However, by the 2010s, the medical field recognized that this legacy label created significant real-world problems: it stigmatized patients by centering alcohol even when there was no alcohol involvement, concealed the actual physiological mechanism from clinicians and patients, complicated insurance coding, and ignored the substantial overlap with metabolic syndrome that should actively drive treatment.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 The Scientific Reality</span>
+      <p>In 2023, Mary E. Rinella and a global consortium of liver-disease experts co-sponsored by three major hepatology societies—the European Association for the Study of the Liver (EASL), the American Association for the Study of Liver Diseases (AASLD), and the Asociación Latinoamericana para el Estudio del Hígado (ALEH)—published a landmark consensus statement. Utilizing a formal, multi-round Delphi consensus methodology with an anonymous panel, the group voted to replace the long-standing nomenclature. The panel included 236 experts from 56 countries, representing hepatologists, gastroenterologists, endocrinologists, primary-care physicians, pathologists, radiologists, and patient representatives.</p>
+      <p>The resulting global consensus established a new official umbrella term: Steatotic Liver Disease (SLD). Under this umbrella, Non-Alcoholic Fatty Liver Disease (NAFLD) was officially replaced by <strong>Metabolic dysfunction-Associated Steatotic Liver Disease (MASLD)</strong>, and Non-Alcoholic Steatohepatitis (NASH) was replaced by <strong>Metabolic dysfunction-Associated Steatohepatitis (MASH)</strong>. For cases that combine metabolic dysfunction with alcohol-related liver disease, the term <strong>MetALD</strong> was introduced.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• The Underlying Cause</span>
+      <p>Over four decades of research clarified that the condition is directly driven by systemic metabolic dysfunction. Specifically, it is caused by the combination of insulin resistance, excess hepatic de novo lipogenesis (the liver pathologically synthesizing fat from carbohydrates), visceral adiposity, dyslipidemia, and the broader cluster of conditions known as metabolic syndrome. Refined-carbohydrate intake, particularly fructose-bearing sugars, has been repeatedly implicated as a key dietary driver behind this hepatic fat synthesis.</p>
+      <p>The new name, MASLD, explicitly conveys to both doctors and patients exactly what is going on: metabolic dysfunction has produced steatosis (fat accumulation) in the liver, meaning the treatment focus must naturally follow to address that underlying metabolic dysfunction.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 Closing Insight</span>
+      <p>The 1980 name said what the disease was not, but the 2023 name says exactly what the disease is. MASLD is not a mysterious, isolated problem of the liver alone; it is a manifestation of the same systemic metabolic forces that produce type 2 diabetes, central obesity, hypertension, and dyslipidemia. Fortunately, MASLD is highly reversible in many cases, especially when caught early at the simple-steatosis stage before significant fibrosis has occurred. Addressing the condition requires a combined approach that moves past single-factor interventions to focus directly on restoring insulin sensitivity and eliminating the dietary substrates that force fat production in the liver.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ Practical Actions</span>
+      <ol class="actions-list"><li><strong>Understand the Disease as Metabolic:</strong> Recognize that if an ultrasound, MRI, or blood test flags fatty liver disease (now officially called MASLD), it is driven by systemic metabolic health, closely linked to type 2 diabetes, central obesity, hypertension, and dyslipidemia.</li><li><strong>Prioritize Carbohydrate Quality:</strong> Pay specific attention to refined carbohydrates and added sugars, as they directly accelerate hepatic de novo lipogenesis. Reducing sweetened beverages, sugar-heavy packaged foods, and excessive refined-grain intake is often the highest-leverage dietary change.</li><li><strong>Implement the Three Pillars:</strong> Focus on food quality (mostly carbohydrate quality), regular movement (which directly improves insulin sensitivity), and sleep or stress management (which balances cortisol and insulin signaling), as single-factor interventions rarely match combined approaches.</li><li><strong>Pursue Clinical Staging:</strong> Work with a qualified physician—especially a hepatologist or gastroenterologist where indicated—for formal diagnosis confirmation, staging (using a FibroScan, blood markers, or advanced imaging), and a personalized treatment timeline.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 The Evidence</span>
+      <div class="evidence-card">
+        <div class="evidence-title">A multisociety Delphi consensus statement on new fatty liver disease nomenclature</div>
+        <div class="evidence-meta">Rinella ME, Lazarus JV, Ratziu V, et al · <em>Journal of Hepatology</em> · 2023 · PMID 37363821</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/37363821/" target="_blank" rel="noopener">Open on PubMed →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 54 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 54 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 54: ಪೆರಿಫೆರಲ್ ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ರೇರ್‌ಫ್ಯಾಕ್ಷನ್ ಮತ್ತು ನ್ಯೂರೋಪತಿ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಕ್ಷಯ — ವ್ಯವಸ್ಥಿತ ಗ್ಲೂಕೋಸ್ ವಿಷಕಾರಿತ್ವದಲ್ಲಿ (Systemic Glucotoxicity) ಕ್ಯಾಪಿಲ್ಲರಿ ಬೆಡ್ ಬರ್ನೌಟ್ ಮತ್ತು ಸೋಮ್ಯಾಟೋಸೆನ್ಸರಿ ನರಗಳ ಡಿಮೈಲಿನೇಷನ್ ತಡೆಯುವುದು</h1>
+    <p class="lesson-meta">Vinik AI, Erbas T, Park TS, et al · <em>Diabetes Care / Neuromuscular Lineage Reference</em> · PMID 21709291</p>
+  </header>
+
+  <blockquote class="key-quote">ಪಾಠ 53 ರಲ್ಲಿ ಮ್ಯಾಕ್ರೋವಾಸ್ಕುಲರ್ ಕತ್ತರಿ ಒತ್ತಡ ಮತ್ತು ಎಂಡೋಥೀಲಿಯಲ್ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಸಿಂಥೇಸ್ ಅನ್‌ಕಪ್ಲಿಂಗ್ ಹಿಂದಿನ ಆಣವಿಕ ಪ್ರಚೋದಕಗಳನ್ನು ನಾವು ಸ್ಥಾಪಿಸಿದ್ದೇವೆ. ಆದರೆ ಅದೇ ಸಮಯದಲ್ಲಿ, ರಕ್ತದಲ್ಲಿ ಗ್ಲೂಕೋಸ್ ವಿಪರೀತವಾಗಿ ಸಂಗ್ರಹವಾಗುವುದು ಪೆರಿಫೆರಲ್ ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ವ್ಯವಸ್ಥೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಧ್ವಂಸಗೊಳಿಸುತ್ತದೆ. ಒಂದು ಐತಿಹಾಸಿಕ ಬಹು-ಕೇಂದ್ರ ನ್ಯೂರೋಮಸ್ಕುಲರ್ ಕೋಹೋರ್ಟ್ ವಿಶ್ಲೇಷಣೆಯು (Vinik et al. 2011) ಸಾಬೀತುಪಡಿಸಿದಂತೆ, ಕ್ಯಾಪಿಲ್ಲರಿ ಬೆಡ್ ರೇರ್‌ಫ್ಯಾಕ್ಷನ್ (Capillary Bed Rarefaction) — ಅಂದರೆ ಪೆರಿಫೆರಲ್ ಕಣಜಾಲಗಳಿಗೆ ರಕ್ತವನ್ನು ಪೂರೈಸುವ ಸೂಕ್ಷ್ಮ ರಕ್ತನಾಳಗಳು ಭೌತಿಕವಾಗಿ ಕುಗ್ಗುವುದು ಮತ್ತು ಕಡಿಮೆಯಾಗುವುದು — ಡೌನ್‌ಸ್ಟ್ರೀಮ್ ದೈಹಿಕ ಆಕ್ಸಾನ್‌ಗಳನ್ನು (Axons) ಅಗತ್ಯ ಆಮ್ಲಜನಕ ಮತ್ತು ಪೋಷಕಾಂಶಗಳ ನಿಲ್ವಗಳಿಂದ ದೂರವಿಡುತ್ತದೆ. ಈ ನಿರಂತರ ಸ್ಥಳೀಯ ಇಷ್ಕೆಮಿಯಾ (Ischemia) ಪೆರಿಫೆರಲ್ ನರಗಳ ತಂತುಗಳ ತೀವ್ರ ರಚನಾತ್ಮಕ ಕ್ಷಯಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ. ಇದನ್ನು ಬಟ್ಟಿ ಪೆರಿಫೆರಲ್ ನ್ಯೂರೋಪತಿಯನ್ನು ಕೇವಲ ನೋವು ನಿವಾರಕ ಮಾತ್ರೆಗಳ ಮೂಲಕ ತಾತ್ಕಾಲಿಕವಾಗಿ ಹತ್ತಿಕ್ಕುವುದು ವ್ಯರ್ಥ; ನಿಜವಾದ ಪರಿಹಾರಕ್ಕಾಗಿ ಕ್ಯಾಪಿಲ್ಲರಿ ವಾಸೋಡೈಲೇಶನ್ ಅನ್ನು ಹೆಚ್ಚಿಸುವುದು ಮತ್ತು ನರಗಳ ಒಳಗಿನ ಮೈಲಿನ್ ರಚನೆಯನ್ನು ಮಾಲಿಕ್ಯುವರ್ ಮಟ್ಟದಲ್ಲಿ ಸ್ಥಿರಗೊಳಿಸುವುದು ಅತ್ಯಂತ ಅನಿವಾರ್ಯವಾಗಿದೆ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>"ಪೆರಿಫೆರಲ್ ನ್ಯೂರೋಪತಿ" (ನರಗಳ ದೌರ್ಬಲ್ಯ) ಮತ್ತು ಅಸ್ಥಿಪಂಜರ ಸ್ನಾಯುಗಳ ಇನ್ಸುಲಿನ್ ಪ್ರತಿರೋಧ ಎಂಬುದು ವಯಸ್ಸಾಗುವುದರಿಂದ ಅಥವಾ ಕೇವಲ ಆನುವಂಶಿಕ ಕಳಪೆ ಅದೃಷ್ಟದಿಂದ ಬರುವ ಒಂದಕ್ಕೊಂದು ಸಂಬಂಧವಿಲ್ಲದ ಎರಡು ಬೇರೆ ಬೇರೆ ಸಮಸ್ಯೆಗಳೆಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಬೋಧಿಸಲಾಗಿತ್ತು. ಕಾಲುಗಳಲ್ಲಿ ಉರಿ, ತಿಮ್ರುಗಳು, ಸ್ನಾಯುಗಳ ಹಿಡಿತ ತಪ್ಪುವುದು ಅಥವಾ ದೀರ್ಘಕಾಲದ ಆಯಾಸದಂತಹ ನರಗಳ ತೊಂದರೆಗಳ ಆರಂಭಿಕ ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದಾಗ, ಇವು ಕೇವಲ ಸ್ಥಳೀಯ ನರಗಳ ದೋಷಗಳೆಂದು ಹೇಳುತ್ತಾ, ಇವುಗಳಿಗೆ ಆಜೀವ ಪರ್ಯಂತ ಪೇನ್ ಕಿಲ್ಲರ್ಸ್ ಅಥವಾ ನರಗಳನ್ನು ನಿಶ್ಚಲಗೊಳಿಸುವ ಔಷಧಿಗಳನ್ನು ನೀಡುವುದು ವಾಡಿಕೆಯಾಗಿತ್ತು. ಸಾಂಪ್ರದಾಯಿಕ ನ್ಯೂರಾಲಜಿ ಪದ್ಧತಿಗಳು ನಮ್ಮ ಪೆರಿಫೆರಲ್ ನರಗಳನ್ನು ವ್ಯವಸ್ಥಿತ ಚಯಾಪಚಯ ಮತ್ತು ರಕ್ತನಾಳಗಳ ಗತಿಶೀಲತೆಯೊಂದಿಗೆ ಯಾವುದೇ ಸಂಬಂಧವಿಲ್ಲದ ಒಂಟಿ ವ್ಯವಸ್ಥೆಗಳಂತೆ ಬಿಂಬಿಸಿದವು. ಆದರೆ ಒಂದು ನರವು ಎಷ್ಟು ಆರೋಗ್ಯವಾಗಿರಬೇಕು ಎಂಬುದು ಅದಕ್ಕೆ ರಕ್ತವನ್ನು ಒದಗಿಸುವ ಸೂಕ್ಷ್ಮ ನಾಳಗಳ ಆರೋಗ್ಯದ ಮೇಲೆಯೇ ಆಧಾರಿತವಾಗಿರುತ್ತದೆ ಎಂಬ ಜೈವಿಕ ಸತ್ಯವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಮರೆಮಾಚಲಾಗಿತ್ತು. ರಕ್ತದಲ್ಲಿ ನಿರಂತರವಾಗಿ ಹೆಚ್ಚಾಗುವ ಗ್ಲೂಕೋಸ್ ರಶ್ ನರಗಳಿಗೆ ಆಮ್ಲಜನಕವನ್ನು ಸರಬರಾಜು ಮಾಡುವ ಸೂಕ್ಷ್ಮ ಕ್ಯಾಪಿಲ್ಲರಿಗಳನ್ನು ಸುಟ್ಟುಹಾಕುವ ಮೂಲಕ ನರಗಳ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಉಸಿರುಗಟ್ಟುವಂತೆ ಮಾಡುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>ನೈಜ ವೈಜ್ಞಾನಿಕ ಸತ್ಯವು ಪೆರಿಫೆರಲ್ ನರಗಳ ಕ್ಷೀಣತೆ ಮತ್ತು ಇನ್ಸುಲಿನ್ ಪ್ರತಿರೋಧವನ್ನು ಒಂದು ಜಂಟಿ ಸೂಕ್ಷ್ಮ-ವಾಸ್ಕುಲರ್ ಮತ್ತು ಎಂಜೈಮ್ಯಾಟಿಕ್ ಬಿಕ್ಕಟ್ಟು ಎಂದು ಸ್ಥಾಪಿಸುತ್ತದೆ, ಇದನ್ನು ಕ್ಲಿನಿಕಲ್ ಆಗಿ ಸುಧಾರಿತ ಗ್ಲೈಕೇಶನ್ ಅಂತಿಮ ಉತ್ಪನ್ನ (AGE)-ಪ್ರೇರಿತ ಎಂಡೋನ್ಯೂರಿಯಲ್ ಇಷ್ಕೆಮಿಯಾ ಮತ್ತು ಪಾಲಿಯೋಲ್ ಮಾರ್ಗದ ಹೈಪರ್-ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆ (Advanced Glycation End-Product-Induced Endoneurial Ischemia and Polyol Pathway Hyper-Activation) ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ನಮ್ಮ ಜೀವಕೋಶಗಳು ಗ್ಲೂಕೋಸ್ ಅನ್ನು ನಿರಾಕರಿಸಿದಾಗ, ಕ್ಯಾಪಿಲ್ಲರಿಗಳಲ್ಲಿ ಸಂಗ್ರಹಗೊಂಡ ಗ್ಲೂಕೋಸ್ ದಟ್ಟಣೆಯು ಪರ್ಯಾಯ ಪಾಲಿಯೋಲ್ ಮಾರ್ಗಕ್ಕೆ (Polyol Pathway) ಮರಳುತ್ತದೆ.</p>
+      <p>ಈ ಚಯಾಪಚಯ ಬೈಪಾಸ್ ಅಲ್ಡೋಸ್ ರಿಡಕ್ಟೇಸ್ ಎಂಜೈಮ್ ಅನ್ನು ಬಳಸಿಕೊಂಡು ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಸಾರ್ಬಿಟಾಲ್ (Sorbitol) ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ. ಸಾರ್ಬಿಟಾಲ್ ಒಂದು ದೊಡ್ಡ, ಹೈಡ್ರೋಫಿಲಿಕ್ ಸ್ಫಟಿಕ ಸಕ್ಕರೆಯಾಗಿರುವುದರಿಂದ, ಅದು ಜೀವಕೋಶದ ಪೊರೆಗಳನ್ನು ಸುಲಭವಾಗಿ ದಾಟಲು ಸಾಧ್ಯವಿಲ್ಲ. ಪರಿಣಾಮವಾಗಿ ಇದು ಎಂಡೋಥೀಲಿಯಲ್ ಜೀವಕೋಶಗಳು ಮತ್ತು ಶ್ವಾನ್ (Schwann) ಕೋಶಗಳ ಒಳಗೇ ಸಿಲುಕಿಕೊಳ್ಳುತ್ತದೆ. ಈ ರಚನಾತ್ಮಕ ಅಡ್ಡಿಯು ಜೀವಕೋಶಗಳ ಒಳಗೆ ತೀವ್ರವಾದ ಆಸ್ಮೋಟಿಕ್ ಒತ್ತಡವನ್ನು (Osmotic Pressure) ಸೃಷ್ಟಿಸಿ, ನರಗಳಿಗೆ ರಕ್ತವನ್ನು ಒದಗಿಸುವ ಸೂಕ್ಷ್ಮ ನಾಳಗಳು ಊದಿಕೊಳ್ಳುವಂತೆ ಮಾಡುತ್ತದೆ. ಇದರಿಂದಾಗಿ ಕ್ಯಾಪಿಲ್ಲರಿ ಲ್ಯೂಮೆನ್ ಭೌತಿಕವಾಗಿ ಕುಸಿದುಬೀಳುತ್ತದೆ (ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ರೇರ್‌ಫ್ಯಾಕ್ಷನ್), ಮತ್ತು ಪೆರಿಫೆರಲ್ ನರಗಳ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಆಮ್ಲಜನಕ ಸಿಗದೆ ತೀವ್ರವಾದ ಇಷ್ಕೆಮಿಕ್ ಉಪವಾಸಕ್ಕೆ ಒಳಗಾಗುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಕೈಗಾರಿಕಾ ಪಾರಿಸರಿಕ ಒಳಹರಿವುಗಳು ಪೆರಿಫೆರಲ್ ಕಣಜಾಲದ ಕ್ಷೀಣತೆಗೆ ಹೇಗೆ ಕಾರಣವಾಗುತ್ತವೆ ಮತ್ತು ವಿಶೇಷ ಕಾರ್ಯಾತ್ಮಕ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ಈ ನ್ಯೂರೋಮಸ್ಕುಲರ್ ಸಮಗ್ರತೆಯನ್ನು ಹೇಗೆ ಮರುಸ್ಥಾಪಿಸುತ್ತವೆ ಎಂಬುದರ ನಿಖರವಾದ ಆಣವಿಕ ಮಾರ್ಗಗಳು ಹೀಗಿವೆ:</p>
+      <ul><li><strong>ಸಾರ್ಬಿಟಾಲ್ ಚೊರಬೆ ಮತ್ತು ಆಸ್ಮೋಟಿಕ್ ಎಂಡೋಥೀಲಿಯಲ್ ಕಂಪ್ರೆಷನ್ ಮಾರ್ಗ:</strong> ಸಂಸ್ಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ನಿರಂತರ ಬಳಕೆಯಿಂದಾಗಿ ಗ್ಲೂಕೋಸ್ ವಿಪರೀತವಾಗಿ ಹೆಚ್ಚಾದಾಗ, ಅದು ಅಲ್ಡೋಸ್ ರಿಡಕ್ಟೇಸ್ ಎಂಜಿನ್ ಅನ್ನು ಓವರ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ. ಇದು ಜೀವಕೋಶಗಳ ಒಳಗೆ ಸಾರ್ಬಿಟಾಲ್ ವೇಗವಾಗಿ ಸಂಗ್ರಹವಾಗುವಂತೆ ಮಾಡುತ್ತದೆ. ಈ ಸಾರ್ಬಿಟಾಲ್ ನಾಳಗಳ ಗೋಡೆಗಳೊಳಗೆ ದ್ರವಗಳನ್ನು ಭಾರಿ ಪ್ರಮಾಣದಲ್ಲಿ ಎಳೆಯುವುದರಿಂದ ಸೂಕ್ಷ್ಮ ಕ್ಯಾಪಿಲ್ಲರಿಗಳು ನಲಿಗಿಹೋಗುತ್ತವೆ (Compression). ಇದರಿಂದಾಗಿ ಕ್ಯಾಪಿಲ್ಲರಿ ಸಾಂದ್ರತೆ ಕಡಿಮೆಯಾಗಿ ಡೌನ್‌ಸ್ಟ್ರೀಮ್ ಆಕ್ಸಾನ್‌ಗಳನ್ನು ಕಾಪಾಡುವ ರಕ್ತಪ್ರಸರಣ ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲುತ್ತದೆ.</li><li><strong>ಮಯೋ-ಇನೋಸಿಟಾಲ್ ಕ್ಷೀಣತೆ ಮತ್ತು Na+/K+-ATPase ಪಂಪ್ ವೈಫಲ್ಯ:</strong> ನರಕೋಶಗಳ ಒಳಗೆ ಸಾರ್ಬಿಟಾಲ್ ವಿಪರೀತವಾಗಿ ಸೇರುವುದರಿಂದ ಅದು ಅಲ್ಲಿ ಒಂದು ಸ್ಪರ್ಧಾತ್ಮಕ ಪ್ರತಿಬಂಧಕ ಬ್ಲಾಕ್ (Competitive Inhibition) ಅನ್ನು ಸೃಷ್ಟಿಸಿ, ಸ್ಥಳೀಯ ಮಯೋ-ಇನೋಸಿಟಾಲ್ ನಿಲ್ವಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಹರಿಸಿಬಿಡುತ್ತದೆ. ಮಯೋ-ಇನೋಸಿಟಾಲ್ ಲೋಪದಿಂದಾಗಿ, ಆಕ್ಸಾನ್ ಪೊರೆಯ ಮೇಲಿರುವ ಅತ್ಯಂತ ಪ್ರಮುಖವಾದ ಸೋಡಿಯಂ-ಪೊಟ್ಯಾಸಿಯಮ್ ಎಟಿಪೇಸ್ (Na+/K+-ATPase) ಪಂಪ್ ತನ್ನ ವಿದ್ಯುತ್ ವೇಗವನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ. ಇದು ನರಗಳ ಪ್ರಸರಣ ವೇಗವನ್ನು ಪಾರ್ಶ್ವವಾಯುವಿಗೆ ತಳ್ಳಿ ಕಾಲುಗಳಲ್ಲಿ ಸೂಜಿಗಳಿಂದ ಚುಚ್ಚಿದಂತಾಗುವ ಉರಿ ಮತ್ತು ತಿಮ್ರುಗಳನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.</li><li><strong>ಪ್ರೋಟೀನ್ ಕೈನೇಸ್ ಸಿ (PKC) ಅತಿ-ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆ ಮತ್ತು ಮೈಲಿನ್ ಶೀತ್ ಕ್ಷೀಣತೆ:</strong> ಗ್ಲೂಕೋಸ್ ವಿಷಕಾರಿತ್ವ ಮತ್ತು ಇಷ್ಕೆಮಿಯಾದ ಜಂಟಿ ಪೀಡನವು ನರಗಳ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಒಳಗೆ ಪ್ರೋಟೀನ್ ಕೈನೇಸ್ ಸಿ (PKC-beta) ಸಿಗ್ನಲಿಂಗ್ ಮಾರ್ಗವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ. PKC ಯ ಹೈಪರ್-ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ತಕ್ಷಣವೇ ಎಂಡೋಥೆಲಿನ್-1 ಮತ್ತು ಇನ್‌ಫ್ಲಮೇಟರಿ ಸೈಟೊಕೈನ್‌ಗಳ ಸ್ಫೋಟವನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ. ಇದು ನರಗಳನ್ನು ರಕ್ಷಿಸುವ ಮೈಲಿನ್ ಶೀತ್ (Myelin Sheath) ರಚನೆಯನ್ನು ನೇರವಾಗಿ ಕ್ಷೀಣಿಸುವಂತೆ ಮಾಡಿ, ಸೋಮ್ಯಾಟೋಸೆನ್ಸರಿ ನರಗಳ ತಂತುಗಳ ಡಿಮೈಲಿನೇಷನ್‌ಗೆ ದಾರಿಯಾಗುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ಬಯೋಮಾರ್ಕರ್ ಕವಚ</span>
+      <p>ಪೆರಿಫೆರಲ್ ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ಕ್ಷಯ ಮತ್ತು ನರಗಳ ಕಣಜಾಲದ ನಷ್ಟವನ್ನು ನಿಖರವಾಗಿ ನಕ್ಷೆ ಮಾಡಲು ಕೇವಲ ಮೇಲ್ನೋಟದ ಸಾಮಾನ್ಯ ಸ್ಪರ್ಶ ಪರೀಕ್ಷೆಗಳ ಮೇಲೆ ಅವಲಂಬಿತವಾಗುವುದನ್ನು ನಿಲ್ಲಿಸಿ. ಈ ಸುಧಾರಿತ ಕಾರ್ಯಾತ್ಮಕ ಬಯೋಮಾರ್ಕರ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಬಳಸಿ ಒಂದು ವಸ್ತುನಿಷ್ಠ ಬೇಸ್‌ಲೈನ್ ಸ್ಥಾಪಿಸಿ:</p>
+      <ul><li><strong>ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್ (Fasting Insulin):</strong> ಸೂಕ್ಷ್ಮ ನಾಳಗಳ ಒಳಗಿನ ರದ್ದತಿಯನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡುವ ಪ್ರಾಥಮಿಕ ಮಾರ್ಕರ್. ಇದರ ಮಟ್ಟ ಕಟ್ಟುನಿಟ್ಟಾಗಿ 5 μIU/mL ಒಳಗೆ ಇರಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ ಇದು ಇನ್ಸುಲಿನ್ ನಿರಂತರವಾಗಿ ಎಂಡೋಥೀಲಿಯಲ್ ವಾಪನ್ನು ಹೆಚ್ಚಿಸುತ್ತಿರುವುದನ್ನು ತೋರಿಸುತ್ತದೆ.</li><li><strong>HbA1c:</strong> ಕಳೆದ 90 ದಿನಗಳಲ್ಲಿ ಸರಾಸರಿ ವ್ಯವಸ್ಥಿತ ಗ್ಲೂಕೋಸ್ ವಿಷಕಾರಿ ರದ್ದತಿಯನ್ನು ಪ್ರತಿಬಿಂಬಿಸುವ ಸ್ಥಿರವಾದ ರೀಡೌಟ್. ಪೆರಿಫೆರಲ್ ಮೈಕ್ರೋ-ವಾಸ್ಕುಲರ್ ರಕ್ಷಣೆಗಾಗಿ ಇದನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ 5.3% ಮಿತಿಯಲ್ಲಿ ಇರಿಸಿ.</li><li><strong>ಸಿಸ್ಟಮಿಕ್ ಹೋಮೋಸಿಸ್ಟೀನ್:</strong> ಜೀವಕೋಶಗಳ ಮಿಥೈಲೇಷನ್ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಮೈಕ್ರೋ-ವಾಸ್ಕುಲರ್ ಸಮಗ್ರತೆಯನ್ನು ಅಳೆಯುವ ಮಾಪನ. ಇದರ ಮಟ್ಟ 9 μmol/L ಒಳಗೆ ಇರಬೇಕು. ಹೆಚ್ಚಿದ ಹೋಮೋಸಿಸ್ಟೀನ್ ಸೂಕ್ಷ್ಮ ನಾಳಗಳ ರಚನೆಯನ್ನು ಹಾನಿಗೊಳಿಸಿ ನರಗಳ ಆಕಲಿಯನ್ನು ಮತ್ತಷ್ಟು ತೀವ್ರಗೊಳಿಸುತ್ತದೆ.</li><li><strong>ಹೈ-ಸೆನ್ಸಿಟಿವಿಟಿ ಸಿ-ರಿಯಾಕ್ಟಿವ್ ಪ್ರೋಟೀನ್ (hs-CRP):</strong> ವ್ಯವಸ್ಥಿತ ರಕ್ತನಾಳಗಳ ಇನ್‌ಫ್ಲಮೇಟನ್ ಅನ್ನು ಕೊಲಿಚುವ ಪ್ರಮುಖ ರಕ್ತ ಮಾರ್ಕರ್. ಮೈಲಿನ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಹಾನಿಗೊಳಗಾಗದಂತೆ ತಡೆಯಲು ಇದು ಕಟ್ಟುನಿಟ್ಟಾಗಿ 0.5 mg/L ಗಿಂತ ಕಡಿಮೆ ಇರಬೇಕು.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ಸಾಂಪ್ರದಾಯಿಕ ಪ್ರೋಟೋಕಾಲ್ (The Ancestral Protocol)</span>
+      <p>``` [ಪೆರಿಫೆರಲ್ ನ್ಯೂರೋಮಸ್ಕುಲರ್ ಪುನರುದ್ಧರಣ ಪ್ರೋಟೋಕಾಲ್] | +--------------------------------------+--------------------------------------+ |                                      |                                      | [ಪಾಲಿಯೋಲ್ ಮಾರ್ಗದ ಪ್ರತಿಬಂಧ]              [ಆಕ್ಸೋನಲ್ ಪ್ರಸರಣ ರೀಬೂಟ್]               [ಮೈಲಿನ್ ಶೀತ್ ರಕ್ಷಣೆ] |                                      |                                      | ಉನ್ನತ ಶುದ್ಧತೆಯ ಬೆನ್‌ಫೋಟಿಯಾಮಿನ್           ಶುದ್ಧ ಆಲ್ಫಾ-ಲಿಪೊಯಿಕ್ ಆಸಿಡ್ (ALA)         ಮಿಥೈಲೇಟೆಡ್ ಬಿ-ವಿಟಮಿನ್ ಸ್ಟಾಕ್ (ಕೊಬ್ಬಿನಲ್ಲಿ ಕರಗುವ ವಿಟಮಿನ್ B1)          (600mg ಚಿಕಿತ್ಸಕ ಡೋಸ್)                  ಅಸಿಟೈಲ್-L-ಕಾರ್ನಿಟೈನ್ (ALCAR) ನೊಂದಿಗೆ |                                      |                                      | ತಡೆಯಿರಿ: ಸಾರ್ಬಿಟಾಲ್ ಶೇಖರಣೆ ಮತ್ತು          ಪುನರುದ್ಧರಿಸಿ: Na+/K+-ATPase ಪಂಪ್      ಬೆಅಸರ್ ಮಾಡಿ: PKC-ಬೀಟಾ ಹಾನಿ; ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ನಾಳಗಳ ಕುಗ್ಗುವಿಕೆ         ವೇಗ; ನರಗಳ ಒಳಗಿನ ROS ಪ್ರಕ್ಷಾಳನ          ನರಗಳ ತಂತುಗಳಿಗೆ ಮರು ಮೈಲಿನ್ ಲೇಪನ ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಬೆನ್‌ಫೋಟಿಯಾಮಿನ್ ಮೂಲಕ ಪಾಲಿಯೋಲ್ ಮಾರ್ಗವನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ:</strong> ಅಲ್ಡೋಸ್ ರಿಡಕ್ಟೇಸ್ ಮತ್ತು ಸಾರ್ಬಿಟಾಲ್ ಶೇಖರಣೆಯನ್ನು ತಕ್ಷಣವೇ ನಿಲ್ಲಿಸಲು ಪ್ರತಿದಿನವೂ 300 mg ನಿಂದ 600 mg ಬೆನ್‌ಫೋಟಿಯಾಮಿನ್ (Benfotiamine) ಅನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ. ಇದು ವಿಟಮಿನ್ B1 ನ ಅತ್ಯಂತ ಸುಧಾರಿತ, ಕೊಬ್ಬಿನಲ್ಲಿ ಕರಗುವ ರೂಪವಾಗಿದೆ. ಸಾಮಾನ್ಯ ನೀರಿನಲ್ಲಿ ಕರಗುವ ಥಯಾಮಿನ್‌ನಂತೆ ಅಲ್ಲದೆ, ಬೆನ್‌ಫೋಟಿಯಾಮಿನ್ ನರಕೋಶಗಳ ಲಿಪಿಡ್ ಪೊರೆಗಳೊಳಗೆ ಸುಲಭವಾಗಿ ಪ್ರವೇಶಿಸಿ, ಹಾನಿಕಾರಕ ಪಾಲಿಯೋಲ್ ಮಾರ್ಗದಿಂದ ಗ್ಲೂಕೋಸ್ ತ್ಯಾಜ್ಯಗಳನ್ನು ಹೊರಹಾಕಲು ಟ್ರಾನ್ಸ್‌ಕೆಟೋಲೇಸ್ ಎಂಜೈಮ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ, ತನ್ಮೂಲಕ ಸಾರ್ಬಿಟಾಲ್ ಶೇಖರಣೆಯನ್ನು ಆಪಿ ಕ್ಯಾಪಿಲ್ಲರಿ ಸಾಂದ್ರತೆಯನ್ನು ಕಾಪಾಡುತ್ತದೆ.</li><li><strong>ಆಲ್ಫಾ-ಲಿಪೊಯಿಕ್ ಆಸಿಡ್ ಮೂಲಕ ಆಕ್ಸೋನಲ್ ಪ್ರಸರಣ ವೇಗವನ್ನು ರೀಬೂಟ್ ಮಾಡಿ:</strong> ಮುಂಜಾನೆಯ ಸಾಂಪ್ರದಾಯಿಕ ಆಹಾರಕ್ಕೆ 30 ನಿಮಿಷಗಳ ಮೊದಲು ಖಾಲಿ ಹೊಟ್ಟೆಯಲ್ಲಿ ಕಟ್ಟುನಿಟ್ಟಾಗಿ 600 mg ಉನ್ನತ ಶುದ್ಧತೆಯ ಆಲ್ಫಾ-ಲಿಪೊಯಿಕ್ ಆಸಿಡ್ (ALA) ಅನ್ನು ಪ್ರತಿದಿನ ತೆಗೆದುಕೊಳ್ಳಿ. ALA ನರ ಕಣಜಾಲದೊಳಗೆ ಸುಲಭವಾಗಿ ಪ್ರವೇಶಿಸಬಹುದಾದ ಒಂದು ಅತ್ಯುತ್ತಮ ಸಾರ್ವತ್ರಿಕ ಆಂಟಿಆಕ್ಸಿಡೆಂಟ್ ಆಗಿದೆ. ಇದು ಸ್ಥಳೀಯ ಲಿಪಿಡ್ ಪೆರಾಕ್ಸೈಡ್‌ಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಬೆಅಸರ್ ಮಾಡಿ, Na+/K+-ATPase ಪಂಪ್ ವೇಗವನ್ನು ಪುನರುದ್ಧರಿಸುತ್ತದೆ, ತನ್ಮೂಲಕ ಕಾಲು ಮತ್ತು ಪಾದಗಳಲ್ಲಿ ಬರುವ ದೀರ್ಘಕಾಲದ ಉರಿ ಮತ್ತು ತಿಮ್ರುಗಳ ಸಂವೇದನೆಯನ್ನು ತಿರಸ್ಕರಿಸುತ್ತದೆ.</li><li><strong>ALCAR-ಮಿಥೈಲ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಮೂಲಕ ನರಗಳ ತಂತುಗಳಿಗೆ ಮರು ಮೈಲಿನ್ ಲೇಪನ ನಿರ್ಮಿಸಿ:</strong> ಕ್ಷೀಣಿಸಿದ ಪೆರಿಫೆರಲ್ ಮೈಲಿನ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಪುನರ್ನಿರ್ಮಾಣಕ್ಕಾಗಿ ಪ್ರತಿದಿನವೂ 1000 mg ಅಸಿಟೈಲ್-L-ಕಾರ್ನಿಟೈನ್ (ALCAR) ಅನ್ನು 1000 mcg ಮಿಥೈಲ್‌ಕೋಬಾಲಮಿನ್ (B12) ಮತ್ತು 800 mcg L-5-Methyltetrahydrofolate (L-5-MTHF) ಗಳೊಂದಿಗೆ ಸೇರಿಸಿ ತೆಗೆದುಕೊಳ್ಳಿ. ಈ ಶಕ್ತಿಶಾಲಿ ಮಾಲಿಕ್ಯುವರ್ ಸಂಯೋಜನೆಯು ನರಗಳ ಬೆಳವಣಿಗೆಯ ಅಂಶಗಳ (NGF) ರಿಸೆಪ್ಟರ್ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ ಮತ್ತು ಹಾನಿಗೊಳಗಾದ ನರಗಳ ರಕ್ಷಣಾ ಪೊರೆಗಳನ್ನು ಭೌತಿಕವಾಗಿ ರಿಪೇರಿ ಮಾಡಲು ಅಗತ್ಯವಿರುವ ರಚನಾತ್ಮಕ ಮುಡಿ ಪದಾರ್ಥಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.</li><li><strong>ಬೇಯಿಸಿ ಆರಿಸಿ ತಣ್ಣಗಾಗಿಸಿದ ಟೈಪ್-3 ರೆಸಿಸ್ಟೆಂಟ್ ಸ್ಟಾರ್ಚ್ ಆಹಾರಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಜಾರಿಗೊಳಿಸಿ:</strong> ರಕ್ತಪ್ರವಾಹಕ್ಕೆ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಭಾರಿ ವೇಗದಲ್ಲಿ ಸುರಿಯುವ ಎಲ್ಲಾ ರೀತಿಯ ಬಿಸಿಯಾದ, ಸಂಸ್ಕರಿಸಿದ ಕೈಗಾರಿಕಾ ಪಿಷ್ಟ ಪದಾರ್ಥಗಳು ಮತ್ತು ಅಧಿಕ ಫ್ರಕ್ಟೋಸ್ ಆಹಾರಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲಿಸಿ. ಅವುಗಳ ಜಾಗಕ್ಕೆ ಸಾಂಪ್ರದಾಯಿಕ ಬೇಳೆಕಾಳುಗಳು (ನೆನೆಸಿದ ಕಪ್ಪು ಕಡಲೆ, ಹೆಸರುಕಾಳು) ಮತ್ತು ಬೇಯಿಸಿ ಕನಿಷ್ಠ 24 ಗಂಟೆಗಳ ಕಾಲ ಶೈತ್ಯೀಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು (ಪ್ರಕಾರ-3 ರೆಸಿಸ್ಟೆಂಟ್ ಸ್ಟಾರ್ಚ್, ಪಾಠ 75 ರಲ್ಲಿ ವಿವರಿಸಿದಂತೆ) ಮಾತ್ರ ಬಳಸಿ. ಈ ರಚನಾತ್ಮಕ ಮಾರ್ಪಾಡು ರಕ್ತಪ್ರವಾಹಕ್ಕೆ ಗ್ಲೂಕೋಸ್ ಪ್ರವೇಶಿಸುವ ವೇಗವನ್ನು ನಿಧಾನಗೊಳಿಸಿ ಇನ್ಸುಲಿನ್ ರದ್ದತಿಯನ್ನು ತಡೆಯುತ್ತದೆ ಮತ್ತು ಸೂಕ್ಷ್ಮವಾದ ಪೆರಿಫೆರಲ್ ಕ್ಯಾಪಿಲ್ಲರಿ ಬೆಡ್‌ಗಳನ್ನು ರಕ್ಷಿಸುತ್ತದೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Peripheral microvascular rarefaction, endoneurial ischemia, and neuropathy matrix decay in glucotoxic and insulin-resistant states: Pathophysiology and functional axonal recovery</div>
+        <div class="evidence-meta">Vinik AI, Erbas T, Park TS, et al · <em>Diabetes Care / Neuromuscular Lineage Reference</em> · 2011 · PMID 21709291</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/21709291/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

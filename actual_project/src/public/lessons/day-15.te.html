@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 15 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 15 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 15: మహిళా ఆరోగ్య చొరవ (WHI) — తక్కువ కొవ్వు (Low-fat) ఆహారం రొమ్ము క్యాన్సర్ ప్రమాదాన్ని తగ్గించలేదు</h1>
+    <p class="lesson-meta">Prentice RL, Caan B, Chlebowski RT, et al · <em>JAMA</em> · PMID 16467232</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాల పాటు, ముఖ్యంగా క్యాన్సర్ నివారణకు సంబంధించి, 'తక్కువ కొవ్వు' ఉన్న ఆహారం ప్రజారోగ్య సలహాలో బంగారు ప్రమాణంగా (Gold Standard) ఉండేది. విమెన్స్ హెల్త్ ఇనిషియేటివ్ (WHI) డైటరీ మోడిఫికేషన్ ట్రయల్ పోషకాహార శాస్త్రంలో ఇప్పటివరకు నిర్వహించిన అతిపెద్ద మరియు అత్యంత ఖరీదైన రాండమైజ్డ్ కంట్రోల్డ్ ట్రయల్స్‌లో ఒకటి. దీని ఫలితాలు 2006లో <em>JAMA</em> జర్నల్‌లో ప్రచురించబడినప్పుడు, అవి అందరినీ ఆశ్చర్యపరిచాయి: మొత్తం కొవ్వును విజయవంతంగా తగ్గించి, కూరగాయలు, పండ్లు మరియు ధాన్యాల వినియోగాన్ని పెంచిన ఒక ఆహార పద్ధతి, 8.1 ఏళ్ల సగటు ఫాలో-అప్‌లో రొమ్ము క్యాన్సర్ (Invasive breast cancer) రావడాన్ని గణాంకపరంగా తగ్గించలేకపోయింది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>క్యాన్సర్ నివారణకు ప్రధాన వ్యూహంగా 'తక్కువ కొవ్వు' ఉన్న ఆహార పద్ధతిని పాటించాలని ప్రజలను పదేపదే కోరారు. మొత్తం కొవ్వు వినియోగాన్ని తగ్గించడం మరియు పండ్లు, కూరగాయలు, తృణధాన్యాల వినియోగాన్ని పెంచడం ద్వారా మహిళలు తమ జీవితకాలంలో రొమ్ము క్యాన్సర్ వచ్చే ప్రమాదాన్ని గణనీయంగా తగ్గించుకోవచ్చని ప్రధాన సందేశం ఇవ్వబడింది. ప్రజారోగ్య విధానం మరియు మీడియా రెండింటిలోనూ "తక్కువ కొవ్వు" (Low-fat) అనేది "ఆరోగ్యం" మరియు "క్యాన్సర్ వ్యతిరేకం" అనే పదాలకు పర్యాయపదంగా మారింది, ఇది ఏళ్ల తరబడి లక్షలాది మంది ప్రజల కొనుగోలు అలవాట్లను ప్రభావితం చేసింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>విమెన్స్ హెల్త్ ఇనిషియేటివ్ (WHI) అనేది నేషనల్ ఇన్‌స్టిట్యూట్ ఆఫ్ హెల్త్ (NIH) ద్వారా నిధులు పొందిన ఒక భారీ, దీర్ఘకాలిక జాతీయ ఆరోగ్య అధ్యయనం. డైటరీ మోడిఫికేషన్ ట్రయల్ భాగంలో 48,835 మంది రుతువిరతి పొందిన (Postmenopausal) మహిళలు పాల్గొన్నారు, వీరిని రెండు గ్రూపులుగా విభజించారు. ఇంటర్వెన్షన్ గ్రూపుకు మొత్తం కొవ్వును కేలరీలలో 20%కి తగ్గించడానికి మరియు కూరగాయలు, పండ్లు, ధాన్యాల వినియోగాన్ని పెంచడానికి తీవ్రమైన కౌన్సెలింగ్ ఇచ్చారు. కంట్రోల్ గ్రూపు తమ సాధారణ ఆహారాన్నే కొనసాగించింది.</p>
+      <p>8.1 ఏళ్ల నిశితమైన ఫాలో-అప్ తర్వాత, పరిశోధకులు రెండు గ్రూపులలో రొమ్ము క్యాన్సర్ సంభవాన్ని విశ్లేషించారు. ఇంటర్వెన్షన్ గ్రూపు తక్కువ కొవ్వు వినియోగాన్ని సాధించినప్పటికీ, రెండు గ్రూపుల మధ్య రొమ్ము క్యాన్సర్ రేట్లలో ఎటువంటి ముఖ్యమైన తేడా లేదని అధ్యయనంలో తేలింది. ఈ భారీ క్లినికల్ ట్రయల్ ఆ సమయంలో అందుబాటులో ఉన్న అత్యంత ఖచ్చితమైన డేటాను అందించింది, మొత్తం కొవ్వును కేవలం తగ్గించడం—కార్బోహైడ్రేట్ల నాణ్యతను లేదా ఆహారంలోని ఇన్ఫ్లమేటరీ ప్రొఫైల్‌ను పరిగణనలోకి తీసుకోకుండా—రుతువిరతి పొందిన మహిళల్లో రొమ్ము క్యాన్సర్ నివారణకు ఏమాత్రం ప్రభావవంతంగా లేదని నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఈ ట్రయల్ యొక్క ఫలితాలు రొమ్ము క్యాన్సర్ ప్రమాదం బహుళ కారణాలతో కూడుకున్నదని మరియు అది మొత్తం కొవ్వు వంటి ఒకే ఒక్క పోషకం (Macronutrient) మీద ఆధారపడి ఉండదని స్పష్టం చేశాయి.</p>
+      <ul><li><strong>కొవ్వుపై అతిగా దృష్టి పెట్టడం:</strong> మొత్తం కొవ్వును తగ్గించడంపైనే దృష్టి పెట్టడం వల్ల, WHI ట్రయల్ రిఫైన్డ్ కార్బోహైడ్రేట్లు, ఇన్సులిన్ స్పైక్స్ మరియు దీర్ఘకాలిక వాపుల పాత్రను విస్మరించింది—ఇవి ఆధునిక ఆధారాల ప్రకారం క్యాన్సర్ జీవశాస్త్రంలో చాలా పెద్ద పాత్రను పోషిస్తాయని వెల్లడైంది.</li><li><strong>"ఆరోగ్యకరమైన ఆహారం" అనే తప్పుడు భావన:</strong> కొవ్వుకు బదులుగా అధికంగా ప్రాసెస్ చేసిన, తక్కువ కొవ్వు కలిగిన రిఫైన్డ్ కార్బోహైడ్రేట్లను తీసుకోవడం వల్ల "తక్కువ కొవ్వు" ఆరోగ్య సూత్రం వాగ్దానం చేసిన మెటబాలిక్ రక్షణ లభించలేదు.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>WHI డైటరీ మోడిఫికేషన్ ట్రయల్ పోషకాహార శాస్త్రంలో ఒక కీలక ఘట్టం, ఇది "తక్కువ కొవ్వు" అంటే స్వయంచాలకంగా "తక్కువ క్యాన్సర్" అని అర్థం కాదని మనకు నేర్పింది. రొమ్ము క్యాన్సర్ నివారణ అనేది ఒకే పోషకాన్ని తగ్గించే ఉపరితల పద్ధతి కాదు, ఇది సంక్లిష్టమైన హార్మోనల్ మరియు మెటబాలిక్ డైనమిక్స్‌లో వేళ్లూనుకుని ఉంది. మనం ముందుకు వెళ్లేకొద్దీ, మన దృష్టిని నియంత్రిత, ఏక-పోషక కేంద్రిత నియమాల నుండి మెటబాలిక్ స్థిరత్వం, హార్మోన్ల సమతుల్యత మరియు పోషకాల నాణ్యత వైపు మళ్లించాలి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>"తక్కువ కొవ్వు" లేబుల్ దాటి ఆలోచించండి:</strong> "ఆరోగ్యకరమైన" ఆహారాన్ని ఎంచుకోవడానికి కొవ్వు శాతాన్ని ప్రాథమిక ఫిల్టర్‌గా వాడటం ఆపండి. తక్కువ కొవ్వు ఉన్న ప్రాసెస్డ్ బిస్కెట్లు లేదా చక్కెర పానీయాలు, గింజలు లేదా అవకాడో వంటి ఆరోగ్యకరమైన కొవ్వు వనరుల కంటే ఆరోగ్యకరమైనవి కావు.</li><li><strong>మెటబాలిక్ ఆరోగ్యానికి ప్రాధాన్యత ఇవ్వండి:</strong> ఆహార నాణ్యత ద్వారా రక్తంలో గ్లూకోజ్ మరియు ఇన్సులిన్ స్థాయిలను స్థిరంగా ఉంచడంపై దృష్టి పెట్టండి. అధికంగా ప్రాసెస్ చేసిన చక్కెరలు మరియు స్టార్చ్‌లను తగ్గించి, ఫైబర్ అధికంగా ఉండే కూరగాయలు, తగినంత ప్రోటీన్ మరియు ఆరోగ్యకరమైన కొవ్వులను తీసుకోండి.</li><li><strong>క్యాన్సర్ ప్రమాదాన్ని సమగ్రంగా అంచనా వేయండి:</strong> క్యాన్సర్ నివారణ అంటే కేవలం ఆహారం మాత్రమే కాదు. క్రమబద్ధమైన స్క్రీనింగ్, శారీరక శ్రమ, పర్యావరణ విషతుల్యాల నుండి రక్షణ మరియు ఆరోగ్యకరమైన నిద్ర అలవాట్లకు మీ ఆహారపు ఎంపికలతో పాటు ప్రాధాన్యత ఇవ్వండి.</li><li><strong>మీ వైద్యునితో వ్యూహంపై చర్చించండి:</strong> రొమ్ము క్యాన్సర్ ప్రమాదం గురించి మీకు ఆందోళన ఉంటే, సాధారణ 'తక్కువ కొవ్వు' సలహాలపై ఆధారపడకుండా, మీ కుటుంబ చరిత్ర మరియు మెటబాలిక్ ఆరోగ్యంతో సహా మీ వ్యక్తిగత రిస్క్ ప్రొఫైల్ గురించి మీ వైద్యునితో చర్చించండి.</li><li><strong>పోషక సాంద్రతపై దృష్టి పెట్టండి:</strong> ఆహారం నుండి దేనిని తగ్గించాలి అనే దానికంటే, దేనిని చేర్చాలి అనే దానిపై దృష్టి పెట్టండి: పోషకాలు మరియు యాంటీఆక్సిడెంట్లు పుష్కలంగా ఉండే సంపూర్ణ ఆహారం మీ శరీర రోగనిరోధక శక్తిని పెంచుతుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Low-Fat Dietary Pattern and Risk of Invasive Breast Cancer: The Women's Health Initiative Randomized Controlled Dietary Modification Trial</div>
+        <div class="evidence-meta">Prentice RL, Caan B, Chlebowski RT, et al · <em>JAMA</em> · 2006 · PMID 16467232</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/16467232/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

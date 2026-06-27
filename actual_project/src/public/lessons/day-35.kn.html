@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 35 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 35 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 35: ಮಯೋಕಾರ್ಡಿಯಲ್ ಇಂಧನ ಶಿಫ್ಟ್ ಮತ್ತು ಡಯಾಬಿಟಿಕ್ ಕಾರ್ಡಿಯೋಮಯೋಪತಿ — ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು ಜೀವಕೋಶದೊಳಗಿನ ಲಿಪಿಡ್ ಅತಿಯಾದ ಭರವು ಮೈಟೊಕಾಂಡ್ರಿಯಾವನ್ನು ಹೇಗೆ ಹಸಿವಿನಿಂದ ಕೊಲ್ಲುತ್ತದೆ ಮತ್ತು ಶಾರೀರಿಕ ಹೃದಯ ವೈಫಲ್ಯವನ್ನು ಹೇಗೆ ಒತ್ತಾಯಿಸುತ್ತದೆ</h1>
+    <p class="lesson-meta">Bugger H, Abel ED, Schiattarella GG, et al · <em>Circulation Research</em> · PMID 17592090</p>
+  </header>
+
+  <blockquote class="key-quote">ಅರ್ಧ ಶತಮಾನಕ್ಕೂ ಹೆಚ್ಚು ಕಾಲ, ಸಾಂಸ್ಥಿಕ ಹೃದಯ ರೋಗ ವಿಜ್ಞಾನ ಮತ್ತು ಪ್ರಮಾಣಿತ ಕಾರ್ಡಿಯಾಕ್ ಪುನರ್ವಸತಿ ಕಾರ್ಯಕ್ರಮಗಳು ಶಾರೀರಿಕ ಹೃದಯ ವೈಫಲ್ಯವನ್ನು (Heart Failure) ಕೇವಲ ರಕ್ತನಾಳಗಳ ಪ್ಲಂಬಿಂಗ್‌ನ ಯಾಂತ್ರಿಕ ದೃಷ್ಟಿಕೋನದಿಂದ ವಿಶ್ಲೇಷಿಸಿದ್ದವು. ಮಯೋಕಾರ್ಡಿಯಲ್ ವೈಫಲ್ಯವು ಬಹುಮಟ್ಟಿಗೆ ಪರಿಧಮನಿಯ ಪೈಪ್‌ಗಳ ತಡೆ ಅಥವಾ ಇಸ್ಕೆಮಿಕ್ ಮೃತ ವಲಯಗಳ ಪರಿಣಾಮ ಎಂದು ಕಲಿಸಲಾಗಿತ್ತು. ಆದಾಗ್ಯೂ, ಹೃದಯದ ಜೈವಿಕ ರಸಾಯನಶಾಸ್ತ್ರದಲ್ಲಿ ಒಂದು ಸಂಪೂರ್ಣ ಕ್ರಾಂತಿ ಕಂಡುಬಂದಿತು. ಸುಧಾರಿತ ಮೆಟಬಾಲಿಕ್ ಇಮೇಜಿಂಗ್ ಸಂಶೋಧಕರಿಗೆ ಧಡಧಡನೆ ಬಡಿಯುವ ಮಾನವ ಹೃದಯದ ಶಕ್ತಿಯುತ ಇಂಧನ ಆಯ್ಕೆಯನ್ನು ನಕ್ಷೆ ಮಾಡಲು ಅನುಮತಿಸಿತು. 2018 ರಲ್ಲಿ <em>Circulation Research</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಒಂದು ಖಚಿತವಾದ ಜೈವಿಕ ಅಧ್ಯಯನವು ಹೃದಯ ರೋಗದ ಸಾಂಪ್ರದಾಯಿಕ ಪ್ಲಂಬಿಂಗ್ ದೃಷ್ಟಿಕೋನವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಧ್ವಂಸಗೊಳಿಸಿತು. ರಿಯಲ್-ಟೈಮ್ ಮಯೋಕಾರ್ಡಿಯಲ್ ಸಬ್‌ಸ್ಟ್ರೇಟ್ ಬಳಕೆಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವ ಮೂಲಕ, ವ್ಯವಸ್ಥಿತ ಚಯಾಪಚಯ ದೋಷವು ಹೃದಯದ ಕಣಜಾಲಗಳ ಒಳಗೆ ಒಂದು ವಿನಾಶಕಾರಿ ಇಂಧನ ಶಿಫ್ಟ್ (Fuel Shift) ಅನ್ನು ಒತ್ತಾಯಿಸುತ್ತದೆ—ಇದು ಹೃದಯವನ್ನು ಶಕ್ತಿಯಿಂದ ಹಸಿವಿನಿಂದ ಕೊಲ್ಲುತ್ತದೆ, ವಿಷಕಾರಿ ಮೈಟೊಕಾಂಡ್ರಿಯ ಕ್ರಾಸ್-ಲಿಂಕಿಂಗ್ ಅನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ, ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಧಮನಿಗಳ ತಡೆ ಬರುವ ದಶಕಗಳ ಮೊದಲೇ ಡಯಾಬಿಟಿಕ್ ಕಾರ್ಡಿಯೋಮಯೋಪತಿಯ ಕ್ಲಿನಿಕಲ್ ಪ್ರಗತಿಯನ್ನು ನಡೆಸುತ್ತದೆ ಎಂಬುದನ್ನು ಸಂಶೋಧಕರು ಸಾಬೀತುಪಡಿಸಿದರು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಮಾನವನ ಹೃದಯವು ಒಂದು ಸರಳ ಯಾಂತ್ರಿಕ ಪಂಪ್ ಆಗಿದ್ದು, ಪರಿಧಮನಿಯ ಧಮನಿಗಳ ಒಳಗೆ ಕೊಲೆಸ್ಟ್ರಾಲ್ ತಡೆಗಳು ಸಂಗ್ರಹವಾಗುವುದು ಅದರ ಏಕೈಕ ನೈಜ ದೌರ್ಬಲ್ಯ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ನಿರ್ದೇಶಿಸಲಾಗಿತ್ತು. ಒಬ್ಬ ವ್ಯಕ್ತಿಯ ರಕ್ತದೊತ್ತಡವನ್ನು ಔಷಧೀಯವಾಗಿ ನಿರ್ವಹಿಸುವವರೆಗೆ ಮತ್ತು ಅವರ ಎಲ್‌ಡಿಎಲ್-ಕೊಲೆಸ್ಟ್ರಾಲ್ ಸಂಖ್ಯೆಗಳನ್ನು ಕಡಿಮೆ ಇಟ್ಟುಕೊಂಡಿರುವವರೆಗೆ ಅವರ ಹೃದಯದ ಕಣಜಾಲಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಸುರಕ್ಷಿತವಾಗಿರುತ್ತವೆ ಎಂದು ಮುಖ್ಯವಾಹಿನಿಯ ಸಲಹೆಗಳು ಕಲಿಸಿದವು. ಟೈಪ್ 2 ಮಧುಮೇಹ ಮತ್ತು ದೀರ್ಘಕಾಲದ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಕೇವಲ ರಕ್ತದ ಸಕ್ಕರೆ ನಿಯಂತ್ರಣದ ಕಾಯಿಲೆಗಳಾಗಿದ್ದು, ಇವು ಮೂತ್ರಪಿಂಡಗಳು, ಕಣ್ಣುಗಳು ಮತ್ತು ನರಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುತ್ತವೆ ಎಂದು ಸಾರ್ವಜನಿಕರನ್ನು ನಂಬಿಸಲಾಗಿತ್ತು. ಏರಿಳಿತದ ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಜೀವನಶೈಲಿಯು ಸಕ್ರಿಯವಾಗಿ ಅವರ ಹೃದಯದ ಸ್ನಾಯುಗಳ ಆಂತರಿಕ ಇಂಧನ ಪೂರೈಕೆಯನ್ನು ಬದಲಾಯಿಸುತ್ತಿದೆ, ಮತ್ತು ಒಂದು ಸ್ಥಿತಿಸ್ಥಾಪಕ ಜೈವಿಕ ಇಂಜಿನ್ ಅನ್ನು ವಿಫಲವಾದ, ಶಕ್ತಿ-ಹಸಿದ ಪಂಪ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತಿದೆ ಎಂಬ ಸತ್ಯದ ಬಗ್ಗೆ ಅವರಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತಿಳಿದಿರಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2018 ರಲ್ಲಿ, <em>Circulation Research</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಐತಿಹಾಸಿಕ ಕ್ಲಿನಿಕಲ್ ಮತ್ತು ಆಣವಿಕ ವಿಮರ್ಶೆಯು ಚಯಾಪಚಯ ಹೃದಯ ವೈಫಲ್ಯದ ನೈಜ ರಾಸಾಯನಿಕ ಮೂಲವನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು, ಇದನ್ನು ಈಗ ಕ್ಲಿನಿಕಲ್ ಆಗಿ <strong>ಡಯಾಬಿಟಿಕ್ ಕಾರ್ಡಿಯೋಮಯೋಪತಿ (Diabetic Cardiomyopathy)</strong> ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ವಿಶಿಷ್ಟ ಚಯಾಪಚಯ ಹೃದಯ ರೋಗಜ್ಞರ ತಂಡದ ನೇತೃತ್ವದಲ್ಲಿ ನಡೆದ ಈ ಅಧ್ಯಯನವು, ದೀರ್ಘಕಾಲದ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್‌ನ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ ಮಾನವನ ಮಯೋಕಾರ್ಡಿಯಂ ಬಳಸುವ ನಿಖರವಾದ ಶಕ್ತಿಯುತ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ಅಳೆಯಲು ಸುಧಾರಿತ ಪಾಸಿಟ್ರಾನ್ ಎಮಿಷನ್ ಟೊಮೊಗ್ರಫಿ (PET) ಮತ್ತು ಸ್ಥಿರ ಐಸೊಟೋಪ್ ಟ್ರೇಸರ್‌ಗಳನ್ನು ಬಳಸಿತು.</p>
+      <p>ಈ ಅಧ್ಯಯನದ ಡೇಟಾವು ಮುಖ್ಯವಾಹಿನಿಯ ಕಾರ್ಡಿಯಾಲಜಿ ಕಲ್ಪನೆಗಳಿಗೆ ಒಂದು ಆಳವಾದ ಆಘಾತವನ್ನು ನೀಡಿತು. ಆರೋಗ್ಯಕರ ಮಾನವ ಹೃದಯವು ಅತ್ಯಂತ ಸ್ಥಿತಿಸ್ಥಾಪಕ ಚಯಾಪಚಯ ಇಂಜಿನ್ ಆಗಿದ್ದು, ಅದು ತನ್ನ <strong>ಸರಿಸುಮಾರು 70% ಶಕ್ತಿಯನ್ನು ನೈಸರ್ಗಿಕ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳ ಆಕ್ಸಿಡೀಕರಣದಿಂದ</strong> ಮತ್ತು ಉಳಿದ 30% ಅನ್ನು ಗ್ಲೂಕೋಸ್, ಲ್ಯಾಕ್ಟೇಟ್ ಮತ್ತು ಕೀಟೋನ್‌ಗಳ ಸ್ವಚ್ಛ ಮಿಶ್ರಣದಿಂದ ಪಡೆಯುತ್ತದೆ. ಆದಾಗ್ಯೂ, ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್‌ನಿಂದ ಬಳಲುತ್ತಿರುವಾಗ, ಈ ನಾಜೂಕಾದ ಶಕ್ತಿಯುತ ಸಮತೋಲನವು ಬಶ್ಶೆಂದು ಬದಿಗೆ ಸರಿಯುತ್ತದೆ. ಹೃದಯವು ನಿರಂತರವಾಗಿ ಪರಿಚಲನೆಯಲ್ಲಿರುವ ಮುಕ್ತ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳ ಒಂದು ಬೃಹತ್, ಅತಿಯಾದ ಅಲೆಯಿಂದ ತುಂಬಿಹೋಗುತ್ತದೆ, ಅದನ್ನು ಯಕೃತ್ತಿನಂತೆ ಸುರಕ್ಷಿತವಾಗಿ ಸ್ವಚ್ಛಗೊಳಿಸಲು ಅದಕ್ಕೆ ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ, ಇದರಿಂದಾಗಿ ಸಂಪೂರ್ಣ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಪತನವು ಒತ್ತಾಯಿಸಲ್ಪಡುತ್ತದೆ. ಈ ಚಯಾಪಚಯ ಶಿಫ್ಟ್ ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಕಾರ್ಡಿಯಾಕ್ ಮೈಟೊಕಾಂಡ್ರಿಯಾವನ್ನು ಕುರುಡುಗೊಳಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಹೃದಯದ ಸ್ನಾಯು ಸಂಪೂರ್ಣ ಶಕ್ತಿ ಭೀತಿಯ ಸ್ಥಿತಿಯಲ್ಲಿ ಸಿಲುಕಿಕೊಳ್ಳುತ್ತದೆ, ಇದು ನೇರವಾಗಿ ಕೋಶಗಳ ಸಾವು ಮತ್ತು ಪ್ರಗತಿಪರ ಶಾರೀರಿಕ ವೈಫಲ್ಯವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ ಎಂಬುದನ್ನು ಅಧ್ಯಯನವು ಸಾಬೀತುಪಡಿಸಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಆಣವಿಕ, ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ಕೋಶ ಆಧಾರಿತ ಮಾರ್ಗಗಳ ಮೂಲಕ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು ಜೀವಕೋಶದೊಳಗಿನ ಲಿಪಿಡ್ ಅತಿಯಾದ ಭರವು ಮಯೋಕಾರ್ಡಿಯಲ್ ವಿನಾಶ ಮತ್ತು ಡಯಾಸ್ಟೋಲಿಕ್ ಹೃದಯ ವೈಫಲ್ಯವನ್ನು ಒತ್ತಾಯಿಸುವ ಪ್ರಕ್ರಿಯೆಗಳು ಅತ್ಯಂತ ನಿರ್ದಿಷ್ಟವಾಗಿವೆ:</p>
+      <ul><li><strong>PPAR-$\alpha$ ಓವರ್‌ಡ್ರೈವ್ ಮತ್ತು ಗ್ಲೂಕೋಸ್ ಕುರುಡುತನ:</strong> ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಹೃದಯದ ಜೀವಕೋಶಗಳ (ಕಾರ್ಡಿಯೋಮಯೋಸೈಟ್ಸ್) ಒಳಗೆ ಮಾಸ್ಟರ್ ಲಿಪಿಡ್-ಸೆನ್ಸಿಂಗ್ ಪ್ರತಿಲೇಖನ ಕಾರಕವಾದ <strong>PPAR-$\alpha$</strong> ನ ದೀರ್ಘಕಾಲದ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯನ್ನು ಒತ್ತಾಯಿಸುತ್ತದೆ. ಈ ಆನುವಂಶಿಕ ಸ್ವಿಚ್ ಫ್ಯಾಟಿ ಆಸಿಡ್ ಸಾರಿಗೆ ಪ್ರೋಟೀನ್‌ಗಳನ್ನು ಅಪ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಹೃದಯವು ಇಂಧನಕ್ಕಾಗಿ ಸುಮಾರು <strong>100% ಫ್ಯಾಟಿ ಆಸಿಡ್ ಆಕ್ಸಿಡೀಕರಣದ</strong> ಮೇಲೆ ಅವಲಂಬಿತವಾಗುತ್ತದೆ, ಮತ್ತು ಗ್ಲೂಕೋಸ್ ಉರಿಯುವುದು ಸಂಪೂರ್ಣವಾಗಿ ಬಂದ್ ಆಗುತ್ತದೆ. ಫ್ಯಾಟಿ ಆಸಿಡ್ ಆಕ್ಸಿಡೀಕರಣಕ್ಕೆ ATP ಯ ಒಂದು ಅಣುವನ್ನು ಉತ್ಪಾದಿಸಲು ಗಮನಾರ್ಹವಾಗಿ ಹೆಚ್ಚಿನ ಆಮ್ಲಜನಕದ ಅಗತ್ಯವಿರುವುದರಿಂದ, ಈ ಇಂಧನ ಶಿಫ್ಟ್ ಹೃದಯವನ್ನು ನಿರಂತರ, ಸ್ವಯಂಚಾಲಿತ ಹೈಪೋಕ್ಸಿಯಾ (ಆಮ್ಲಜನಕದ ಹಸಿವು) ಸ್ಥಿತಿಯಲ್ಲಿ ಇರಿಸುತ್ತದೆ.</li><li><strong>ವಿಷಕಾರಿ ಸೆರಾಮೈಡ್ ಮತ್ತು DAG ನುಗ್ಗುವಿಕೆ:</strong> ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳ ಪ್ರವಾಹವು ಹೃದಯದ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಉರಿಯುವ ಸಾಮರ್ಥ್ಯವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಮೀರಿಸಿದಾಗ, ಹೆಚ್ಚುವರಿ ಲಿಪಿಡ್‌ಗಳು ಅತ್ಯಂತ ವಿಷಕಾರಿ ಮಧ್ಯವರ್ತಿಗಳ ಸಂಶ್ಲೇಷಣೆಗೆ ಬದಲಾಗುತ್ತವೆ: <strong>ಸೆರಾಮೈಡ್ಸ್</strong> (Ceramides) ಮತ್ತು ಡಯಾಸಿಲ್‌ಗ್ಲಿಸರಾಲ್ಸ್ (DAGs). ಈ ವಿಷಕಾರಿ ಲಿಪಿಡ್ ಅಣುಗಳು ಶಾರೀರಿಕವಾಗಿ ಹೃದಯದ ಸ್ನಾಯುವಿನ ಜೀವಕೋಶಗಳ ಒಳಗೆ ಶೇಖರಣೆಯಾಗುತ್ತವೆ, ಇದು ಪ್ರೋಟೀನ್ ಕೈನೇಸ್ ಸಿ ($\text{PKC}$) ನಂತಹ ಉರಿಯೂತದ ಒತ್ತಡದ ಕೈನೇಸ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ. ಸಕ್ರಿಯಗೊಂಡ $\text{PKC}$ ನೇರವಾಗಿ ನಾಜೂಕಾದ ಸಾರ್ಕೋಮಿಯರ್ ಪ್ರೋಟೀನ್‌ಗಳನ್ನು ಹಾನಿಗೊಳಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಹೃದಯದ ಸಂಕೋಚನ ಸಾಮರ್ಥ್ಯವು ತೀವ್ರವಾಗಿ ಕುಸಿಯುತ್ತದೆ.</li><li><strong>SERCA2a ಪಾರ್ಶ್ವವಾಯು ಮತ್ತು ಡಯಾಸ್ಟೋಲಿಕ್ ಕಠಿಣತೆ:</strong> ಹೃದಯದ ಸ್ನಾಯುವು ಸಡಿಲಗೊಳ್ಳುವುದು (Relaxation) ಒಂದು ಹೆಚ್ಚಿನ ಶಕ್ತಿಯ ಅಗತ್ಯವಿರುವ ಪ್ರಕ್ರಿಯೆಯಾಗಿದ್ದು, ಇದಕ್ಕಾಗಿ <strong>SERCA2a</strong> ಎಂಜೈಮ್ ಕ್ಯಾಲ್ಸಿಯಂ ಅಯಾನ್‌ಗಳನ್ನು ಸಾರ್ಕೋಪ್ಲಾಸ್ಮಿಕ್ ರೆಟಿಕ್ಯುಲಮ್‌ಗೆ ವೇಗವಾಗಿ ಮರಳಿ ಪಂಪ್ ಮಾಡಬೇಕಾಗುತ್ತದೆ. ವಿಷಕಾರಿ ಕೊಬ್ಬಿನ ಶೇಖರಣೆಯಿಂದ ಪ್ರಚೋದಿಸಲ್ಪಡುವ ತೀವ್ರ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡವು ನೇರವಾಗಿ SERCA2a ಚಟುವಟಿಕೆಯನ್ನು ಹಾನಿಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಪಂಗುಗೊಳಿಸುತ್ತದೆ. ಕ್ಯಾಲ್ಸಿಯಂ ಅನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ಅಗತ್ಯವಿರುವ ATP ಯಿಂದ ವಂಚಿತವಾಗುವುದರಿಂದ, ಕಾರ್ಡಿಯಾಕ್ ಫೈಬರ್‌ಗಳು ನಿರಂತರ ಶಾರೀರಿಕ ಒತ್ತಡದ ಸ್ಥಿತಿಯಲ್ಲಿ ಉಳಿಯುತ್ತವೆ, ಇದು ಹೃದಯವು ಧಡಕನಗಳ ನಡುವೆ ಸಂಪೂರ್ಣವಾಗಿ ವಿಸ್ತರಿಸದಂತೆ ತಡೆಯುತ್ತದೆ ಮತ್ತು ಅಂಗವನ್ನು ಬದಲಾಯಿಸಲಾಗದ <strong>ಡಯಾಸ್ಟೋಲಿಕ್ ಡಿಸ್ಫಂಕ್ಷನ್</strong> (Diastolic Dysfunction) ಮತ್ತು ಗಟ್ಟಿಯಾದ-ಗೋಡೆಯ ಹೃದಯ ವೈಫಲ್ಯದಲ್ಲಿ ಲಾಕ್ ಮಾಡುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಚಯಾಪಚಯ ಮಯೋಕಾರ್ಡಿಯಲ್ ವೈಫಲ್ಯಕ್ಕೆ ಮೂಲ ಕಾರಣವೆಂದರೆ ಆಧುನಿಕ ಕೈಗಾರಿಕಾ ಜೀವನಶೈಲಿಯಾಗಿದೆ, ಇದರಲ್ಲಿ ಸಂಸ್ಕರಿಸಿದ ಪಿಷ್ಟ, ಕೈಗಾರಿಕಾ ಸಿಹಿಕಾರಕಗಳು ಮತ್ತು ನಿರಂತರ ತಿಂಡಿ ತಿನ್ನುವ ಅಭ್ಯಾಸವು ಪ್ರಮುಖವಾಗಿದೆ, ಇದು ರಕ್ತಪರಿಚಲನೆಯಲ್ಲಿರುವ ಇನ್ಸುಲಿನ್ ಮತ್ತು ಮುಕ್ತ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳನ್ನು ದೀರ್ಘಕಾಲದವರೆಗೆ ಹೆಚ್ಚಾಗಿ ಇರಿಸುತ್ತದೆ.</p>
+      <ul><li><strong>ಶಕ್ತಿಯುತ ದಿವಾಳಿತನ:</strong> ಕೊಬ್ಬಿನಿಂದ ಉಸಿರುಗಟ್ಟಿದ ಹೃದಯದ ಸ್ನಾಯುವು ಶಕ್ತಿಗಾಗಿ ಗ್ಲೂಕೋಸ್ ಅಥವಾ ಸ್ವಚ್ಛವಾಗಿ ಉರಿಯುವ ಕೀಟೋನ್‌ಗಳನ್ನು ಬಳಸಲು ಶಾರೀರಿಕವಾಗಿ ಅಸಮರ್ಥವಾಗುವುದರಿಂದ, ಅದರ ಒಟ್ಟಾರೆ ATP ಉತ್ಪಾದನಾ ಸಾಮರ್ಥ್ಯವು <strong>30% ವರೆಗೆ ಕುಸಿಯುತ್ತದೆ</strong>. ಹೃದಯವು ಒಂದು ಇಂಜಿನ್ ಆಗಿ ಬದಲಾಗುತ್ತದೆ, ಅದು ಯಾವುದೇ ಉಪಯುಕ್ತ ಶಕ್ತಿಯನ್ನು ಉತ್ಪಾದಿಸದೆಯೇ ಭಾರಿ ಪ್ರಮಾಣದ ಕಡಿಮೆ-ದರ್ಜೆಯ ಇಂಧನವನ್ನು ಉರಿಸುತ್ತದೆ, ಇದು ವ್ಯವಸ್ಥಿತ ಆಯಾಸ, ವ್ಯಾಯಾಮ ಅಸಹಿಷ್ಣುತೆ ಮತ್ತು ಪ್ರಗತಿಪರ ಹೃದಯ-ಶ್ವಾಸಕೋಶದ ಕುಸಿತಕ್ಕೆ ದಾರಿ ಮಾಡಿಕೊಡುತ್ತದೆ.</li><li><strong>ರಹಸ್ಯ ಶಾರೀರಿಕ ಮರುರೂಪಿಸುವಿಕೆ:</strong> ಸಾಂಪ್ರದಾಯಿಕ ಕಾರ್ಡಿಯಾಕ್ ಪರೀಕ್ಷೆಗಳು (ನಿಯಮಿತ ಸ್ಟ್ರೆಸ್ ಟೆಸ್ಟ್ ಅಥವಾ ಮೂಲಭೂತ ಎಕೋಕಾರ್ಡಿಯೋಗ್ರಾಮ್‌ಗಳಂತಹವು) ಆರಂಭಿಕ ಹಂತದ ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಇಂಧನ ಶಿಫ್ಟ್‌ನ ಬದಲಿಗೆ ಮುಖ್ಯವಾಗಿ ಮ್ಯಾಕ್ರೋವಾಸ್ಕುಲರ್ ತಡೆಗಳು ಅಥವಾ ತಡವಾದ ಹಂತದ ಇಜೆಕ್ಷನ್ ಫ್ರಾಕ್ಷನ್ ಕುಸಿತದ ಮೇಲೆ ಗಮನ ಹರಿಸುವುದರಿಂದ, ಹೃದಯದ ಸ್ನಾಯುವಿನ ಶಾರೀರಿಕ ವಿನಾಶವು ದಶಕಗಳವರೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಬಗೆಹರಿಯದೆ ಉಳಿಯುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ವ್ಯವಸ್ಥೆಯು ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾದ ಸ್ಥಿತಿಯಲ್ಲಿ ಸಿಲುಕಿರುವವರೆಗೆ ನೀವು ನೈಜ ಹೃದಯದ ದೀರ್ಘಾಯುಷ್ಯ ಅಥವಾ ವಯಸ್ಸಾಗುವಿಕೆಯನ್ನು ತಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬ ಖಚಿತ ಜೈವಿಕ ಪುರಾವೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ನಿಮ್ಮ ಹೃದಯವು ಕೇವಲ ಯಾಂತ್ರಿಕ ಪ್ಲಂಬಿಂಗ್ ಪೈಪ್‌ಗಳ ಸಂಗ್ರಹವಲ್ಲ; ಅದು ಒಂದು ಅತ್ಯಂತ ಪರಿಷ್ಕೃತ, ಜೀವಂತ ಚಯಾಪಚಯ ಇಂಜಿನ್ ಆಗಿದೆ. ನೀವು ನಿಮ್ಮ ದೇಹವನ್ನು ಅತಿಯಾಗಿ ಪ್ರಸಂಸ್ಕರಿಸಿದ ಆಹಾರಗಳಿಂದ ತುಂಬಿಸಿದಾಗ, ನೀವು ನಿಮ್ಮ ಹೃದಯವನ್ನು ವಿಷಕಾರಿ, ಆಮ್ಲಜನಕದ ಬೇಡಿಕೆಯಿರುವ ಇಂಧನ ಲೋಡ್ ಅನ್ನು ಉರಿಸಲು ಬಲವಂತಪಡಿಸುತ್ತೀರಿ, ಅದು ಅದರ ಸ್ವಂತ ಮೈಟೊಕಾಂಡ್ರಿಯಾವನ್ನು ಉಸಿರುಗಟ್ಟಿಸುತ್ತದೆ ಮತ್ತು ಅದರ ಗೋಡೆಗಳನ್ನು ಗಟ್ಟಿಗೊಳಿಸುತ್ತದೆ. ನೈಜ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕಾಗಿ ನಾವು ಈ ಕೋಶ ಆಧಾರಿತ ಇಂಧನ ಸಮತೋಲನವನ್ನು ತಕ್ಷಣವೇ ಮರುಸ್ಥಾಪಿಸುವುದು ಅತ್ಯಗತ್ಯ. ಸಂಸ್ಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಕಡಿತಗೊಳಿಸುವುದರ ಮೂಲಕ, ಲಿಕ್ವಿಡ್ ಸಕ್ಕರೆಯನ್ನು ನಿಲ್ಲಿಸುವುದರ ಮೂಲಕ, ಮತ್ತು ಆಂತರಿಕ ಲಿಪಿಡ್ ಪೂಲ್‌ಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ಸಂರಚನಾ ಉಪವಾಸವನ್ನು ಬಳಸುವುದರ ಮೂಲಕ, ನಾವು ಬೇಸ್‌ಲೈನ್ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತೇವೆ, ಮಯೋಕಾರ್ಡಿಯಂನಿಂದ ವಿಷಕಾರಿ ಕೊಬ್ಬನ್ನು ಹೊರಹಾಕುತ್ತೇವೆ, ಮತ್ತು ಜೀವನದುದ್ದಕ್ಕೂ ಶಕ್ತಿಯುತ ಹೃದಯಕ್ಕಾಗಿ ಅಗತ್ಯವಿರುವ ಉನ್ನತ-ದಕ್ಷತೆಯ ಕೀಟೋನ್ ಮತ್ತು ಫ್ಯಾಟಿ ಆಸಿಡ್ ಆಕ್ಸಿಡೀಕರಣವನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಬೇಸ್‌ಲೈನ್ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಕೆಳಗೆ ತನ್ನಿ:</strong> ನಿಮ್ಮ <strong>ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್</strong> ಮಟ್ಟವನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಲು ನಿಮ್ಮ ವೈದ್ಯರೊಂದಿಗೆ ಕೆಲಸ ಮಾಡಿ, ಇದರ ಗುರಿ <strong>5 µIU/mL ಗಿಂತ ಕೆಳಗಿನ</strong> ಅತ್ಯುತ್ತಮ ಬೇಸ್‌ಲೈನ್ ಆಗಿರಬೇಕು. ಬೇಸ್‌ಲೈನ್ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ವಿಸರಲ್ ಕೊಬ್ಬಿನ ಕಣಜಾಲದಿಂದ ವಿಷಕಾರಿ ಮುಕ್ತ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳ ನಿರಂತರ ಬಿಡುಗಡೆ ನಿಲ್ಲುತ್ತದೆ, ಇದು ಕಾರ್ಡಿಯಾಕ್ ಮೈಟೊಕಾಂಡ್ರಿಯಾವನ್ನು ಉಸಿರುಗಟ್ಟಿಸುವ ಕಚ್ಚಾ ವಸ್ತುವನ್ನು ಕತ್ತರಿಸುತ್ತದೆ.</li><li><strong>ಹೈ-ಗ್ಲೈಸೆಮಿಕ್, ಲೋ-ಫ್ಯಾಟ್ ಬಲೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲಿಸಿ:</strong> ನಿಮ್ಮ ಜೀವನದಿಂದ ಸಂಸ್ಕರಿಸಿದ ಹಿಟ್ಟು, ಪ್ರಸಂಸ್ಕರಿಸಿದ ಪಿಷ್ಟ ಮತ್ತು ಹಿಡನ್ ಕೈಗಾರಿಕಾ ಸಕ್ಕರೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಿ. ಈ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ನೈಸರ್ಗಿಕ ಕೊಬ್ಬು ಮತ್ತು ಸಂಪೂರ್ಣ-ಆಹಾರದ ಪ್ರೋಟೀನ್‌ಗಳಿಂದ ಬದಲಾಯಿಸುವುದರಿಂದ ರಕ್ತದ ಗ್ಲೂಕೋಸ್ ಮತ್ತು ಇನ್ಸುಲಿನ್‌ನಲ್ಲಿ ತೀವ್ರ ಸ್ಪೈಕ್‌ಗಳು ನಿಲ್ಲುತ್ತವೆ, ಇವು ಹೃದಯವನ್ನು ಸ್ವಯಂಚಾಲಿತ ಗ್ಲೂಕೋಸ್ ಕುರುಡುತನ ಮತ್ತು PPAR-$\alpha$ ಓವರ್‌ಡ್ರೈವ್‌ನ ಸ್ಥಿತಿಯಲ್ಲಿ ಲಾಕ್ ಮಾಡುತ್ತವೆ.</li><li><strong>ಕೀಟೋನ್-ಉತ್ಪಾದಿಸುವ ಉಪವಾಸದ ಅವಧಿಗಳನ್ನು ಬಳಸಿ:</strong> ದಿನಕ್ಕೆ 16 ರಿಂದ 18 ಗಂಟೆಗಳ ಕಾಲ ಸಂರಚಿತ ಇಂಟರ್ಮಿಟೆಂಟ್ ಫಾಸ್ಟಿಂಗ್ (Intermittent Fasting) ಅನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಿ. ಆಹಾರ ಸೇವಿಸದ ಅವಧಿಯನ್ನು ಹೆಚ್ಚಿಸುವುದರಿಂದ ರಕ್ತಪರಿಚಲನೆಯಲ್ಲಿರುವ ಇನ್ಸುಲಿನ್ ಮಟ್ಟವು ತುಂಬಾ ಕಡಿಮೆಯಾಗುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಯಕೃತ್ತು <strong>ಬೀಟಾ-ಹೈಡ್ರಾಕ್ಸಿಬ್ಯುಟೈರೇಟ್ (ಕೀಟೋನ್ಸ್)</strong> ಅನ್ನು ಉತ್ಪಾದಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ. ಕೀಟೋನ್‌ಗಳು ಒಂದು ಅತ್ಯಂತ ಸ್ವಚ್ಛ, ಉನ್ನತ-ದಕ್ಷತೆಯ ಇಂಧನ ಮೂಲವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ, ಇದನ್ನು ಹೃದಯದ ಸ್ನಾಯುವು ಹಾನಿಗೊಳಗಾದ ಫ್ಯಾಟಿ ಆಸಿಡ್-ಆಕ್ಸಿಡೀಕರಣದ ಮಾರ್ಗಗಳನ್ನು ಬೈಪಾಸ್ ಮಾಡಲು ತಕ್ಷಣವೇ ಉರಿಸಬಹುದು, ಇದು ಮೈಟೊಕಾಂಡ್ರಿಯದ ಒತ್ತಡವನ್ನು ಶಮನಗೊಳಿಸುತ್ತದೆ.</li><li><strong>ಕಾರ್ಡಿಯಾಕ್ ಕೊಬ್ಬನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ಝೋನ್ 2 ವ್ಯಾಯಾಮ ಮಾಡಿ:</strong> ವಾರದಲ್ಲಿ 3 ರಿಂದ 4 ಬಾರಿ 45 ರಿಂದ 60 ನಿಮಿಷಗಳ ಕಾಲ ನಿರಂತರ ಝೋನ್ 2 ಏರೋಬಿಕ್ ವ್ಯಾಯಾಮವನ್ನು (ವೇಗದ ನಡಿಗೆ, ಸೈಕ್ಲಿಂಗ್ ಅಥವಾ ಈಜು) ಮಾಡಿ. ನಿಮ್ಮ ಹೃದಯ ಬಡಿತವನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ನಿಮ್ಮ ಚಯಾಪಚಯ ಝೋನ್ 2 ರ ಒಳಗೆ ಇರಿಸುವುದರಿಂದ ಮಯೋಕಾರ್ಡಿಯಲ್ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಸಾಂದ್ರತೆಯು ಯಾಂತ್ರಿಕವಾಗಿ ಅಪ್-ರೆಗ್ಯುಲೇಟ್ ಆಗುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಹೃದಯವು ತನ್ನ ಸೆರಾಮೈಡ್ಸ್ ಮತ್ತು ಡಯಾಸಿಲ್‌ಗ್ಲಿಸರಾಲ್‌ನ ವಿಷಕಾರಿ ಆಂತರಿಕ ಪೂಲ್‌ಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ಮತ್ತು ಉರಿಸಲು ಬಲವಂತವಾಗುತ್ತದೆ.</li><li><strong>ಇಷ್ಟತಮ ಮ್ಯಾಗ್ನೀಸಿಯಮ್ನೊಂದಿಗೆ ಕ್ಯಾಲ್ಸಿಯಂ ಸ್ವಚ್ಛಗೊಳಿಸುವಿಕೆಯನ್ನು ಬೆಂಬಲಿಸಿ:</strong> 400 ರಿಂದ 600 ಮಿಗ್ರಾಂ ನ ಬೇಸ್‌ಲೈನ್‌ನಲ್ಲಿ ಅತ್ಯಂತ ಜೈವಿಕ-ಲಭ್ಯವಿರುವ ಮ್ಯಾಗ್ನೀಸಿಯಮ್ (ಮ್ಯಾಗ್ನೀಸಿಯಮ್ ಗ್ಲೈಸಿನೇಟ್, ಮಾಲೇಟ್ ಅಥವಾ ಥ್ರಿಯೋನೇಟ್‌ನಂತಹವು) ದೈನಂದಿನ ಸೇವನೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಮ್ಯಾಗ್ನೀಸಿಯಮ್ ಒಂದು ನೈಸರ್ಗಿಕ ಕ್ಯಾಲ್ಸಿಯಂ-ಚಾನೆಲ್ ಬ್ಲಾಕರ್ ಮತ್ತು SERCA2a ಚಟುವಟಿಕೆಯನ್ನು ಬೆಂಬಲಿಸಲು ಅಗತ್ಯವಿರುವ ಒಂದು ಪ್ರಮುಖ ಎಂಜೈಮ್ಯಾಟಿಕ್ ಸಹ-ಕಾರಕವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ, ಇದು ಹೃದಯದ ಸ್ನಾಯುವು ಡಯಾಸ್ಟೋಲಿಕ್ ಕಠಿಣತೆಯನ್ನು ತಡೆಯಲು ಸುಲಭವಾಗಿ ಸಡಿಲಗೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Myocardial Metabolic Alterations in Diabetic Cardiomyopathy: From Mechanisms to Clinical Implications</div>
+        <div class="evidence-meta">Bugger H, Abel ED, Schiattarella GG, et al · <em>Circulation Research</em> · 2018 · PMID 17592090</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/17592090/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

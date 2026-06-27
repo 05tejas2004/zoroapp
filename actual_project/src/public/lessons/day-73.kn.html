@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 73 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 73 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 73: ಸೆಲೇನಿಯಮ್ ಸಪ್ಲಿಮೆಂಟೇಶನ್ ಮತ್ತು ಹಶಿಮೊಟೊಸ್ ಥೈರಾಯ್ಡಿಟಿಸ್ — ಆಟೋಇಮ್ಯೂನ್ ಕಾಯಿಲೆಯಲ್ಲಿ ಒಂದು ಟ್ರೇಸ್ ಮಿನರಲ್ ಥೈರಾಯ್ಡ್ ಆಟೋಆಂಟಿಬಾಡಿಗಳನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ</h1>
+    <p class="lesson-meta">Negro R, Greco G, Mangieri T, et al · <em>Journal of Clinical Endocrinology & Metabolism</em> · PMID 17284630</p>
+  </header>
+
+  <blockquote class="key-quote">ದಶಕಗಳ ಕಾಲ, ಆಟೋಇಮ್ಯೂನ್ ಥೈರಾಯ್ಡ್ ಕಾಯಿಲೆಯನ್ನು (ಹಶಿಮೊಟೊಸ್ ಥೈರಾಯ್ಡಿಟಿಸ್) ಅದರ ಅಂತರ್ಗತ ಆಟೋಇಮ್ಯೂನ್ ಚಾಲಕವನ್ನು ಸರಿಪಡಿಸದೆ ಕೇವಲ ಕೊನೆಯ ಹಂತದ ಸಿಂಥೆಟಿಕ್ ಹಾರ್ಮೋನ್ ರಿಪ್ಲೇಸ್ಮೆಂಟ್ ಥೆರಪಿ ಮೂಲಕ ನಿರ್ವಹಿಸಲಾಗುತ್ತಿತ್ತು. ಆದಾಗ್ಯೂ, ನೆಗ್ರೋ ಮತ್ತು ತಂಡದವರು <em>Journal of Clinical Endocrinology & Metabolism</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸಿದ ಮೊದಲ ಪ್ರೊಸ್ಪೆಕ್ಟಿವ್ ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗವು (<strong>Negro et al. 2007</strong>), ಥೈರಾಯ್ಡ್ ಪೆರಾಕ್ಸಿಡೇಸ್ ಆಟೋಆಂಟಿಬಾಡಿಗಳನ್ನು (TPO-Ab) ಹೊಂದಿರುವ ಗರ್ಭಿಣಿಯರಲ್ಲಿ ದಿನನಿತ್ಯ 200 ಮೈಕ್ರೋಗ್ರಾಂ ಸೆಲೇನಿಯಮ್ ಸಪ್ಲಿಮೆಂಟೇಶನ್ ನೀಡುವುದರಿಂದ ಪ್ರಸವೋತ್ತರ ಥೈರಾಯ್ಡಿಟಿಸ್ (Postpartum Thyroiditis) ಸಂಭವಿಸುವಿಕೆ ಮತ್ತು ಶಾಶ್ವತ ಹೈಪೋಥೈರಾಯ್ಡಿಸಮ್‌ನ ದರ ಎರಡನ್ನೂ ಭಾರಿ ಪ್ರಮಾಣದಲ್ಲಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಎಂಬುದನ್ನು ತೋರಿಸಿತು — ಆ ಮೂಲಕ ಸೆಲೇನಿಯಮ್ ಅನ್ನು ಆಟೋಇಮ್ಯೂನ್ ಥೈರಾಯ್ಡ್ ಕಾಯಿಲೆಗೆ ಒಂದು ಪುರಾವೆ ಆಧಾರಿತ ಹಸ್ತಕ್ಷೇಪ ಮತ್ತು ಥೈರಾಯ್ಡ್ ಕಣಜಾಲದಲ್ಲಿ ಗ್ಲುಟಾಥಿಯೋನ್ ಪೆರಾಕ್ಸಿಡೇಸ್ ಆಂಟಿಆಕ್ಸಿಡೆಂಟ್ ಕಾರ್ಯಕ್ಕೆ ಪ್ರಮುಖ ಸಹ-ಕಾರಕ ಎಂದು ಸ್ಥಾಪಿಸಿತು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಹಶಿಮೊಟೊಸ್ ಥೈರಾಯ್ಡಿಟಿಸ್ ಎಂಬುದು ಒಂದು ಅಸಾಧ್ಯ, ಹಿಮ್ಮೆಟ್ಟಿಸಲಾಗದ ಆಟೋಇಮ್ಯೂನ್ ವೈಫಲ್ಯವಾಗಿದ್ದು, ಇಲ್ಲಿ ಆನುವಂಶಿಕ ಕಳಪೆ ಅದೃಷ್ಟದ ಕಾರಣದಿಂದ ದೇಹವು ತನ್ನದೇ ಆದ ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯನ್ನು ನಾಶಮಾಡಲು ಪ್ರಾರಂಭಿಸುತ್ತದೆ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಬೋಧಿಸಲಾಗಿತ್ತು. ಮುಖ್ಯವಾಹಿನಿಯ ವೈದ್ಯಕೀಯ ಮಾರ್ಗಸೂಚಿಗಳು ಪೌಷ್ಟಿಕಾಂಶದ ಹಸ್ತಕ್ಷೇಪಗಳು ಸಂಪೂರ್ಣವಾಗಿ ನಿಷ್ಪ್ರಯೋಜಕವಾಗಿದ್ದು, ರೋಗಿಗಳು ಆಜೀವ ಸಿಂಥೆಟಿಕ್ ಲೆವೊಥೈರಾಕ್ಸಿನ್ ಮಾತ್ರೆಗಳನ್ನು ಪ್ರಾರಂಭಿಸುವ ಮುನ್ನ ತಮ್ಮ ಥೈರಾಯ್ಡ್ ಕಣಜಾಲ ಸಂಪೂರ್ಣವಾಗಿ ನಾಶವಾಗುವವರೆಗೆ ಕಾಯಬೇಕು ಎಂದು ಪ್ರತಿಪಾದಿಸಿದ್ದವು. ಲಕ್ಷಾಂತರ ಜನರಲ್ಲಿ ಥೈರಾಯ್ಡ್ ಉರಿಯೂತದ ಶಾರೀರಿಕ ಲಕ್ಷಣಗಳು ಕಾಣಿಸಿಕೊಂಡಾಗ—ಉದಾಹರಣೆಗೆ ನಿರಂತರ ಬ್ರೈನ್ ಫಾಗ್, ತೂಕ ಹೆಚ್ಚಾಗುವುದು, ಒಣ ಚರ್ಮ ಮತ್ತು ತೀವ್ರ ವ್ಯವಸ್ಥಿತ ಸುಸ್ತು—ಅವರಿಗೆ ಕೇವಲ ತಮ್ಮ ಸಿಂಥೆಟಿಕ್ ಹಾರ್ಮೋನ್ ಡೋಸೇಜ್ ಅನ್ನು ಹೆಚ್ಚು ಕಡಿಮೆ ಮಾಡಲು ತಿಳಿಸಲಾಯಿತು. ಆದರೆ ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯು ಆಂತರಿಕ ಆಕ್ಸಿಡೇಟಿವ್ ಬೆಂಕಿಯಿಂದ ತನ್ನನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳಲು ನಿಖರವಾದ ಟ್ರೇಸ್ ಮಿನರಲ್ಸ್‌ಗಳನ್ನು ಬಯಸುತ್ತದೆ ಎಂಬ ಆಳವಾದ ಜೈವಿಕ ಸತ್ಯದ ಬಗ್ಗೆ ಮತ್ತು ಸೆಲೇನಿಯಮ್ ಕೊರತೆಯು ಈ ಅಂಗವನ್ನು ಆಟೋಇಮ್ಯೂನ್ ಆಕ್ರಮಣದ ವಿರುದ್ಧ ಸಂಪೂರ್ಣವಾಗಿ ಅಸಹಾಯಕವಾಗಿ ಬಿಡುತ್ತದೆ ಎಂಬ ವಾಸ್ತವದ ಬಗ್ಗೆ ಸಾರ್ವಜನಿಕರನ್ನು ಕತ್ತಲಿನಲ್ಲಿ ಇಡಲಾಗಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2007 ರಲ್ಲಿ, <em>Journal of Clinical Endocrinology & Metabolism</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಐತಿಹಾಸಿಕ ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗವು ಖನಿಜದ ಹಸ್ತಕ್ಷೇಪದ ಹಿಂದೆ ಇರುವ ನಿಖರವಾದ ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ರೋಗನಿರೋಧಕ ಯಾಂತ್ರಿಕತೆಯನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು, ಇದನ್ನು ಕ್ಲಿನಿಕಲ್ ಆಗಿ <strong>ಸೆಲೆನೋಪ್ರೋಟೀನ್ ಸಂಶ್ಲೇಷಣೆ ಮತ್ತು ಥೈರಾಯ್ಡ್ ಪೆರಾಕ್ಸಿಡೇಸ್ ಆಟೋಆಂಟಿಬಾಡಿ ಕ್ಷೀಣತೆ (Selenoprotein Synthesis and Thyroid Peroxidase Autoantibody Attenuation)</strong> ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ಈ ಸಂಶೋಧನೆಯು ಥೈರಾಯ್ಡ್ ನಿರ್ವಹಣೆಯ ಹಳೆಯ ಮಾದರಿಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಧ್ವಂಸಗೊಳಿಸಿತು, ನೈಸರ್ಗಿಕವಾಗಿ ದೊರೆಯುವ ಒಂದು ಟ್ರೇಸ್ ಮಿನರಲ್ ನೇರವಾಗಿ ರೋಗನಿರೋಧಕ ವ್ಯವಸ್ಥೆಯ ಆತ್ಮ-ವಿನಾಶಕಾರಿ ಚಕ್ರವನ್ನು ಹತ್ತಿಕ್ಕಬಲ್ಲದು, ಆಂಟಿಬಾಡಿಗಳ ಮಟ್ಟವನ್ನು ಕಡಿಮೆ ಮಾಡಬಲ್ಲದು ಮತ್ತು ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯ ರಚನಾತ್ಮಕ ಸಮಗ್ರತೆಯನ್ನು ರಕ್ಷಿಸಬಲ್ಲದು ಎಂಬುದನ್ನು ಸಾಬೀತುಪಡಿಸಿತು.</p>
+      <p>ಈ ಅಧ್ಯಯನದ ಕ್ಲಿನಿಕಲ್ ಡೇಟಾವು ಆಧುನಿಕ ಎಂಡೋಕ್ರಿನಾಲಜಿಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಮರುಬರೆಯುವ ಅತ್ಯಂತ ಕಠಿಣ ಜೈವಿಕ ಪರಿಧಿಯನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು. ಮಾನವನ ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯು ದೇಹದ ಯಾವುದೇ ಅಂಗಕ್ಕೆ ಹೋಲಿಸಿದರೆ ಪ್ರತಿ ಗ್ರಾಂ ಕಣಜಾಲದಲ್ಲಿ ಅತ್ಯಧಿಕ ಸೆಲೇನಿಯಮ್ ಸಾಂದ್ರತೆಯನ್ನು ಹೊಂದಿರುತ್ತದೆ. ಇದು ಕೇವಲ ರಚನೆಗಾಗಿ ಈ ಖನಿಜವನ್ನು ಬಳಸುವುದಿಲ್ಲ; ಕಣಜಾಲದ ಸುತ್ತ ಒಂದು ಸ್ಥಳೀಯ ಆಂಟಿಆಕ್ಸಿಡೆಂಟ್ ಕವಚವನ್ನು ನಿರ್ಮಿಸಲು ಇದನ್ನು ಬಯಸುತ್ತದೆ. ಸೆಲೇನಿಯಮ್ ಮಟ್ಟವು ಉತ್ತಮವಾಗಿದ್ದಾಗ, ಸಾಮಾನ್ಯ ಥೈರಾಯ್ಡ್ ಹಾರ್ಮೋನ್ ಉತ್ಪಾದನೆಯ ಸಮಯದಲ್ಲಿ ಬಿಡುಗಡೆಯಾಗುವ ಅತ್ಯಂತ ಅಸ್ಥಿರ ಹೈಡ್ರೋಜನ್ ಪೆರಾಕ್ಸೈಡ್ ಉಪ-ಉತ್ಪನ್ನಗಳನ್ನು ಥೈರಾಯ್ಡ್ ಕಣಜಾಲವು ಸುಲಭವಾಗಿ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ. ಈ ಖನಿಜದ ರಕ್ಷಣೆಯಿಲ್ಲದಿದ್ದಾಗ, ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯು ದೀರ್ಘಕಾಲದ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡದ ತಾಣವಾಗಿ ಬದಲಾಗುತ್ತದೆ, ಇದು ರಕ್ತಪ್ರವಾಹಕ್ಕೆ ಪ್ರೋಟೀನ್‌ಗಳ ಸೋರಿಕೆಯನ್ನು ಉಂಟುಮಾಡಿ ಆಟೋಇಮ್ಯೂನ್ ಯುದ್ಧಕ್ಕೆ ದಾರಿ ಮಾಡಿಕೊಡುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಸೆಲೇನಿಯಮ್ ಥೈರಾಯ್ಡ್ ಆಟೋಆಂಟಿಬಾಡಿಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಮತ್ತು ಥೈರಾಯ್ಡ್ ಕಣಗಳನ್ನು ರೋಗನಿರೋಧಕ ನಾಶದಿಂದ ರಕ್ಷಿಸುವ ನಿಖರವಾದ ಆಣವಿಕ, ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ಕೋಶ ಆಧಾರಿತ ಮಾರ್ಗಗಳು ಅತ್ಯಂತ ನಿರ್ದಿಷ್ಟವಾಗಿವೆ:</p>
+      <ul><li><strong>ಗ್ಲುಟಾಥಿಯೋನ್ ಪೆರಾಕ್ಸಿಡೇಸ್ ($GPx$) ಮತ್ತು ಸೆಲೆನೋಪ್ರೋಟೀನ್‌ಗಳ ಉತ್ಪಾದನೆ:</strong> ಜೀವಕೋಶದ ಮಟ್ಟದಲ್ಲಿ, ಸೆಲೇನಿಯಮ್ <strong>ಸೆಲೆನೋಸಿಸ್ಟೀನ್</strong> ಸಂಶ್ಲೇಷಣೆಗೆ ಅತ್ಯಗತ್ಯ ರಚನಾತ್ಮಕ ಬಿಲ್ಡಿಂಗ್ ಬ್ಲಾಕ್ ಆಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಈ ಅಮೈನೋ ಆಸಿಡ್ ನೇರವಾಗಿ <strong>ಗ್ಲುಟಾಥಿಯೋನ್ ಪೆರಾಕ್ಸಿಡೇಸ್ (GPx1, GPx3)</strong> ಮತ್ತು <strong>ಥಿಯೋರೆಡಾಕ್ಸಿನ್ ರಿಡಕ್ಟೇಸ್</strong> ಎಂಜೈಮ್‌ಗಳ ಸಕ್ರಿಯ ಕೇಂದ್ರಗಳನ್ನು ಸೇರುತ್ತದೆ. ಈ ಎಂಜೈಮ್‌ಗಳು ಆಣವಿಕ ಕವಚವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಿ, ಹಾರ್ಮೋನ್ ಉತ್ಪಾದನೆಯ ಸಮಯದಲ್ಲಿ ಬಿಡುಗಡೆಯಾಗುವ ವಿನಾಶಕಾರಿ <strong>ಹೈಡ್ರೋಜನ್ ಪೆರಾಕ್ಸೈಡ್ ($H_2O_2$)</strong> ಅನ್ನು ತಕ್ಷಣವೇ ಹಾನಿಕಾರಕವಲ್ಲದ ನೀರಾಗಿ ಪರಿವರ್ತಿಸುತ್ತವೆ, ಆ ಮೂಲಕ ಥೈರಾಯ್ಡ್ ಜೀವಕೋಶದ ಪೊರೆಯನ್ನು ಹಾನಿಯಿಂದ ರಕ್ಷಿಸುತ್ತವೆ.</li><li><strong>$Th1$ ಸೈಟೊಕೈನ್ ಮತ್ತು ಆಂಟಿಬಾಡಿ ಪ್ರಚೋದನೆಯ ಹತ್ತಿಕ್ಕುವಿಕೆ:</strong> ಥೈರಾಯ್ಡ್ ಕೋಶಗಳ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಮೂಲಕ, ಸೆಲೇನಿಯಮ್ ಥೈರಾಯ್ಡ್ ಕೋಶಗಳ (Thyroid Follicular Cells) ಅಕಾಲಿಕ ಸಾವನ್ನು ತಡೆಯುತ್ತದೆ. ಇದು ರಕ್ತಪ್ರವಾಹಕ್ಕೆ ಆಂತರಿಕ <strong>ಥೈರಾಯ್ಡ್ ಪೆರಾಕ್ಸಿಡೇಸ್ (TPO)</strong> ಮತ್ತು <strong>ಥೈರಾಗ್ಲೋಬುಲಿನ್ (Tg)</strong> ಸೋರಿಕೆಯಾಗುವುದನ್ನು ತಡೆಯುತ್ತದೆ. ಪರಿಣಾಮವಾಗಿ, ರೋಗನಿರೋಧಕ ಜೀವಕೋಶಗಳು ಈ ಪ್ರೋಟೀನ್ ತುಣುಕುಗಳನ್ನು ಆಕ್ರಮಿಸಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ, ಇದು <strong>$Th1$ ಲಿಂಫೋಸೈಟ್‌ಗಳ</strong> ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ನಿಲ್ಲಿಸುತ್ತದೆ ಮತ್ತು ಉರಿಯೂತದ ಸೈಟೊಕೈನ್‌ಗಳ ಉತ್ಪಾದನೆಯನ್ನು ಹತ್ತಿಕ್ಕುತ್ತದೆ, ಇದರ ಫಲಿತಾಂಶವಾಗಿ ರಕ್ತದಲ್ಲಿನ <strong>TPO-Ab</strong> ಮತ್ತು <strong>Tg-Ab</strong> ಮಟ್ಟದಲ್ಲಿ ಭಾರಿ ಕುಸಿತ ಕಂಡುಬರುತ್ತದೆ.</li><li><strong>ಐಯೋಡೋಥೈರೋನೈನ್ ಡಿಐಯೋಡಿನೇಸ್ ($DIO$) ಕಾರ್ಯಕ್ಷಮತೆ ಹೆಚ್ಚಳ:</strong> ಇದರೊಂದಿಗೆ, ಸೆಲೇನಿಯಮ್ <strong>ಡಿಐಯೋಡಿನೇಸ್ ಎಂಜೈಮ್‌ಗಳ (DIO1, DIO2)</strong> ಕಾರ್ಯವನ್ನು ಉತ್ತಮಗೊಳಿಸುತ್ತದೆ. ಇವು ನಿಷ್ಕ್ರಿಯ ಪ್ರೊ-ಹಾರ್ಮೋನ್ <strong>T4</strong> ನಿಂದ ಒಂದು ಐಯೋಡಿನ್ ಪರಮಾಣುವನ್ನು ಕತ್ತರಿಸಿ ಜೈವಿಕವಾಗಿ ಸಕ್ರಿಯವಾಗಿರುವ <strong>T3</strong> ಆಗಿ ಪರಿವರ್ತಿಸಲು ಕಾರಣವಾದ ಸೆಲೇನಿಯಮ್-ಅವಲಂಬಿತ ಎಂಜೈಮ್‌ಗಳಾಗಿವೆ. ಈ ಮಾರ್ಗವನ್ನು ಉತ್ತಮಗೊಳಿಸುವುದರಿಂದ ಜೀವಕೋಶದ ಮಟ್ಟದಲ್ಲಿ ಹಾರ್ಮೋನ್ ಪರಿವರ್ತನೆಯ ವೇಗ ಹೆಚ್ಚುತ್ತದೆ, ಲಿವರ್ ಮತ್ತು ಕರುಳಿನ ಪರಿವರ್ತನೆಯ ಅಡೆತಡೆಗಳನ್ನು ನಿವಾರಿಸುತ್ತದೆ, ಚಯಾಪಚಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ ಮತ್ತು ಪಿಟ್ಯುಟರಿ ಗ್ರಂಥಿಯ ಮೇಲೆ ಭಾರಿ ಒತ್ತಡವನ್ನು ಹಾಕದೆ ಹೈಪೋಥೈರಾಯ್ಡಿಸಮ್‌ನ ಲಕ್ಷಣಗಳಿಂದ ಪರಿಹಾರ ನೀಡುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಆಧುನಿಕ ಕೃಷಿ ಭೂಮಿಯ ಮಣ್ಣಿನಿಂದ ಟ್ರೇಸ್ ಖನಿಜಗಳ ಕೈಗಾರಿಕಾ ಕ್ಷೀಣತೆ ಮತ್ತು ಆಳವಾದ ಜೀವಕೋಶದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿಯನ್ನು ಸರಿಪಡಿಸುವ ಬದಲು ಸಿಂಥೆಟಿಕ್ ಹಾರ್ಮೋನ್ ಮಾತ್ರೆಗಳ ಮೂಲಕ ಲಕ್ಷಣಗಳನ್ನು ಮುಚ್ಚಿಡುವ ವೈದ್ಯಕೀಯ ಪದ್ಧತಿಯೇ ಇಂದಿನ ವ್ಯಾಪಕ ಹಶಿಮೊಟೊಸ್ ಥೈರಾಯ್ಡಿಟಿಸ್, ಪ್ರಸವೋತ್ತರ ಥೈರಾಯ್ಡ್ ವೈಫಲ್ಯ ಮತ್ತು ನಿರಂತರ ಚಯಾಪಚಯ ಕುಸಿತಕ್ಕೆ ಸಂಪೂರ್ಣ ಮೂಲ ಕಾರಣವಾಗಿದೆ.</p>
+      <ul><li><strong>ಖನಿಜ-ರಹಿತ ಮಣ್ಣಿನ ಬಲೆ (Mineral-Stripped Soil Trap):</strong> ಈ ಎಂಡೋಕ್ರೈನ್ ಬಿಕ್ಕಟ್ಟಿಗೆ ಪ್ರಾಥಮಿಕ ಕಾರಣವೆಂದರೆ ಆಧುನಿಕ ಕೃಷಿಯ ರಾಸಾಯನಿಕ-ಅವಲಂಬಿತ ವಿನ್ಯಾಸವಾಗಿದೆ. ಸಿಂಥೆಟಿಕ್ NPK ರಸಗೊಬ್ಬರಗಳ ನಿರಂತರ ಬಳಕೆಯು ಮಣ್ಣಿನಿಂದ ಸೆಲೇನಿಯಮ್‌ನಂತಹ ಪ್ರಮುಖ ಟ್ರೇಸ್ ಖನಿಜಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಾಶಮಾಡುತ್ತದೆ. ಪರಿಣಾಮವಾಗಿ, ಆಧುನಿಕ ಇಡೀ ಆಹಾರಗಳು ಜೈವಿಕವಾಗಿ ಶೂನ್ಯವಾಗಿದ್ದು, ಮಾನವ ಜನಸಂಖ್ಯೆಯನ್ನು ದೀರ್ಘಕಾಲದ ಖನಿಜ ಹಸಿವಿನ ಸ್ಥಿತಿಯಲ್ಲಿಡುತ್ತವೆ, ಇದು ಅವರ ಮೂಲ ಸೆಲೆನೋಪ್ರೋಟೀನ್ ರಕ್ಷಣೆಯನ್ನು ಪಾರ್ಶ್ವವಾಯುವಿಗೆ ತಳ್ಳುತ್ತದೆ.</li><li><strong>ಕೇವಲ-$TSH$ ತಪಾಸಣೆಯ ಕುರುಡುತನ:</strong> ಸಾಂಪ್ರದಾಯಿಕ ವೈದ್ಯಕೀಯ ಪದ್ಧತಿಯು ಆರಂಭಿಕ ಹಂತದ ಆಟೋಆಂಟಿಬಾಡಿಗಳ ಏರಿಳಿತಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿರ್ಲಕ್ಷಿಸಿ ಕೇವಲ ಬೇಸಿಕ್ <strong>ಥೈರಾಯ್ಡ್-ಸ್ಟಿಮ್ಯುಲೇಟಿಂಗ್ ಹಾರ್ಮೋನ್ (TSH)</strong> ಪರೀಕ್ಷೆಯಂತಹ ಮೇಲ್ನೋಟದ ರೀಡಿಂಗ್‌ಗಳ ಮೂಲಕ ಥೈರಾಯ್ಡ್ ಆರೋಗ್ಯವನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡುವುದರಿಂದ, ಆಟೋಇಮ್ಯೂನ್ ಉರಿಯೂತವು ದಶಕಗಳವರೆಗೆ ಮರೆಯಾಗಿ ಉಳಿಯುತ್ತದೆ. ಒಬ್ಬ ರೋಗಿಯು "ಸಾಮಾನ್ಯ" TSH ವರದಿಯನ್ನು ಹೊಂದಿರಬಹುದು, ಆದರೆ <strong>ಅವರ ರಕ್ತದಲ್ಲಿ TPO ಆಟೋಆಂಟಿಬಾಡಿಗಳು ಸಕ್ರಿಯವಾಗಿ ಹೆಚ್ಚುತ್ತಿರುತ್ತವೆ, ಅವರ ಥೈರಾಯ್ಡ್ ರಚನೆಯನ್ನು ನಾಶಮಾಡುತ್ತಿರುತ್ತವೆ ಮತ್ತು ರಕ್ತನಾಳಗಳ ವ್ಯವಸ್ಥಿತ ಉರಿಯೂತಕ್ಕೆ ಕಾರಣವಾಗುತ್ತಿರುತ್ತವೆ</strong>, ಇದು ಹಠಾತ್ ಪ್ರಸವೋತ್ತರ ಥೈರಾಯ್ಡ್ ವೈಫಲ್ಯ, ಗರ್ಭಪಾತದ ಅಪಾಯಗಳು ಮತ್ತು ಚಯಾಪಚಯ ಕುಸಿತಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ಆಂತರಿಕ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಪ್ರತಿ ದಿನವೂ ಅತ್ಯಗತ್ಯ ಟ್ರೇಸ್ ಖನಿಜಗಳ ಕೊರತೆ ಇರುವವರೆಗೆ ನೀವು ನೈಜ ಥೈರಾಯ್ಡ್ ಕಣಜಾಲದ ರಕ್ಷಣೆ, ಸಮತೋಲಿತ ಹಾರ್ಮೋನ್ ಪರಿವರ್ತನೆ ಅಥವಾ ಆಟೋಇಮ್ಯೂನ್ ಕ್ಷೀಣತೆಯ ವಿರುದ್ಧ ಕಠಿಣ ರಕ್ಷಣೆಯನ್ನು ಸಾಧಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬ ಖಚಿತ ಜೈವಿಕ ಪುರಾವೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ನಿಮ್ಮ ಥೈರಾಯ್ಡ್ ಜೀವಕೋಶಗಳು ಸಿಂಥೆಟಿಕ್ ರಾಸಾಯನಿಕ ಮಾತ್ರೆಗಳ ಮುಚ್ಚಿಡುವಿಕೆಗೆ ಸ್ಪಂದಿಸುವುದಿಲ್ಲ; ಅವು ಕಟ್ಟುನಿಟ್ಟಾಗಿ <strong>ಸೆಲೇನಿಯಮ್ ಮಟ್ಟ, ಗ್ಲುಟಾಥಿಯೋನ್ ಪೆರಾಕ್ಸಿಡೇಸ್ ವೇಗ ಮತ್ತು ಸ್ವಚ್ಛ ಡಿಐಯೋಡಿನೇಸ್ ಪರಿವರ್ತನೆಯ</strong> ಆಣವಿಕ ಲಭ್ಯತೆಯ ಮೇಲೆ ಮಾತ್ರ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ. ಖನಿಜ-ರಹಿತ ಕೈಗಾರಿಕಾ ಆಹಾರಗಳ ಮೇಲೆ ಜೀವಿಸುತ್ತಾ ಆರಂಭಿಕ ಹಂತದ ಆಟೋಆಂಟಿಬಾಡಿಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಿದಾಗ, ನೀವು ನಿಮ್ಮ ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯನ್ನು ಆಕ್ಸಿಡೇಟಿವ್ ನಾಶಕ್ಕೆ ಸಂಪೂರ್ಣವಾಗಿ ಬಿಟ್ಟುಕೊಡುತ್ತೀರಿ. ನೈಜ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕಾಗಿ ನಮ್ಮ ನೈಸರ್ಗಿಕ ಜೈವಿಕ ಖನಿಜ ಕವಚಗಳನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ನಿಯೋಜಿಸುವುದು ಅಗತ್ಯವಾಗಿದೆ. ನಮ್ಮ ಗ್ಲೂಕೋಸ್ ಕರ್ವ್ ಅನ್ನು ಸ್ಥಿರವಾಗಿಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ, ನಮ್ಮ ಆಳವಾದ ಆಟೋಆಂಟಿಬಾಡಿಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವುದರ ಮೂಲಕ ಮತ್ತು ಉನ್ನತ ಶುದ್ಧತೆಯ, ಪ್ರಮಾಣೀಕೃತ ಸೆಲೇನಿಯಮ್ ಹಾಗೂ ಸಾಂಪ್ರದಾಯಿಕ ಇಡೀ ಆಹಾರಗಳಲ್ಲಿ ನಮ್ಮ ದಿನಚರಿಯನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳುವ ಮೂಲಕ, ನಾವು ಸ್ಥಳೀಯ ಆಟೋಇಮ್ಯೂನ್ ಬೆಂಕಿಯನ್ನು ಆರಿಸುತ್ತೇವೆ, ಹಾರ್ಮೋನ್ ವೇಗವನ್ನು ಮರುಸ್ಥಾಪಿಸುತ್ತೇವೆ ಮತ್ತು ಜೀವನ ಪೂರ್ತಿ ಒಂದು ಬಲವಾದ ಜೈವಿಕ ಚೌಕಟ್ಟನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಉನ್ನತ ಶುದ್ಧತೆಯ L-ಸೆಲೆನೋಮೆಥಿಯೋನಿನ್‌ನ ದೈನಂದಿನ 200 mcg ನ ನಿಖರವಾದ ಪ್ರೋಟೋಕಾಲ್ ಜಾರಿಗೊಳಿಸಿ:</strong> ಥೈರಾಯ್ಡ್ ಆಟೋಆಂಟಿಬಾಡಿಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗಗಳಲ್ಲಿ ಸಾಬೀತಾಗಿರುವ ನಿಖರವಾದ ಚಿಕಿತ್ಸಕ ವೇಗವನ್ನು ಮರುಸೃಷ್ಟಿಸಲು, ದಿನನಿತ್ಯ <strong>200 mcg ಶುದ್ಧ ಸೆಲೇನಿಯಮ್ ಸಪ್ಲಿಮೆಂಟ್ ಸೇವಿಸಿ</strong>. ಅಜೈವಿಕ ಸೋಡಿಯಂ ಸೆಲೆನೈಟ್ ಬದಲಿಗೆ ಅತ್ಯಂತ ಜೈವಿಕ-ಲಭ್ಯತೆಯುಳ್ಳ <strong>L-ಸೆಲೆನೋಮೆಥಿಯೋನಿನ್ (L-Methionine)</strong> ಅಥವಾ ಸೆಲೇನಿಯಮ್-ಸಮೃದ್ಧ ಯೀಸ್ಟ್ ರೂಪವನ್ನು ಆರಿಸಿ. ಕರುಳಿನಲ್ಲಿ ಇದರ ಗರಿಷ್ಠ ಹೀರಿಕೊಳ್ಳುವಿಕೆಗಾಗಿ ಈ ಕ್ಯಾಪ್ಸುಲ್ ಅನ್ನು ನಿಮ್ಮ ಪ್ರಮುಖ ಸಾಂಪ್ರದಾಯಿಕ ಆಹಾರದೊಂದಿಗೆ ತೆಗೆದುಕೊಳ್ಳಿ.</li><li><strong>TPO-Ab ಮತ್ತು Tg-Ab ಅನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವ ಸಮಗ್ರ ಆಟೋಇಮ್ಯೂನ್ ಥೈರಾಯ್ಡ್ ಪ್ಯಾನಲ್ ತಪಾಸಣೆ ಕಡ್ಡಾಯಗೊಳಿಸಿ:</strong> ಕೇವಲ ಬೇಸಿಕ್ TSH ಪರೀಕ್ಷೆಯ ಆಧಾರದ ಮೇಲೆ ನಿಮ್ಮ ಚಯಾಪಚಯವನ್ನು ನಿರ್ವಹಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ. ನಿಮ್ಮ ದೇಹದ ಆಂತರಿಕ ಆಟೋಇಮ್ಯೂನ್ ಉರಿಯೂತದ ನಿಖರವಾದ ಸ್ಥಿತಿಯನ್ನು ತಿಳಿಯಲು <strong>ಥೈರಾಯ್ಡ್ ಪೆರಾಕ್ಸಿಡೇಸ್ ಆಂಟಿಬಾಡಿ (TPO-Ab)</strong>, <strong>ಥೈರಾಗ್ಲೋಬುಲಿನ್ ಆಂಟಿಬಾಡಿ (Tg-Ab)</strong>, <strong>ಫ್ರೀ T3 (Free T3)</strong> ಮತ್ತು <strong>ರಿವರ್ಸ್ T3 (Reverse T3)</strong> ಅನ್ನು ಒಳಗೊಂಡಿರುವ ಸುಧಾರಿತ ಥೈರಾಯ್ಡ್ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ. ಈ ಆಳವಾದ ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಸ್ಥಾಪಿಸುವುದರಿಂದ ಸಮಯದೊಂದಿಗೆ ನಿಮ್ಮ ದೇಹದ ಆಟೋಇಮ್ಯೂನ್ ಚಟುವಟಿಕೆಯ ಕುಸಿತವನ್ನು ನೀವು ನಿಖರವಾಗಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಬಹುದು.</li><li><strong>ಪ್ರಮಾಣೀಕೃತ, ಸಾವಯವ ಬ್ರೆಜಿಲ್ ನಟ್ಸ್ ಮೂಲಕ ನಿಮ್ಮ ಟ್ರೇಸ್ ಮಿನರಲ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಅನ್ನು ಜೋಡಿಸಿ:</strong> ಒಂದು ವೇಳೆ ದೈನಂದಿನ ನಿರ್ವಹಣೆಗಾಗಿ ಸಾಂಪ್ರದಾಯಿಕ ಇಡೀ ಆಹಾರಗಳನ್ನು ಬಳಸುತ್ತಿದ್ದರೆ, ನಿಮ್ಮ ಆಹಾರದ ದಿನಚರಿಯಲ್ಲಿ ನಿಖರವಾಗಿ <strong>ಎರಡರಿಂದ ಮೂರು ಉನ್ನತ ಗುಣಮಟ್ಟದ ಸಾವಯವ ಬ್ರೆಜಿಲ್ ನಟ್ಸ್ (Brazil Nuts)</strong> ಅನ್ನು ಸೇರಿಸಿ. ಅವು ಸೆಲೇನಿಯಮ್-ಸಮೃದ್ಧ ಮಣ್ಣಿನ ಹಿನ್ನೆಲೆ ಹೊಂದಿರುವ ಪ್ರದೇಶಗಳಿಂದ (ಅಮೆಜಾನ್ ಜಲಾನಯನ ಪ್ರದೇಶದಂತಹ) ಬಂದಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ನೈಸರ್ಗಿಕ, ಕೊಬ್ಬು-ಬದ್ಧ ಟ್ರೇಸ್ ಖನಿಜಗಳ ಗರಿಷ್ಠ ಹೀರಿಕೊಳ್ಳುವಿಕೆಗಾಗಿ ಅವುಗಳನ್ನು ಆರೋಗ್ಯಕರ ಕೊಬ್ಬಿನೊಂದಿಗೆ ಚೆನ್ನಾಗಿ ಅಗಿದು ತಿನ್ನಿ.</li><li><strong>ಉತ್ತಮ TSH ರಿಸೆಪ್ಟರ್ ಸೂಕ್ಷ್ಮತೆಗಾಗಿ ಮಯೋ-ಇನೋಸಿಟಾಲ್ ಸಹ-ಪ್ರೋಟೋಕಾಲ್ ನಿಯೋಜಿಸಿ:</strong> ನಿಮ್ಮ ಸೆಲೇನಿಯಮ್ ಪ್ರೋಟೋಕಾಲ್ ಅನ್ನು ದಿನನಿತ್ಯದ <strong>600 ಮಿಗ್ರಾಂ ಮಯೋ-ಇನೋಸಿಟಾಲ್ (Myo-Inositol)</strong> ನೊಂದಿಗೆ ಜೋಡಿಸುವ ಮೂಲಕ ಥೈರಾಯ್ಡ್ ಸ್ಥಿರೀಕರಣವನ್ನು ವೇಗಗೊಳಿಸಿ. ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗಗಳು ಮಯೋ-ಇನೋಸಿಟಾಲ್ ಅನ್ನು L-ಸೆಲೆನೋಮೆಥಿಯೋನಿನ್‌ನೊಂದಿಗೆ ಜೋಡಿಸುವುದರಿಂದ ಕೇವಲ ಸೆಲೇನಿಯಮ್‌ಗಿಂತ ಹೆಚ್ಚಿನ ವೇಗದಲ್ಲಿ ಥೈರಾಯ್ಡ್ ಆಟೋಆಂಟಿಬಾಡಿಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ, ಜೊತೆಗೆ ಥೈರಾಯ್ಡ್ ದಟ್ಟಣೆಯನ್ನು ನಿವಾರಿಸಿ ಸೂಕ್ಷ್ಮ TSH ರಿಸೆಪ್ಟರ್ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಮರುಸ್ಥಾಪಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತವೆ.</li><li><strong>ಆಟೋಇಮ್ಯೂನ್ ಉಲ್ಬಣಗಳ ಸಮಯದಲ್ಲಿ ಅತಿಯಾದ ಐಯೋಡೀನ್ ಬಳಕೆಯನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ನಿಲ್ಲಿಸಿ:</strong> ನಿಮ್ಮ TPO ಆಟೋಆಂಟಿಬಾಡಿ ಮಟ್ಟಗಳು ಹೆಚ್ಚಿರುವಾಗ, ಕುರುಡಾಗಿ ಉನ್ನತ ಡೋಸೇಜ್‌ನ ಸಿಂಥೆಟಿಕ್ ಐಯೋಡೀನ್ ಸಪ್ಲಿಮೆಂಟ್‌ಗಳು, ಸಂಸ್ಕರಿಸದ ಕೆಲ್ಪ್ ಪೌಡರ್ (Kelp) ಅಥವಾ ವಾಣಿಜ್ಯ ಕಡಲಕಳೆ (Seaweed) ಸಾರಗಳನ್ನು ಸೇವಿಸಬೇಡಿ. ಸೆಲೇನಿಯಮ್ ಕೊರತೆಯಿರುವ, ಉರಿಯೂತದ ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಗೆ ಅತಿಯಾದ ಐಯೋಡೀನ್ ಅನ್ನು ನೀಡುವುದು ಉರಿಯೂತಕ್ಕೆ ತುಪ್ಪ ಸುರಿದಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ — ಇದು ಹೈಡ್ರೋಜನ್ ಪೆರಾಕ್ಸೈಡ್ ಉತ್ಪಾದನೆಯನ್ನು ತೀವ್ರಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಸ್ಥಳೀಯ ಆಟೋಇಮ್ಯೂನ್ ದಾಳಿಯನ್ನು ಮತ್ತಷ್ಟು ಕೆರಳಿಸುತ್ತದೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">The influence of selenium supplementation on postpartum thyroid status in pregnant women with thyroid peroxidase autoantibodies</div>
+        <div class="evidence-meta">Negro R, Greco G, Mangieri T, et al · <em>Journal of Clinical Endocrinology & Metabolism</em> · 2007 · PMID 17284630</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/17284630/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

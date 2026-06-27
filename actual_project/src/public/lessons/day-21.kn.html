@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 21 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 21 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 21: ದಿ ಪ್ಯೂರ್ ಸ್ಟಡಿ (The PURE Study) — ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಸೇವನೆಯು ಹೃದಯರಕ್ತನಾಳದ ಅಪಾಯಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಒಟ್ಟು ಮರಣ ಪ್ರಮಾಣಕ್ಕೆ (Total Mortality) ಕಾರಣವಾಗುವುದು</h1>
+    <p class="lesson-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · PMID 28864332</p>
+  </header>
+
+  <blockquote class="key-quote">ಸುಮಾರು ಅರ್ಧ ಶತಮಾನದವರೆಗೆ, ಸಾಂಸ್ಥಿಕ ಪೌಷ್ಟಿಕಾಂಶದ ಮಾರ್ಗಸೂಚಿಗಳು ಹೃದಯ ಕಾಯಿಲೆಗಳನ್ನು ತಡೆಗಟ್ಟಲು ಆಹಾರದಲ್ಲಿನ ಕೊಬ್ಬಿನ (Dietary Fat) ಸೇವನೆಯನ್ನು ಸೀಮಿತಗೊಳಿಸಲು ಮತ್ತು ಅವುಗಳ ಬದಲಿಗೆ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಬಳಸಲು ಸಾರ್ವಜನಿಕರನ್ನು ಒತ್ತಾಯಿಸುತ್ತಿದ್ದವು. ಆದಾಗ್ಯೂ, 2017 ರಲ್ಲಿ ಜಾಗತಿಕ ಸಾಂಕ್ರಾಮಿಕ ರೋಗಶಾಸ್ತ್ರದ (Epidemiological Landscape) ಈ ಸ್ಥಾಪಿತ ನಂಬಿಕೆಯು ಸಂಪೂರ್ಣವಾಗಿ ಬದಲಾಯಿತು. 5 ಖಂಡಗಳ 18 ದೇಶಗಳ 1,35,000 ಕ್ಕೂ ಹೆಚ್ಚು ವ್ಯಕ್ತಿಗಳ ಮೇಲೆ ನಡೆಸಲಾದ ಪ್ರಾಸ್ಪೆಕ್ಟಿವ್ ಅರ್ಬನ್ ರೂರಲ್ ಎಪಿಡೆಮಿಯಾಲಜಿ (PURE) ಅಧ್ಯಯನದ ಡೇಟಾವು <em>The Lancet</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದಾಗ, ಅದು ದಶಕಗಳಷ್ಟು ಹಳೆಯ ಪೌಷ್ಟಿಕಾಂಶದ ಸಿದ್ಧಾಂತಗಳನ್ನು ತಲೆಕೆಳಗಾಗಿಸಿತು. ಈ ಬೃಹತ್ ಡೇಟಾಸೆಟ್ ಒಂದು ಆಘಾತಕಾರಿ ಸತ್ಯವನ್ನು ಹೊರಹಾಕಿತು: ಅತಿಯಾದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಹೊಂದಿರುವ ಆಹಾರಗಳು ಒಟ್ಟು ಮರಣದ ಹೆಚ್ಚಿದ ಅಪಾಯದೊಂದಿಗೆ ಬಲವಾದ ಸಂಬಂಧವನ್ನು ಹೊಂದಿದ್ದವು, ಆದರೆ ಕೊಬ್ಬಿನ ಹೆಚ್ಚಿನ ಸೇವನೆಯು ಕಡಿಮೆ ಮರಣ ಪ್ರಮಾಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಆಹಾರದಲ್ಲಿ ಸೇರಿರುವ ಕೊಬ್ಬುಗಳು, ವಿಶೇಷವಾಗಿ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳು (Saturated Fat), ಹೃದಯ ಕಾಯಿಲೆ ಮತ್ತು ಅಕಾಲಿಕ ಮರಣಕ್ಕೆ ಮುಖ್ಯ ಕಾರಣ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ಜಾಗತಿಕವಾಗಿ ಕಲಿಸಲಾಗಿತ್ತು. ಈ "ಡಯಟ್-ಹಾರ್ಟ್ ಹೈಪೋಥೆಸಿಸ್" ಆಧಾರದ ಮೇಲೆ ಆರೋಗ್ಯ ಸಂಸ್ಥೆಗಳು ಇಡೀ ಜನಸಂಖ್ಯೆಗೆ ಕಡಿಮೆ ಕೊಬ್ಬಿನ, ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಆಹಾರವನ್ನು (Low-Fat, High-Carb Diet) ಅನುಸರಿಸಲು ಸಲಹೆ ನೀಡಿದವು. ಜನರು ಸಾಂಪ್ರದಾಯಿಕ ಅಡುಗೆ ಎಣ್ಣೆಗಳು, ಪೂರ್ಣ-ಕೊಬ್ಬಿನ ಡೈರಿ ಉತ್ಪನ್ನಗಳು ಮತ್ತು ಪ್ರಾಣಿ ಪ್ರೊಟೀನ್ ಅನ್ನು ತ್ಯಜಿಸಿ ಅವುಗಳ ಬದಲಿಗೆ ಸಂಸ್ಕರಿಸಿದ ಧಾನ್ಯಗಳು, ಧಾನ್ಯದ ಪದಾರ್ಥಗಳು (Cereals) ಮತ್ತು ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಸಂಸ್ಕರಿಸಿದ ಆಯ್ಕೆಗಳನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಲು ಪ್ರೋತ್ಸಾಹಿಸಲಾಯಿತು. ಕೊಬ್ಬಿಗೆ ಹೋಲಿಸಿದರೆ ಯಾವುದೇ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಮೂಲವು ನಮ್ಮ ರಕ್ತನಾಳಗಳಿಗೆ ಸುರಕ್ಷಿತವಾಗಿದೆ ಎಂಬ ತಪ್ಪು ಕಲ್ಪನೆಯಿಂದ ಈ ಸಲಹೆಗಳನ್ನು ನೀಡಲಾಗಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>ಆಗಸ್ಟ್ 2017 ರಲ್ಲಿ, <em>The Lancet</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಪ್ರಾಸ್ಪೆಕ್ಟಿವ್ ಅರ್ಬನ್ ರೂರಲ್ ಎಪಿಡೆಮಿಯಾಲಜಿ (PURE) ಅಧ್ಯಯನದ ಪ್ರಕಟಣೆಯು ಈ ಹಳೆಯ ಆಹಾರ ಕಲ್ಪನೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತಿರಸ್ಕರಿಸಿತು. ವಿಶ್ವದ ಪ್ರಮುಖ ಸಾಂಕ್ರಾಮಿಕ ರೋಗಶಾಸ್ತ್ರಜ್ಞರ ನೇತೃತ್ವದಲ್ಲಿ, ಈ ಸುದೀರ್ಘ ಅಧ್ಯಯನವು 18 ದೇಶಗಳ 35 ರಿಂದ 70 ವರ್ಷ ವಯಸ್ಸಿನ 1,35,335 ಭಾಗವಹಿಸುವವರ ಆಹಾರದ ಅಭ್ಯಾಸಗಳನ್ನು ಮತ್ತು ಅವರ ಕ್ಲಿನಿಕಲ್ ಫಲಿತಾಂಶಗಳನ್ನು ಸರಾಸರಿ 7.4 ವರ್ಷಗಳವರೆಗೆ ಸೂಕ್ಷ್ಮವಾಗಿ ಅಧ್ಯಯನ ಮಾಡಿತು.</p>
+      <p>ಈ ಬಹು-ದೇಶಗಳ ಡೇಟಾವು ಒಂದು ಸ್ಪಷ್ಟವಾದ ಸಂಬಂಧವನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು: ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಅತ್ಯಧಿಕವಾಗಿ ಸೇವಿಸುವ ವ್ಯಕ್ತಿಗಳು (ತಮ್ಮ ದೈನಂದಿನ ಶಕ್ತಿಯ ಸುಮಾರು 77% ರಷ್ಟನ್ನು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ನಿಂದ ಪಡೆಯುವವರು) ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಕಡಿಮೆ ಸೇವಿಸುವವರಿಗಿಂತ ಒಟ್ಟು ಮರಣದ ಅಪಾಯದಲ್ಲಿ 28% ರಷ್ಟು ಹೆಚ್ಚಳವನ್ನು ಹೊಂದಿದ್ದರು. ಇದಕ್ಕೆ ತದ್ವಿರುದ್ಧವಾಗಿ, ಆಹಾರದಲ್ಲಿ ಕೊಬ್ಬನ್ನು ಅತ್ಯಧಿಕವಾಗಿ ಸೇವಿಸುವ ಜನರಲ್ಲಿ (ಸುಮಾರು 35% ಶಕ್ತಿ ಕೊಬ್ಬಿನಿಂದ) ಒಟ್ಟು ಮರಣದ ಅಪಾಯವು 23% <em>ಕಡಿಮೆ</em> ಕಂಡುಬಂದಿದೆ. ಅತ್ಯಂತ ಪ್ರಮುಖವಾದ ವಿಷಯವೆಂದರೆ, ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಸೇವನೆಯು ಹೃದಯ ಕಾಯಿಲೆಗಳಿಂದ ಯಾವುದೇ ರಕ್ಷಣೆಯನ್ನು ನೀಡಲಿಲ್ಲ, ಮತ್ತು ಹೆಚ್ಚಿನ ಕೊಬ್ಬಿನ ಸೇವನೆಯು ಹೃದಯಾಘಾತ ಅಥವಾ ಹೃದಯ ಕಾಯಿಲೆಯಿಂದ ಆಗುವ ಸಾವಿನ ಅಪಾಯವನ್ನು ಹೆಚ್ಚಿಸಲಿಲ್ಲ. ಜಾಗತಿಕ ಪೌಷ್ಟಿಕಾಂಶದ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ವ್ಯವಸ್ಥಿತವಾಗಿ ಮರುಮೌಲ್ಯಮಾಪನ ಮಾಡುವುದು ಅತ್ಯಗತ್ಯ ಎಂಬುದನ್ನು ಈ ಅಧ್ಯಯನವು ಸ್ಪಷ್ಟವಾಗಿ ಒತ್ತಿಹೇಳಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಮತ್ತು ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಆಹಾರ ರಚನೆಯು ಮಾನವನ ದೀರ್ಘಾಯುಷ್ಯವನ್ನು ಹಾನಿಗೊಳಿಸುವ ಶಾರೀರಿಕ ಮಾರ್ಗಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಚಯಾಪಚಯ ಓವರ್‌ಲೋಡ್ (Chayapachaya Overload) ಮೇಲೆ ಆಧಾರಿತವಾಗಿವೆ:</p>
+      <ul><li><strong>ಊಟದ ನಂತರದ ಗ್ಲೈಸೆಮಿಕ್ ಏರಿಳಿತ:</strong> ದೈನಂದಿನ ಪೌಷ್ಟಿಕಾಂಶದ ಆಧಾರವಾಗಿ ಕೇವಲ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನೇ ಸೇವಿಸುವುದರಿಂದ ರಕ್ತದ ಗ್ಲೂಕೋಸ್ ಮಟ್ಟದಲ್ಲಿ (Blood Glucose) ನಿರಂತರ ಮತ್ತು ತೀವ್ರವಾದ ಏರಿಕೆ ಉಂಟಾಗುತ್ತದೆ. ಇದು ಮೇದೋಜೀರಕ ಗ್ರಂಥಿಯನ್ನು ನಿರಂತರವಾಗಿ ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದಲ್ಲಿ ಇನ್ಸುಲಿನ್ ಸ್ರವಿಸಲು ಒತ್ತಾಯಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ದೇಹವು ನಿರಂತರವಾಗಿ ಫ್ಯಾಟ್-ಸ್ಟೋರೇಜ್ ಮೋಡ್‌ನಲ್ಲಿ ಲಾಕ್ ಆಗುತ್ತದೆ.</li><li><strong>ಡಿ ನೋವೋ ಲಿಪೊಜೆನೆಸಿಸ್‌ನ ವೇಗವರ್ಧನೆ:</strong> ಕೋಶಗಳೊಳಗಿನ ಗ್ಲೈಕೋಜೆನ್ ನಿಕ್ಷೇಪಗಳು ಸಂಪೂರ್ಣವಾಗಿ ತುಂಬಿದಾಗ, ರಕ್ತದಲ್ಲಿ ಚಲಿಸುವ ಹೆಚ್ಚುವರಿ ಗ್ಲೂಕೋಸ್ ನೇರವಾಗಿ ಯಕೃತ್ತಿಗೆ ತಲುಪುತ್ತದೆ. ಅಲ್ಲಿ, <em>De Novo</em> ಲಿಪೊಜೆನೆಸಿಸ್ ಪ್ರಕ್ರಿಯೆಯ ಮೂಲಕ, ಯಕೃತ್ತು ಹೆಚ್ಚುವರಿ ಪಿಷ್ಟವನ್ನು ಸ್ಯಾಚುರೇಟೆಡ್ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ ಮತ್ತು ಅವುಗಳನ್ನು ವಿಎಲ್‌ಡಿಎಲ್ (VLDL) ಕಣಗಳಾಗಿ ಪ್ಯಾಕ್ ಮಾಡುತ್ತದೆ, ಇದು ಆಂತರಿಕ ವಿಸರಲ್ ಕೊಬ್ಬು ಶೇಖರಣೆಯಾಗಲು ಮತ್ತು ಫ್ಯಾಟಿ ಲಿವರ್‌ಗೆ ಕಾರಣವಾಗುತ್ತದೆ.</li><li><strong>ಅಥೆರೋಜೆನಿಕ್ ಲಿಪಿಡ್ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಬದಲಾವಣೆ:</strong> ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ಹೆಚ್ಚಾಗಿರುವ ಆಹಾರಗಳು ರಕ್ತದಲ್ಲಿನ ಲಿಪಿಡ್‌ಗಳ ರಚನೆಯನ್ನು ಕೆಡಿಸುತ್ತವೆ. ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಸೇವನೆಯು ರಕ್ಷಣೆ ನೀಡುವ ಎಚ್‌ಡಿಎಲ್ (HDL) ಕೊಲೆಸ್ಟ್ರಾಲ್ ಮಟ್ಟವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಫಾಸ್ಟಿಂಗ್ ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ರಕ್ತನಾಳಗಳ ಹಾನಿಗೆ ಕಾರಣವಾಗುವ ಅಪಾಯಕಾರಿ ಅಥೆರೋಜೆನಿಕ್ ಲಿಪಿಡ್ ಕಣಗಳನ್ನು ವಿಸ್ತರಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಆಧಾರಿತ ಮರಣ ಪ್ರಮಾಣ ಹೆಚ್ಚಾಗಲು ಮೂಲ ಕಾರಣವೆಂದರೆ ಚೀಪ್ ಕ್ಯಾಲೋರಿ ಮೂಲಗಳಾಗಿ ಸಂಸ್ಕರಿಸಿದ ಧಾನ್ಯಗಳು ಮತ್ತು ಕೈಗಾರಿಕಾ ಪಿಷ್ಟಗಳ ಮೇಲೆ ಆಧುನಿಕ ಸಮಾಜವು ವಿಪರೀತವಾಗಿ ಅವಲಂಬಿತವಾಗಿರುವುದೇ ಆಗಿದೆ.</p>
+      <ul><li><strong>ಅಗತ್ಯ ಪೋಷಕಾಂಶಗಳ ಕೊರತೆ:</strong> ಜನರು ಕಡಿಮೆ ಕೊಬ್ಬಿನ ನಿಯತಾಂಕಗಳ ಮೇಲೆ ಮಾತ್ರ ಹೆಚ್ಚಿನ ಗಮನ ಹರಿಸಿದಾಗ, ಅವರು ತಮ್ಮ ತಟ್ಟೆಯಿಂದ ಅಗತ್ಯವಿರುವ ಪ್ರೊಟೀನ್‌ಗಳನ್ನು ಮತ್ತು ಕೊಬ್ಬಿನಲ್ಲಿ ಕರಗುವ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶಗಳನ್ನು (ವಿಟಮಿನ್ ಎ, ಡಿ, ಎ, ಕೆ) ಅನಿವಾರ್ಯವಾಗಿ ದೂರ ಮಾಡಿಕೊಳ್ಳುತ್ತಾರೆ, ಇದು ದೇಹದಲ್ಲಿ ತೀವ್ರವಾದ ಆಂತರಿಕ ಲೋಪಗಳಿಗೆ ಕಾರಣವಾಗುತ್ತದೆ.</li><li><strong>ಸಾಂಸ್ಥಿಕ ಅಂಧಬಿಂದು (Institutional Blind Spot):</strong> ಪ್ರಮಾಣಿತ ತಡೆಗಟ್ಟುವಿಕೆ ತಪಾಸಣೆಗಳು ಕೇವಲ ಒಟ್ಟು ಎಲ್‌ಡಿಎಲ್-ಕೊಲೆಸ್ಟ್ರಾಲ್ ಮಟ್ಟಗಳ ಮೇಲೆ ಮಾತ್ರ ಗಮನ ಹರಿಸುತ್ತವೆ, ಆದರೆ ಗ್ಲೈಸೆಮಿಕ್ ವ್ಯತ್ಯಾಸ ಅಥವಾ ಟ್ರೈಗ್ಲಿಸರೈಡ್-ಟು-ಎಚ್‌ಡಿಎಲ್ ಅನುಪಾತದಂತಹ ಒಟ್ಟು ಮೆಟಬಾಲಿಕ್ ಸೂಚಕಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸುತ್ತವೆ, ಆದ್ದರಿಂದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳಿಂದ ಜರುಗುವ ರಕ್ತನಾಳಗಳ ಹಾನಿಯು ಪತ್ತೆಯಾಗದೆ ಮುಂದುವರಿಯುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ಮಾನವ ದೇಹವು ಅತಿಯಾದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಲೋಡ್‌ಗಳ ಮೇಲೆ ಸರಿಯಾಗಿ ಅಭಿವೃದ್ಧಿ ಹೊಂದಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬ ಬಲವಾದ ಡೇಟಾ-ಚಾಲಿತ ಪುರಾವೆಗಳನ್ನು ಪ್ಯೂರ್ (PURE) ಅಧ್ಯಯನವು ಒದಗಿಸಿದೆ. ದಶಕಗಳ ಕಾಲ, ಕೊಬ್ಬಿನ ಬಗ್ಗೆ ಇದ್ದ ಭಯವು ಜಾಗತಿಕ ಮಟ್ಟದಲ್ಲಿ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ಅತಿಯಾದ ಸೇವನೆಗೆ ಕಾರಣವಾಯಿತು, ಇದು ಆಂತರಿಕ ಕೋಶಗಳ ಆರೋಗ್ಯವನ್ನು ದೆಬ್ಬೆಹಾಕಿತು. ನಿಜವಾದ ಮೆಟಬಾಲಿಕ್ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವಕ್ಕಾಗಿ ಕೇವಲ ಕೊಬ್ಬಿನ ಸಿದ್ಧಾಂತಗಳನ್ನು ದಾಟಿ ಯೋಚಿಸಬೇಕು ಮತ್ತು ಆರೋಗ್ಯವು ಗ್ಲೈಸೆಮಿಕ್ ನಿಯಂತ್ರಣದ ಮೂಲಕ ಮಾತ್ರ ನಿರ್ವಹಿಸಲ್ಪಡುತ್ತದೆ ಎಂಬುದನ್ನು ಗ್ರಹಿಸಬೇಕು. ಚಯಾಪಚಯ ಆರೋಗ್ಯವನ್ನು ಬಲಪಡಿಸಲು, ನಾವು ಸಂಸ್ಕರಿಸಿದ, ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಆಯ್ಕೆಗಳನ್ನು ಬಿಟ್ಟು, ನಮ್ಮ ದೇಹವು ಯಾವ ವಿಕಾಸದ ಮೂಲಕ ಅಭಿವೃದ್ಧಿ ಹೊಂದಿದೆಯೋ ಆ ನೈಸರ್ಗಿಕ ಸಂಪೂರ್ಣ ಆಹಾರಗಳತ್ತ ಮರಳಬೇಕು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಒಟ್ಟು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಹೊರೆಯನ್ನು ನಿಯಂತ್ರಿಸಿ:</strong> ನಿಮ್ಮ ದೈನಂದಿನ ಆಹಾರದ ವಿಮರ್ಶೆ ಮಾಡಿ, ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ನಿಮ್ಮ ಒಟ್ಟು ಶಕ್ತಿಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಆಕ್ರಮಿಸದಂತೆ ನೋಡಿಕೊಳ್ಳಿ. ಸಂಸ್ಕರಿಸಿದ ಪಿಷ್ಟಗಳು ಅಥವಾ ಹಿಟ್ಟಿನ ಧಾನ್ಯಗಳು ನಿಮ್ಮ ದೈನಂದಿನ ಕ್ಯಾಲೋರಿಗಳ 50% ಕ್ಕಿಂತ ಹೆಚ್ಚು ಇರದಂತೆ ಜಾಗ್ರತೆ ವಹಿಸಿ.</li><li><strong>ನಾರಿನಂಶವಿರುವ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡಿ:</strong> ಮೈದಾದಿಂದ ಮಾಡಿದ ಸಂಸ್ಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು (ವೈಟ್ ಬ್ರೆಡ್, ಸಂಸ್ಕರಿಸಿದ ಪಾಸ್ತಾ, ರಿಫೈನ್ಡ್ ಬೇಕರಿ ಉತ್ಪನ್ನಗಳು) ಸಂಪೂರ್ಣವಾಗಿ ಪಕ್ಕಕ್ಕೆ ತಳ್ಳಿ, ಅವುಗಳ ಬದಲಿಗೆ ನಾರಿನಂಶ (Fiber) ಮತ್ತು ಪೋಷಕಾಂಶಗಳು ಅಧಿಕವಾಗಿರುವ ಹಸಿರು ಎಲೆಗಳ ತರಕಾರಿಗಳು, ಕ್ರೂಸಿಫೆರಸ್ ತರಕಾರಿಗಳು ಮತ್ತು ಗೆಡ್ಡೆಗೆಣಸುಗಳನ್ನು ಆರಿಸಿ.</li><li><strong>ನೈಸರ್ಗಿಕ ಸಂಪೂರ್ಣ ಕೊಬ್ಬನ್ನು ಆಹಾರದಲ್ಲಿ ಸೇರಿಸಿ:</strong> "ಲೋ-ಫ್ಯಾಟ್" ಅಥವಾ "ಸ್ಕಿಮ್ಡ್" ಸಂಸ್ಕರಿಸಿದ ಆಹಾರಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸಿ. ನಿಮ್ಮ ಭೋಜನದಲ್ಲಿ ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಸಂಪೂರ್ಣ ಕೊಬ್ಬನ್ನು ಸೇರಿಸಿ, ಉದಾಹರಣೆಗೆ ಆವಕಾಡೊಗಳು, ಎಕ್ಸ್ಟ್ರಾ ವರ್ಜಿನ್ ಆಲಿವ್ ಆಯಿಲ್, ಮೊಟ್ಟೆಗಳು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಪೂರ್ಣ-ಕೊಬ್ಬಿನ ಡೈರಿ ಉತ್ಪನ್ನಗಳು.</li><li><strong>ಟ್ರೈಗ್ಲಿಸರೈಡ್-ಟು-ಎಚ್‌ಡಿಎಲ್ ಅನುಪಾತವನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡಿ:</strong> ನಿಮ್ಮ ಬ್ಲಡ್ ರಿಪೋರ್ಟ್‌ಗಳಲ್ಲಿ ಕೇವಲ ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಸಂಖ್ಯೆಗಳನ್ನು ಮಾತ್ರ ನೋಡಬೇಡಿ. ಇನ್ಸುಲಿನ್ ಸೂಕ್ಷ್ಮತೆಯ ಸೂಚಕವಾಗಿ ನಿಮ್ಮ ಫಾಸ್ಟಿಂಗ್ ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳು Thread ಮತ್ತು ಎಚ್‌ಡಿಎಲ್ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ, ಇದರ ಆರೋಗ್ಯಕರ ಅನುಪಾತವು 2.0 ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇರಬೇಕು.</li><li><strong>ಶಕ್ತಿಯ ಅವಶ್ಯಕತೆಗಳನ್ನು ವೈಯಕ್ತಿಕವಾಗಿ ಹೊಂದಿಸಿಕೊಳ್ಳಿ:</strong> ನಿಮ್ಮ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಸೇವನೆಯನ್ನು ನಿಮ್ಮ ಶಾರೀರಿಕ ಚಟುವಟಿಕೆಯ ಮಟ್ಟಗಳು ಮತ್ತು ಪ್ರಸ್ತುತ ಮೆಟಬಾಲಿಕ್ ಪ್ರೊಫೈಲ್‌ಗೆ ಅನುಗುಣವಾಗಿ ಮಾರ್ಪಡಿಸಿಕೊಳ್ಳಿ. ಕುಳಿತುಕೊಳ್ಳುವ ಜೀವನಶೈಲಿ ಇರುವ ವ್ಯಕ್ತಿಗೆ ಶಕ್ತಿಯ ಸಮತೋಲನವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು, ಚುರುಕಾಗಿರುವ ವ್ಯಕ್ತಿಗಿಂತ ಅತ್ಯಂತ ಕಡಿಮೆ ಪಿಷ್ಟದ ಅವಶ್ಯಕತೆ ಇರುತ್ತದೆ ಎಂಬುದನ್ನು ಗ್ರಹಿಸಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Associations of fats and carbohydrate intake with cardiovascular disease and mortality in 18 countries from five continents (PURE): a prospective cohort study</div>
+        <div class="evidence-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · 2017 · PMID 28864332</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/28864332/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

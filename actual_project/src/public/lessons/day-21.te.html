@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 21 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 21 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 21: ప్యూర్ స్టడీ (The PURE Study) — అధిక కార్బోహైడ్రేట్ ఆహారం వల్ల మొత్తం మరణాల ముప్పు పెరగడం మరియు గుండె జబ్బులతో దాని సంబంధం</h1>
+    <p class="lesson-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · PMID 28864332</p>
+  </header>
+
+  <blockquote class="key-quote">దాదాపు అర్ధ శతాబ్ద కాలంగా, అంతర్జాతీయ పోషకాహార మార్గదర్శకాలు గుండె జబ్బులను నివారించడానికి ఆహారంలో కొవ్వులను (Dietary Fat) పరిమితం చేయాలని మరియు వాటి స్థానంలో కార్బోహైడ్రేట్లను ఎక్కువగా తీసుకోవాలని ప్రజలను నిరంతరం ప్రేరేపించాయి. అయితే, 2017లో ప్రపంచ మహమ్మారి విజ్ఞాన శాస్త్రంలో (Epidemiological Landscape) ఒక ఊహించని మార్పు వచ్చింది. 5 ఖండాలలోని 18 దేశాలకు చెందిన 1,35,000 కంటే ఎక్కువ మంది వ్యక్తులపై జరిపిన ప్రోస్పెక్టివ్ అర్బన్ రూరల్ ఎపిడెమియాలజీ (PURE) అధ్యయనం యొక్క డేటా <em>The Lancet</em> జర్నల్‌లో ప్రచురించబడినప్పుడు, అది దశాబ్దాల నాటి నమ్మకాలను తిరగరాసింది. ఈ భారీ డేటాసెట్ ఒక దిగ్భ్రాంతికరమైన వాస్తవాన్ని వెలుగులోకి తెచ్చింది: అధిక కార్బోహైడ్రేట్ లోడ్ ఉన్న ఆహారాలు మొత్తం మరణాల (Total Mortality) ముప్పుతో బలమైన సంబంధాన్ని కలిగి ఉన్నాయి, అదే సమయంలో ఆహారంలో మొత్తం కొవ్వుల వినియోగం తక్కువ మరణాల రేటుతో ముడిపడి ఉంది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ఆహారంలో ఉండే కొవ్వులు, ముఖ్యంగా సంతృప్త కొవ్వులు (Saturated Fat), గుండె జబ్బులకు మరియు అకాల మరణాలకు ప్రధాన కారణమని ప్రజలకు విశ్వవ్యాప్తంగా బోధించబడింది. ఈ "డైట్-హార్ట్ హైపోథెసిస్" ఆధారంగానే ఆరోగ్య సంస్థలు జనాభా మొత్తాన్ని తక్కువ కొవ్వు, ఎక్కువ కార్బోహైడ్రేట్లు ఉండే ఆహారాన్ని (Low-Fat, High-Carb Diet) తీసుకోమని సిఫార్సు చేశాయి. సాంప్రదాయ వంట నూనెలు, పూర్తి కొవ్వు గల డైరీ ఉత్పత్తులు మరియు జంతు ప్రోటీన్లను పక్కన పెట్టి, వాటి స్థానంలో రిఫైన్డ్ ధాన్యాలు, సీరియల్స్ మరియు లో-ఫ్యాట్ ప్రాసెస్డ్ ప్రత్యామ్నాయాలను ఎంచుకోవాలని ప్రజలను ప్రోత్సహించారు. కొవ్వుల కంటే కార్బోహైడ్రేట్లు ఏవైనా సరే మన రక్తనాళాలకు సురక్షితమైనవనే తప్పుడు భావనతో ఈ సలహాలు ఇవ్వబడ్డాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>ఆగష్టు 2017లో, <em>The Lancet</em> జర్నల్‌లో ప్రోస్పెక్టివ్ అర్బన్ రూరల్ ఎపిడెమియాలజీ (PURE) అధ్యయనం ప్రచురించబడటంతో ఈ పాత ఆహార సిద్ధాంతం పూర్తిగా వీగిపోయింది. ప్రపంచ ప్రసిద్ధ ఎపిడెమియాలజిస్టుల నేతృత్వంలో జరిగిన ఈ విస్తృత కోహోర్ట్ అధ్యయనం, 18 దేశాలలోని 35 నుండి 70 సంవత్సరాల వయస్సు గల 1,35,335 మంది పాల్గొనేవారి ఆహారపు అలవాట్లను మరియు వారి క్లినికల్ ఫలితాలను సగటున 7.4 సంవత్సరాల పాటు నిశితంగా పరిశీలించింది.</p>
+      <p>ఈ బహుళ-దేశాల డేటా ఒక స్పష్టమైన సంబంధాన్ని బహిర్గతం చేసింది: కార్బోహైడ్రేట్లను అత్యధికంగా తీసుకునే వ్యక్తులలో (తమ దైనందిన శక్తిలో దాదాపు 77% కార్బోహైడ్రేట్ల నుండి పొందే వారు) కార్బోహైడ్రేట్లను తక్కువగా తీసుకునే వారితో పోలిస్తే మొత్తం మరణాల ప్రమాదం 28% ఎక్కువగా ఉందని తేలింది. దీనికి విరుద్ధంగా, ఆహారంలో కొవ్వులను ఎక్కువగా తీసుకునే వారిలో (దాదాపు 35% శక్తి కొవ్వుల నుండి) మొత్తం మరణాల ముప్పు 23% <em>తక్కువగా</em> ఉన్నట్లు కనుగొనబడింది. అన్నింటికంటే ముఖ్యమైన విషయం ఏమిటంటే, అధిక కార్బోహైడ్రేట్ల వినియోగం గుండె జబ్బుల నుండి ఎటువంటి రక్షణను ఇవ్వలేదు, అలాగే ఎక్కువ కొవ్వు తీసుకోవడం వల్ల గుండెపోటు లేదా గుండె జబ్బుల మరణాల ముప్పు పెరగలేదు. గ్లోబల్ పోషకాహార మార్గదర్శకాలను వ్యవస్థాగతంగా పునఃసమీక్షించాల్సిన అవసరం ఉందని ఈ అధ్యయనం స్పష్టంగా నొక్కి చెప్పింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>అధిక కార్బోహైడ్రేట్ మరియు తక్కువ కొవ్వు గల ఆహార నిర్మాణం మానవ దీర్ఘాయువును దెబ్బతీసే శారీరక మార్గాలు పూర్తిగా మెటబాలిక్ ఓవర్‌లోడ్ (Chayapachaya Adhibharam) పై ఆధారపడి ఉంటాయి:</p>
+      <ul><li><strong>పోస్ట్‌ప్రాండియల్ గ్లైసిమిక్ క్యాస్కేడ్:</strong> దైనందిన పోషకాహారానికి పునాదిగా కేవలం కార్బోహైడ్రేట్లనే తీసుకోవడం వల్ల రక్తంలోని గ్లూకోజ్ స్థాయిలలో (Blood Glucose) నిరంతరం మరియు తీవ్రమైన పెరుగుదల ఏర్పడుతుంది. ఇది ప్యాంక్రియాస్‌ను నిరంతరం అధిక మొత్తంలో ఇన్సులిన్‌ను విడుదల చేసేలా బలవంతం చేస్తుంది, దీనివల్ల శరీరం ఎల్లప్పుడూ ఫ్యాట్-స్టోరేజ్ మోడ్‌లో లాక్ అయిపోతుంది.</li><li><strong>డి నోవో లిపోజెనెసిస్ వేగవంతం కావడం:</strong> కణాలలోని గ్లైకోజెన్ నిల్వలు పూర్తిగా నిండిపోయినప్పుడు, రక్తంలో తిరిగే అదనపు గ్లూకోజ్ నేరుగా కాలేయానికి చేరుతుంది. అక్కడ, <em>De Novo</em> లిపోజెనెసిస్ ప్రక్రియ ద్వారా, కాలేయం అదనపు పిండి పదార్థాలను సంతృప్త ఫ్యాటీ యాసిడ్లుగా మారుస్తుంది మరియు వాటిని విఎల్డిఎల్ (VLDL) కణాలుగా ప్యాక్ చేస్తుంది, ఇది అంతర్గత విసరల్ కొవ్వు పేరుకుపోవడానికి మరియు ఫ్యాటీ లివర్‌కు దారితీస్తుంది.</li><li><strong>అథెరోజెనిక్ లిపిడ్ ప్రొఫైల్ మార్పు:</strong> కార్బోహైడ్రేట్లు ఎక్కువగా ఉండే ఆహారాలు రక్తంలోని లిపిడ్ల నిర్మాణాన్ని దెబ్బతీస్తాయి. అధిక కార్బోహైడ్రేట్ల వినియోగం రక్షణ నిచ్చే హెచ్‌డీఎల్ (HDL) కొలెస్ట్రాల్ స్థాయిలను తగ్గిస్తుంది మరియు ఫాస్టింగ్ ట్రైగ్లిసరైడ్లను పెంచుతుంది, రక్తనాళాల నష్టానికి కారణమయ్యే ప్రమాదకరమైన అథెరోజెనిక్ లిపిడ్ కణాలను విస్తరింపజేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>కార్బోహైడ్రేట్ ఆధారిత మరణాల రేటు పెరగడానికి మూల కారణం చౌకైన కేలరీల వనరులుగా రిఫైన్డ్ ధాన్యాలు మరియు ఇండస్ట్రియల్ పిండి పదార్థాలపై ఆధునిక సమాజం విపరీతంగా ఆధారపడటమే.</p>
+      <ul><li><strong>ఆవశ్యక పోషకాల కొరత:</strong> ప్రజలు తక్కువ కొవ్వు గల పారామితులపై మాత్రమే ఎక్కువ శ్రద్ధ పెట్టినప్పుడు, వారు తమ పళ్ళెం నుండి అవసరమైన ప్రోటీన్లను మరియు కొవ్వులో కరిగే సూక్ష్మపోషకాలను (విటమిన్లు A, D, E, K) అనివార్యంగా దూరం చేసుకుంటారు, ఇది శరీరంలో తీవ్రమైన అంతర్గత లోపాలకు దారితీస్తుంది.</li><li><strong>వ్యవస్థాగత అంధబిందువు (Institutional Blind Spot):</strong> ప్రామాణిక నివారణ తనిఖీలు కేవలం మొత్తం ఎల్‌డీఎల్-కొలెస్ట్రాల్ స్థాయిలపైనే దృష్టి పెడతాయి, కానీ గ్లైసిమిక్ వైవిధ్యం లేదా ట్రైగ్లిసరైడ్-టు-హెచ్‌డీఎల్ నిష్పత్తి వంటి మొత్తం మెటబాలిక్ సూచికలను పట్టించుకోవు, అందువల్ల కార్బోహైడ్రేట్ల వల్ల జరిగే రక్తనాళాల నష్టం గుర్తించబడకుండా కొనసాగుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మానవ శరీరం అధిక కార్బోహైడ్రేట్ లోడ్లపై సరిగ్గా వృద్ధి చెందలేదనే బలమైన డేటా-ఆధారిత ఆధారాలను ప్యూర్ (PURE) అధ్యయనం అందించింది. దశాబ్దాలుగా, కొవ్వుల పట్ల ఉన్న భయం ప్రపంచవ్యాప్తంగా కార్బోహైడ్రేట్ల అధిక వినియోగానికి దారితీసింది, ఇది అంతర్గత సెల్యులార్ ఆరోగ్యాన్ని దెబ్బతీసింది. నిజమైన మెటబాలిక్ స్థితిస్థాపకత కోసం కేవలం కొవ్వు సిద్ధాంతాలను దాటి ఆలోచించాలి మరియు ఆరోగ్యం గ్లైసిమిక్ నియంత్రణ ద్వారా మాత్రమే నిర్వహించబడుతుందని గ్రహించాలి. మెటబాలిక్ ఆరోగ్యాన్ని బలోపేతం చేయడానికి, మనం ప్రాసెస్ చేసిన, తక్కువ కొవ్వు గల ప్రత్యామ్నాయాలను వీడి, మన శరీరం ఏ పరిణామ క్రమం ద్వారా అభివృద్ధి చెందిందో ఆ సహజమైన సంపూర్ణ ఆహారాల వైపు మళ్లాలి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>మొత్తం కార్బోహైడ్రేట్ భారాన్ని నియంత్రించండి:</strong> మీ రోజువారీ ఆహారాన్ని సమీక్షించుకోండి, కార్బోహైడ్రేట్లు మీ మొత్తం శక్తిని పూర్తిగా ఆక్రమించకుండా చూసుకోండి. రిఫైన్డ్ పిండి పదార్థాలు లేదా ప్రాసెస్ చేసిన ధాన్యాలు మీ రోజువారీ కేలరీలలో 50% కంటే ఎక్కువ ఉండకుండా జాగ్రత్త వహించండి.</li><li><strong>ఫైబర్ కలిగిన కార్బోహైడ్రేట్లకు ప్రాధాన్యత ఇవ్వండి:</strong> మైదాతో చేసిన ప్రాసెస్డ్ కార్బోహైడ్రేట్లను (వైట్ బ్రెడ్, ప్రాసెస్డ్ పాస్తా, రిఫైన్డ్ బేకరీ ఉత్పత్తులు) పూర్తిగా పక్కన పెట్టి, వాటి స్థానంలో ఫైబర్ మరియు పోషకాలు ఎక్కువగా ఉండే ఆకుకూరలు, కూరగాయలు మరియు దుంపలను ఎంచుకోండి.</li><li><strong>సహజమైన సంపూర్ణ కొవ్వులను ఆహారంలో చేర్చండి:</strong> "లో-ఫ్యాట్" లేదా "స్కిమ్డ్" ప్రాసెస్డ్ ఆహారాలను ఎంచుకోవడం ఆపండి. మీ భోజనంలో అధిక నాణ్యత గల సంపూర్ణ కొవ్వులను చేర్చండి, ఉదాహరణకు అవకాడోలు, ఎక్స్‌ట్రా వర్జిన్ ఆలివ్ ఆయిల్, గుడ్లు మరియు సాంప్రదాయ పూర్తి కొవ్వు గల డైరీ ఉత్పత్తులు.</li><li><strong>ట్రైగ్లిసరైడ్-టు-హెచ్‌డీఎల్ నిష్పత్తిని అంచనా వేయండి:</strong> మీ బ్లడ్ రిపోర్టులలో కేవలం మొత్తం కొలెస్ట్రాల్ నంబర్లను మాత్రమే చూడకండి. ఇన్సులిన్ సున్నితత్వానికి సూచికగా మీ ఫాస్టింగ్ ట్రైగ్లిసరైడ్లు మరియు హెచ్‌డీఎల్ కొలెస్ట్రాల్‌ను పర్యవేక్షించండి, దీని ఆరోగ్యకరమైన నిష్పత్తి 2.0 లేదా అంతకంటే తక్కువగా ఉండాలి.</li><li><strong>శక్తి అవసరాలను వ్యక్తిగతీకరించుకోండి:</strong> మీ కార్బోహైడ్రేట్ వినియోగాన్ని మీ శారీరక శ్రమ స్థాయిలు మరియు ప్రస్తుత మెటబాలిక్ ప్రొఫైల్‌కు అనుగుణంగా మార్చుకోండి. ఒక నిశ్చల జీవనశైలి ఉన్న వ్యక్తికి శక్తి సమతుల్యతను కాపాడుకోవడానికి, చురుగ్గా ఉండే వ్యక్తి కంటే చాలా తక్కువ పిండి పదార్థాలు అవసరమవుతాయని గ్రహించండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Associations of fats and carbohydrate intake with cardiovascular disease and mortality in 18 countries from five continents (PURE): a prospective cohort study</div>
+        <div class="evidence-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · 2017 · PMID 28864332</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/28864332/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

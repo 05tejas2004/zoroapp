@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 31 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 31 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 31: ఎపిజెనెటిక్ మిథైలేషన్ కాస్కేడ్స్ — గ్లైసిమిక్ హెచ్చుతగ్గులు మరియు సూక్ష్మపోషకాల లోపం జీన్ ఎక్స్‌ప్రెషన్‌ను మారుస్తూ వంశపారపర్య మెటబాలిక్ లోపాలను ఎలా లాక్ చేస్తాయి</h1>
+    <p class="lesson-meta">El-Osta A, Brasacchio D, Yao D, et al. / Cooper ME, et al · <em>The Journal of Experimental Medicine</em> · PMID 18809715</p>
+  </header>
+
+  <blockquote class="key-quote">తరతరాలుగా, ప్రజా ఆరోగ్య సంస్థలు మరియు సాంప్రదాయ ఎండోక్రినాలజీ విభాగాలు టైప్ 2 మధుమేహాన్ని మరియు మెటబాలిక్ పతనాన్ని కేవలం నియతివాద జన్యుశాస్త్ర (Deterministic Genetics) కోణం నుండి మాత్రమే చూశాయి. ఊబకాయం మరియు రక్తనాళాల వైఫల్యాలు అనేవి పూర్వీకుల DNA బ్లూప్రింట్ నుండి నేరుగా సంక్రమించే మార్చలేని విధి అని కుటుంబాలకు బోధించేవి. అయితే, పరిశోధకులు క్రోమాటిన్ (Chromatin) చుట్టూ ఉండే అస్థిర బయోకెమికల్ వాతావరణాన్ని ట్రాక్ చేసినప్పుడు మాలిక్యులర్ బయాలజీలో ఒక చారిత్రాత్మక విప్లవం వచ్చింది. 2008లో <em>The Journal of Experimental Medicine</em> లో ప్రచురించబడిన ఒక మైలురాయి లాంటి ఎపిజెనెటిక్స్ అధ్యయనం మెటబాలిక్ అనువంశికతపై మన అవగాహనను పూర్తిగా మార్చేసింది. రక్తంలో చక్కెర తాత్కాలికంగా విపరీతంగా పెరిగినప్పుడు (Glucose Spikes) కణాల జ్ఞాపకశక్తి (Cell Memory) ఎలా మారుతుందో మ్యాపింగ్ చేయడం ద్వారా, గ్లైసిమిక్ హెచ్చుతగ్గులు క్రోమాటిన్‌పై శాశ్వతమైన, హానికరమైన రసాయన గుర్తులను వదిలివేస్తాయని పరిశోధకులు నిరూపించారు—ఇది DNA కోడ్‌లోని ఒక్క అక్షరాన్ని కూడా మార్చకుండా, నాన్-డిటర్మినిస్టిక్ ఎపిజెనెటిక్ మిథైలేషన్ (Epigenetic Methylation) ద్వారా జీన్ ఎక్స్‌ప్రెషన్‌ను మారుస్తూ కణజాలాలను తీవ్ర శారీరక క్షీణతలోకి లాక్ చేస్తుందని సాక్ష్యాధారాలతో నిరూపించారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>మెటబాలిక్ ఆరోగ్య సమస్యలు అనేవి కేవలం జీవనశైలి వైఫల్యాల వల్ల లేదా పూర్తిగా పుట్టుకతో వచ్చే జన్యుపరమైన విధి వల్ల మాత్రమే సంభవిస్తాయని ప్రజలకు సాంప్రదాయకంగా బోధించబడింది. ఒక కుటుంబ వంశావళిలో గుండె జబ్బులు లేదా మధుమేహం ఎక్కువగా ఉన్నప్పుడు, దానిని కేవలం జన్యుపరమైన దురదృష్టంగానే చిత్రించేవారు. రోజువారీ మెటబాలిక్ మార్పులతో సంబంధం లేకుండా, DNA అనేది దీర్ఘకాలిక శరీర తత్వాన్ని శాసించే ఒక స్థిరమైన, మార్చలేని హార్డ్ డ్రైవ్ అని ప్రజలు నమ్మేలా చేశారు. ఇది ఒక రకమైన వైద్య నిరాశావాదాన్ని సృష్టించింది. కానీ, ప్రజలు ప్రతిరోజూ ఎదుర్కొనే బ్లడ్ గ్లూకోజ్ స్పైక్‌లు మరియు వారు తీసుకునే సూక్ష్మపోషకాల ఎంపికలు ఒక డైనమిక్ జీవసంబంధమైన పెన్‌లా పనిచేస్తాయనే సత్యం వారికి ఎప్పుడూ చెప్పబడలేదు. ఈ పెన్ వారి కణాల క్రోమాటిన్ నిర్మాణంపై మరియు వారి భవిష్యత్తు పిల్లలపై నేరుగా వినాశకరమైన జీన్ సంతకాలను చురుగ్గా రాయడం, తుడవడం మరియు లాక్ చేయడం వంటి పనులను చేస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2008లో, <em>The Journal of Experimental Medicine</em> లో ప్రచురించబడిన ఒక అద్భుతమైన మాలిక్యులర్ పరిశోధన, రక్తనాళాల మరియు మెటబాలిక్ జ్ఞాపకశక్తి (<strong>Hyperglycemic Memory</strong>) వెనుక దాగి ఉన్న ఎపిజెనెటిక్ యంత్రాంగాన్ని పూర్తిగా బయటపెట్టింది. ప్రముఖ ఎపిజెనెటిక్ పరిశోధకుల నేతృత్వంలో సాగిన ఈ అధ్యయనం, తాత్కాలిక, వేగవంతమైన గ్లూకోజ్ స్పైక్‌లకు గురైన మానవ ఎండోథెలియల్ కణాలను విశ్లేషించడానికి క్రోమాటిన్ ఇమ్యునోప్రెసిపిటేషన్‌ను ఉపయోగించింది.</p>
+      <p>ఈ పరిశోధన డేటా <strong>హైపర్‌గ్లైసిమిక్ మెమరీ</strong> అని పిలిచే ఒక ప్రమాదకరమైన జీవసంబంధ దృగ్విషయాన్ని వెల్లడించింది. కణాలు రక్తంలో చక్కెర తీవ్ర ఉల్బణానికి గురైనప్పుడు, అది మైటోకాండ్రియాలో ఆక్సిడేటివ్ ఒత్తిడి యొక్క భారీ అలను ప్రేరేపిస్తుంది. ముక్త రాడికల్స్ (Free Radicals) యొక్క ఈ పేలుడు నేరుగా ఒక ముఖ్యమైన రక్షణ హისტోన్-మార్పు ఎంజైమ్‌ను అణిచివేస్తుంది. దీని ప్రత్యక్ష పరిణామంగా, కణాలు ఒక నిర్దిష్ట క్రోమాటిన్ గుర్తు యొక్క నిరంతర పెరుగుదలను ఎదుర్కొంటాయి: అత్యంత వినాశకరమైన, వాపును కలిగించే NF-kB జీన్ యొక్క ప్రమోటర్ ప్రాంతంపై <strong>హისტోన్ 3 లైసిన్ 4 మిథైలేషన్ (H3K4me1)</strong> పేరుకుపోవడం.</p>
+      <p>ఆశ్చర్యకరంగా, బ్లడ్ గ్లూకోజ్ స్థాయిలను పూర్తిగా సాధారణ, ఆరోగ్యకరమైన బేస్‌లైన్‌కు తీసుకువచ్చిన తర్వాత కూడా, వాపును కలిగించే ఆ NF-kB జీన్ రోజుల తరబడి శాశ్వతంగా "ఆన్" (యాక్టివ్) స్థితిలోనే లాక్ అయి ఉండటాన్ని పరిశోధకులు కనుగొన్నారు. ఒకే ఒక్క గ్లూకోజ్ స్పైక్ ఒక ఎపిజెనెటిక్ స్విచ్‌లా పనిచేస్తుందని అధ్యయనం నిరూపించింది, ఇది DNA యొక్క శారీరక అమరికను మారుస్తుంది, దీనితో కార్బోహైడ్రేట్ లోడ్ రక్తప్రవాహం నుండి క్లియర్ అయిన తర్వాత కూడా నిరంతరాయంగా కణజాల నష్టం జరుగుతూనే ఉంటుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>గ్లైసిమిక్ హెచ్చుతగ్గులు మరియు మిథైల్-దాతల (Methyl-Donor) లోపం ఎపిజెనెటిక్ మచ్చలను మరియు శాశ్వత ఇన్సులిన్ రెసిస్టెన్స్‌ను ప్రేరేపించే బయోకెమికల్ మార్గాలు అత్యంత నిర్దిష్టమైనవి:</p>
+      <ul><li><strong>హისტోన్ మిథైల్‌ట్రాన్స్‌ఫరేస్ షిఫ్ట్ (SET7/9):</strong> తాత్కాలికంగా గ్లూకోజ్ విపరీతంగా పెరగడం హისტోన్ మిథైల్‌ట్రాన్స్‌ఫరేస్ ఎంజైమ్ <strong>SET7/9</strong> యొక్క తక్షణ యాక్టివేషన్‌ను ప్రేరేపిస్తుంది. ఈ ఎంజైమ్ నేరుగా క్రోమాటిన్‌కు చేరుకుని, వాపును కలిగించే జీన్ ప్రమోటర్లపై H3K4me1 యాక్టివేషన్ గుర్తును డిపాజిట్ చేస్తుంది. దీనితో పాటు, ఆక్సిడేటివ్ ఒత్తిడి హისტోన్ డిమిథైలేస్‌లను తగ్గిస్తుంది, దీనివల్ల ఆ ఇన్‌ఫ్లమేటరీ శారీరక గుర్తులు భౌతికంగా DNA కు అంటుకుపోయి, శాశ్వత రక్తనాళాల నష్టాన్ని కలిగిస్తాయి.</li><li><strong>మిథైల్-దాతల లోపం ఉచ్చు (Methyl-Donor Depletion):</strong> ఎపిజెనెటిక్ నియంత్రణకు మిథైల్ గ్రూపుల నిరంతర సరఫరా అవసరం, ఇది వాపును కలిగించే జీన్లను సైలెంట్‌గా ఉంచే రక్షణ DNA మిథైలేషన్ నమూనాను కాపాడుతుంది. ఇది పూర్తిగా సూక్ష్మపోషకాల ద్వారా నడిచే <strong>వన్-కార్బన్ మిథైలేషన్ సైకిల్</strong> పై ఆధారపడి ఉంటుంది. అధిక కార్బోహైడ్రేట్ జీవనశైలిని మిథైల్ దాతల లోపమున్న ఆహారంతో కలిపినప్పుడు, శరీరంలో ముడి పదార్థాల కొరత ఏర్పడుతుంది, ఇది కణజాలాలను నాశనం చేసే మార్గాలను చురుగ్గా యాక్టివేట్ చేస్తుంది.</li><li><strong>DNMT1 గుడ్డితనం కాస్కేడ్:</strong> ఆరోగ్యకరమైన కణాలు కణ విభజన సమయంలో రక్షణ ఎపిజెనెటిక్ సైలెన్సింగ్ నమూనాను ఖచ్చితంగా కాపీ చేయడానికి DNA మిథైల్‌ట్రాన్స్‌ఫరేస్ 1 (<strong>DNMT1</strong>)ను ఉపయోగిస్తాయి. దీర్ఘకాలిక హైపర్ఇన్సులినిమియా కణాల సిగ్నలింగ్ నెట్‌వర్క్‌ను మారుస్తుంది, ఇది నేరుగా DNMT1 స్థిరత్వాన్ని దెబ్బతీస్తుంది. సాధారణ ఎంజైమాటిక్ కాపీ నిఖార్సైన వేగాన్ని కోల్పోవడం వల్ల, కొత్తగా ఏర్పడే కణాలు తమ మెటబాలిక్ జ్ఞాపకశక్తిని కోల్పోతాయి, మరియు పూర్వీకుల నుండి ముందే దెబ్బతిన్న, తీవ్ర వాపుతో కూడిన ఎపిజెనెటిక్ స్థితిని వారసత్వంగా పొందుతాయి, ఇది వ్యవస్థాగత జీవసంబంధ వృద్ధాప్యాన్ని వేగవంతం చేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>అస్థిరమైన, హై-గ్లైసిమిక్ జీవనశైలి మరియు ముఖ్యమైన మిథైల్-దాత సూక్ష్మపోషకాల తీవ్ర క్షామం యొక్క ఆధునిక కలయికే ఎపిజెనెటిక్ మెటబాలిక్ మచ్చలకు మూల కారణం.</p>
+      <ul><li><strong>ఎపిజెనెటిక్ అప్పు (Epigenetic Debt):</strong> ఒక పేషెంట్ తన రోజువారీ గ్లూకోజ్ మానిటర్‌లో హెచ్చుతగ్గులను చూసినప్పుడు, వారు కేవలం ఒక తాత్కాలిక సంఖ్యా రీడింగ్‌ను మాత్రమే చూడటం లేదు; వారు తమ కణాల బ్లూప్రింట్ యొక్క ప్రత్యక్ష శారీరక మరుబరహను చూస్తున్నారు. ప్రతి అదుపు లేని చక్కెర ఉల్బణము ఒక ఎపిజెనెటిక్ అప్పును సూచిస్తుంది, ఇది శరీరాన్ని స్వయంచాలక రక్తనాళాల వాపు స్థితిలో లాక్ చేస్తుంది.</li><li><strong>అంతర-తరం లిపోటాక్సిసిటీ:</strong> ఈ ఎపిజెనెటిక్ మిథైలేషన్ నమూనాలు అత్యంత స్థిరంగా ఉంటాయి కాబట్టి, దీర్ఘకాలిక హైపర్ఇన్సులినిమియాతో బాధపడే తల్లిదండ్రులు ముందే యాక్టివేట్ అయిన ఈ ఇన్‌ఫ్లమేటరీ స్విచ్‌లను నేరుగా జర్మ్‌లైన్ ఎపిజెనెటిక్ ట్రాన్స్‌మిషన్ ద్వారా తమ పిల్లలకు బదిలీ చేయవచ్చు, దీనివల్ల తదుపరి తరం జన్మించక ముందే మెటబాలిక్ పతనానికి గురయ్యే ప్రమాదం పెరుగుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీరు మీ జన్యు కోడ్ యొక్క నిష్క్రియ ఖైదీలు కారని, బదులుగా మీరు మీ ఎపిజెనెటిక్ ఎంపికల ప్రత్యక్ష ప్రతిబింబం అని ఈ పరిశోధన స్పష్టం చేస్తోంది. ప్రతి హై-గ్లైసిమిక్ కార్బోహైడ్రేట్ స్పైక్, రిఫైన్డ్ పిండి పదార్థాలు మరియు పారిశ్రామిక చక్కెరలు ఒక శారీరక రసాయన ట్యాగ్‌లా పనిచేస్తూ మీ కణ యంత్రాంగాన్ని స్వయంచాలక వృద్ధాప్యం మరియు ఇన్సులిన్ పతనం వైపు లాక్ చేస్తాయి. దీనికి విరుద్ధంగా, మీ కణాల కథను మార్చే పరమ అధికారం మీ చేతుల్లోనే ఉంది. మీ గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, మీ శరీరాన్ని రక్షణ మిథైల్-దాత సూక్ష్మపోషకాలతో నింపడం ద్వారా మరియు బేస్‌లైన్ ఇన్సులిన్‌ను తక్కువగా ఉంచడం ద్వారా, మీరు వినాశన జన్యు స్విచ్‌లను ఆఫ్ చేయవచ్చు, మెటబాలిక్ మచ్చలను చెరిపివేయవచ్చు, మరియు మీ కోసం అలాగే మీ ముంబరు తరాల కోసం ఒక అద్భుతమైన ఆరోగ్యకరమైన జీవిత కాలాన్ని నిర్ధారించుకోవచ్చు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>గ్లూకోజ్ కర్వ్‌ను పూర్తిగా స్థిరంగా ఉంచండి:</strong> హై-గ్లైసిమిక్ ఆహారాలను మరియు నియంత్రణ లేని కార్బోహైడ్రేట్ స్పైక్‌లను పూర్తిగా నిలిపివేయండి. భోజనం తర్వాత మీ గ్లూకోజ్ స్పైక్‌లను 130 mg/dL కంటే తక్కువగా ఉంచడానికి కంటిన్యూయస్ గ్లూకోజ్ మానిటర్ (CGM)ను ఉపయోగించండి. ఇది ఆ ప్రారంభ మైటోకాండ్రియా ఆక్సిడేటివ్ ఒత్తిడి అలలను నిరోధిస్తుంది, ఇది వినాశకరమైన SET7/9 ఎపిజెనెటిక్ స్విచ్‌ను యాక్టివేట్ చేస్తుంది.</li><li><strong>మిథైలేషన్ చక్రానికి సంపూర్ణ ఆహారాలను అందించండి:</strong> సహజ మిథైల్ దాతలు మరియు వన్-కార్బన్ చక్రం యొక్క సహ-కారకాలు సమృద్ధిగా ఉండే క్లీన్, సంపూర్ణ ఆహారాలకు ప్రాధాన్యత ఇవ్వండి. ఆర్గానిక్ కోడిగుడ్డు సొనలు, గడ్డి తినే జంతువుల కాలేయం (Liver), సముద్రపు చేపలు మరియు పాలకూర వంటి కంటికి ఇంపుగా ఉండే ఆకుకూరలను తీసుకోవడం ద్వారా మీ దైనందిన పోషకాహారంలో <strong>విటమిన్ బి12, ఫోలేట్, కోలిన్ మరియు బీటైన్</strong> యొక్క దట్టమైన వనరులను నిర్ధారించుకోండి.</li><li><strong>మిథైలేషన్‌ను ట్రాక్ చేయడానికి హోమోసిస్టీన్‌ను పర్యవేక్షించండి:</strong> మీ సాధారణ రక్త పరీక్షలలో సీరమ్ <strong>హోమోసిస్టీన్</strong> (Homocysteine) తనిఖీని చేర్చండి, దీనిని 9 µmol/L కంటే తక్కువ ఆరోగ్యకరమైన బేస్‌లైన్‌లో ఉంచాలని లక్ష్యంగా పెట్టుకోండి. పెరుగుతున్న హోమోసిస్టీన్ స్థాయి మీ వన్-కార్బన్ చక్రం విచ్ఛిన్నమైందనడానికి ప్రత్యక్ష క్లినికల్ హెచ్చరిక, దీనివల్ల వాపును కలిగించే జీన్లను సైలెంట్‌గా ఉంచడానికి అవసరమైన మిథైల్ గ్రూపులను మీ DNA కోల్పోతుంది.</li><li><strong>జోన్ 2 ప్రవాహం ద్వారా ఎపిజెనెటిక్ డిమిథైలేషన్‌ను వాడండి:</strong> వారంలో 3 నుండి 4 సార్లు 45 నుండి 60 నిమిషాల పాటు నిరంతర జోన్ 2 ఏరోబిక్ వ్యాయామాలను (వేగవంతమైన నడక, ఈత లేదా స్థిరమైన సైక్లింగ్ వంటివి) చేయండి. లయబద్ధమైన శారీరక కదలికలు యాంత్రికంగా రక్షణ హისტోన్ డిఅసిటైలేస్‌లను (HDACs) అప్-రెగ్యులేట్ చేస్తాయి మరియు అస్థిపంజర కండరాల లోపల DNA మిథైలేషన్ నమూనాను చురుగ్గా మారుస్తాయి, దీనితో ఆరోగ్యకరమైన మెటబాలిక్ మార్గాలు తెరుచుకుంటాయి.</li><li><strong>మిథైల్-తగ్గించే కృత్రిమ పదార్థాలను తొలగించండి:</strong> సింథటిక్ ఫోలిక్ యాసిడ్ మరియు భారీ ప్రిజర్వేటివ్స్ (Preservatives) ఉన్న ఫోర్టిఫైడ్, రిఫైన్డ్ ధాన్యాల ఉత్పత్తులను మీ ఆహారం నుండి పూర్తిగా తీసివేయండి. ఈ కృత్రిమ ఐసోలేట్లు మిథైల్ చక్రం యొక్క సున్నితమైన ఎంజైమాటిక్ రిసెప్టర్లను బ్లాక్ చేయగలవు, దీనితో ఎపిజెనెటిక్ లోపాలు పెరిగి కణాల వృద్ధాప్యం తీవ్రమవుతుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Transient high glucose causes persistent epigenetic changes and altered gene expression during subsequent normoglycemia</div>
+        <div class="evidence-meta">El-Osta A, Brasacchio D, Yao D, et al. / Cooper ME, et al · <em>The Journal of Experimental Medicine</em> · 2008 · PMID 18809715</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/18809715/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

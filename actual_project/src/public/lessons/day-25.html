@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 25 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 25 · Heal From The Root</div>
+    <h1 class="lesson-title">Chronic Stress Can Trigger Thyroid Autoimmune Disease — Hashimoto's and Graves'</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">Clinical thyroidologists had long observed that many patients reported a significant stressful life event in the months before their thyroid autoimmune disease was diagnosed. Was the link causal, or just coincidental recall? Mizokami and colleagues reviewed the immunological evidence in 2004.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• Chronic Stress Can Trigger Thyroid Autoimmune Disease — Hashimoto's and Graves'</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• What Mizokami and colleagues reviewed</span>
+      <p>In 2004, Tetsuya Mizokami and a team based at the Royal Hobart Hospital (Tasmania, Australia) and University of Tasmania published a comprehensive review in Thyroid Research. They synthesised the immunological, endocrinological, and epidemiological evidence linking psychological stress to the onset of autoimmune thyroid disease — specifically Graves' disease (autoimmune hyperthyroidism) and Hashimoto's thyroiditis (autoimmune hypothyroidism).</p>
+      <p>Their assembled evidence covered several lines: epidemiological studies showing higher rates of recent major stressful life events in newly diagnosed autoimmune-thyroid patients vs matched controls; mechanistic studies on how stress hormones (cortisol, catecholamines) modulate immune-system regulation; and case series documenting onset following acute stressors.</p>
+      <p>The directional conclusion: chronic or acute severe stress is one identifiable trigger for autoimmune thyroid disease in immunologically susceptible individuals. Stress does not cause the underlying genetic susceptibility, but in people who carry that susceptibility, it can be the precipitating factor that tips the immune system into self-attack.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• How stress hormones disrupt immune self-tolerance</span>
+      <p>The immune system normally maintains self-tolerance — it recognises the body's own tissues and does not attack them. Autoimmune diseases occur when this tolerance breaks down and the immune system mistakenly targets self-tissues. The thyroid gland, with its abundant blood supply and surface antigens, is one of the most common autoimmune targets.</p>
+      <p>Stress affects immune regulation through several pathways:</p>
+      <p>Add this immune disruption to a genetic predisposition (HLA types associated with autoimmune thyroid disease, family history of autoimmune disease), and the conditions are set for the immune system to start producing thyroid autoantibodies — anti-TPO and anti-thyroglobulin in Hashimoto's, TSH-receptor antibodies in Graves'.</p>
+      <ul><li>Cortisol — acute stress raises cortisol, which is broadly immunosuppressive. Chronic stress dysregulates the cortisol pattern (often blunting morning peaks and elevating evening levels), which paradoxically shifts immune balance toward inflammation and away from regulatory T-cell function.</li><li>Catecholamines (adrenaline, noradrenaline) — affect immune cell trafficking and function. Sustained sympathetic-nervous-system activation alters which immune cells reach which tissues.</li><li>Th1/Th2/Th17 balance shifts — stress can shift the immune system away from balanced regulation toward patterns that favour autoimmunity.</li><li>Regulatory T-cell function — these cells normally prevent autoimmune attack; their function is compromised under sustained stress.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• For thyroid health and stress management</span>
+      <p>The Mizokami review supports a clinical framing that takes stress seriously as a factor in thyroid autoimmunity:</p>
+      <p>Stress is not the sole cause of autoimmune thyroid disease, but it is one of the most modifiable factors in the picture. The Mizokami review makes the case for taking it clinically seriously.</p>
+      <ul><li>If you have a family history of autoimmune thyroid disease, recognise that stress management is part of preventive care — not just a "nice to have." Major stressful periods may benefit from extra attention to sleep, movement, and mental-health support.</li><li>If you've been recently diagnosed with Hashimoto's or Graves' following a stressful life period, the connection is biologically plausible. Continuing thyroid treatment with your treating physician remains essential; addressing chronic stress alongside is part of supporting long-term outcomes.</li><li>Thyroid function should be tested if you have unexplained fatigue, weight changes, mood changes, hair changes, cold/heat intolerance, or menstrual irregularities — particularly during or after sustained stress periods. TSH, free T4, and thyroid antibodies (TPO, Tg) are the standard initial tests.</li><li>Treatment of thyroid disease — levothyroxine for hypothyroidism, antithyroid medications or other therapies for hyperthyroidism — belongs with an endocrinologist or qualified physician. Never stop or adjust thyroid medication on the basis of lifestyle changes alone.</li><li>For chronic stress that feels unmanageable, working with a qualified physician on mental-health support — therapy, possibly medication, structured stress-management — is part of comprehensive care.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Read the paper</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/15650357/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

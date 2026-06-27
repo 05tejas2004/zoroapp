@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 34 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 34 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 34: ಹೆಪಾಟಿಕ್ ಸ್ಟೀಟೋಸಿಸ್ ಮತ್ತು NAFLD/MAFLD ಕ್ಯಾಸ್ಕೇಡ್ — ಟ್ರೈಅಸಿಲ್‌ಗ್ಲಿಸರಾಲ್ ನುಗ್ಗುವಿಕೆಯು ಲಿಪೊಟಾಕ್ಸಿಕ್ ಲೈಪೇಸ್, ಸ್ಟೆಲೇಟ್ ಕೋಶಗಳ ಫೈಬ್ರೋಸಿಸ್ ಮತ್ತು ಯಕೃತ್ತಿನ ಕ್ರಿಯಾತ್ಮಕ ವಿನಾಶವನ್ನು ಹೇಗೆ ಪ್ರಚೋದಿಸುತ್ತದೆ</h1>
+    <p class="lesson-meta">Sanyal AJ, Trauner M, Friedman SL, et al · <em>The Journal of Clinical Investigation</em> · PMID 32780879</p>
+  </header>
+
+  <blockquote class="key-quote">ತಲೆಮಾರುಗಳಿಂದ, ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಸಾಂಸ್ಥಿಕ ಹೆಪಟಾಲಜಿ ವಿಭಾಗಗಳು ಆಂತರಿಕ ಅಂಗಗಳ ಕ್ಷೀಣತೆಯನ್ನು ಕೇವಲ ಮಾದಕ ದ್ರವ್ಯಗಳ ಅತಿಯಾದ ಬಳಕೆಯ ಸಂಕುಚಿತ ದೃಷ್ಟಿಕೋನದಿಂದ ನೋಡಿದ್ದವು. ಯಕೃತ್ತಿನ ಸಿರೋಸಿಸ್ (Cirrhosis) ಮತ್ತು ಶಾರೀರಿಕ ಕಣಜಾಲಗಳ ಗುರುತುಗಳು (Scarring) ಕೇವಲ ದೀರ್ಘಕಾಲದ ಮದ್ಯಪಾನದ ದಂಡನಾತ್ಮಕ ಫಲಿತಾಂಶಗಳಾಗಿವೆ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ಕಲಿಸಲಾಗಿತ್ತು. ಆದಾಗ್ಯೂ, ಸುಧಾರಿತ ಕಣಜಾಲದ ಬಯಾಪ್ಸಿಗಳು ಮತ್ತು ಚಯಾಪಚಯ ಟ್ರೇಸಿಂಗ್ ಸಂಶೋಧಕರಿಗೆ ಮದ್ಯಪಾನ ಮಾಡದವರ ಯಕೃತ್ತನ್ನು ವಿಶ್ಲೇಷಿಸಲು ಅನುಮತಿಸಿದಾಗ ಒಂದು ಬೃಹತ್ ಜೈವಿಕ ರಾಸಾಯನಿಕ ಕ್ರಾಂತಿ ಕಂಡುಬಂದಿತು. 2014 ರಲ್ಲಿ <em>The Journal of Clinical Investigation</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಒಂದು ಖಚಿತವಾದ ಜೈವಿಕ ಅಧ್ಯಯನವು ಸಾಂಪ್ರದಾಯಿಕ ಯಕೃತ್ತಿನ ಕಾಯಿಲೆಯ ಕಥೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಧ್ವಂಸಗೊಳಿಸಿತು. ಜೀವಕೋಶದೊಳಗಿನ ಲಿಪಿಡ್ ಶೇಖರಣೆಯ ಮಾರ್ಗಗಳನ್ನು ನಕ್ಷೆ ಮಾಡುವ ಮೂಲಕ, ಆಹಾರದಲ್ಲಿನ ಸಕ್ಕರೆಯ ಅತಿಯಾದ ಭರವು ಭಾರಿ ಮದ್ಯಪಾನದ ನಿಖರವಾದ ಚಯಾಪಚಯ ಮಾರ್ಗಗಳನ್ನು ನಕಲು ಮಾಡುತ್ತದೆ ಎಂಬುದನ್ನು ಸಂಶೋಧಕರು ಸಾಬೀತುಪಡಿಸಿದರು—ಇದು ನಾನ್-ಆಲ್ಕೊಹಾಲಿಕ್ ಫ್ಯಾಟಿ ಲಿವರ್ ಕಾಯಿಲೆಯ (NAFLD/MAFLD) ಕ್ಲಿನಿಕಲ್ ಪ್ರಗತಿಯನ್ನು ವಿವರಿಸಲು ಕಾರಣವಾಯಿತು, ಮತ್ತು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್-ಚಾಲಿತ ಕೊಬ್ಬಿನ ನುಗ್ಗುವಿಕೆಯು ಹೇಗೆ ನೇರವಾಗಿ ಕೋಶಗಳ ಸಾವು, ಕಣಜಾಲದ ಫೈಬ್ರೋಸಿಸ್ ಮತ್ತು ಯಕೃತ್ತಿನ ಸಂಪೂರ್ಣ ಕ್ರಿಯಾತ್ಮಕ ವಿನಾಶವನ್ನು ಒತ್ತಾಯಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ನಿರೂಪಿಸಿತು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಫ್ಯಾಟಿ ಲಿವರ್ (Fatty Liver) ಎಂಬುದು ಒಂದು ಹಾನಿಯಿಲ್ಲದ, ಸ್ಥಿರ ಮತ್ತು ಆಕಸ್ಮಿಕ ಸ್ಥಿತಿಯಾಗಿದ್ದು, ಇದರ ಅರ್ಥ ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ತನ್ನ ಸೊಂಟದ ಸುತ್ತ ಸ್ವಲ್ಪ ಹೆಚ್ಚುವರಿ ಕೊಬ್ಬನ್ನು ಹೊಂದಿದ್ದಾನೆ ಅಷ್ಟೇ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಕಲಿಸಲಾಗಿತ್ತು. ಮುಖ್ಯವಾಹಿನಿಯ ವೈದ್ಯಕೀಯ ಸಲಹೆಗಳು ಆರಂಭಿಕ ಹಂತದ ಯಕೃತ್ತಿನ ಕೊಬ್ಬನ್ನು ಅಲ್ಟ್ರಾಸೌಂಡ್‌ನಲ್ಲಿ ಕೇವಲ ಒಂದು ಹಾನಿಯಿಲ್ಲದ ರೇಡಿಯೊಲಾಜಿಕಲ್ ಆವಿಷ್ಕಾರ ಎಂದು ಬಿಂಬಿಸಿದವು, ಮತ್ತು ರೋಗಿಗಳು ಮದ್ಯಪಾನ ಮಾಡದ ಕಾರಣ ಕೇವಲ "ಸ್ವಲ್ಪ ತೂಕ ಇಳಿಸಿಕೊಳ್ಳಿ" ಎಂದು ಹೇಳಿ ಚಿಂತಿಸದಂತೆ ಸಲಹೆ ನೀಡಿದವು. ತಮ್ಮ ನಿಯಮಿತ ಯಕೃತ್ತಿನ ಎಂಜೈಮ್‌ಗಳು (ALT ಮತ್ತು AST) ಸಾಮಾನ್ಯ ಪ್ರಯೋಗಾಲಯದ ರೆಫರೆನ್ಸ್ ವ್ಯಾಪ್ತಿಯಲ್ಲಿದ್ದರೆ ತಮ್ಮ ಯಕೃತ್ತು ಸಂಪೂರ್ಣವಾಗಿ ಆರೋಗ್ಯಕರವಾಗಿದೆ ಎಂಬ ತಪ್ಪು ಕಲ್ಪನೆಯಲ್ಲಿ ಸಾರ್ವಜನಿಕರನ್ನು ಇಡಲಾಗಿತ್ತು. ಈ ರಹಸ್ಯ ಕೊಬ್ಬಿನ ಶೇಖರಣೆಯು ಒಳಗಿನಿಂದಲೇ ಅವರ ಆಂತರಿಕ ಅಂಗದ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಸಕ್ರಿಯವಾಗಿ ನಾಶಪಡಿಸುತ್ತಿದೆ ಎಂಬ ಸತ್ಯದ ಬಗ್ಗೆ ಅವರಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತಿಳಿದಿರಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2014 ರಲ್ಲಿ, <em>The Journal of Clinical Investigation</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಐತಿಹಾಸಿಕ ಕ್ಲಿನಿಕಲ್ ಮತ್ತು ಜೈವಿಕ ಅಧ್ಯಯನವು ಚಯಾಪಚಯ ಫ್ಯಾಟಿ ಲಿವರ್ ಕಾಯಿಲೆಯ ಪ್ರಗತಿಪರ, ವಿನಾಶಕಾರಿ ಸ್ವರೂಪವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಬಹಿರಂಗಪಡಿಸಿತು, ಇದನ್ನು ಈಗ ಕ್ಲಿನಿಕಲ್ ಆಗಿ <strong>ಮೆಟಬಾಲಿಕ್ ಡಿಸ್ಫಂಕ್ಷನ್-ಅಸೋಸಿಯೇಟೆಡ್ ಫ್ಯಾಟಿ ಲಿವರ್ ಡಿಸೀಸ್ (MAFLD)</strong> ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ವಿಶಿಷ್ಟ ಚಯಾಪಚಯ ಹೆಪಟಾಲಜಿಸ್ಟ್‌ಗಳ ತಂಡದ ನೇತೃತ್ವದಲ್ಲಿ ನಡೆದ ಈ ಅಧ್ಯಯನವು, ಸರಳ ಕೊಬ್ಬಿನ ಸಂಗ್ರಹಣೆಯಿಂದ (ಸ್ಟೀಟೋಸಿಸ್) ಆಕ್ರಮಣಕಾರಿ ಅಂಗದ ಉರಿಯೂತ ಮತ್ತು ಶಾಶ್ವತ ಕಣಜಾಲದ ಗುರುತುಗಳಾಗಿ (ಫೈಬ್ರೋಸಿಸ್) ಬದಲಾಗುವ ನಿಖರವಾದ ಕೋಶ ಆಧಾರಿತ ಪರಿವರ್ತನೆಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿತು.</p>
+      <p>ಈ ಅಧ್ಯಯನದ ಡೇಟಾವು ಒಂದು ಅಪಾಯಕಾರಿ ಕೋಶ ಆಧಾರಿತ ಪರಿಸರವನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು. ಸಂಸ್ಕರಿಸಿದ ಪಿಷ್ಟ ಮತ್ತು ಫ್ರಕ್ಟೋಸ್‌ನ ಅತಿಯಾದ ಭರದಿಂದಾಗಿ ಯಕೃತ್ತು ನಿರಂತರವಾಗಿ ಡಿ ನೋವೋ ಲಿಪೊಜೆನೆಸಿಸ್ ನಡೆಸಲು ಬಲವಂತವಾದಾಗ, ಕೊಬ್ಬನ್ನು VLDL ಕಣಗಳಾಗಿ ಸುರಕ್ಷಿತವಾಗಿ ರಫ್ತು ಮಾಡುವ ಅದರ ಸಾಮರ್ಥ್ಯವು ಕೊನೆಗೊಳ್ಳುತ್ತದೆ. ಇದರ ನೇರ ಪರಿಣಾಮವಾಗಿ, <strong>ಟ್ರೈಅಸಿಲ್‌ಗ್ಲಿಸರಾಲ್‌ಗಳು (TAGs)</strong> ಶಾರೀರಿಕವಾಗಿ ಕ್ರಿಯಾತ್ಮಕ ಯಕೃತ್ತಿನ ಜೀವಕೋಶಗಳ (ಹೆಪಟೊಸೈಟ್ಸ್) ಒಳಗೆ ಸಂಗ್ರಹವಾಗಿ ಹರಳುಗಟ್ಟುತ್ತವೆ. ಈ ಕೊಬ್ಬಿನ ಶೇಖರಣೆಯು ನಿಷ್ಕ್ರಿಯವಾಗಿರುವುದಿಲ್ಲ; ಇದು ಒಂದು ವಿಷಕಾರಿ ರಾಸಾಯನಿಕ ಪ್ರಚೋದಕವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಆಕ್ರಮಣಕಾರಿ ಉರಿಯೂತದ ಕ್ಯಾಸ್ಕೇಡ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಒಂದು ಮೃದುವಾದ, ಚಯಾಪಚಯ ಫಿಲ್ಟರ್ ಅಂಗವು ಗಟ್ಟಿಯಾದ, ಕ್ರಿಯಾರಹಿತ ಫೈಬ್ರೋಟಿಕ್ ಕಣಜಾಲದ ರಾಶಿಯಾಗಿ ಬದಲಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಅಧ್ಯಯನವು ಸಾಬೀತುಪಡಿಸಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಆಣವಿಕ, ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ಕೋಶ ಆಧಾರಿತ ಮಾರ್ಗಗಳ ಮೂಲಕ ಯಕೃತ್ತಿನ ಲಿಪಿಡ್ ನುಗ್ಗುವಿಕೆಯು ಜೀವಕೋಶಗಳ ವಿನಾಶ ಮತ್ತು ಅಂಗದ ಫೈಬ್ರೋಸಿಸ್ ಅನ್ನು ಒತ್ತಾಯಿಸುವ ಪ್ರಕ್ರಿಯೆಗಳು ಅತ್ಯಂತ ನಿರ್ದಿಷ್ಟವಾಗಿವೆ:</p>
+      <ul><li><strong>ಲಿಪೊಟಾಕ್ಸಿಕ್ FFA ಮತ್ತು ಲೈಸೊಸೋಮಲ್ ಸೋರಿಕೆ ಕ್ಯಾಸ್ಕೇಡ್:</strong> ಜೀವಕೋಶದೊಳಗಿನ TAG ಸಂಗ್ರಹಣೆಯು ಒಂದು ನಿರ್ಣಾಯಕ ಮಿತಿಯನ್ನು ಮೀರಿದಾಗ, ಅದು ಜೀವಕೋಶದೊಳಗಿನ ಲೈಪೇಸ್‌ಗಳನ್ನು ಆ ಕೊಬ್ಬಿನ ನಿಕ್ಷೇಪಗಳನ್ನು ವಿಷಕಾರಿ <strong>ಮುಕ್ತ ಫ್ಯಾಟಿ ಆಸಿಡ್ಸ್ (FFAs)</strong> ಮತ್ತು ಸೆರಾಮೈಡ್‌ಗಳಾಗಿ ವಿಭಜಿಸಲು ಪ್ರಚೋದಿಸುತ್ತದೆ. ವಿಷಕಾರಿ ಲಿಪಿಡ್ ಇಂಟರ್ಮೀಡಿಯೇಟ್‌ಗಳ ಈ ಹಠಾತ್ ಉಲ್ಬಣವು ಹೆಪಟೊಸೈಟ್‌ನ ಒಳಗೆ ತೀವ್ರ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ, ಇದು ಲೈಸೊಸೋಮಲ್ ಪೊರೆಗಳನ್ನು ಶಾರೀರಿಕವಾಗಿ ಅಸ್ಥಿರಗೊಳಿಸುತ್ತದೆ. ಲೈಸೊಸೋಮ್‌ಗಳು ಜೀರ್ಣಕಾರಿ ಎಂಜೈಮ್‌ಗಳನ್ನು ನೇರವಾಗಿ ಜೀವಕೋಶದ ಸೈಟೋಪ್ಲಾಸಂಗೆ ಸೋರಿಸುತ್ತವೆ, ಇದು ತೀವ್ರ ಕೋಶ ಆಧಾರಿತ ಹಾನಿ ಮತ್ತು ಹೆಪಟೊಸೈಟ್ ಬಲೂನಿನಂತೆ ಉಬ್ಬಿಕೊಳ್ಳಲು (Hepatocyte Ballooning) ಕಾರಣವಾಗುತ್ತದೆ.</li><li><strong>ಕುಪ್ಫರ್ ಕೋಶಗಳ ಇನ್‌ಫ್ಲಮೇಸೋಮ್ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆ:</strong> ಸಾಯುತ್ತಿರುವ ಮತ್ತು ಒತ್ತಡಕ್ಕೊಳಗಾದ ಯಕೃತ್ತಿನ ಜೀವಕೋಶಗಳು ನಿರ್ದಿಷ್ಟ ಜೈವಿಕ ಪ್ಯಾನಿಕ್ ಸಂಕೇತಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡುತ್ತವೆ, ಇವುಗಳನ್ನು ಡ್ಯಾಮೇಜ್-ಅಸೋಸಿಯೇಟೆಡ್ ಮಾಲಿಕ್ಯುಲರ್ ಪ್ಯಾಟರ್ನ್ಸ್ (DAMPs) ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಈ ಸಂಕೇತಗಳನ್ನು ಯಕೃತ್ತಿನಲ್ಲಿ ವಾಸಿಸುವ ಮ್ಯಾಕ್ರೋಫೇಜ್‌ಗಳಾದ <strong>ಕುಪ್ಫರ್ ಕೋಶಗಳು (Kupffer Cells)</strong> ತಕ್ಷಣವೇ ಪಡೆದುಕೊಳ್ಳುತ್ತವೆ. ಕುಪ್ಫರ್ ಕೋಶಗಳು ಒಂದು ಬೃಹತ್ ಆಂತರಿಕ ರೋಗನಿರೋಧಕ ಅಲಾರಾಂ ವ್ಯವಸ್ಥೆಯನ್ನು—<strong>NLRP3 ಇನ್‌ಫ್ಲಮೇಸೋಮ್</strong> ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತವೆ, ಇದು ತೀವ್ರ ಉರಿಯೂತದ ಸೈಟೊಕಿನ್ಸ್‌ಗಳನ್ನು (IL-1β ಮತ್ತು IL-18) ಪಂಪ್ ಮಾಡುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಸ್ಥಳೀಯ ಕೊಬ್ಬಿನ ಸಂಗ್ರಹಣೆಯು ಸಂಪೂರ್ಣ ಪ್ರಮಾಣದ <strong>NASH/MASH</strong> (ಸ್ಟೀಟೋಹೆಪಟೈಟಿಸ್) ಆಗಿ ಬದಲಾಗುತ್ತದೆ.</li><li><strong>ಸ್ಟೆಲೇಟ್ ಕೋಶಗಳ ಫೈಬ್ರೋಟಿಕ್ ರೂಪಾಂತರ:</strong> ಆರೋಗ್ಯಕರ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ, <strong>ಹೆಪಾಟಿಕ್ ಸ್ಟೆಲೇಟ್ ಕೋಶಗಳು (Hepatic Stellate Cells)</strong> ನಿಷ್ಕ್ರಿಯವಾಗಿರುತ್ತವೆ, ಇವು ಕೇವಲ ವಿಟಮಿನ್ ಎ ಗಾಗಿ ರಹಸ್ಯ ಸಂಗ್ರಹಣಾ ವಾಲ್ಟ್‌ಗಳಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ. ಆದಾಗ್ಯೂ, ಸಕ್ರಿಯಗೊಂಡ ಕುಪ್ಫರ್ ಕೋಶಗಳಿಂದ ಬಿಡುಗಡೆಯಾಗುವ ದೀರ್ಘಕಾಲದ ಉರಿಯೂತದ ಸೈಟೊಕಿನ್‌ಗಳ ಅಲೆಯು ಈ ಸ್ಟೆಲೇಟ್ ಕೋಶಗಳನ್ನು ಒಂದು ಉಗ್ರ, ಬದಲಾಯಿಸಲಾಗದ ರೂಪಾಂತರಕ್ಕೆ ಒಳಗಾಗುವಂತೆ ಒತ್ತಾಯಿಸುತ್ತದೆ. ಅವು ಅತ್ಯಂತ ಆಕ್ರಮಣಕಾರಿ, ಕೊಲಾಜನ್-ಉತ್ಪಾದಿಸುವ <strong>ಮಯೋಫೈಬ್ರೊಬ್ಲಾಸ್ಟ್‌ಗಳಾಗಿ</strong> ಬದಲಾಗುತ್ತವೆ. ಈ ಜೀವಕೋಶಗಳು ಯಕೃತ್ತಿನ ರಕ್ತದ ನಾಳಗಳ ಸುತ್ತಲೂ ಎಕ್ಸ್‌ಟ್ರಾ ಸೆಲ್ಯುಲರ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಮತ್ತು ಕೊಲಾಜನ್ ಫೈಬರ್‌ಗಳ ದಟ್ಟವಾದ ಜಾಲವನ್ನು ವೇಗವಾಗಿ ಹೆಣೆಯಲು ಪ್ರಾರಂಭಿಸುತ್ತವೆ, ಇದು ಆಮ್ಲಜನಕದ ಪೂರೈಕೆಯನ್ನು ಬಂದ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ಅಂಗವನ್ನು ಶಾಶ್ವತ ಫೈಬ್ರೋಸಿಸ್ ಮತ್ತು ಸಿರೋಸಿಸ್ನಲ್ಲಿ ಲಾಕ್ ಮಾಡುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಚಯಾಪಚಯ ಹೆಪಾಟಿಕ್ ಸ್ಟೀಟೋಸಿಸ್‌ಗೆ ಮೂಲ ಕಾರಣವೆಂದರೆ ಪೋರ್ಟಲ್ ಸಿರೆಗೆ (Portal Vein) ಹೆಚ್ಚಿನ ವೇಗದ ಫ್ರಕ್ಟೋಸ್ ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ಗ್ಲೂಕೋಸ್ ಪೇಲೋಡ್‌ಗಳ ನಿರಂತರ ಪ್ರವಾಹವಾಗಿದೆ, ಇದು ಯಕೃತ್ತಿನ ಚಯಾಪಚಯ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಸಾಮರ್ಥ್ಯವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಪಂಗುಗೊಳಿಸುತ್ತದೆ.</p>
+      <ul><li><strong>ಫ್ರಕ್ಟೋಸ್ ಟ್ರೋಜನ್ ಹಾರ್ಸ್:</strong> ಫ್ರಕ್ಟೋಸ್ ಅನ್ನು ಯಕೃತ್ತು <em>ಮಾತ್ರ</em> ಚಯಾಪಚಯಗೊಳಿಸಲು ಸಾಧ್ಯವಿರುವುದರಿಂದ ಮತ್ತು ಇದು ದರ-ಸೀಮಿತಗೊಳಿಸುವ ಎಂಜೈಮ್ ಫಾಸ್ಫೋಫ್ರಕ್ಟೋಕಿನೇಸ್ ಅನ್ನು ಬೈಪಾಸ್ ಮಾಡುವುದರಿಂದ, ಇದು ತ್ವರಿತ ಡಿಎನ್‌ಎಲ್ (DNL) ಗೆ ನೇರ ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮಾರ್ಗವಾಗಿದೆ. ಇದು ಗ್ಲೂಕೋಸ್‌ಗಿಂತ <strong>20 ಪಟ್ಟು ವೇಗವಾಗಿ</strong> ಕೊಬ್ಬನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಲಿಕ್ವಿಡ್ ಫ್ರೂಟ್ ಶುಗರ್ ಮತ್ತು ಕೈಗಾರಿಕಾ ಹೈ-ಫ್ರಕ್ಟೋಸ್ ಕಾರ್ನ್ ಸಿರಪ್ ಅಂಗದ ಸ್ಟೀಟೋಸಿಸ್‌ನ ಪ್ರಾಥಮಿಕ ಚಾಲಕಗಳಾಗುತ್ತವೆ.</li><li><strong>ರಕ್ತನಾಳಗಳ ಉಸಿರುಗಟ್ಟುವಿಕೆ:</strong> ಫೈಬ್ರೋಟಿಕ್ ಕೊಲಾಜನ್ ಫೈಬರ್‌ಗಳು ಯಕೃತ್ತಿನ ಸೂಕ್ಷ್ಮ ರಕ್ತಪರಿಚಲನೆಯನ್ನು ಕ್ರಮೇಣ ಸುತ್ತುವರಿದಂತೆ, ಅಂಗವು ತನ್ನ ಶಾರೀರಿಕ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವವನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ. ಇದು ಪೋರ್ಟಲ್ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ರಕ್ತದೊತ್ತಡದ ಬೃಹತ್ ಬ್ಯಾಕಪ್ ಅನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ, ಇದನ್ನು <strong>ಪೋರ್ಟಲ್ ಹೈಪರ್ಟೆನ್ಷನ್ (Portal Hypertension)</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ, ಇದು ನೇರವಾಗಿ ಕಾರ್ಡಿಯೋರೆಸ್ಪಿರೇಟರಿ ಕುಸಿತ, ವ್ಯವಸ್ಥಿತ ದ್ರವದ ಶೇಖರಣೆ ಮತ್ತು ವ್ಯವಸ್ಥಿತ ಜೈವಿಕ ವಯಸ್ಸಾಗುವಿಕೆಯನ್ನು ವೇಗಗೊಳಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ಫ್ಯಾಟಿ ಲಿವರ್ ಎಂಬುದು ಒಂದು ಹಾನಿಯಿಲ್ಲದ ಸೌಂದರ್ಯದ ಸಮಸ್ಯೆಯಲ್ಲ, ಬದಲಿಗೆ ಅದು ನಿಮ್ಮ ಪ್ರಾಥಮಿಕ ಚಯಾಪಚಯ ಇಂಜಿನ್‌ನ ಗಂಭೀರ, ಸಕ್ರಿಯ ಶಾರೀರಿಕ ಉಲ್ಲಂಘನೆಯಾಗಿದೆ ಎಂಬ ಖಚಿತ ಜೈವಿಕ ಪುರಾವೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ನಿಮ್ಮ ಯಕೃತ್ತು ಕೊಬ್ಬಿನಿಂದ ತುಂಬಿಹೋದಾಗ, ಅದು ನಿಮ್ಮನ್ನು ವಿಷಕಾರಿ ಪದಾರ್ಥಗಳಿಂದ ರಕ್ಷಿಸುವ, ನಿಮ್ಮ ಹಾರ್ಮೋನ್‌ಗಳನ್ನು ಸಮತೋಲನಗೊಳಿಸುವ ಅಥವಾ ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸುವ ತನ್ನ ಸಾಮರ್ಥ್ಯವನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ. ನಿಮ್ಮ ಯಕೃತ್ತು ಸಕ್ರಿಯವಾಗಿ ಫೈಬ್ರೋಟಿಕ್ ಕಣಜಾಲವಾಗಿ ಬದಲಾಗುತ್ತಿರುವಾಗ ನೀವು ಚಯಾಪಚಯ ಕಾಯಿಲೆಯನ್ನು ಗುಣಪಡಿಸಲು ಅಥವಾ ಜೈವಿಕ ವಯಸ್ಸಾಗುವಿಕೆಯನ್ನು ತಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ನೈಜ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕಾಗಿ ನಾವು ಈ ಆಂತರಿಕ ಕೊಬ್ಬಿನ ಬಲೆಯನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಧ್ವಂಸಗೊಳಿಸುವುದು ಅತ್ಯಗತ್ಯ. ಸಂಸ್ಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ಮತ್ತು ಲಿಕ್ವಿಡ್ ಸಕ್ಕರೆಗಳ ಕಚ್ಚಾ ವಸ್ತುಗಳ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಕಡಿತಗೊಳಿಸುವುದರ ಮೂಲಕ, ಮತ್ತು ವ್ಯಾಯಾಮದ ಮೂಲಕ ನಮ್ಮ ಗ್ಲೈಕೋಜೆನ್ ಟ್ಯಾಂಕ್ ಅನ್ನು ಖಾಲಿ ಇಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ, ನಾವು ಯಕೃತ್ತನ್ನು ಅದರ ವಿಷಕಾರಿ ಆಂತರಿಕ ಲಿಪಿಡ್ ಪೂಲ್‌ಗಳನ್ನು ಉರಿಸಲು ಒತ್ತಾಯಿಸುತ್ತೇವೆ, ಫೈಬ್ರೋಟಿಕ್ ಸ್ಟೆಲೇಟ್ ಕೋಶಗಳ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯನ್ನು ತಡೆಯುತ್ತೇವೆ ಮತ್ತು ಜೀವನದುದ್ದಕ್ಕೂ ನಮ್ಮ ಯಕೃತ್ತಿನ ಪ್ರಾಚೀನ ಚಯಾಪಚಯ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಶಕ್ತಿಯನ್ನು ಮರುಸ್ಥಾಪಿಸುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಹೆಪಾಟಿಕ್ DNL ಇನ್‌ಪುಟ್ ಲೈನ್ ಅನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಕತ್ತರಿಸಿ:</strong> ಲಿಕ್ವಿಡ್ ಫ್ರಕ್ಟೋಸ್, ಹೈ-ಫ್ರಕ್ಟೋಸ್ ಕಾರ್ನ್ ಸಿರಪ್, ಸಾಂದ್ರೀಕೃತ ಹಣ್ಣಿನ ರಸಗಳು ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ಧಾನ್ಯದ ಹಿಟ್ಟನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತ್ಯಜಿಸಿ. ಈ ಹೆಚ್ಚಿನ ವೇಗದ ಗ್ಲೈಸೆಮಿಕ್ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕುವುದರಿಂದ ಯಕೃತ್ತಿಗೆ ಡಿ ನೋವೋ ಲಿಪೊಜೆನೆಸಿಸ್ ನಡೆಸಲು ಅಗತ್ಯವಿರುವ ಕಚ್ಚಾ ವಸ್ತುಗಳ ಪೂರೈಕೆ ಬಂದ್ ಆಗುತ್ತದೆ, ಇದು ಕೊಬ್ಬಿನ ಶೇಖರಣೆಯ ಪ್ರಾಥಮಿಕ ಚಾಲಕವನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ.</li><li><strong>ALT-ಟು-AST ಅನುಪಾತ ಮತ್ತು GGT ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ:</strong> ಯಕೃತ್ತಿನ ಆರೋಗ್ಯಕ್ಕಾಗಿ ಸಾಮಾನ್ಯ "ಸಾಮಾನ್ಯ" ಲ್ಯಾಬ್ ಮಿತಿಗಳನ್ನು ನಂಬಬೇಡಿ. ನಿಮ್ಮ ವೈದ್ಯರೊಂದಿಗೆ ಸೇರಿ ನಿಮ್ಮ <strong>ALT (Alanine Aminotransferase)</strong> ಮತ್ತು <strong>AST</strong> ಅನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ, ನಿಮ್ಮ ಅತ್ಯುತ್ತಮ ALT <strong>20 U/L ಗಿಂತ ಕೆಳಗೆ</strong> ಇರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಹೆಚ್ಚುವರಿಯಾಗಿ, ರಹಸ್ಯ ಹೆಪಾಟಿಕ್ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡದ ಆರಂಭಿಕ ಸೂಚಕವಾಗಿ <strong>ಗ್ಯಾಮಾ-ಗ್ಲುಟಾಮಿಲ್ ಟ್ರಾನ್ಸ್‌ಫರೇಸ್ (GGT)</strong> ಅನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ, ಇದರ ಗುರಿ 20 U/L ಗಿಂತ ಕೆಳಗಿನ ಅತ್ಯುತ್ತಮ ಬೇಸ್‌ಲೈನ್ ಆಗಿರಬೇಕು.</li><li><strong>ಕೋಲಿನ್ ಮತ್ತು ಮಿಥೈಲ್-ದಾತರ ಬೆಂಬಲವನ್ನು ಬಳಸಿ:</strong> ಪಶುಸಂಗೋಪನೆಯಲ್ಲಿ ಬೆಳೆದ ಕೋಳಿ ಮೊಟ್ಟೆಯ ಹಳದಿ ಲೋಳೆ, ಹುಲ್ಲು ತಿಂದ ಪ್ರಾಣಿಗಳ ಯಕೃತ್ತು (Liver) ಮತ್ತು ಕಾಡು ಮೀನುಗಳನ್ನು ಸೇವಿಸುವ ಮೂಲಕ ಆಹಾರದ ಕೋಲಿನ್ ಮತ್ತು ಮೆಥಿಯೋನಿನ್ ಅನ್ನು ಪ್ರತಿದಿನ ಸಾಕಷ್ಟು ಸೇವಿಸುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಕೋಲಿನ್ ಫಾಸ್ಫಟಿದಿಲ್ಕೋಲಿನ್ ಅನ್ನು ಸಂಶ್ಲೇಷಿಸಲು ಒಂದು ಅನಿವಾರ್ಯ ಶಾರೀರಿಕ ನಿರ್ಮಾಣ ಖಂಡವಾಗಿದೆ, ಇದು ಯಕೃತ್ತಿಗೆ ಸಂಗ್ರಹವಾಗಿರುವ ಆಂತರಿಕ ಕೊಬ್ಬನ್ನು ಸುರಕ್ಷಿತ ರಫ್ತಿಗಾಗಿ VLDL ಕಣಗಳಲ್ಲಿ ಪ್ಯಾಕೇಜ್ ಮಾಡಲು ಅನುಮತಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಸ್ಥಳೀಯ ಲಿಪೊಟಾಕ್ಸಿಸಿಟಿಯನ್ನು ತಡೆಯಬಹುದು.</li><li><strong>ಯಕೃತ್ತಿನ ಟ್ಯಾಂಕ್ ಅನ್ನು ಖಾಲಿ ಮಾಡಲು ದೀರ್ಘ ಉಪವಾಸವನ್ನು ಬಳಸಿ:</strong> 18 ರಿಂದ 20 ಗಂಟೆಗಳ ಕಾಲ ಸಂರಚಿತ ಇಂಟರ್ಮಿಟೆಂಟ್ ಫಾಸ್ಟಿಂಗ್ (Intermittent Fasting) ಅನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಿ, ಅಥವಾ ನಿಯಮಿತ 24 ಗಂಟೆಗಳ ಉಪವಾಸವನ್ನು ಬಳಸಿ. ಆಹಾರ ಸೇವಿಸದ ಅವಧಿಯನ್ನು ಹೆಚ್ಚಿಸುವುದರಿಂದ ದೇಹವು ವ್ಯವಸ್ಥಿತ ಗ್ಲೈಕೋಜೆನ್ ಅನ್ನು ಖಾಲಿ ಮಾಡಲು ಮತ್ತು ಕೀಟೋನ್ ಉತ್ಪಾದನೆಗಾಗಿ ಹೆಪಟೊಸೈಟ್‌ಗಳಿಂದ ಟ್ರೈಅಸಿಲ್‌ಗ್ಲಿಸರಾಲ್‌ಗಳನ್ನು ಸಕ್ರಿಯವಾಗಿ ಹೊರತೆಗೆಯಲು ಬಲವಂತವಾಗುತ್ತದೆ, ಇದು ಸ್ಟೀಟೋಸಿಸ್ ಅನ್ನು ತಡೆಯುತ್ತದೆ.</li><li><strong>ನೈಸರ್ಗಿಕ Nrf2 ಮತ್ತು ಗ್ಲುಟಾಥಿಯೋನ್ ಆಂಪ್ಲಿಫೈಯರ್‌ಗಳನ್ನು ಸೇರಿಸಿ:</strong> ಸಲ್ಫೊರಾಫೇನ್‌ನಿಂದ ಸಮೃದ್ಧವಾಗಿರುವ ಜೈವಿಕ ಕ್ರೂಸಿಫೆರಸ್ ತರಕಾರಿಗಳ (ಉದಾಹರಣೆಗೆ ಬ್ರೊಕೋಲಿ ಮೊಗ್ಗುಗಳು) ದೈನಂದಿನ ಸೇವನೆಯೊಂದಿಗೆ ಮಿಲ್ಕ್ ಥಿಸಲ್ (ಸಿಲಿಮರಿನ್) ಮತ್ತು ಆಲ್ಫಾ-ಲಿಪೊಯಿಕ್ ಆಸಿಡ್ ಅನ್ನು ಸೇರಿಸಿ. ಈ ಸಂಯುಕ್ತಗಳು ನೇರವಾಗಿ ಯಕೃತ್ತಿನ ಆಂತರಿಕ Nrf2 ಆಂಟಿಆಕ್ಸಿಡೆಂಟ್ ಮಾರ್ಗವನ್ನು ಅಪ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡುತ್ತವೆ, ಫೈಬ್ರೋಟಿಕ್ ಸ್ಟೆಲೇಟ್ ಕೋಶಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಲಿಪೊಟಾಕ್ಸಿಕ್ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡದಿಂದ ಹೆಪಟೊಸೈಟ್‌ಗಳನ್ನು ರಕ್ಷಿಸಲು ಜೀವಕೋಶದೊಳಗಿನ <strong>ಗ್ಲುಟಾಥಿಯೋನ್</strong> ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಉತ್ತೇಜಿಸುತ್ತವೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Hepatic steatosis, lipotoxicity, and the progression to nonalcoholic steatohepatitis</div>
+        <div class="evidence-meta">Sanyal AJ, Trauner M, Friedman SL, et al · <em>The Journal of Clinical Investigation</em> · 2014 · PMID 32780879</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/32780879/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

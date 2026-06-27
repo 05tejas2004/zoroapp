@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 55 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 55 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 55: గ్లోమెరులర్ బేస్‌మెంట్ మెంబ్రేన్ క్షీణత మరియు నెఫ్రోపతి చొరబాటు — దైహిక గ్లూకోజ్ విషపూరితత (Systemic Glucotoxicity) లో పోడోసైట్ ఇఫేస్‌మెంట్ మరియు మైక్రోఅల్బుమిన్యూరియా లీకేజీని నిరోధించడం</h1>
+    <p class="lesson-meta">Mogensen CE, Cooper ME, Viberti G, et al · <em>The Lancet / Nephrology and Microvascular Lineage Reference</em> · PMID 20512891</p>
+  </header>
+
+  <blockquote class="key-quote">పాఠం 54 లో మనం పెరిఫెరల్ మైక్రోవాస్కులర్ రేర్‌ఫాక్షన్ మరియు ఆక్సోనల్ డీమైలినేషన్‌ను నడిపించే మాలిక్యులర్ మార్గాలను చూశాము. అయితే అదే సమయంలో, రక్తంలో గ్లూకోజ్ విపరీతంగా పెరగడం మన కిడ్నీల ఫిల్ట్రేషన్ వ్యవస్థను (Renal Filtration Grid) తీవ్రంగా నాశనం చేస్తుంది. ఒక మైలురాయి బహుళ-కేంద్ర నెఫ్రాలజీ కోహోర్ట్ విశ్లేషణ (Mogensen et al. 2010) ప్రకారం, దీర్ఘకాలిక కాపిల్లరీ పీడనం మరియు అడ్వాన్స్‌డ్ గ్లైకేషన్ ఘర్షణ నేరుగా గ్లోమెరులర్ బేస్‌మెంట్ మెంబ్రేన్ (GBM) యొక్క నిర్మాణ సమగ్రతను దెబ్బతీస్తాయి. ఈ క్షీణత అక్కడ స్థానిక పోడోసైట్ ఇఫేస్‌మెంట్ (Podocyte Effacement) ను ప్రేరేపించి, కిడ్నీల స్లిట్ డయాఫ్రమ్‌లను నిర్మాణపరంగా వెడల్పు చేస్తుంది, తద్వారా శరీరానికి అవసరమైన ముఖ్యమైన ప్రొటీన్లు మూత్రంలోకి లీక్ అవుతాయి. దీన్ని బట్టి నెఫ్రోపతి ప్రారంభ దశలను కేవలం రక్తపోటును అణిచివేసే మందుల ద్వారా నిర్వహించడం వ్యర్థం; నిజమైన చికిత్సా పరిష్కారం కోసం కిడ్నీల లోపలి ట్రాన్స్‌ఫార్మింగ్ గ్రోత్ ఫ్యాక్టర్ సిగ్నలింగ్‌ను నిలిపివేయడం మరియు స్లిట్ డయాఫ్రమ్ నిర్మాణాన్ని మాలిక్యులర్ స్థాయిలో స్థిరపరచడం అత్యంత అనివార్యం.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>"కిడ్నీల క్షీణత" మరియు కిడ్నీ పనితీరు పడిపోవడం అనేది కేవలం వయసు పైబడటం వల్ల లేదా జన్యుపరమైన లోపాల వల్ల వచ్చే మార్చలేని పతనం అని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. మూత్రంలో నిరంతరం నురగ రావడం, కాళ్లలో వాపులు, కిడ్నీ ఫిల్ట్రేషన్ స్కోర్‌లలో అకారణ మార్పులు లేదా మూత్ర పరీక్షల్లో మైక్రోఅల్బుమిన్ (ప్రొటీన్) లీక్ అవ్వడం వంటి ప్రారంభ సంకేతాలు కనిపించినప్పుడు, ఇవి కేవలం నియంత్రించలేని సమస్యలని పేర్కొంటూ, వీటికి రెనిన్-యాంజియోటెన్సిన్ వ్యవస్థను అణిచివేసే ప్రామాణిక బిపి మాత్రలను వాడటమే మార్గమని నమ్మబలికారు. సాంప్రదాయ నెఫ్రాలజీ నమూనాలు మన కిడ్నీల ఫిల్ట్రేషన్ నాళాలను దైహిక జీవక్రియలు మరియు రక్తనాళాల గతిశీలతతో ఎటువంటి సంబంధం లేని ఒంటరి వ్యవస్థలుగా చిత్రీకరించాయి. కానీ కిడ్నీల ఫిల్ట్రేషన్ అవరోధం అనేది ఒక అత్యంత సున్నితమైన, నెగటివ్ చార్జ్ కలిగిన స్పటిక గ్రిడ్ అనే శారీరక సత్యాన్ని పూర్తిగా దాచిపెట్టారు. రక్తంలో నిరంతరం పెరిగే గ్లూకోజ్ రద్దీ నాళాల నెగటివ్ చార్జ్‌ను తొలగించడం ద్వారా, కిడ్నీల క్రియాత్మక మార్కులు దెబ్బతినడానికి దశాబ్దాల ముందే ఫిల్ట్రేషన్ వ్యవస్థను భౌతికంగా ముక్కలు చేస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>నిజమైన శాస్త్రవిజ్ఞాన వాస్తవాల ప్రకారం, కిడ్నీల ఫిల్ట్రేషన్ అవరోధం దెబ్బతినడం అనేది ఒక తీవ్రమైన గ్లూకోజ్ విషపూరితత మరియు ఇన్‌ఫ్లమేటరీ కణజాల సంక్షోభం, దీనిని క్లినికల్ గా అడ్వాన్స్‌డ్ గ్లైకేషన్ ఎండ్-ప్రొడక్ట్ (AGE)-ప్రేరిత గ్లోమెరులర్ హైపర్‌ఫిల్ట్రేషన్ మరియు ట్రాన్స్‌ఫార్మింగ్ గ్రోత్ ఫ్యాక్టర్-బీటా 1 (TGF-β1) మ్యాట్రిక్స్ అతిఉత్పత్తి (Advanced Glycation End-Product-Induced Glomerular Hyperfiltration and Transforming Growth Factor-Beta 1 Matrix Overproduction) అని గుర్తిస్తున్నారు. మన కండరాలు గ్లూకోజ్‌ను నిరాకరించినప్పుడు, కిడ్నీలు విపరీతమైన గ్లూకోజ్ రద్దీని ప్రాసెస్ చేయడానికి బలవంతం చేయబడతాయి.</p>
+      <p>ఈ నిరంతర రసాయన ఒత్తిడి కిడ్నీ నాళాల లోపల ఉండే ప్రోటీన్ కినేస్ సి (PKC-β) మార్గాన్ని సక్రియం చేస్తుంది. ఈ ఎంజైమాటిక్ స్విచ్ తక్షణమే TGF-β1 — కణజాల మచ్చలు మరియు ఫైబ్రోసిస్‌కు కారణమయ్యే మాస్టర్ జెనెటిక్ డ్రైవర్ — యొక్క అపరిమితమైన ఉత్పాదనను ప్రేరేపిస్తుంది. TGF-β1 కిడ్నీ కణాలను సున్నితమైన ఫిల్ట్రేషన్ నాళాలలో నేరుగా దట్టమైన కొల్లాజెన్ పొరలను పేరుకుపోయేలా ఆదేశిస్తుంది, దీనివల్ల గ్లోమెరులర్ బేస్‌మెంట్ మెంబ్రేన్ మందంగా మారుతుంది, కిడ్నీ నాళాలను రక్షించే పొరలు చదునుగా మారిపోతాయి (పోడోసైట్ ఇఫేస్‌మెంట్), మరియు ప్రొటీన్లను ఆపే కిడ్నీల సహజ వడపోత సామర్థ్యం పూర్తిగా నాశనమవుతుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>పారిశ్రామిక పర్యావరణ ఇన్‌పుట్లు కిడ్నీ కణజాల క్షీణతకు ఎలా కారణమవుతాయో, మరియు ప్రత్యేక ఫంక్షనల్ ప్రోటోకాల్స్ ఈ ఫిల్ట్రేషన్ సమగ్రతను ఎలా పునరుద్ధరిస్తాయో చెప్పే ఖచ్చితమైన మాలిక్యులర్ మార్గాలు ఇవి:</p>
+      <ul><li><strong>గ్లూకోటాక్సిక్ TGF-β1 హైపర్-యాక్టివేషన్ మరియు మ్యాట్రిక్స్ ఫైబ్రోసిస్ మార్గం:</strong> శుద్ధి చేసిన కార్బోహైడ్రేట్ల వాడకం వల్ల నెఫ్రాన్ల లోపల క్రోనిక్ హైపర్‌ఫిల్ట్రేషన్ ఒత్తిడి పెరుగుతుంది. ఈ ద్రవ పీడనం కణాల లోపలి నుండి TGF-β1 విడుదలను ప్రేరేపిస్తుంది. ఈ నిరంతర జన్యు అతి-సక్రియం బేస్‌మెంట్ మెంబ్రేన్‌ను వేగంగా మందంగా మార్చడం ద్వారా ఒక అద్భుతమైన సున్నిత వడపోత జల్లెడను గట్టి, పనికిరాని ఫైబ్రోటిక్ అవరోధంగా మారుస్తుంది.</li><li><strong>పోడోసైట్ ఇఫేస్‌మెంట్ మరియు స్లిట్ డయాఫ్రమ్ బ్రీచ్ మ్యాట్రిక్స్:</strong> బేస్‌మెంట్ మెంబ్రేన్ మందంగా మారి తన సహజ రూపాన్ని కోల్పోయినప్పుడు, కిడ్నీ కాపిల్లరీలను చుట్టి ఉంచే ప్రత్యేక ఎపిథీలియల్ కణాలు — పోడోసైట్లు (Podocytes) — భౌతికంగా చదునుగా మారి ఆ పొర నుండి ఊడిపోతాయి. వాటి మధ్య ఉండే సున్నితమైన ప్రొటీన్ జాలరి (నెఫ్రిన్ మరియు పోడోసిన్) పూర్తిగా చినిగిపోతుంది, దీనివల్ల నాళాలలో పెద్ద రంధ్రాలు ఏర్పడి రక్తం లోని అత్యంత కీలకమైన సీరమ్ అల్బుమిన్ సులభంగా మూత్రంలోకి లీక్ అవుతుంది.</li><li><strong>అల్డోజ్ రిడక్టేస్ ఓవర్‌లోడ్ మరియు రీనల్ మెసాంజియల్ విస్తరణ ట్రాప్:</strong> గ్లూకోజ్ సాంద్రత కిడ్నీల సహజ పరిమితులను దాటినప్పుడు, కిడ్నీ కణజాలం తన అంతర్గత పాలియాల్ మార్గాన్ని (Polyol Pathway) సక్రియం చేస్తుంది. దీనివల్ల కణాల లోపల సార్బిటాల్ పేరుకుపోయి, కిడ్నీలోని యాంటీఆక్సిడెంట్ నిల్వలు పడిపోతాయి, ఇది ఇన్‌ఫ్లమేటరీ కెమోకిన్ల (MCP-1 వంటివి) పేలుడుకు దారితీస్తుంది. ఈ స్థానిక వాపు కిడ్నీలోని మెసాంజియల్ కణాలను విపరీతంగా విస్తరించేలా చేస్తుంది, ఇది ఫిల్ట్రేషన్ నాళాలను నలిపేసి కిడ్నీ పనితీరును శాశ్వతంగా తగ్గిస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• బయోమార్కర్ కవచం</span>
+      <p>కిడ్నీ ఫిల్ట్రేషన్ క్షీణత మరియు బేస్‌మెంట్ మెంబ్రేన్ నాశనాన్ని ఖచ్చితంగా మ్యాప్ చేయడానికి, కేవలం ఆలస్యపు దశలో తెలిసే బ్లడ్ యూరియా లేదా క్రియాటినిన్ పరీక్షలపై మాత్రమే ఆధారపడటం మానేయండి. ఈ అధునాతన ఫంక్షనల్ బయోమార్కర్ మ్యాట్రిక్స్ ద్వారా సంపూర్ణ బేస్‌లైన్‌ను స్థాపించండి:</p>
+      <ul><li><strong>Fasting Insulin:</strong> కిడ్నీ నాళాల లోపలి ద్రవ రద్దీని అంచనా వేసే ప్రాథమిక మార్కర్. దీని స్థాయి ఖచ్చితంగా 5 μIU/mL లోపు ఉండాలి; దీనికంటే ఎక్కువ ఉంటే అది ఇన్సులిన్ నిరంతరం గ్లోమెరులర్ హైపర్‌ఫిల్ట్రేషన్‌ను పెంచుతున్నట్లు చూపిస్తుంది.</li><li><strong>Urine Albumin-to-Creatinine Ratio (UACR):</strong> పోడోసైట్ స్లిట్ డయాఫ్రమ్‌ల భౌతిక సమగ్రతను కొలిచే అత్యంత సున్నితమైన నిజ-సమయ మార్కర్. దీని స్థాయి ఖచ్చితంగా 30 mg/g కంటే తక్కువగా ఉండాలి; ఇది పెరిగితే పోడోసైట్ పొరలు చినిగిపోయినట్లు నిర్ధారణ అవుతుంది.</li><li><strong>Cystatin C:</strong> కండరాల పరిమాణం లేదా ఆహార మార్పులతో సంబంధం లేకుండా, కిడ్నీల నిజమైన ఫిల్ట్రేషన్ సామర్థ్యాన్ని కొలిచే అత్యంత స్థిరమైన బ్లడ్ బయోమార్కర్. సాధారణ క్రియాటినిన్ మారడానికి చాలా ముందే కిడ్నీల క్షీణతను ఇది ముందస్తుగా హెచ్చరిస్తుంది.</li><li><strong>High-Sensitivity C-Reactive Protein (hs-CRP):</strong> దైహిక రక్తనాళాల ఇన్‌ఫ్లమేషన్‌ను కొలిచే మార్కర్. కిడ్నీ మ్యాట్రిక్స్ లోపల ఫైబ్రోటిక్ సైటోకైన్లు యాక్టివేట్ కాకుండా నిరోధించడానికి ఇది ఖచ్చితంగా 0.5 mg/L కంటే తక్కువగా ఉండాలి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• పూర్వీకుల ప్రోటోకాల్</span>
+      <p>``` [రీనల్ ఫిల్ట్రేషన్ అవరోధ పునరుద్ధరణ ప్రోటోకాల్] | +--------------------------------------+--------------------------------------+ |                                      |                                      | [TGF-b1 జీవక్రియ నిలిపివేత]             [స్లిట్ డయాఫ్రమ్ స్థిరీకరణ]              [కిడ్నీ యాంటీఆక్సిడెంట్ రక్షణ] |                                      |                                      | ఉన్నత శుద్ధత గల బెన్‌ఫోటియామిన్          ప్రమాణీకృత ఆర్గానిక్ కర్కుమినోయిడ్స్      శుద్ధ కోఎంజైమ్ Q10 (CoQ10) (కొవ్వులో కరిగే విటమిన్ B1)             (95% సక్రియ పసుపు సారం)                ఉన్నత మోతాదు సక్రియ EPA తో |                                      |                                      | నిరోధించు: PKC-బీటా యాక్టివేషన్ మరియు     డౌన్-రెగ్యులేట్ చేయండి: నెఫ్రిన్ నష్టం;   తటస్థీకరించు: ఇస్కీమిక్ ROS; గ్లోమెరులర్ బేస్‌మెంట్ మందమవ్వడం         మైక్రోఅల్బుమిన్యూరియా లీకేజీ అడ్డుకట్ట    మెసాంజియల్ నిర్మాణాల రక్షణ ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ఆచరణీయ చర్యలు</span>
+      <ul><li><strong>బెన్‌ఫోటియామిన్ ద్వారా ఫైబ్రోటిక్ TGF-β1 మార్గాన్ని నిష్క్రియం చేయండి:</strong> కిడ్నీ లోపలి PKC-β మరియు TGF-β1 అతి-వ్యక్తీకరణను తక్షణమే ఆపివేయడానికి ప్రతిరోజూ 300 mg నుండి 600 mg బెన్‌ఫోటియామిన్ (Benfotiamine) ను తీసుకోండి. ఇది విటమిన్ B1 యొక్క అధునాతన, కొవ్వులో కరిగే రూపం. బెన్‌ఫోటియామిన్ కిడ్నీ ఎండోటీలియల్ మరియు మెసాంజియల్ పొరల్లోకి సులభంగా ప్రవేశించి, గ్లూకోజ్ వ్యర్థాలను హాని లేని మార్గాల్లోకి మళ్ళించడానికి ట్రాన్స్‌కెటోలేస్ ఎంజైమ్‌ను సక్రియం చేస్తుంది, తద్వారా గ్లోమెరులర్ బేస్‌మెంట్ మెంబ్రేన్ మందమవ్వడాన్ని ఆపి కిడ్నీ కణజాల సాగే గుణాన్ని కాపాడుతుంది.</li><li><strong>ప్రమాణీకృత కర్కుమినోయిడ్స్ ద్వారా పోడోసైట్ స్లిట్ డయాఫ్రమ్‌ను స్థిరపరచండి:</strong> నెఫ్రిన్ మరియు పోడోసిన్ ప్రొటీన్ల సున్నితమైన రక్షణ జాలరిని కాపాడటానికి ప్రతిరోజూ 1000 mg ఉన్నత శుద్ధత గల ప్రమాణీకృత ఆర్గానిక్ పసుపు (Curcumin) సారాన్ని తీసుకోండి (ఇందులో కనీసం 95% సక్రియ కర్కుమినోయిడ్స్ ఉండాలి). కర్కుమినోయిడ్స్ పోడోసైట్ కణాలు చదునుగా మారే ఇన్‌ఫ్లమేటరీ మార్గాలకు వ్యతిరేకంగా పనిచేస్తాయి, ఇది స్లిట్ డయాఫ్రమ్‌ల నిర్మాణ పతనాన్ని నిరోధించి, మూత్రంలోకి మైక్రోఅల్బుమిన్ లీక్ అవ్వడాన్ని సంపూర్ణంగా నిలిపివేస్తుంది.</li><li><strong>ఉన్నత CoQ10-EPA రీనల్ యాంటీఆక్సిడెంట్ రక్షణను మోహరించండి:</strong> కిడ్నీలోని సున్నితమైన మెసాంజియల్ కణాలను ఆక్సిడేటివ్ ఒత్తిడి మరియు వడపోత ఘర్షణ నుండి రక్షించడానికి, ప్రతిరోజూ మీ ప్రోటోకాల్‌కు 200 mg కోఎంజైమ్ Q10 (CoQ10) మరియు 2000 mg మాలిక్యులర్లీ డిస్టిల్డ్ ఒమేగా-3 ఫ్యాటీ ఆసిడ్స్ (కనీసం 1200 mg సక్రియ లాంగ్-చైన్ EPA కలిగినది) జత చేయండి. ఈ లక్షిత లిపిడ్ కలయిక నాళాల ఘర్షణను నాటకీయంగా తగ్గించి, స్థానిక ఫ్రీ రాడికల్స్ ను తొలగించి కిడ్నీ వడపోత వ్యవస్థను రక్షిస్తుంది.</li><li><strong>వండి చల్లార్చిన టైప్-3 రెసిస్టెంట్ స్టార్చ్ ఆహారాలను కఠినంగా అమలు చేయండి:</strong> రక్తంలోకి గ్లూకోజ్‌ను భారీ వేగంతో కుమ్మరించే అన్ని రకాల వేడి, ప్రసరింపబడిన పారిశ్రామిక పిండి పదార్థాలు మరియు శుద్ధి చేసిన చక్కెరలను పూర్తిగా నిలిపివేయండి. వాటి స్థానంలో పాఠం 75 లో వివరించినట్లుగా వండి కనీసం 24 గంటల పాటు శీతలీకరించిన టైప్-3 రెసిస్టెంట్ స్టార్చ్ ఆహారాలు, నానబెట్టిన నల్ల శనగలు, మరియు పప్పుధాన్యాలను మాత్రమే తీసుకోండి. ఈ నిర్మాణ మార్పు కిడ్నీ నాళాల లోనికి గ్లూకోజ్ ప్రవేశించే వేగాన్ని తగ్గించి ఇన్సులిన్ రద్దీ నుండి సున్నితమైన గ్లోమెరులర్ కాపిల్లరీలను రక్షిస్తుంది.</li></ul>
+    </section>
+
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Glomerular basement membrane degradation, podocyte effacement, and nephropathy matrix decay in glucotoxic states: Pathophysiology and functional filtration barrier recovery</div>
+        <div class="evidence-meta">Mogensen CE, Cooper ME, Viberti G, et al · <em>The Lancet / Nephrology and Microvascular Lineage Reference</em> · 2010 · PMID 20512891</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20512891/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

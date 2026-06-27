@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 8 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 8 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 8: प्रति दिन एक अंडे तक का सेवन – कोरोनरी या स्ट्रोक के जोखिम से जुड़ा नहीं है</h1>
+    <p class="lesson-meta">Rong Y, Chen L, Zhu T, et al · <em>BMJ (British Medical Journal)</em> · PMID 23295181</p>
+  </header>
+
+  <blockquote class="key-quote">दशकों तक, अंडे की जर्दी (Egg Yolk) को इसके कोलेस्ट्रॉल की मात्रा के कारण हृदय के लिए खतरनाक माना जाता था। कई लोगों ने जर्दी को पूरी तरह से हटा दिया या प्रति सप्ताह केवल कुछ ही अंडों तक सीमित कर दिया। 2010 के दशक तक, वास्तविक हृदय संबंधी घटनाओं के खिलाफ अंडे के सेवन पर नज़र रखने वाले बड़े संभावित कोहोर्ट्स (Prospective Cohorts) एकत्र हो चुके थे। 31 लाख पर्सन-इयर्स (Person-years) के फॉलो-अप का मूल्यांकन करने वाले एक ऐतिहासिक मेटा-एनालिसिस ने प्रदर्शित किया कि प्रति दिन एक अंडे तक का सेवन करने से सामान्य आबादी में कोई महत्वपूर्ण हृदय संबंधी जोखिम नहीं होता है। जर्दी का डर 1970 के दशक के एक मैकेनिस्टिक अनुमान पर आधारित था जो वास्तविक आबादी के डेटा के सामने टिक नहीं सका।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>दशकों तक, अंडे की जर्दी को उसकी कोलेस्ट्रॉल सामग्री के कारण व्यापक रूप से कार्डियोवैस्कुलर खतरे के रूप में देखा गया। कई लोगों ने अपने दिल की सुरक्षा के लिए जर्दी को पूरी तरह से हटा दिया या प्रति सप्ताह अंडे के सेवन को सीमित कर दिया। एक पूरी पीढ़ी सख्त "एग-व्हाइट-ओनली" (केवल अंडे की सफेदी) के युग में बड़ी हुई, जो अंततः पोषण के दृष्टिकोण से काफी नुकसानदेह साबित हुई। यह व्यापक परहेज 1970 के दशक के एक मैकेनिस्टिक अनुमान से प्रेरित था, न कि दीर्घकालिक क्लीनिकल या जनसंख्या डेटा पर आधारित था।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2013 में, यिंग रोंग और हुआजोंग यूनिवर्सिटी ऑफ विज्ञान एंड टेक्नोलॉजी के नेतृत्व में एक बहु-संस्थान चीनी अनुसंधान टीम ने प्रतिष्ठित जर्नल <em>BMJ (British Medical Journal)</em> में एक व्यवस्थित समीक्षा और डोज-रिस्पॉन्स मेटा-एनालिसिस (Dose-response meta-analysis) प्रकाशित किया। टीम ने 17 संभावित कोहोर्ट अध्ययनों (Prospective Cohort Studies) का विश्लेषण किया, जहाँ वयस्कों के नियमित अंडे के सेवन को रिकॉर्ड किया गया था और वास्तविक कोरोनरी हार्ट डिजीज (CHD) और स्ट्रोक की घटनाओं को ट्रैक करने के लिए वर्षों तक प्रतिभागियों का फॉलो-अप किया गया था। कुल मिलाकर, यह डेटा 31 लाख पर्सन-इयर्स के फॉलो-अप का प्रतिनिधित्व करता था, जिसमें 5,800 से अधिक CHD घटनाओं और 4,800 से अधिक स्ट्रोक की घटनाओं को दर्ज किया गया था।</p>
+      <p>केवल अंडे खाने वालों की तुलना न खाने वालों से करने के बजाय, टीम ने एक सटीक डोज-रिस्पॉन्स विश्लेषण किया, जिसमें यह मॉडल तैयार किया गया कि विभिन्न स्तरों के सेवन से जोखिम प्रोफाइल कैसे बदलता है। यह तरीका विशिष्ट आहार सीमाओं और संबंधों को उजागर करने के लिए सबसे प्रभावी दृष्टिकोण है। उनके निष्कर्षों ने साबित किया कि प्रति दिन एक अंडे तक का सेवन करना सामान्य आबादी में कोरोनरी हार्ट डिजीज या स्ट्रोक के बढ़ते जोखिम के किसी भी संबंध से पूरी तरह मुक्त है। दोनों क्लीनिकल एंडपॉइंट्स के लिए संयुक्त सापेक्ष जोखिम (Relative risks) पूरी तरह से न्यूट्रल थे।</p>
+      <p>शोधकर्ताओं ने एक विशिष्ट उपसमूह (Subgroup) में संबंध देखा: डायबिटीज से पीड़ित लोगों के कोहोर्ट्स में, अधिक अंडे का का सेवन CHD सिग्नल में मामूली वृद्धि से जुड़ा था। हालांकि, यह एक छोटा और कम मजबूत उपसमूह निष्कर्ष था जिसके लिए और अधिक वैज्ञानिक अध्ययन की आवश्यकता है। सामान्य, गैर-डायबिटिक आबादी के लिए, जनसंख्या-स्तर के डेटा ने साबुत अंडे खाने के खिलाफ पुरानी चेतावनियों का समर्थन नहीं किया।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ इसका जैविक तंत्र (The Mechanism)</span>
+      <p>कोलेस्ट्रॉल-विरोधी पारंपरिक धारणा एक सरल लेकिन त्रुटिपूर्ण तर्क पर निर्भर थी: भोजन में कोलेस्ट्रॉल सीधे रक्त में कोलेस्ट्रॉल, धमनियों में कोलेस्ट्रॉल और अंततः दिल के दौरे में बदल जाता है। यह फार्मूला मानव शरीर विज्ञान के एक बुनियादी तत्व को भूल गया: शरीर अपने स्वयं के सर्कुलेटिंग कोलेस्ट्रॉल का लगभग 80% हिस्सा खुद बनाता है, और आंतरिक हेपेटिक (लिवर) उत्पादन को एक स्थिर बेसलाइन बनाए रखने के लिए कड़ाई से नियंत्रित किया जाता है। जब भोजन के माध्यम से कोलेस्ट्रॉल का सेवन बढ़ता है, तो लिवर खुद कम कोलेस्ट्रॉल बनाकर इसकी भरपाई करता है; जब आहार में कोलेस्ट्रॉल कम होता है, तो लिवर अधिक कोलेस्ट्रॉल बनाकर प्रतिक्रिया करता है। अधिकांश स्वस्थ वयस्कों के लिए, यह प्रणाली आंतरिक संतुलन (Homeostasis) को सफलतापूर्वक बनाए रखती है।</p>
+      <p>इसके अलावा, जर्दी को छोड़ने से भारी पोषण संबंधी नुकसान होता है। एक अकेला साबुत अंडा उच्च गुणवत्ता वाला प्रोटीन (लगभग 6 ग्राम), कोलीन (मस्तिष्क और लिवर के कार्य के लिए महत्वपूर्ण), बी-विटामिन, विटामिन डी की कम मात्रा, सेलेनियम, ल्यूटिन और ज़ीएक्सैंथिन प्रदान करता है। क्योंकि ये महत्वपूर्ण सूक्ष्म पोषक तत्व (Micronutrients) लगभग पूरी तरह से जर्दी के भीतर केंद्रित होते हैं, इसलिए इसे फेंकने से भोजन का सबसे पोषक तत्व-सघन हिस्सा निकल जाता है। पारिवारिक हाइपरकोलेस्ट्रोलेमिया (Familial hypercholesterolaemia) या वास्तविक आहार हाइपर-रिस्पॉन्डर्स जैसे विशिष्ट क्लीनिकल अपवादों को छोड़कर, आधुनिक प्रमाण दृढ़ता से साबुत अंडे को मानक आहार पैटर्न में वापस शामिल करने का समर्थन करते हैं।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>साबुत अंडों को सुरक्षित रूप से शामिल करें:</strong> समझें कि जनसंख्या-स्तर के साक्ष्य सामान्य वयस्क आबादी के लिए प्रति दिन एक साबुत अंडे तक खाने का पूरी तरह से समर्थन करते हैं।</li><li><strong>पोषण के लिए जर्दी को बनाए रखें:</strong> तैयारी के दौरान जर्दी को अंडे के साथ ही रखें, क्योंकि इसमें अंडे के लगभग सभी महत्वपूर्ण सूक्ष्म पोषक तत्व शामिल होते हैं, जिनमें कोलीन, विटामिन डी और सुरक्षात्मक कैरोटीनॉयड शामिल हैं।</li><li><strong>सुरक्षित कुकिंग विधियों को प्राथमिकता दें:</strong> अपने अंडों को उबालने, पोच करने, स्क्रैम्बल करने या पारंपरिक भारतीय तैयारियों (जैसे कि सब्जी ऑमलेट, एग करी या अंडा भुर्जी) जैसी सुरक्षित विधियों से तैयार करें, जिन्हें मक्खन या घी की सीमित मात्रा में पकाया गया हो।</li><li><strong>अत्यधिक रिफाइंड तेलों में डीप-फ्राई करने से बचें:</strong> अत्यधिक रिफाइंड औद्योगिक बीज के तेलों में अंडों को डीप-फ्राई करना न्यूनतम करें, क्योंकि यह ट्रांस-फैट और लिपिड ऑक्सीकरण की चिंताओं को जन्म देता है जो सीधे रक्त वाहिकाओं को नुकसान पहुँचाते हैं।</li><li><strong>डायबिटिक और उच्च जोखिम वाले उपसमूहों पर ध्यान दें:</strong> यदि आपको डायबिटीज का निदान किया गया है, पहले से कोई लिपिड विकार है, या समय से पहले कार्डियोवैस्कुलर बीमारी का मजबूत पारिवारिक इतिहास है, तो अपने व्यक्तिगत अंडे के सेवन का मूल्यांकन करने के लिए सीधे अपने डॉक्टर से परामर्श करें।</li><li><strong>शाकाहारी विकल्पों के साथ संतुलन बनाएं:</strong> यदि आप सांस्कृतिक, धार्मिक या व्यक्तिगत कारणों से अंडे से परहेज करते हैं, तो एक डाइटिशियन के मार्गदर्शन में अन्य वैध स्रोतों से अपने गायब संपूर्ण प्रोटीन, कोलीन, बी12 और विटामिन डी को व्यवस्थित प्राप्त करना सुनिश्चित करें।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Egg consumption and risk of coronary heart disease and stroke: dose-response meta-analysis of prospective cohort studies</div>
+        <div class="evidence-meta">Rong Y, Chen L, Zhu T, et al · <em>BMJ (British Medical Journal)</em> · 2013 · PMID 23295181</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/23295181/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

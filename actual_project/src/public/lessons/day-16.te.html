@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 16 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 16 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 16: మహిళా ఆరోగ్య చొరవ (WHI) — తక్కువ కొవ్వు (Low-fat) ఆహారం కోలోరెక్టల్ క్యాన్సర్ ప్రమాదాన్ని తగ్గించలేదు</h1>
+    <p class="lesson-meta">Beresford SA, Johnson KC, Ritenbaugh C, et al · <em>JAMA</em> · PMID 16467233</p>
+  </header>
+
+  <blockquote class="key-quote">రొమ్ము క్యాన్సర్‌కు సంబంధించిన ఫలితాలను ఆధారం చేసుకుని, విమెన్స్ హెల్త్ ఇనిషియేటివ్ (WHI) తక్కువ కొవ్వు ఉన్న ఆహార పద్ధతి కోలోరెక్టల్ క్యాన్సర్ నుండి రక్షించగలదా అనే సిద్ధాంతాన్ని కూడా నిశితంగా పరిశీలించింది. కోలోరెక్టల్ క్యాన్సర్ అనేది జీర్ణక్రియ ఆరోగ్యం మరియు మెటబాలిక్ ప్రక్రియలతో బలంగా ముడిపడి ఉన్నందున, కొవ్వు వినియోగాన్ని తగ్గించడం మరియు కూరగాయలు, పండ్లు, ధాన్యాల వినియోగాన్ని పెంచడం వల్ల దీని సంభవం గణనీయంగా తగ్గుతుందని ఆశించారు. అయితే, 2006లో <em>JAMA</em> జర్నల్‌లో ఈ ఫలితాలు ప్రచురించబడినప్పుడు, ఫలితాలలో ఎటువంటి సానుకూల లంకె కనిపించలేదు: 8.1 ఏళ్ల సగటు ఫాలో-అప్‌లో, తక్కువ కొవ్వు ఉన్న ఆహార పద్ధతి రుతువిరతి పొందిన మహిళల్లో కోలోరెక్టల్ క్యాన్సర్ ప్రమాదాన్ని గణనీయంగా తగ్గించలేకపోయింది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>సంవత్సరాల తరబడి, కోలోరెక్టల్ క్యాన్సర్ విషయంలో "కొవ్వు" అనేది ప్రధాన ఆహార విలన్ అని ప్రజలు నమ్మేలా చేశారు. జంతువుల కొవ్వులు ఎక్కువగా ఉండే ఏ ఆహారమైనా జీర్ణవ్యవస్థను అడ్డుకుంటుందని మరియు గడ్డల పెరుగుదలను ప్రోత్సహిస్తుందని ప్రబలమైన కథనాలు సూచించాయి. ఫలితంగా, మొత్తం కొవ్వును భారీగా తగ్గించి, తమ ప్లేట్లను "తక్కువ కొవ్వు" ఉన్న ధాన్యాలు, పండ్లు మరియు కూరగాయలతో నింపడం ద్వారా కోలోరెక్టల్ క్యాన్సర్‌ను నివారించడంలో ఖచ్చితమైన అడుగు వేస్తున్నామని మహిళలకు సలహా ఇవ్వబడింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>మునుపటి పాఠంలో పేర్కొన్నట్లుగా, WHI డైటరీ మోడిఫికేషన్ ట్రయల్ అనేది 48,835 మంది రుతువిరతి పొందిన మహిళలతో కూడిన ఒక భారీ రాండమైజ్డ్ కంట్రోల్డ్ ట్రయల్. రొమ్ము క్యాన్సర్ ఫలితాలు ఎక్కువ హెడ్‌లైన్స్‌ను ఆకర్షించినప్పటికీ, పరిశోధకులు అదే సమయంలో అదే తక్కువ కొవ్వు ఆహార పద్ధతి కోలోరెక్టల్ క్యాన్సర్ సంభవంపై చూపే ప్రభావాన్ని కూడా మూల్యాంకనం చేశారు.</p>
+      <p>ఇంటర్వెన్షన్ గ్రూపు కేలరీలలో 20% కొవ్వు నుండి వచ్చేలా చూసుకుంటూ, కూరగాయలు, పండ్లు మరియు ధాన్యాల వినియోగాన్ని పెంచే ఆహారాన్ని అనుసరించింది. 8 ఏళ్లకు పైగా నిశితమైన పరిశీలన తర్వాత, ఇంటర్వెన్షన్ గ్రూపు మరియు కంట్రోల్ గ్రూపుల మధ్య కోలోరెక్టల్ క్యాన్సర్ సంభవంలో ఎటువంటి గణాంకపరమైన ముఖ్యమైన తేడా కనుగొనబడలేదు. మెటబాలిక్ ఆరోగ్యం యొక్క విస్తృత సందర్భాన్ని లేదా కార్బోహైడ్రేట్ల నాణ్యతను పరిగణనలోకి తీసుకోకుండా, మొత్తం కొవ్వు వినియోగాన్ని కేవలం తగ్గించడం కోలోరెక్టల్ క్యాన్సర్‌ను నివారించడానికి సరిపోదని ఈ ఫలితం బలమైన ఆధారాలను అందించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>కోలోరెక్టల్ క్యాన్సర్ ప్రమాదాన్ని తగ్గించడంలో ఈ ఆహార మార్పు విఫలం కావడం జీర్ణకోశ వ్యాధి విజ్ఞానంపై మన అవగాహనలోని లోపాన్ని హైలైట్ చేస్తుంది:</p>
+      <ul><li><strong>రిఫైన్డ్ కార్బోహైడ్రేట్ కారకం:</strong> మొత్తం కొవ్వును తగ్గించడంపైనే ప్రాథమికంగా దృష్టి పెట్టడం వల్ల, ఈ ఆహార నియమం తరచుగా పాల్గొనేవారిని అధికంగా ప్రాసెస్ చేసిన, రిఫైన్డ్ కార్బోహైడ్రేట్ల వైపు మళ్లించింది. ఈ ఆహారాలు రక్తంలో గ్లూకోజ్ మరియు ఇన్సులిన్ స్థాయిలలో వేగవంతమైన హెచ్చుతగ్గులను కలిగిస్తాయి—ఇవి కోలన్ కణాల విస్తరణను (Cell proliferation) ప్రోత్సహించే అవకాశం ఉంది—తద్వారా కొవ్వు తగ్గింపు వల్ల వచ్చే యావుదే సంభావ్య ప్రయోజనాలను ఇది శూన్యం చేస్తుంది.</li><li><strong>ఫైబర్ మరియు నాణ్యత:</strong> ఈ ఆహార మార్పులో పండ్లు, కూరగాయగళు మరియు ధాన్యాలు ఉన్నప్పటికీ, అధ్యయనం యొక్క డిజైన్ ధాన్యాల <em>నాణ్యత</em> లేదా సరైన పేగు ఆరోగ్యానికి (Gut health) అవసరమైన <em>ఫైబర్ రకాల</em> పై ప్రత్యేకంగా దృష్టి పెట్టలేదు. ప్రామాణిక ఆహార సలహాలు తరచుగా రక్షణ ఇచ్చే సంపూర్ణ ఆహారాలకు మరియు వాపును కలిగించే అల్ట్రా-ప్రాసెస్డ్ ప్రత్యామ్నాయాలకు మధ్య వ్యత్యాసాన్ని గుర్తించడంలో విఫలమవుతాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>కోలోరెక్టల్ క్యాన్సర్ ప్రమాదానికి మూల కారణం ఆహారంలో కొవ్వు ఉండటం కంటే దీర్ఘకాలిక సిస్టమిక్ వాపు మరియు మెటబాలిక్ అస్తవ్యస్తతలతో ముడిపడి ఉంది.</p>
+      <ul><li><strong>మెటబాలిక్ ఓవర్‌లోడ్:</strong> దీర్ఘకాలిక ఇన్సులిన్ రెсиస్టెన్స్, తరచుగా రిఫైన్డ్ పిండి పదార్థాలు ఎక్కువగా ఉండే ఆహారం వల్ల తీవ్రమవుతుంది, ఇది పేగులో క్యాన్సర్‌కు అనుకూలమైన (Pro-carcinogenic) వాతావరణాన్ని సృష్టిస్తుంది.</li><li><strong>సిస్టమిక్ వాపు:</strong> వాపును కలిగించే సీడ్ ఆయిల్స్ లేదా ప్రాసెస్డ్ పిండి పదార్థాలపై ఆధారపడే తక్కువ కొవ్వు ఆహార పద్ధతులు, ట్యూమర్ ఏర్పడటానికి ముందు పేగు స్థాయిలో వచ్చే వాపును పరిష్కరించడానికి ఏమాత్రం సహాయపడవు.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>సంక్లిష్టమైన వ్యాధులకు "తక్కువ కొవ్వు" అనేది ఒక సంజీవని కాదని WHI అధ్యయనం ఒక వినమ్రమైన రిమైండర్‌గా పనిచేస్తుంది. కోలోరెక్టల్ క్యాన్సర్, అనేక ఇతర దీర్ఘకాలద పరిస్థితుల వలె, సంవత్సరాల తరబడి జరిగిన మెటబాలిక్ ఒత్తిడి యొక్క ఉప-ఉత్పత్తి. నిజమైన నివారణకు మెటబాలిక్ ఆరోగ్యం పట్ల లోతైన నిcommitment అవసరం—ఇన్సులిన్‌ను స్థిరపరచడం, వాపును కలిగించే కారకాలను తగ్గించడం మరియు విభిన్నమైన గట్ మైక్రోబయోమ్‌ను పెంపొందించడం—అంతే కానీ ఒకే ఒక్క పోషకాన్ని ఉపరితల పద్ధతిలో తగ్గించడం కాదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>పేగు-ఆరోగ్య నాణ్యతకు ప్రాధాన్యత ఇవ్వండి:</strong> కేవలం "ధాన్యాలు" లేదా "తక్కువ కొవ్వు" లేబుల్ ఉన్న ప్రాసెస్డ్ ఆహారాల కంటే అధిక-నాణ్యత గల, సంపూర్ణ-ఆహార ఫైబర్ వనరులపై (క్రూసిఫెరస్ కూరగాయలు, బెర్రీలు మరియు చిక్కుళ్ళు వంటివి) దృష్టి పెట్టండి.</li><li><strong>మెటబాలిక్ ఆరోగ్య మార్కర్లను పర్యవేక్షించండి:</strong> ఫాస్టింగ్ ఇన్సులిన్, బ్లడ్ గ్లూకోజ్ మరియు వాపు మార్కర్లపై (hs-CRP వంటివి) శ్రద్ధ వహించండి. మీ ప్లేట్‌లో ఉన్న కొవ్వు పరిమాణం కంటే ఇవి సిస్టమిక్ ప్రమాదాన్ని బాగా అంచనా వేస్తాయి.</li><li><strong>అల్ట్రా-ప్రాసెస్డ్ కార్బోహైడ్రేట్లను నివారించండి:</strong> కొవ్వులకు బదులుగా రిఫైన్డ్ పిండి పదార్థాలను తీసుకోవద్దు. అధికంగా ప్రాసెస్ చేసిన బ్రెడ్‌లు, క్రాకర్లు మరియు స్నాక్స్ మీరు నివారించాలనుకుంటున్న మెటబాలిక్ అసమతుల్యతలను ప్రేరేపిస్తాయి.</li><li><strong>వ్యక్తిగతీకరించిన స్క్రీనింగ్‌ను అనుసరించండి:</strong> మీకు కుటుంబ చరిత్ర లేదా నిర్దిష్ట క్లినికల్ రిస్క్ కారకాలు ఉంటే, క్రమబద్ధమైన కొలోనోస్కోపీ వంటి సిఫార్సు చేయబడిన స్క్రీనింగ్‌లకు ఆహారపు ఎంపికలు ప్రత్యామ్నాయం కావు.</li><li><strong>సంపూర్ణ-ఆహార విధానాన్ని అవలంబించండి:</strong> "తక్కువ కొవ్వు" వెనుక పరిగెత్తడం కంటే, "సంపూర్ణ-ఆహారం" (Whole-food) వైపు వెళ్ళండి. పారిశ్రామిక ప్రాసెసింగ్‌కు గురికాని ప్రోటీన్, ఆరోగ్యకరమైన కొవ్వులు మరియు ఫైబర్ అధికంగా ఉండే మొక్కల ఆధారిత వనరులపై మీ పోషకాహారాన్ని బేస్ చేసుకోండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Low-Fat Dietary Pattern and Risk of Colorectal Cancer: The Women's Health Initiative Randomized Controlled Dietary Modification Trial</div>
+        <div class="evidence-meta">Beresford SA, Johnson KC, Ritenbaugh C, et al · <em>JAMA</em> · 2006 · PMID 16467233</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/16467233/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

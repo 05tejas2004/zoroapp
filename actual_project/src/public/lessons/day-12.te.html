@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 12 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 12 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 12: దీర్ఘకాలిక వాపు (Chronic Inflammation) మరియు క్యాన్సర్ అభివృద్ధి మధ్య ప్రత్యక్ష జీవసంబంధమైన లంకె</h1>
+    <p class="lesson-meta">Coussens LM, Werb Z · <em>Nature</em> · PMID 12490959</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాల పాటు, వివిధ క్లినికల్ పరిశీలనలు దీర్ఘకాలిక వాపుకు మరియు క్యాన్సర్‌కు మధ్య ఉన్న సంబంధాన్ని సూచించాయి. 2002లో, క్యాన్సర్ జీవశాస్త్రవేత్తలు లిసా ఎమ్. కజిన్స్ మరియు జెనా వెర్బ్ <em>Nature</em> జర్నల్‌లో ఒక చారిత్రాత్మక సమీక్షను ప్రచురించారు, ఇది ఈ సంబంధానికి బలమైన శాస్త్రీయ పునాదిని అందించింది. వారి కేంద్ర సిద్ధాంతం చాలా లోతైనది: <strong>దీర్ఘకాలిక వాపు అనేది కేవలం కొన్ని క్యాన్సర్‌లతో పాటు నడిచే సమాంతర లక్షణం మాత్రమే కాదు—అది చురుకుగా వాటి అభివృద్ధికి దోహదం చేస్తుంది.</strong> ప్రపంచవ్యాప్తంగా దాదాపు 20% క్యాన్సర్లు దీర్ఘకాలిక ఇన్‌ఫెక్షన్లు మరియు వాటితో ముడిపడి ఉన్న దీర్ఘకాలిక వాపుల వల్లే ప్రారంభమవుతాయి.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>చాలా కాలం పాటు, ప్రజలు మరియు సాంప్రదాయ వైద్య విధానాలు క్యాన్సర్‌ను ప్రధానంగా కేవలం యాదృచ్ఛిక జన్యు ఉత్పరివర్తనాల (Random Genetic Mutations) ఫలితంగా మాత్రమే భావించాయి. శరీరంలోని అంతర్గత వాపును కేవలం గడ్డల పెరుగుదల యొక్క సాధారణ ఉప-ఉత్పత్తిగా లేదా గాయం నయం చేసే ప్రక్రియలో ఒక ప్రాథమిక భాగంగా తప్పుగా అర్థం చేసుకున్నారు. దశాబ్దాల పాటు శరీరంలో తక్కువ స్థాయిలో నివురు గప్పిన నిప్పులా ఉండే అంతర్గత వాపు, క్రమంగా డిఎన్‌ఎ (DNA) ను దెబ్బతీస్తుందని మరియు క్యాన్సర్ కణాలు వృద్ధి చెందడానికి అనుకూలమైన వాతావరణాన్ని సృష్టిస్తుందని ప్రజలకు పెద్దగా తెలియదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2002లో, యూనివర్సిటీ ఆఫ్ కాలిఫోర్నియా శాన్ ఫ్రాన్సిస్కో (UCSF) కి చెందిన డాక్టర్ లిసా ఎమ్. కజిన్స్ మరియు జెనా వెర్బ్ మాలిక్యులర్, సెల్యులార్ మరియు ఎపిడెమియోలాజికల్ బయాలజీలో వేగంగా సేకరించబడిన ఆధారాల యొక్క సమగ్ర సంశ్లేషణను ప్రచురించారు. ఏదైనా గాయం తర్వాత వచ్చే తీవ్రమైన వాపు (Acute inflammation) క్లీన్‌గా తగ్గిపోతుందని, కానీ సంవత్సరాలు లేదా దశాబ్దాల పాటు కొనసాగే <strong>దీర్ఘకాలిక, పరిష్కారం కాని వాపు</strong> ఒక శక్తివంతమైన ఉత్పరివర్తన శక్తిగా (Mutagenic force) మారుతుందని వారు స్పష్టం చేశారు. ఈ మైలురాయి లాంటి పరిశోధనా పత్రం ఆధునిక క్యాన్సర్ జీవశాస్త్రంలో అత్యధికంగా ఉదహరించబడిన (Cited) ఆధారాలలో ఒకటిగా మారింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>కజిన్స్ మరియు వెర్బ్ దీర్ఘకాలిక వాపు నుండి క్యాన్సర్ మార్గానికి బీచ ఉన్న అనేక స్పష్టమైన జీవసంబంధమైన లంకెలను నిరూపించారు:</p>
+      <ul><li><strong>డిఎన్‌ఎ దెబ్బతినడం (DNA Damage):</strong> నిరంతరం క్రియాశీలంగా ఉండే వాపు కణాలు (మాక్రోఫేజ్‌లు మరియు న్యూట్రోఫిల్స్ వంటివి) రియాక్టివ్ ఆక్సిజన్ స్పీసిస్ (ROS) ను ఉత్పత్తి చేస్తాయి, ఇవి కాలక్రమేణా కణాల డిఎన్‌ఎ నిర్మాణాన్ని నేరుగా దెబ్బతీస్తాయి变换 మరియు ఉత్పరివర్తనాలను కలిగిస్తాయి.</li><li><strong>కణాల విస్తరణ సంకేతాలు (Cell Proliferation):</strong> దీర్ఘకాలిక వాపు కణజాల మరమ్మత్తు (Tissue-repair) మార్గాలను నిరంతరం ఆన్‌లో ఉంచుతుంది. ఇప్పటికే దెబ్బతిన్న కణ వాతావరణంలో, ఈ నిరంతర ఎదుగుదల సంకేతాలు అనియంత్రిత కణ విభజనకు దారితీస్తాయి.</li><li><strong>ట్యూమర్ మైక్రోఎన్విరాన్‌మెంట్:</strong> వాపును కలిగించే సైటోకిన్లు మరియు గ్రోత్ ఫ్యాక్టర్లు ఒక రక్షణ స్థానిక సూక్ష్మ వాతావరణాన్ని నిర్మిస్తాయి, ఇది ట్యూమర్ కణాల మనుగడకు, కణజాల ఆక్రమణకు మరియు మెటాస్టాసిస్ (ఇతర అవయవాలకు వ్యాపించడం) కు చురుకుగా మద్దతు ఇస్తుంది.</li><li><strong>ధృవీకరించబడిన క్లినికల్ మార్గాలు:</strong> <em> </em>హెలికోబాక్టర్ పైలోరీ ఇన్‌ఫెక్షన్<em> (గ్యాస్ట్రిక్ దీర్ఘకాలిక వాపు) -> కడుపు క్యాన్సర్ (Stomach Cancer). </em> <em>దీర్ఘకాలిక హెపటైటిస్ బి మరియు సి</em> (కాలేయ దీర్ఘకాలిక వాపు) -> హెపటోసెల్యులార్ కార్సినోమా (కాలేయ క్యాన్సర్). <em> </em>హ్యూమన్ పాపిల్లోమావైరస్ (HPV)<em> (గర్భాశయ ముఖద్వార వాపు) -> సర్వైకల్ క్యాన్సర్. </em> <em>ఇన్‌ఫ్లమేటరీ బౌల్ డిసీజ్ (IBD)</em> (ప్రేగుల దీర్ఘకాలిక వాపు) -> కొలోరెక్టల్ క్యాన్సర్ వచ్చే దీర్ఘకాలిక ప్రమాదం పెరుగుతుంది. <em> </em>దీర్ఘకాలిక యాసిడ్ రిఫ్లక్స్ / బారెట్స్ ఈసోఫాగస్<em> -> అన్నవాహిక క్యాన్సర్ (Oesophageal adenocarcinoma). </em> <em>పొగాకు వల్ల ఊపిరితిత్తులలో కలిగే దీర్ఘకాలిక వాపు</em> -> ఊపిరితిత్తుల క్యాన్సర్.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>కజిన్స్ మరియు వెర్బ్ యొక్క పరిశోధన శరీరంలో దీర్ఘకాలికంగా ఉండే వాపు అనేది ఒక దాగి ఉన్న అంతర్గత నిప్పు లాంటిదని నిరూపించింది. క్యాన్సర్ నివారణ మరియు సమగ్ర మెటబాలిక్ ఆరోగ్యం కోసం కేవలం ట్యూమర్ కణాలను మాత్రమే విడిగా చూడటం సరిపోదు. ఈ వ్యాధి వేరూనడానికి పునాది వేసే అంతర్గత దీర్ఘకాలిక వాపును గుర్తించి, దానిని శాంతింపజేయడం అత్యంత అవసరం.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>దీర్ఘకాలిక వాపును తీవ్రంగా పరిగణించండి:</strong> నిరంతరం ఉండే జీర్ణక్రియ సమస్యలు (గ్యాస్, బ్లోటింగ్), దీర్ఘకాలిక చర్మ సమస్యలు, పదే పదే వచ్చే కీళ్ల నొప్పులు లేదా రక్త పరీక్షలలో పెరిగిన CRP (సి-రియాక్టివ్ ప్రోటీన్) వంటి వాటిని నిర్లక్ష్యం చేయకుండా వైద్యుల చేత పరీక్షించుకోండి.</li><li><strong>ఉన్న వాపు కారకాలకు వెంటనే చికిత్స తీసుకోండి:</strong> కడుపులో హెచ్. పైలోరీ ఇన్‌ఫెక్షన్‌ను తొలగించడం, హెపటైటిస్ బి/సి కి యాంటీవైరల్ చికిత్స, ఐబిడి (IBD) సరైన నిర్వహణ మరియు ప్రభుత్వ ఆరోగ్య మార్గదర్శకాల ప్రకారం హెచ్‌పివి (HPV) వ్యాక్సినేషన్ వంటి వాటికి ప్రాధాన్యత ఇవ్వండి.</li><li><strong>వాపు సమతుల్యత కోసం జీవనశైలిని మార్చుకోండి:</strong> రిఫైన్డ్ కార్బోహైడ్రేట్లు మరియు అదనపు చక్కెరల వినియోగాన్ని తగ్గించండి, నిద్ర నాణ్యతను మెరుగుపరచుకోండి, దీర్ఘకాలిక మానసిక ఒత్తిడిని నిర్వహించండి, క్రమం తప్పకుండా శారీరక శ్రమను కొనసాగించండి变换 మరియు విసెరల్ అడిపోసిటీని (పొట్ట కొవ్వు) తగ్గించుకోవడం ద్వారా మీ సిస్టమిక్ వాపు బేస్‌లైన్‌ను తగ్గించండి.</li><li><strong>సర్టిఫైడ్ నిపుణులనే ఆశ్రయించండి:</strong> క్యాన్సర్‌కు సంబంధించిన ఏవైనా ఆందోళనలు, స్క్రీనింగ్ ప్రోటోకాల్‌లు లేదా అనుమానాస్పద లక్షణాలు ఉంటే ఎల్లప్పుడూ గుర్తింపు పొందిన ఆంకాలజిస్ట్‌లు మరియు అర్హత గల వైద్యులను మాత్రమే సంప్రదించండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Inflammation and cancer</div>
+        <div class="evidence-meta">Coussens LM, Werb Z · <em>Nature</em> · 2002 · PMID 12490959</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/12490959/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

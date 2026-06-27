@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 4 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 4 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 4: The Fatty Acid Analysis – Which Fats Truly Matter for Heart Disease?</h1>
+    <p class="lesson-meta">Chowdhury R, Warnakula S, Kunutsor S, et al · <em>Annals of Internal Medicine</em> · PMID 24723079</p>
+  </header>
+
+  <blockquote class="key-quote">Current evidence does not clearly support cardiovascular guidelines that encourage high consumption of polyunsaturated fatty acids and low consumption of total saturated fats. Saturated fat showed no significant association with coronary risk in pooled cohort data. The fat type that consistently stood out as a primary cardiovascular concern was industrially-produced trans fats.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 What the Public Was Told</span>
+      <p>The legacy 1977 dietary advice firmly instructed the public to fear all fats across the board. For decades, mainstream cardiovascular guidelines aggressively encouraged a high consumption of polyunsaturated fatty acids while strictly mandating a low consumption of total saturated fats. Even after large-scale prospective data accumulated, a fundamental question remained open in nutritional science: among all the different kinds of dietary fats—saturated, monounsaturated, polyunsaturated, and trans—which specific ones actually predict coronary heart disease risk?</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 The Scientific Reality</span>
+      <p>In 2014, a multi-institution research team led from the University of Cambridge addressed this question with one of the largest combined analyses ever performed in medical history. Published in the prestigious journal <em>Annals of Internal Medicine</em>, this systematic review and meta-analysis covered more than 600,000 adults.</p>
+      <p>The investigators meticulously combined three distinct lines of data: 32 prospective observational cohorts tracking dietary fat intake against later cardiovascular events, 27 randomised controlled trials of fatty acid supplementation (omega-3, omega-6, etc.), and 17 clinical studies measuring objective fatty-acid biomarkers directly in blood and tissue. The pooled cohort data revealed a straightforward reality: total saturated fat intake showed no significant association with coronary heart disease risk. Instead, the fat type that consistently stood out as a clear driver of worse cardiovascular outcomes was industrially-produced trans fats.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ The Mechanism</span>
+      <p>Unlike natural dietary fats, trans fats are not a naturally-occurring whole food; they are a synthetic product of an industrial hydrogenation process developed in the early 20th century to harden cheap vegetable oils into solid spreads and extend the shelf life of packaged foods. These molecules are structurally entirely different from anything found in traditional food preparation. In the human body, trans fats systematically incorporate into cell membranes, where they severely disrupt normal membrane function.</p>
+      <p>Specifically, trans fats raise small dense LDL cholesterol particles (the specific subclass linked to arterial plaque formation), lower protective HDL cholesterol, increase markers of systemic inflammation, and heavily impair endothelial blood vessel lining function. Saturated fats, by contrast, are vital components of cell membranes throughout the body, are produced naturally by the body itself, and behave entirely differently from trans fats. Following this clear evidence, multiple nations (including Denmark, the US FDA, and India's FSSAI) enacted strict limits to restrict or phase out industrial trans fats from food manufacturing—representing a gold-standard example of evidence-based modern public health policy.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 Root Cause Truth</span>
+      <p>The long-standing public fear of natural fat served as a major distraction from the true upstream driver of metabolic disease: excess refined carbohydrates. It is an overabundance of carbohydrates—not natural dietary fat—that quietly accelerates systemic inflammation, disrupts cholesterol profiles, and feeds the global obesity epidemic. The body's primary physiological need is deep nourishment and structural strength, built from real food and traditional stable fats, rather than a continuous daily flood of refined carbohydrates and the excess glucose it leaves behind.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ Practical Actions</span>
+      <ol class="actions-list"><li><strong>Eliminate Industrial Trans Fats:</strong> Carefully audit food labels and eliminate industrial trans fats by avoiding ingredients listed as "partially hydrogenated oils," as well as "vanaspati" or "vanaspati ghee" in India, hard margarines, commercial bakery products, deep-fried fast foods, and heavily processed packaged snacks.</li><li><strong>Prioritize Cold-Pressed Traditional Fats:</strong> Make traditional, unrefined fats your everyday choice in the kitchen, utilizing ancestral options such as cow ghee, natural butter, and cold-pressed coconut oil, mustard oil, or sesame (til) oil based on your regional cooking heritage.</li><li><strong>Avoid Industrial Seed Refining:</strong> Understand that the key word is "cold-pressed"; it is the highly processed, deodorized, bleached, and repeatedly high-heat treated industrial versions of seed oils that are hazardous to cardiovascular health, not the traditional whole fats themselves.</li><li><strong>Incorporate Whole-Food Fats:</strong> Maintain nutrient-dense, whole-food sources of natural fats—such as whole eggs, raw nuts, seeds, oily fish, avocados, and natural dairy—as part of a nutritionally sensible, unrefined dietary pattern.</li><li><strong>Coordinate Clinical Oversight:</strong> For individual cardiovascular, lipid, or metabolic conditions, always work closely with a qualified physician to evaluate your specific blood biomarkers, family history, and personal clinical baseline.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 The Evidence</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Association of Dietary, Circulating, and Supplement Fatty Acids With Coronary Risk: A Systematic Review and Meta-analysis</div>
+        <div class="evidence-meta">Chowdhury R, Warnakula S, Kunutsor S, et al · <em>Annals of Internal Medicine</em> · 2014 · PMID 24723079</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/24723079/" target="_blank" rel="noopener">Open on PubMed →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

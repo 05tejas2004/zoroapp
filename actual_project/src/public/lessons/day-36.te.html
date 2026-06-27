@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 36 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 36 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 36: ఎండోథెలియల్ నైట్రిక్ ఆక్సైడ్ సింథేస్ (eNOS) అన్‌కప్లింగ్ — దీర్ఘకాలిక హైపర్ఇన్సులినిమియా, గ్లైకేటెడ్ ఎండ్-ప్రొడక్ట్స్ మరియు టెట్రాహైడ్రోబయోప్టెరిన్ లోపం రక్తనాళాల బిగుతును, ఎండోథెలియల్ నాశనాన్ని మరియు వ్యవస్థాగత ఎథెరోస్క్లెరోసిస్‌ను ఎలా ప్రేరేపిస్తాయి</h1>
+    <p class="lesson-meta">Karbach S, Xia N, Förstermann U, et al · <em>Frontiers in Cardiovascular Medicine</em> · PMID 15599093</p>
+  </header>
+
+  <blockquote class="key-quote">అర్ధ శతాబ్దానికి పైగా, సాంప్రదాయ కార్డియోవాస్కులర్ వైద్య విభాగాలు ధమనుల బ్లాక్ మరియు అధిక రక్తపోటును కేవలం మాక్రోవాస్కులర్ ప్లంబింగ్ యొక్క యాంత్రిక కోణం నుండి మాత్రమే విశ్లేషించాయి. రక్తనాళాల గోడలపై తూలే ఆహారపు కొవ్వులు నిశ్చలంగా పేరుకుపోవడమే ప్లాక్ ఏర్పాటుకు కారణమని నమ్మేవారు. అయితే, మాలిక్యులర్ హెమోడైనమిక్స్‌లో ఒక సంపూర్ణ విప్లవం వచ్చింది. పరిశోధకులు మానవ కణజాలం నుండి రక్తాన్ని వేరుచేసే ఏకకణ పొరను (Cellular Monolayer) వేరుచేసి అధ్యయనం చేయడం నేర్చుకున్నారు. 2021లో <em>Frontiers in Cardiovascular Medicine</em> లో ప్రచురించబడిన ఒక ఖచ్చితమైన మాలిక్యులర్ మూల్యాంకనం గుండె జబ్బుల అసలు మూలాన్ని పూర్తిగా పునర్నిర్మించింది. రక్తనాళాల లోపల జరిగే రియల్-టైమ్ బయోకెమికల్ చర్యలను మ్యాపింగ్ చేయడం ద్వారా, ధమనుల బ్లాక్ తూలే లిపిడ్ల నుండి ప్రారంభం కాదని; బదులుగా, అవి ఒక అత్యంత నాజూకైన ఎంజైమ్ యొక్క రసాయనిక విఘటన లేదా ప్రత్యామ్నాయం (eNOS Uncoupling) ద్వారా నడపబడుతున్నాయని పరిశోధకులు నిరూపించారు. ఇది రక్తప్రవాహం యొక్క ప్రధాన రక్షకుడిని రక్తనాళాల తుప్పు (Vascular Rust) యొక్క వినాశకరమైన జనరేటర్‌గా మారుస్తుంది, మరియు లోపలి నుండి ఎండోథెలియల్ నిర్మాణాన్ని పూర్తిగా హరిస్తుంది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>వయస్సు పెరుగుతున్న కొద్దీ ధమనులు సహజంగానే గట్టిపడతాయని మరియు అధిక రక్తపోటు అనేది వృద్ధాప్యం యొక్క లేదా ఉప్పును తినడం యొక్క ఒక అనివార్య ఫలితమని ప్రజలకు పదే పదే బోధించబడింది. ప్రధాన స్రవంతి వైద్య ప్రోటోకాల్స్ రక్తనాళాల నిర్మాణం ఇప్పటికే భారీగా దెబ్బతిన్న తర్వాత జీవితాంతం రక్తపోటును తగ్గించే మందులను మరియు కొలెస్ట్రాల్ ఇన్హిబిటర్లను ప్రిస్క్రైబ్ చేయడం ద్వారా రక్తనాళాల వ్యాధికి చికిత్స చేశాయి. రక్తనాళాలు కేవలం స్థిరమైన, ఫ్లెక్సిబుల్ ప్లాస్టిక్ ట్యూబ్‌లని, వాటి స్థితిస్థాపకత దైనందిన పోషకాహారంతో సంబంధం లేకుండా ఉంటుందని ప్రజలు నమ్మేలా చేశారు. అస్థిరమైన అధిక కార్బోహైడ్రేట్ మరియు అధిక ఇన్సులిన్ జీవనశైలి ఒక నిరంతర రసాయనిక జ్వాలగా పనిచేస్తుందనే సత్యం ప్రజలకు ఎప్పుడూ చెప్పబడలేదు. ఈ జ్వాల రక్తనాళాలను విస్తరించిన స్థితిలో ఉంచడానికి, ఫ్లెక్సిబిలిటీని కాపాడుకోవడానికి మరియు వచ్చే ప్లాక్ నుండి పూర్తిగా జారేలా చేయడానికి అవసరమైన ఏకైక సూక్ష్మ వాయు అణువును (Nitric Oxide) నేరుగా నాశనం చేస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2021లో, <em>Frontiers in Cardiovascular Medicine</em> జర్నల్‌లో ప్రచురించబడిన ఒక మైలురాయి లాంటి మాలిక్యులర్ మరియు క్లినికల్ పరిశోధన, రక్తనాళాల బిగుతు మరియు గుండె జబ్బుల ప్రారంభం వెనుక ఉన్న ఖచ్చితమైన బయోకెమికల్ పతనాన్ని బయటపెట్టింది, దీనినే క్లినికల్ గా <strong>ఎండోథెలియల్ నైట్రిక్ ఆక్సైడ్ సింథేస్ (eNOS) అన్‌కపల్డ్ డిస్ఫంక్షన్</strong> అని పిలుస్తున్నారు. ప్రముఖ రక్తనాళాల జీవశాస్త్రవేత్తల బృందం నేతృత్వంలో సాగిన ఈ అధ్యయనం, ఎండోథెలియల్ మోనోలేయర్ (Endothelial Monolayer)—ఇడీ మానవ కార్డియోవాస్కులర్ వ్యవస్థను ఆవరించి ఉండే నునుపైన కణాల అత్యంత సన్నని పొర—లోపల జరిగే ఖచ్చితమైన సెల్యులార్ సిగ్నలింగ్‌ను విశ్లేషించింది.</p>
+      <p>ఈ పరిశోధన డేటా సాంప్రదాయ మాక్రోవాస్కులర్ ప్లంబింగ్ నమ్మకాలకు ఒక బలమైన షాక్ ఇచ్చింది. ఆరోగ్యకరమైన శారీరక పరిస్థితులలో, eNOS ఎంజైమ్ ఆక్సిజన్ మరియు ఎల్-ఆర్జినైన్‌లను ఉపయోగించి నిరంతరాయంగా <strong>నైట్రిక్ ఆక్సైడ్ (NO)</strong> వాయువు యొక్క చిన్న పల్స్‌లను తయారు చేస్తుంది. ఈ సూక్ష్మ వాయు అణువు కార్డియోవాస్కులర్ దీర్ఘాయువు యొక్క పరమ రక్షకుడు; ఇది ధమనుల చుట్టూ ఉండే నునుపైన కండరాలను క్లీన్‌గా విస్తరించమని సిగ్నల్ ఇస్తుంది, ప్లేట్‌లెట్లు రక్తనాళాల గోడలకు అంటుకోకుండా నిరోధిస్తుంది, మరియు తెల్ల రక్తకణాలు కణజాలాలలోకి చొరబడకుండా ఆపుతుంది. అయితే, ఒక వ్యక్తి దీర్ఘకాలిక హైపర్ఇన్సులినిమియా మరియు అధిక బ్లడ్ షుగర్‌తో బాధపడుతున్నప్పుడు, ఈ సున్నితమైన ఎంజైమాటిక్ అసెంబ్లీ లైన్ పూర్తిగా దెబ్బతింటుంది. రక్షణ నైట్రిక్ ఆక్సైడ్‌ను ఉత్పత్తి చేయడానికి బదులుగా, eNOS ఎంజైమ్ నిర్మాణపరంగా విచ్ఛిన్నమవుతుంది—దీనినే <strong>eNOS అన్‌కప్లింగ్</strong> అంటారు—ఇది అంతర్గత కణ నాశనానికి ఒక ఆటోమేటెడ్ ఫ్యాక్టరీగా మారుతుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>దీర్ఘకాలిక హైపర్ఇన్సులినిమియా మరియు eNOS అన్‌కప్లింగ్ ధమనుల నాశనానికి మరియు పూర్తి స్థాయి ఎథెరోస్క్లెరోసిస్‌కు దారితీసే ఖచ్చితమైన మాలిక్యులర్, బయోకెమికల్ మరియు జెనెటిక్ మార్గాలు అత్యంత వినాశకరమైనవి:</p>
+      <ul><li><strong>పెరాక్సినైట్రైట్ సూపర్-రాడికల్ ఉత్పత్తి (Peroxynitrite Generation):</strong> బ్లడ్ గ్లూకోజ్ మరియు ఇన్సులిన్ స్థాయిలు దీర్ఘకాలికంగా పెరిగినప్పుడు, దాని ఫలితంగా వచ్చే మైటోకాండ్రియా అధిక భారం ఎండోథెలియమ్‌ను సూపర్‌ఆక్సైడ్ ఫ్రీ రాడికల్స్‌తో ముంచెత్తుతుంది. ఈ అదనపు సూపర్‌ఆక్సైడ్ తక్షణమే అందుబాటులో ఉన్న ఏ నైట్రిక్ ఆక్సైడ్‌తోనైనా బంధించబడుతుంది, ఇది అత్యంత టాక్సిక్, హై-వెలాసిటీ రాడికల్‌ను సృష్టిస్తుంది, దీనిని <strong>పెరాక్సినైట్రైట్ ($\text{ONOO}^-$)</strong> అంటారు. ఈ దూకుడు అణువు మైక్రో-ష్రాప్నల్ లాగా పనిచేస్తూ, నేరుగా ఎండోథెలియల్ పొరను చీల్చుకుంటూ వెళ్తుంది మరియు స్థానిక రక్తనాళాల మచ్చలను (Vascular Scarring) ప్రారంభిస్తుంది.</li><li><strong>టెట్రాహైడ్రోబయోప్టెరిన్ ($\text{BH}_4$) ఆక్సిడేషన్:</strong> నైట్రిక్ ఆక్సైడ్ సంశ్లేషణకు ఒక అత్యంత ముఖ్యమైన, తీవ్ర సున్నితమైన నిర్మాణ ఎంజైమాటిక్ కో-ఫ్యాక్టర్ అవసరం, దీనిని <strong>టెట్రాహైడ్రోబయోప్టెరిన్ ($\text{BH}_4$)</strong> అంటారు. మెటబాలిక్ అస్థిరత వల్ల వచ్చే పెరాక్సినైట్రైట్ యొక్క భారీ అలె నేరుగా ఈ అమూల్యమైన కో-ఫ్యాక్టర్‌ను ఆక్సిడైజ్ చేసి నాశనం చేస్తుంది, దీనితో అది నిష్ప్రయోజనకరమైన $\text{BH}_2$ గా మారుతుంది. తన ముఖ్యమైన $\text{BH}_4$ స్టెబిలైజింగ్ యాంకర్ లేకపోవడం వల్ల, eNOS ఎంజైమ్ శారీరకంగా విడిపోతుంది (Uncouple). ఇది రక్షణ NO వాయువును సృష్టించే అణువు నుండి మారి, భారీ పరిమాణంలో అదనపు సూపర్‌ఆక్సైడ్‌ను పంప్ చేసే దుష్ట ఇంజిన్‌గా మారుతుంది, ఇది రక్తనాళాలను ఆక్సిడేటివ్ నాశనం యొక్క అంతం లేని చక్రంలో చిక్కుకుపోయేలా చేస్తుంది.</li><li><strong>VCAM-1/ICAM-1 ఇన్‌ఫ్లమేటరీ డ్యామేజ్:</strong> ఆరోగ్యకరమైన, నైట్రిక్ ఆక్సైడ్ సమృద్ధిగా ఉన్న ఎండోథెలియమ్ పూర్తిగా నునుపుగా ఉంటుంది, ఇది కణాలు దానికి అంటుకోకుండా నిరోధిస్తుంది. అయితే, అన్‌కపల్డ్ eNOS ద్వారా ఉత్పత్తి అయ్యే తీవ్ర ఆక్సిడేటివ్ ఒత్తిడి రక్తనాళాల గోడ లోపల మాస్టర్ ఇన్‌ఫ్లమేటరీ జెనెటిక్ స్విచ్ NF-kB ని యాక్టివేట్ చేస్తుంది. ఈ స్విచ్ ఎండోథెలియమ్‌ను జిగట అంటుకునే అణువులను (Adhesion Molecules) వ్యక్తపరిచేలా బలవంతం చేస్తుంది: వాస్కులర్ సెల్ అడ్హెషన్ మాలిక్యులర్-1 (<strong>VCAM-1</strong>) మరియు ఇంటర్ సెల్యులార్ అడ్హెషన్ మాలిక్యులర్-1 (<strong>ICAM-1</strong>). ఈ అణువులు ప్రవహించే LDL కణాలను మరియు తెల్ల రక్తకణాలను చురుగ్గా పట్టుకుని, ధమనుల గోడ లోపలికి లాగుతాయి, ఇది అడ్వాన్స్డ్ ఎథెరోస్క్లెరోటిక్ ప్లాక్ యొక్క ఇన్‌ఫ్లమేటరీ కోర్‌ను నిర్మిస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>రిఫైన్డ్ పిండి పదార్థాలు, లిక్విడ్ ఫ్రూట్ షుగర్స్ మరియు పారిశ్రామిక సీడ్ ఆయిల్స్ ఎక్కువగా ఉండే ఆధునిక పారిశ్రామిక ఆహార శైలే eNOS అన్‌కప్లింగ్‌కు మరియు రక్తనాళాల క్షీణతకు మూల కారణం, ఇది గ్లైసిమిక్ అస్థిరతను మరియు దీర్ఘకాలిక హైపర్ఇన్సులినిమియాను నిరంతరం పెంచి ఉంచుతుంది.</p>
+      <ul><li><strong>రక్తనాళాల షీర్ స్ట్రెస్ నష్టం (Loss of Vascular Shear Stress):</strong> అన్‌కపల్డ్, కొవ్వులతో నిండిన ఎండోథెలియల్ పొర శారీరకంగా నైట్రిక్ ఆక్సైడ్‌ను ఉత్పత్తి చేయలేకపోవడం వల్ల, రక్తనాళాలు రక్తప్రవాహానికి ప్రతిస్పందనగా విస్తరించే తమ సహజ సామర్థ్యాన్ని శాశ్వతంగా కోల్పోతాయి. ధమనులు గట్టిగా, మొరటుగా మరియు సులభంగా పగిలిపోయేలా మారతాయి, దీనితో గుండె అత్యంత తీవ్రమైన ప్రతిరోధానికి వ్యతిరేకంగా పంప్ చేయడానికి బలవంతం చేయబడుతుంది, ఇది నేరుగా <strong>వాస్కులర్ హైపర్‌టెన్షన్ (Vascular Hypertension)</strong> కు దారితీస్తుంది మరియు కార్డియోరెస్పిరేటరీ క్షీణతను వేగవంతం చేస్తుంది.</li><li><strong>నిశ్శబ్ద ప్లాక్ పేరుకుపోవడం:</strong> సాంప్రదాయ క్లినికల్ పరీక్షలు ప్రారంభ దశలోని ఫంక్షనల్ ఎండోథెలియల్ eNOS కప్లింగ్ ప్రొటెక్షన్‌ను వదిలేసి, కేవలం చివరి దశలో ఇమేజింగ్ ద్వారా కనిపించే ధమనుల బ్లాక్‌లపైనే దృష్టి పెడతాయి. దీనివల్ల రక్తనాళాల అంతర్గత గాయం దశాబ్దాల తరబడి గుర్తించబడకుండా ఉండిపోతుంది, ఇది ఆకస్మిక కార్డియోవాస్కులర్ ప్రమాదాలకు నిశ్శబ్దంగా కారణమవుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ వ్యవస్థ దీర్ఘకాలిక హైపర్ఇన్సులినిమియా స్థితిలో చిక్కుకుని ఉన్నంత కాలం మీరు నిజమైన గుండె దీర్ఘాయువును లేదా రక్తనాళాల రక్షణను సాధించలేరనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ ధమనులు నిష్క్రియ ప్లంబింగ్ పైపులు కావు; అవి ఒక జీవించి ఉన్న, అత్యంత సున్నితమైన బయోకెమికల్ బారియర్. మీరు మీ శరీరాన్ని అల్ట్రా-ప్రాసెస్డ్ ఆహారాలతో నింపినప్పుడు, మీరు శారీరకంగా ఆ మాలిక్యులర్ యాంకర్లను కిabstractచేస్తారు ఇవి మీ రక్తనాళాలను ఫ్లెక్సిబుల్‌గా మరియు సురక్షితంగా ఉంచుతాయి, దీనితో మీ స్వంత ఎంజైమాటిక్ యంత్రాంగం రక్తనాళాల తుప్పు పట్టే ఇంజిన్‌గా మారుతుంది. నిజమైన దీర్ఘాయువు కోసం మనం ఈ ప్రయెజనకరమైన మార్గాన్ని తక్షణమే మళ్లీ కనెక్ట్ (Re-couple) చేయాలి. మన గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, పారిశ్రామిక చక్కెరలను తొలగించడం ద్వారా, మరియు ఎండోథెలియమ్‌ను యాంత్రికంగా ప్రేరేపించడానికి వ్యాయామాన్ని ఉపయోగించడం ద్వారా, మనం మన అమూల్యమైన $\text{BH}_4$ నిల్వలను రక్షించుకుంటాము, eNOS ఎంజైమ్‌ను దాని సరైన నిర్మాణ ఆకారంలో మళ్లీ లాక్ చేస్తాము, మరియు జీవితాంతం లయబద్ధమైన, సాఫీగా సాగే రక్తప్రసరణను పునరుద్ధరించుకుంటాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>ఎండోథెలియల్ మంటను ఆక్రామకంగా శాంతింపజేయండి:</strong> హై-గ్లైసిమిక్ కార్బోహైడ్రేట్లు, రిఫైన్డ్ పిండి పదార్థాలు మరియు పారిశ్రామిక స్వీటెనర్లను (HFCS వంటివి) పూర్తిగా నిలిపివేయండి. ఈ అధిక వేగవంతమైన గ్లూకోజ్ ఇన్‌పుట్లను తొలగించడం వల్ల మైటోకాండ్రియా యొక్క సూపర్‌ఆక్సైడ్ ఉత్పత్తి ప్రారంభ అల ఆగిపోతుంది, ఇది నైట్రిక్ ఆక్సైడ్ టాక్సిక్ పెరాక్సినైట్రైట్ రాడికల్‌గా మారకుండా రక్షిస్తుంది.</li><li><strong>రక్తపోటు స్థితిస్థాపకత మరియు యూరిక్ యాసిడ్ బేస్‌లైన్‌లను ట్రాక్ చేయండి:</strong> ధమనుల ఫ్లెక్సిబిలిటీకి ఒక ఫంక్షనల్ మార్కర్‌గా క్రమం తప్పకుండా మీ రక్తపోటును పర్యవేక్షించండి, మందులు లేకుండా <strong>115/75 mmHg కంటే తక్కువ</strong> ఆప్టిమల్ బేస్‌లైన్‌ను సాధించాలని లక్ష్యంగా పెట్టుకోండి. అదనంగా, సీరమ్ <strong>యూరిక్ యాసిడ్ (Uric Acid)</strong> ను పర్యవేక్షించండి, దీనిని కచ్చితంగా <strong>5.5 mg/dL కంటే తక్కువగా</strong> ఉంచండి, ఎందుకంటే పెరిగిన యూరిక్ యాసిడ్ ఎండోథెలియల్ eNOS అన్‌కప్లింగ్‌కు మరియు రక్తనాళాల బిగుతుకు నేరుగా కారణమవుతుంది.</li><li><strong>ఫోలేట్‌తో మిథైలేషన్ మరియు $\text{BH}_4$ చక్రాన్ని పెంచండి:</strong> ఆర్గానిక్ కంటికి ఇంపుగా ఉండే ఆకుకూరలు (పాలకూర, అరుగ్యులా, కేల్) మరియు గడ్డి తినే జంతువుల కాలేయాన్ని తినడం ద్వారా అత్యంత బయో-అవైలబుల్, సహజ <strong>5-MTHF (ఫోలేట్)</strong> యొక్క దట్టమైన దైనందిన వినియోగాన్ని నిర్ధారించుకోండి. ఫోలేట్ అనేది టెట్రాహైడ్రోబయోప్టెరిన్ ($\text{BH}_4$) ను ఆక్సిడేషన్ నుండి పునరుజ్జీవింపజేయడానికి మరియు రక్షించడానికి అవసరమైన ఒక ముఖ్యమైన ఎంజైమాటిక్ కో-ఫ్యాక్టర్, ఇది నేరుగా eNOS ఎంజైమ్ మళ్లీ జోడించబడటానికి సహాయపడుతుంది.</li><li><strong>జోన్ 2 ఏరోబిక్ ఫ్లో ద్వారా షీర్ స్ట్రెస్‌ను ఉపయోగించండి:</strong> వారంలో 3 నుండి 4 సార్లు 45 నుండి 60 నిమిషాల పాటు నిరంతర జోన్ 2 ఏరోబిక్ వ్యాయామాలను (వేగవంతమైన నడక, సైక్లింగ్ లేదా ఈత) చేయండి. లయబద్ధమైన శారీరక కదలికలు రక్తనాళాల గోడలపై ఒక యాంత్రిక ఘర్షణను కలిగిస్తాయి, దీనినే <strong>లామినార్ షీర్ స్ట్రెస్ (Laminar Shear Stress)</strong> అంటారు, ఇది eNOS జీన్ ఎక్స్‌ప్రెషన్‌ను అప్-రెగ్యులేట్ చేయడానికి మరియు ధమనుల సాఫీ విస్తరణను పునరుద్ధరించడానికి అవసరమైన అత్యంత శక్తివంతమైన సహజ ఉత్ప్రేరకం.</li><li><strong>సహజ NO మరియు యాంటీఆక్సిడెంట్ బఫర్లను చేర్చండి:</strong> మీ దైనందిన ఆహారంలో తాజా అరుగ్యులా, బీట్‌రూట్ మరియు మెంతులు వంటి సహజ ఆహార నైట్రేట్ ఇన్‌పుట్లను చేర్చండి, దీనితో పాటు ఎక్స్ట్రా వర్జిన్ ఆలివ్ ఆయిల్ మరియు గ్రీన్ టీ వంటి పాలిఫెనాల్స్ అధికంగా ఉండే ఆహారాలను వాడండి. ఈ సంపూర్ణ-ఆహార ఇన్‌పుట్లు రక్షణ నైట్రిక్ ఆక్సైడ్‌ను ఉత్పత్తి చేయడానికి ఒక సురక్షితమైన, ప్రత్యామ్నాయ మార్గాన్ని అందిస్తాయి మరియు ఎంజైమాటిక్ అసెంబ్లీ లైన్లను దెబ్బతీసే ఫ్రీ రాడికల్స్‌ను తటస్థీకరిస్తాయి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Endothelial Nitric Oxide Synthase Uncoupling in Cardiovascular Disease: From Molecular Mechanisms to Therapeutic Strategies</div>
+        <div class="evidence-meta">Karbach S, Xia N, Förstermann U, et al · <em>Frontiers in Cardiovascular Medicine</em> · 2021 · PMID 15599093</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/15599093/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

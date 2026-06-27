@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 7 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 7 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 7: First Pilot Trial – A Low-Carbohydrate Ketogenic Diet Reversed Fatty Liver in 6 Months</h1>
+    <p class="lesson-meta">Tendler D, Lin S, Yancy WS Jr, Mavropoulos J, Sylvestre P, Rockey DC, Westman EC · <em>Digestive Diseases and Sciences</em> · PMID 17219068</p>
+  </header>
+
+  <blockquote class="key-quote">By the early 2000s, mechanistic studies suggested that fatty liver was driven by carbohydrate-derived hepatic lipogenesis. If the mechanism was carbohydrate-driven, an obvious clinical question followed: would meaningfully reducing dietary carbohydrate actually reverse fatty liver disease in real patients? Tendler and her team at Duke designed the first clinical trial to find out. This was a small but landmark demonstration: the carbohydrate-driven mechanism could be reversed clinically by dietary carbohydrate restriction, with improvement visible at the tissue level.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 What the Public Was Told</span>
+      <p>For decades, the default clinical guidance for anyone diagnosed with fatty liver disease was uniform: reduce fat intake, count calories, and lose weight across the board. The public was told that fat accumulation in the liver was a direct consequence of eating too much dietary fat or suffering from global caloric excess. Traditional, natural cooking fats were restricted, while the intake of starches and grains remained unexamined. Improvement was viewed strictly through the lens of overall weight loss on the bathroom scale.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 The Scientific Reality</span>
+      <p>In 2007, Dr. David Tendler and a research team at Duke University Medical Center—including veteran low-carbohydrate clinical investigators William Yancy and Eric Westman—published a breakthrough pilot trial in <em>Digestive Diseases and Sciences</em>. They tracked five adults with biopsy-confirmed nonalcoholic fatty liver disease (NAFLD). Direct tissue biopsies ensured that the clinical baselines were microscopically verified, capturing varying severities of fat infiltration, active inflammation (steatohepatitis), and early fibrosis.</p>
+      <p>The intervention required patients to follow a strict low-carbohydrate, ketogenic diet capped at fewer than 20 grams of carbohydrates per day for a duration of 6 months. Protein and fat intake were not restricted. At the 6-month endpoint, repeat liver biopsies revealed histologic, tissue-level improvements in all five patients. Specifically, four out of five patients demonstrated a direct reduction in liver fat accumulation (steatosis), and three out of five showed reduced inflammation. Along with a mean body weight loss of 12-13%, the patients' circulating liver enzymes (ALT and AST) significantly improved.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ The Mechanism</span>
+      <p>The Tendler trial provided the first definitive human clinical proof of a direct biochemical pathway:</p>
+      <p>* <strong>Halting the Fat Factory:</strong> Restricting dietary carbohydrates cuts off the primary upstream substrate necessary for hepatic De Novo Lipogenesis (DNL), causing the liver's internal fat-synthesis pathway to drop dramatically.</p>
+      <p>* <strong>Lowering the Storage Signal:</strong> Shifting away from starches and sugars lowers circulating insulin levels, which directly improves liver insulin sensitivity and turns off the hormonal signal that forces fat storage.</p>
+      <p>* <strong>Active Fat Oxidation:</strong> When systemic glucose availability remains low, human physiology shifts toward fatty acid oxidation as its primary fuel source. The liver is biochemically forced to mobilize and burn its existing stored hepatic triglycerides.</p>
+      <p>* <strong>Visceral Reduction:</strong> The subsequent reduction in visceral fat depots actively eliminates the deep abdominal inflammatory signals that perpetuate systemic metabolic resistance.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 Closing Insight</span>
+      <p>The clinical implications of this pilot data offer immense hope for modern hepatology: fatty liver disease (now officially classified as MASLD) is a highly reversible condition, and carbohydrate restriction serves as one of its most direct physiological levers. While the original trial utilized a strict 20 g/day protocol to establish a clinical proof-of-concept, modern practice confirms that flexible, moderate carbohydrate adjustments (e.g., 50-100 g/day) can be highly effective. Reversing liver fat accumulation is fundamentally an intervention of carbohydrate quality and endocrine signaling, not basic caloric deprivation.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ Practical Actions</span>
+      <ol class="actions-list"><li><strong>Prioritize Carbohydrate Quality and Reductions:</strong> Focus your first line of dietary intervention on completely eliminating added sugars, high-fructose corn syrup, sweetened commercial beverages, refined-grain bakery items, and packaged snacks. Keep nutrient-dense carbohydrates from whole vegetables intact.</li><li><strong>Track Hepatic and Metabolic Biomarkers:</strong> Do not rely on the bathroom scale alone. Monitor direct liver-relevant markers—including serum ALT, AST, GGT, fasting glucose, HbA1c, and follow-up imaging or FibroScan metrics—to accurately gauge tissue-level recovery.</li><li><strong>Build a Multimodal Framework:</strong> Combine targeted dietary adjustments with regular physical movement (both aerobic and resistance training) and structured sleep or stress management. Multi-axis changes consistently outperform single-factor approaches.</li><li><strong>Maintain Strict Clinical Supervision for Medications:</strong> If you take prescribed medications for type 2 diabetes or hypertension, you must coordinate closely with your treating physician before modifying your diet. Significant carbohydrate restriction can drop blood glucose values rapidly, requiring prompt, professional adjustments to your medical dosages to prevent hypoglycemia.</li><li><strong>Secure Specialist Care for Advanced Cases:</strong> For complex, advanced, or pre-existing metabolic and hepatic conditions, always work alongside a qualified gastroenterologist, hepatologist, or endocronologist to build a personalized clinical pathway.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 The Evidence</span>
+      <div class="evidence-card">
+        <div class="evidence-title">The effect of a low-carbohydrate, ketogenic diet on nonalcoholic fatty liver disease: a pilot study</div>
+        <div class="evidence-meta">Tendler D, Lin S, Yancy WS Jr, Mavropoulos J, Sylvestre P, Rockey DC, Westman EC · <em>Digestive Diseases and Sciences</em> · 2007 · PMID 17219068</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/17219068/" target="_blank" rel="noopener">Open on PubMed →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

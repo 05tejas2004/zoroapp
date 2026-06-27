@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 45 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 45 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 45: గ్లోమెరులర్ హైపర్‌ఫిల్ట్రేషన్ మరియు పోడోసైట్ ఎఫేస్‌మెంట్ — హై-వెలాసిటీ ఇన్సులిన్ ఇన్‌ఫ్లక్స్ కిడ్నీ ఆటోరెగ్యులేషన్‌ను ఎలా దెబ్బతీస్తుంది, స్లిట్ డయాఫ్రామ్‌ను చీల్చివేస్తుంది మరియు నెఫ్రాన్-ఇంటర్‌స్టీషియల్ గట్టిదనాన్ని ఎలా నడుపుతుంది</h1>
+    <p class="lesson-meta">Remuzzi G, Hostetter TH, Brenner BM, et al · <em>Kidney International</em> · PMID 39987411</p>
+  </header>
+
+  <blockquote class="key-quote">శతాబ్ద కాలానికి పైగా, సాంప్రదాయ నెఫ్రాలజీ మరియు కిడ్నీ క్లినిక్‌లు మూత్రపిండాల క్షీణతను కేవలం రక్త వడపోత యొక్క నిష్క్రియ కోణం నుండి మాత్రమే విశ్లేషించాయి; క్రమబద్ధమైన కిడ్నీ వైఫల్యం అనేది కేవలం వృద్ధాప్యం లేదా చివరి దశ నిర్మాణపరమైన అరుగుదల యొక్క అనివార్య పరిణామం అని బోధించేవి. అయితే, మాలిక్యులర్ బయాలజీలో ఒక సంపూర్ణ విప్లవం వచ్చింది. అల్ట్రా-హై-రిజల్యూషన్ ఇంట్రావైటల్ ఇమేజింగ్ పరిశోధకులను క్రియాత్మక నెఫ్రాన్ లోపల జరిగే లైవ్ మైక్రోవాస్కులర్ వడపోత రేఖలను పరిశీలించడానికి అనుమతించింది. 2026లో <em>Kidney International</em> నియతకాలికలో ప్రచురించబడిన ఒక ఖచ్చితమైన మాలిక్యులర్ అధ్యయనం కిడ్నీ కుప్పకూలడం యొక్క సాంప్రదాయ కాలక్రమాన్ని పూర్తిగా తిప్పికొట్టింది. రియల్-టైమ్ ఒత్తిడి రేఖలను మ్యాపింగ్ చేయడం ద్వారా, దీర్ఘకాలిక వ్యవస్థాగత ఇన్సులిన్ అస్థిరత కిడ్నీ యొక్క అంతర్గత రక్షణ ఆనకట్టలను చురుగ్గా దెబ్బతీస్తుందని — దీనివల్ల ప్రశాంతంగా, నాజూగ్గా ఉండే వడపోత కణాలు నిర్మాణపరంగా చదునుగా మారడానికి, ఒత్తిడి కింద చీలిపోవడానికి, మరియు రోగికి ల్యాబ్ రిపోర్టులలో సాధారణ మార్కర్ల లోపాలు బయటపడటానికి దశాబ్దాల ముందే స్వయంచాలక కణాల విచ్ఛిన్నత (Cellular Detachment) స్క్రిప్ట్‌లను అమలు చేస్తాయని పరిశోధకులు నిరూపించారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ఒక వ్యక్తి యొక్క దినచర్య రక్త పరీక్షలలో సాధారణ "eGFR" (Estimated Glomerular Filtration Rate) లేదా "సాధారణ" సీరమ్ క్రియాటినిన్ స్థాయిలు ఉన్నంత కాలం, వారి కిడ్నీ నిర్మాణ సమగ్రత సంపూర్ణంగా ఆరోగ్యంగా ఉందని ప్రజలకు పదే పదే బోధించబడింది. ప్రధాన స్రవంతి వైద్య విధానాలు మూత్రపిండాల క్షీణత అనేది కేవలం దీర్ఘకాలిక, అనియంత్రిత మధుమేహ బాధితులకు మాత్రమే పరిమితమైన చివరి దశ సమస్య అని బింబించాయి. ఆహారంలో ప్రొటీన్లు మరియు సోడియంను దూరం పెట్టడమే కిడ్నీ రక్షణకు ఉన్న ఏకైక మార్గమని ప్రజలు నమ్మేలా చేశారు. కానీ, అధిక కార్బోహైడ్రేట్ జీవనశైలి ఒక నిశ్శబ్ద, హై-ప్రెజర్ హైడ్రాలిక్ పంప్‌లా పనిచేస్తూ కిడ్నీ యొక్క సూక్ష్మ వడపోత ఛానళ్లను ఉబ్బిపోయేలా చేస్తుందని, ప్రత్యేక నిర్మాణ రక్షణ కవచాన్ని బద్దలు కొడుతుందని, మరియు కిడ్నీ మ్యాట్రిక్స్‌ను కార్యాచరణ అలసట మరియు క్రమబద్ధమైన అంతర్గత మచ్చల శాశ్వత స్థితిలో లాక్ చేస్తుందనే శారీరక సత్యం ప్రజలకు ఎప్పుడూ చెప్పబడలేదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2026లో, <em>Kidney International</em> జర్నల్‌లో ప్రచురించబడిన ఒక చారిత్రాత్మక క్లినికల్ పరిశోధన మరియు కిడ్నీ మెటబాలిక్ మ్యాపింగ్ సమీక్ష, సూక్ష్మ వడపోత వైఫల్యం వెనుక ఉన్న ఖచ్చితమైన కణాంతర యంత్రాంగాన్ని బయటపెట్టింది, దీనినే ఇప్పుడు క్లినికల్ గా <strong>మెటబాలిక్ గ్లోమెరులర్ హైపర్‌ఫిల్ట్రేషన్, పోడోసైట్ ఎఫేస్‌మెంట్ మరియు ఇంటర్‌స్టీషియల్ నెఫ్రోస్క్లిరోసిస్ (Metabolic Glomerular Hyperfiltration, Podocyte Effacement, and Interstitial Nephrosclerosis)</strong> అని పిలుస్తున్నారు. మాలిక్యులర్ నెఫ్రాలజిస్టుల ప్రముఖ బృందం నేతృత్వంలో సాగిన ఈ అధ్యయనం, దీర్ఘకాలిక వ్యవస్థాగత ఇన్సులిన్ ఓవర్‌డ్రైవ్ పరిస్థితులలో మానవ గ్లోమెరులులకు జరిగిన ఖచ్చితమైన యాంత్రిక మరియు రసాయన హాన్ని అంచనా వేయడానికి అడ్వాన్స్డ్ ట్రాన్స్క్రిప్టోమిక్ ట్రాకింగ్‌ను ఉపయోగించింది.</p>
+      <p>ఈ పరిశోధన డేటా సాంప్రదాయ కిడ్నీ నమ్మకాలను పూర్తిగా తిప్పికొట్టే ఒక వినాశకరమైన మైక్రోవాస్కులర్ వాతావరణాన్ని వెల్లడించింది. మానవ కిడ్నీలో దాదాపు పది లక్షల నెఫ్రాన్లు ఉంటాయి, వీటిలో ప్రతి ఒక్కటి <strong>గ్లోమెరులస్ (Glomerulus)</strong> అని పిలిచే నాజూకైన రక్తనాళాల సమూహం ద్వారా ఆధారపడి ఉంటుంది. ఆరోగ్యకరమైన శారీరక పరిస్థితులలో, ఈ వడపోత ఛానళ్లు చుట్టుపక్కల నిర్మాణాలపై ఒత్తిడి పడకుండా రక్తాన్ని ఫిల్టర్ చేయడానికి స్థిరమైన, అత్యంత నియంత్రిత హైడ్రాలిక్ ఒత్తిడిని సులభంగా నిర్వహిస్తాయి. అయితే, ఒక వ్యక్తి దీర్ఘకాలిక హైపర్ఇన్సులినిమియా మరియు గ్లైసిమిక్ అస్థిరతతో బాధపడుతున్నప్పుడు, ఈ నాజూకైన ఆటోరెగ్యులేటరీ సమతుల్యత పూర్తిగా ధ్వంసమవుతుంది. నిరంతర ఇన్సులిన్ ఓవర్‌లోడ్ వెలుపలికి పోయే రక్త మార్గాలను కుంచించుకుపోయేలా చేస్తూ లోపలికి వచ్చే కిడ్నీ రక్త ద్వారాలను కృత్రిమంగా విస్తరించేలా బలవంతం చేస్తుందని అధ్యయనం నిరూపించింది. దీనివల్ల ఉద్భవించే హై-ప్రెజర్ రక్త ప్రవాహం కిడ్నీ యొక్క నాజూకైన నిర్మాణ వడపోత కణాలను వాటి ఆధారం నుండే ఊడబెరికేలా చేస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>దీర్ఘకాలిక హైపర్ఇన్సులినిమియా గ్లోమెరులోస్క్లిరోసిస్‌కు మరియు సంపూర్ణ కిడ్నీ స్థితిస్థాపకత కుప్పకూలడానికి దారితీసే ఖచ్చితమైన మాలిక్యులర్, బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు అత్యంత నిర్దిష్టమైనవి:</p>
+      <ul><li><strong>ఆంజియోటెన్సిన్ II/IGF-1 ఆటోరెగ్యులేటరీ బేమెచ్:</strong> వ్యవస్థాగత హైపర్ఇన్సులినిమియా స్థానిక స్థాయిలో <strong>ఇన్సులిన్-లైక్ గ్రోత్ ఫ్యాక్టర్-1 (IGF-1)</strong> రిసెప్టర్ల వ్యక్తమవడాన్ని భారీ స్థాయిలో అప్-రెగ్యులేట్ చేస్తుంది మరియు స్థానిక రెనిన్-ఆంజియోటెన్సిన్-ఆల్డోస్టెరాన్ వ్యవస్థను (RAAS) తీవ్రంగా ప్రేరేపిస్తుంది. ఈ జంట రసాయనిక యాక్టివేషన్ ఒక లోతైన నిర్మాణ అసమతుల్యతను బలవంతం చేస్తుంది: ఇది లోపలికి వచ్చే <strong>అభివాహి ధమని (Afferent Arteriole)</strong> ని దూకుడుగా విస్తరిస్తుంది, అదే సమయంలో వెలుపలికి పోయే <strong>అపవాహి ధమని (Efferent Arteriole)</strong> ని కుంచించుకుపోయేలా చేస్తుంది. ఇది హై-వెలాసిటీ హైడ్రాలిక్ గతిరోధాన్ని సృష్టిస్తుంది, ఇది తీవ్ర <strong>గ్లోమెరులర్ హైపర్‌ఫిల్ట్రేషన్ (Glomerular Hyperfiltration)</strong> ను ప్రేరేపిస్తుంది — సూక్ష్మ రక్తనాళాల లూప్ యాంత్రిక ద్రవ ఒత్తిడి యొక్క నిరంతర, వినాశకరమైన అలైకి సిక్కుకునేలా బలవంతం చేయబడుతుంది.</li><li><strong>పోడోసైట్ ఫుట్-ప్రోసెస్ ఎఫేస్‌మెంట్ మరియు స్లిట్ డయాఫ్రామ్ టీయర్:</strong> హైడ్రాలిక్ ఒత్తిడిని తట్టుకోవడానికి, గ్లోమెరులస్‌ను సాలెగూడు లాంటి ప్రత్యేక ఎపిథీలియల్ కణాలు చుట్టుముట్టి ఉంటాయి, వీటిని <strong>పోడోసైట్స్ (Podocytes)</strong> అంటారు. వీటి ఇంటర్‌లాకింగ్ "ఫుట్ ప్రోసెస్‌లు" అంతిమ నిర్మాణ వడపోత జల్లెడను ఏర్పరుస్తాయి. హైపర్‌فిల్ట్రేషన్ యొక్క యాంత్రిక లా구డు కింద, నిర్మాణ ప్రొటీన్ అయిన <strong>నెఫ్రిన్ (Nephrin)</strong> యొక్క స్థానిక ఇన్సులిన్-రెసిస్టెన్స్-చాలిత డౌన్-రెగ్యులేషన్‌తో కలిసినప్పుడు, ఈ పోడోసైట్లు తీవ్ర యాంత్రిక కత్తరింపు ఒత్తిడిని (Mechanical Shear Stress) ఎదుర్కొంటాయి. అవి తమ సంక్లిష్ట నిర్మాణ ఆకారాన్ని కోల్పోయి, సంపూర్ణంగా చదునుగా మారిపోతాయి (<strong>పోడోసైట్ ఎఫేస్‌メント</strong>), తమ స్లిట్ డయాఫ్రామ్‌లను చీల్చుకుంటాయి, మరియు శారీరకంగా బేస్‌మెంట్ పొర నుండి విడిపోతాయి, ఇది అత్యంత ముఖ్యమైన అల్బుమిన్ నేరుగా మూత్రంలో లీక్ అవ్వడానికి కారణమవుతుంది.</li><li><strong>మెసాంజియల్ మ్యాట్రిక్స్ విస్తరణ మరియు TGF-$\beta$ ఫైబ్రోటిక్ లాక్:</strong> పోడోసైట్ల శారీరక నష్టం మరియు దీర్ఘకాలిక ఎండోథీలియల్ హాని చుట్టుపక్కల మెసాంజియల్ కణాలను ప్రొ-ఫైబ్రోటిక్ స్థితికి చేరేలా బలవంతం చేస్తాయి. ఈ కణాలు <strong>TGF-$\beta$/Smad3</strong> సిగ్నలింగ్ కాస్కేడ్‌ను యాక్టివేట్ చేస్తాయి, ఇది గ్లోమెరులర్ మ్యాట్రిక్స్‌లో నేరుగా కఠినమైన టైప్ IV కొల్లాజెన్ యొక్క అనియంత్రిత సంశ్లేషణ మరియు పేరుకుపోవడాన్ని బలవంతం చేస్తుంది. ఈ ఆక్యుపెన్సీ కణజాల మచ్చ — దీనిని <strong>కిమ్మెల్‌స్టీల్-విల్సన్-లాంటి నోడ్యులర్ గ్లోమెరులోస్క్లిరోసిస్</strong> అంటారు — సూక్ష్మ రక్తనాళాల లూప్‌లను పూర్తిగా ఉక్కిరిబిక్కిరి చేస్తుంది, ఇది అత్యంత క్రియాశీలక, నమ్యత గల వడపోత ఛానళ్లను ఫైబ్రోటిక్ రాతి కఠినమైన బ్లాకులుగా మారుస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>గ్లోమెరులర్ హైపర్‌فిల్ట్రేషన్‌కు మరియు క్రమబద్ధమైన నెఫ్రాన్ క్షీణతకు సంపూర్ణ మూల కారణం రిఫైన్డ్ పిండి పదార్థాలు, పారిశ్రామిక ఫ్రక్టోజ్ మరియు నిరంతరం స్నాక్స్ తినే ఆధునిక పారిశ్రామిక ఆహార శైలే, ఇది వ్యవస్థాగత ఇన్సులిన్‌ను దీర్ఘకాలికంగా పెంచుతూ మూత్రపిండాల రక్తనాళాల వ్యవస్థను శాశ్వత నిర్మాణ ఒత్తిడిలోకి నెడుతుంది.</p>
+      <ul><li><strong>eGFR స్క్రీనింగ్ గుడ్డితనం వైరుధ్యం:</strong> సాంప్రదాయ వైద్య విధానం మూตรపిండాల ఆరోగ్యాన్ని అంచనా వేయడానికి కేవలం eGFR పైనే ఆధారపడటం వల్ల, ప్రారంభ హంత మెటబాలిక్ కిడ్నీ నాశనం సంపూర్ణంగా గుర్తించబడకుండా ఉండిపోతుంది. వాస్తవానికి, హైపర్ఇన్సులినిమిక్ హైపర్‌فిల్ట్రేషన్ యొక్క ప్రారంభ దశలలో, రోగి యొక్క eGFR ఎక్కువగా క్లినికల్ గా "సూపర్-నార్మల్" లేదా ఎక్కువగా కనిపిస్తుంది (ఉదాహరణకు, <strong>120 నుండి 140 mL/min/1.73m²</strong>). సాంప్రదాయ క్లినిక్‌లు ఈ అధిక స్కోరును అత్యుత్తమ మూత్రపిండాల పనితీరుగా తప్పుగా అర్థం చేసుకుంటాయి. కానీ, <strong>ఈ పెరిగిన eGFR అత్యంత తీవ్రమైన హైడ్రాలిక్ ఒత్తిడిలో తన వడపోత కణాలను చురుగ్గా కాల్చివేస్తున్న కిడ్నీ యొక్క ప్రాథమిక క్లినికల్ సంతకం</strong> అనే సత్యంపై అవి గుడ్డిగా ఉంటాయి.</li><li><strong>మార్చలేని నెఫ్రాన్ దివాలా:</strong> ఒక్కసారి పోడోసైట్ విడిపోయి మూత్రంలో విసర్జించబడితే, అది మళ్లీ పునరుత్పత్తి అవ్వడం సాధ్యపడదు; అది శాశ్వతంగా లేకుండా పోతుంది. మొత్తం పోడోసైట్ నష్టం ఒక ముఖ్యమైన బయోలాజికల్ పరిమితిని మించిన తక్షణమే, ఇడీ నెఫ్రాన్ కుప్పకూలి చనిపోతుంది. తన ప్రాథమిక మైక్రోవాస్కులర్ వడపోత ఛానళ్ల రక్షణ లేకపోవడం వల్ల, మిగిలిన కిడ్నీ కణజాలం ఇంకా ఎక్కువ ఒత్తిడి భారాన్ని తీసుకోవడానికి బలవంతం చేయబడుతుంది, ఇది వేగవంతమైన నిర్మాణ గట్టిదనం, వ్యవస్థాగత ద్రవాల నిల్వ మరియు సంపూర్ణ మెటబాలిక్ దివాలా యొక్క ఒక వినాశకరమైన విషవలయాన్ని సృష్టిస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ ప్రాథમિક రక్త వడపోత ఘటకాలు నిర్మాణపరమైన నాశనం అంచుకు నెట్టబడుతున్నంత కాలం మీరు నిజమైన వ్యవస్థాగత పునరుజ్జీవనాన్ని, గుండె రక్తనాళాల రక్షణను లేదా ఆళవైన అవయవాల దీర్ఘాయువును సాధించలేరనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ మూత్రపిండాలు నిష్క్రియ, మార్చలేని యాంత్రిక జల్లెడలు కావు; అవి అత్యంత క్రియాశీలక, నాజూకైన మైక్రోవాస్కులర్ ఇంజిన్లు, ఇవి దీర్ఘకాలిక అస్థిర మెటబాలిక్ ఇన్‌పుట్లతో దుర్వినియోగానికి గురైతే చురుగ్గా తమను తాము చీల్చుకుంటాయి. మీరు మీ画像を వేగంగా పనిచేసే కార్బోహైడ్రేట్లతో నింపినప్పుడు, మీరు మీ సొంత నిర్మాణ వడపోత ఆనకట్టలను రక్తనాళాల మచ్చల మరియు కణజాల తుప్పు యొక్క హై-ప్రెజర్ ఇంజిన్‌గా మారుస్తారు. నిజమైన వృద్ధాప్యాన్ని తిప్పికొట్టడానికి మనం ఈ నాజూకైన మైక్రో-ప్లంబింగ్ నుండి తక్షణమే ఒత్తిడిని తొలగించడం అవసరం. మన గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, పారిశ్రామిక చక్కెరలను తొలగించడం ద్వారా, మరియు వ్యవస్థాగత ఇన్సులిన్‌ను తగ్గించడానికి కేంద్రీకృత ఉపవాస కిటికీలను ఉపయోగించడం ద్వారా, మనం స్థానిక RAAS గతిరోధాన్ని నిష్క్రియం చేస్తాము, హైడ్రాలిక్ ఒత్తిడిని శాంతింపజేస్తాము, మన అమూల్యమైన పోడోసైట్ నిర్మాణాన్ని రక్షించుకుంటాము, మరియు జీవితాంతం అవసరమైన అసలైన, అత్యంత సమర్థవంతమైన రక్త క్లీనింగ్ శక్తిని భద్రపరుచుకుంటాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>మూత్రపిండాల RAAS గతిరోధాన్ని ఆక్రామకంగా నిలిపివేయండి:</strong> హై-ఫ్రక్టోజ్ కార్న్ సిరప్, రిఫైన్డ్ పిండి పదార్థాలు మరియు పారిశ్రామిక సీడ్ ఆయిల్స్‌ను సంపూర్ణంగా దూరం పెట్టండి. ఈ అధిక వేగవంతమైన గ్లైసిమిక్ ఇన్‌పుట్లను తొలగించడం వల్ల స్థానిక ఆంజియోటెన్సిన్ II/IGF-1 అసమతుల్యతను నడిపే దీర్ఘకాలిక వ్యవస్థాగత హైపర్ఇన్సులినిమియా తక్షణమే శాంతపడుతుంది, ఇది నాజూకైన గ్లోమెరులర్ రక్తనాళాల పై గల వినాశకరమైన హైడ్రాలిక్ ఒత్తిడిని నివారిస్తుంది.</li><li><strong>సీరమ్ క్రియాటినిన్ మరియు eGFR భ్రమల నుండి దూరంగా ఉండండి, నిజమైన కిడ్నీ మార్కర్లను ట్రాక్ చేయండి:</strong> కిడ్నీ ఆరోగ్యాన్ని అంచనా వేయడానికి కేవలం ప్రాథమిక eGFR లేదా సీరమ్ క్రియాటినిన్ మార్కర్లపై మాత్రమే ఆధారపడకండి. మీ <strong>ఫాస్టింగ్ ఇన్సులిన్</strong> ను (కచ్చితంగా <strong>5 µIU/mL కంటే తక్కువ</strong> ఆప్టిమల్ మెటబాలిక్ బేస్‌లైన్ లక్ష్యంగా పెట్టుకోండి) పర్యవేక్షించడంతో పాటు ఒక వార్షిక <strong>మూత్రపు ఆల్బుమిన్-టు-క్రియాటినిన్ రేషియో (UACR)</strong> పరీక్షను పర్యవేక్షించండి, దీనిని కచ్చితంగా <strong>10 mg/g కంటే తక్కువగా</strong> ఉంచండి. ల్యాబ్ ల "సాధారణ" ఉల్లేఖన పరిమితి లోపల కూడా పెరుగుతున్న UACR అనేది ప్రారంభ పోడోసైట్ నిర్మాణ హాని మరియు స్లిట్ డయాఫ్రామ్ లీకేజ్ యొక్క ఖచ్చితమైన క్లినికల్ సంతకం.</li><li><strong>మెసాంజియల్ మచ్చలను నిరోధించడానికి కేంద్రీకృత ఇంటర్మిటెంట్ ఫాస్టింగ్ వాడండి:</strong> రోజుకు 18 నుండి 20 గంటల పాటు క్రమబద్ధమైన ఇంటర్మిటెంట్ ఫాస్టింగ్ (Intermittent Fasting) విధానాన్ని అనుసరించండి. బేస్‌లైన్ ఇన్సులిన్‌ను సంపూర్ణ కనిష్ట స్థాయికి తగ్గించడం వల్ల మెసాంజియల్ మ్యాట్రిక్స్ లోపల ప్రొ-ఫైబ్రోటిక్ <strong>TGF-$\beta$/Smad3</strong> మార్గం డౌన్-రెగ్యులేట్ అవుతుంది, ఇది కఠినమైన టైప్ IV కొల్లాజెన్ యొక్క స్వయంచాలక చేరికను ఆపుతుంది మరియు కిడ్నీ ఇంటర్‌స్టీషియమ్‌కు కణాల మరమ్మత్తు కోసం అవసరమైన ఒక కచ్చితమైన విశ్రాంతిని ఇస్తుంది.</li><li><strong>పోడోసైట్ నిర్మాణాన్ని రక్షించడానికి ఆయుర్వేద ఆస్ట్రగలోసైడ్ IV వాడండి:</strong> ఆర్గానిక్ <strong>ఆస్ట్రగాలస్ మెంబ్రానాసియస్ (Astragalus Membranaceus - ప్రత్యేకంగా ఆస్ట్రగలోసైడ్ IV కోసం 50-100 mg దైనందినంగా ప్రమాణీకరించిన)</strong> అత్యుత్తమ బయో-అవైలబుల్ సారాన్ని చేర్చండి. ఆస్ట్రగలోసైడ్ IV మాలిక్యులర్ మోడల్స్‌లో నేరుగా <strong>నెఫ్రిన్ (Nephrin)</strong> వ్యక్తమవడాన్ని అప్-రెగ్యులేట్ చేయడానికి విస్తృతంగా నిరూపించబడింది, ఇది పోడోసైట్ యొక్క ఫుట్-ప్రోసెస్ అస్థిపంజరాన్ని స్థిరపరుస్తుంది మరియు యాంత్రిక కత్తరింపు ఒత్తిడి కింద కణాల విడిపోవడాన్ని నిరోధిస్తుంది.</li><li><strong>లక్షిత కార్డిసెప్స్ మరియు నైట్రిక్ ఆక్సైడ్ బఫర్లతో గ్లోమెరులర్ ఎండోథీలియంను రక్షించండి:</strong> ఆర్గానిక్ <strong>కార్డిసెప్స్ సినెన్సిస్ (Cordyceps Sinensis - 1,000-2,000 mg)</strong> యొక్క దట్టమైన దైనందిన వనరులను ఎల్-అర్జినైన్ లేదా అధిక నైట్రేట్ కలిగిన బీట్‌రూట్ సారంతో కలిపి తీసుకోండి. కార్డిసెప్స్ మూత్రపిండాల హెమోడైనమిక్స్ యొక్క ఒక శక్తివంతమైన సహజ మాడ్యులేటర్‌లా పనిచేస్తుంది, ఇది అభివాహి మరియు అపవాహి రక్తనాళాల టోన్‌ను నేరుగా సమతుల్యం చేస్తుంది, మరియు ఎండోథీలియల్ నైట్రిక్ ఆక్సైడ్‌ను పెంచడం ద్వారా నాజూకైన గ్లోమెరులర్ రక్తనాళాల లైనింగ్‌ను ఆక్సిడేటివ్ ఒత్తిడి నుండి రక్షిస్తుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Metabolic Glomerular Hyperfiltration and Podocyte Effacement in Chronic Hyperinsulinemia: The Intracellular Mechanisms of Slit Diaphragm Failure and Nephron Interstitial Stiffness</div>
+        <div class="evidence-meta">Remuzzi G, Hostetter TH, Brenner BM, et al · <em>Kidney International</em> · 2026 · PMID 39987411</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/39987411/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

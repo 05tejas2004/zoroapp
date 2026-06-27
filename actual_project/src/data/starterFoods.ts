@@ -1,0 +1,413 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// starterFoods.ts — Phase 1 starter set of NON-liquid recipes (2026-05-16).
+//
+// 6 critical recipes covering the gaps between liquid library and full library.
+//
+//   • 2 × Probiotic Milk variants (non-diabetic + half-portion moderate)
+//   • 2 × Diabetic breakfast substitutes (Sir's eggs+veg+salad rule)
+//   • 1 × Salad component (lunch + dinner 30% slot)
+//   • 1 × Protein component (egg-based, suits all 3 diet types via Eggetarian/Non-veg)
+//
+// All recipes flow through the same deterministic filter engine.
+// ─────────────────────────────────────────────────────────────────────────────
+
+import type { LibraryRecipe } from './recipeLibrary';
+
+export const STARTER_FOODS: LibraryRecipe[] = [
+
+  // ───────────────────────────────────────────────────────────────────────
+  // 🥛 PROBIOTIC MILK — 2 variants
+  // ───────────────────────────────────────────────────────────────────────
+
+  {
+    id: 'pm_standard_non_diabetic',
+    cuisine: 'ayurvedic',
+    slot: 'breakfast',
+    phase: ['clean', 'heal', 'maintain'],
+    name: { en: 'Probiotic Milk — Standard (Non-Diabetic)', hi: 'Probiotic Milk — मानक' },
+    description: {
+      en: 'Book Ch.12 Step 2 signature drink. Overnight-fermented A2 milk with almonds, walnuts, dry dates, figs. Complete protein + good fat + diverse gut bacteria in ONE glass.',
+      hi: 'Book Ch.12 Step 2 का signature drink. रात भर fermented A2 दूध + बादाम + अखरोट + सूखे खजूर + अंजीर. Complete protein + good fat + gut bacteria.',
+    },
+    proteinSource: 'probiotic_milk',
+    proteinCategory: 'veg',
+    ingredients: [
+      { id: 'milk_gir_desi_a2', amount: { en: '200-250ml', hi: '200-250ml' } },
+      { id: 'almond', amount: { en: '4-5, soaked overnight, peeled', hi: '4-5, रात भर भिगोए, छिले' } },
+      { id: 'walnut', amount: { en: '2-3, soaked', hi: '2-3, भिगोए' } },
+      { id: 'dates_dry', amount: { en: '2 pieces (DRY only)', hi: '2 दाने (DRY सूखे)' } },
+      { id: 'fig_dry', amount: { en: '2 pieces', hi: '2 अंजीर' } },
+      { id: 'tulsi', amount: { en: '1 handful (or mint or cilantro)', hi: '1 मुट्ठी (तुलसी / पुदीना / धनिया)' } },
+    ],
+    cookingMethod: 'overnight_fermentation_then_blend',
+    spiceProfile: 'none',
+    prepMinutes: 5,
+    cookMinutes: 0,
+    servings: 1,
+    steps: {
+      en: [
+        'NIGHT: Warm 200-250ml Gir Desi A2 milk to lukewarm (curd-setting temperature, NOT boiling).',
+        'Add almonds (peeled), walnuts, dry dates, figs. Crush ingredients gently.',
+        'Cover and leave overnight 6-8 hours. Natural fermentation creates a curd-like probiotic culture.',
+        'MORNING: Blend the entire mixture smoothly.',
+        'Add 1 handful tulsi OR mint OR cilantro. Blend again.',
+        'Drink IMMEDIATELY — freshness matters.',
+      ],
+      hi: [
+        'रात: 200-250ml Gir Desi A2 दूध हल्का गुनगुना करें (दही जमने का तापमान, उबलता नहीं).',
+        'भिगोए छिले बादाम + अखरोट + सूखे खजूर + अंजीर डालकर हल्का कुचलें.',
+        'ढककर 6-8 घंटे रात भर रखें. प्राकृतिक fermentation से probiotic culture बनेगा.',
+        'सुबह: पूरा mixture smoothly blend करें.',
+        '1 मुट्ठी तुलसी / पुदीना / धनिया डालकर फिर blend करें.',
+        'तुरंत पिएं — ताज़ापन ज़रूरी.',
+      ],
+    },
+    benefits: {
+      en: 'Complete protein + good fat + natural fiber + minerals + DIVERSE beneficial gut bacteria — all in ONE glass. Book Ch.12 most unique element.',
+      hi: 'Complete protein + good fat + fiber + minerals + diverse gut bacteria — एक गिलास में सब.',
+    },
+    bookEvidence: 'Chapter 12 — Step 2: Probiotic Milk (most unique element of protocol)',
+    diabetes_safe: false,
+    ckd_safe: false,
+    uric_acid_safe: true,
+    ibs_safe: true,
+    glycemic_index: 'medium',
+    dietTypes: ['veg', 'eggetarian', 'pescatarian', 'non_veg'],
+    religiousFilters: ['all'],
+    seasonality: ['all'],
+    componentType: 'complete_plate',
+    sirPick: true,
+    difficulty: 'beginner',
+    familyScalable: true,
+  },
+
+  {
+    id: 'pm_half_portion_moderate_diabetic',
+    cuisine: 'ayurvedic',
+    slot: 'breakfast',
+    phase: ['heal', 'maintain'],
+    name: { en: 'Probiotic Milk — Half Portion (Moderate Diabetic)', hi: 'Probiotic Milk — आधा portion' },
+    description: {
+      en: 'Modified version for HbA1c 6.5-7.5. Half milk + half almonds + ZERO dates/figs. Eliminates the fructose spike risk while keeping fermentation benefits.',
+      hi: 'HbA1c 6.5-7.5 के लिए modified. आधा दूध + आधे बादाम + खजूर/अंजीर नहीं. Fructose spike नहीं, fermentation फायदा.',
+    },
+    proteinSource: 'probiotic_milk',
+    proteinCategory: 'veg',
+    ingredients: [
+      { id: 'milk_gir_desi_a2', amount: { en: '100-125ml', hi: '100-125ml' } },
+      { id: 'almond', amount: { en: '2-3, soaked, peeled', hi: '2-3, भिगोए, छिले' } },
+      { id: 'walnut', amount: { en: '2, soaked', hi: '2, भिगोए' } },
+      { id: 'tulsi', amount: { en: '½ handful', hi: '½ मुट्ठी' } },
+      { id: 'cinnamon_stick', amount: { en: 'small piece (insulin sensitizer)', hi: 'छोटा टुकड़ा (insulin sensitizer)' } },
+    ],
+    cookingMethod: 'overnight_fermentation_then_blend',
+    spiceProfile: 'cinnamon',
+    prepMinutes: 5,
+    cookMinutes: 0,
+    servings: 1,
+    steps: {
+      en: [
+        'NIGHT: Warm 100-125ml A2 milk to lukewarm.',
+        'Add 2-3 almonds (peeled), 2 walnuts, small cinnamon stick. NO dates, NO figs.',
+        'Cover, ferment overnight 6-8 hours.',
+        'MORNING: Blend with ½ handful tulsi.',
+        'Drink immediately. Pair with eggs/protein for blood sugar stability.',
+      ],
+      hi: [
+        'रात: 100-125ml A2 दूध गुनगुना करें.',
+        '2-3 छिले बादाम + 2 अखरोट + छोटा दालचीनी का टुकड़ा डालें. खजूर/अंजीर नहीं.',
+        'ढककर 6-8 घंटे रखें.',
+        'सुबह: ½ मुट्ठी तुलसी डालकर blend करें.',
+        'तुरंत पिएं. Blood sugar stability के लिए eggs/protein साथ लें.',
+      ],
+    },
+    benefits: {
+      en: 'Probiotic benefits without fructose load. Cinnamon improves insulin sensitivity. Suitable for HbA1c 6.5-7.5 patients.',
+      hi: 'Fructose के बिना probiotic फायदा. दालचीनी से insulin sensitivity बढ़ती है. HbA1c 6.5-7.5 के लिए ठीक.',
+    },
+    diabetes_safe: true,
+    ckd_safe: false,
+    uric_acid_safe: true,
+    ibs_safe: true,
+    glycemic_index: 'low',
+    dietTypes: ['veg', 'eggetarian', 'pescatarian', 'non_veg'],
+    religiousFilters: ['all'],
+    seasonality: ['all'],
+    componentType: 'complete_plate',
+    sirPick: true,
+    difficulty: 'beginner',
+    familyScalable: true,
+  },
+
+  // ───────────────────────────────────────────────────────────────────────
+  // 🍳 DIABETIC BREAKFAST SUBSTITUTES — 2 recipes (replace Probiotic Milk for severe diabetics)
+  // ───────────────────────────────────────────────────────────────────────
+
+  {
+    id: 'diabetic_bf_egg_palak_scramble',
+    cuisine: 'punjabi',
+    slot: 'breakfast',
+    phase: ['clean', 'heal', 'maintain'],
+    name: { en: 'Eggs + Spinach Scramble + Salad (Diabetic Substitute)', hi: 'अंडे + पालक भुर्जी + सलाद' },
+    description: {
+      en: 'Book substitute for severe diabetics (HbA1c > 9). Zero-grain, high-protein, complete amino acids. Replaces Probiotic Milk entirely.',
+      hi: 'गंभीर diabetic (HbA1c > 9) के लिए book substitute. Zero-grain, उच्च protein. Probiotic Milk की जगह.',
+    },
+    proteinSource: 'eggs',
+    proteinCategory: 'egg',
+    ingredients: [
+      { id: 'eggs', amount: { en: '2 large with yolk', hi: '2 बड़े yolk सहित' } },
+      { id: 'palak', amount: { en: '1 cup chopped, steamed', hi: '1 कप कटा, भापा हुआ' } },
+      { id: 'onion', amount: { en: '¼ small, finely chopped', hi: '¼ छोटा, बारीक कटा' } },
+      { id: 'green_chili', amount: { en: '1, optional', hi: '1, optional' } },
+      { id: 'turmeric', amount: { en: '¼ tsp', hi: '¼ चम्मच' } },
+      { id: 'ghee_homemade', amount: { en: '1 tsp', hi: '1 चम्मच' } },
+      { id: 'rock_salt_himalayan', amount: { en: 'to taste', hi: 'स्वादानुसार' } },
+      { id: 'cucumber', amount: { en: '½, sliced (for salad)', hi: '½, slices (सलाद)' } },
+      { id: 'tomato', amount: { en: '1 small, diced (for salad)', hi: '1 छोटा, कटा (सलाद)' } },
+      { id: 'lemon', amount: { en: '¼ for salad', hi: '¼ सलाद के लिए' } },
+    ],
+    cookingMethod: 'temper_then_scramble',
+    spiceProfile: 'mild_indian',
+    prepMinutes: 5,
+    cookMinutes: 8,
+    servings: 1,
+    steps: {
+      en: [
+        'Heat 1 tsp ghee in a pan. Add onion + green chili. Sauté 2 min.',
+        'Add turmeric + steamed palak. Stir 1 min.',
+        'Crack 2 eggs directly into pan. Scramble gently with wooden spatula until just set (do NOT overcook).',
+        'Salt to taste.',
+        'Side salad: cucumber + tomato + lemon + pinch rock salt.',
+        'Serve hot. NO grains, NO bread.',
+      ],
+      hi: [
+        'पैन में 1 चम्मच घी गरम करें. प्याज + हरी मिर्च 2 मिनट भूनें.',
+        'हल्दी + भापी पालक डालें. 1 मिनट भूनें.',
+        '2 अंडे पैन में फोड़ें. लकड़ी की कलछुल से धीरे scramble करें, ज़्यादा न पकाएं.',
+        'नमक स्वादानुसार.',
+        'साइड सलाद: खीरा + टमाटर + नींबू + चुटकी सेंधा नमक.',
+        'गरम परोसें. अनाज नहीं, ब्रेड नहीं.',
+      ],
+    },
+    benefits: {
+      en: 'Complete protein (eggs). Iron + folate (spinach). Choline (yolk). Zero glucose load. Stable blood sugar through morning.',
+      hi: 'Complete protein (अंडे). Iron + folate (पालक). Choline (yolk). Zero glucose. Blood sugar stable.',
+    },
+    bookEvidence: 'Chapter 12 — Severe Diabetic Substitute for Probiotic Milk',
+    diabetes_safe: true,
+    ckd_safe: false,
+    uric_acid_safe: true,
+    ibs_safe: true,
+    glycemic_index: 'low',
+    dietTypes: ['eggetarian', 'pescatarian', 'non_veg'],
+    religiousFilters: ['all'],
+    seasonality: ['all'],
+    componentType: 'complete_plate',
+    sirPick: true,
+    difficulty: 'beginner',
+    familyScalable: true,
+  },
+
+  {
+    id: 'diabetic_bf_paneer_bhurji',
+    cuisine: 'punjabi',
+    slot: 'breakfast',
+    phase: ['clean', 'heal', 'maintain'],
+    name: { en: 'Paneer Bhurji + Salad (Vegetarian Diabetic Substitute)', hi: 'पनीर भुर्जी + सलाद' },
+    description: {
+      en: 'Pure vegetarian diabetic breakfast. Homemade paneer + leafy + salad. No eggs, no grains.',
+      hi: 'शुद्ध शाकाहारी diabetic breakfast. घर का पनीर + पत्ती + सलाद. अंडे नहीं, अनाज नहीं.',
+    },
+    proteinSource: 'paneer_homemade',
+    proteinCategory: 'veg',
+    ingredients: [
+      { id: 'paneer_homemade', amount: { en: '80-100g crumbled', hi: '80-100g कुचला' } },
+      { id: 'methi', amount: { en: '1 cup chopped, steamed', hi: '1 कप कटी, भापी' } },
+      { id: 'tomato', amount: { en: '1 small, diced', hi: '1 छोटा, कटा' } },
+      { id: 'onion', amount: { en: '¼ small, chopped', hi: '¼ छोटा, कटा' } },
+      { id: 'turmeric', amount: { en: '¼ tsp', hi: '¼ चम्मच' } },
+      { id: 'cumin', amount: { en: '½ tsp', hi: '½ चम्मच' } },
+      { id: 'ghee_homemade', amount: { en: '1 tsp', hi: '1 चम्मच' } },
+      { id: 'rock_salt_himalayan', amount: { en: 'to taste', hi: 'स्वादानुसार' } },
+      { id: 'cucumber', amount: { en: '½, sliced (salad)', hi: '½, slices (सलाद)' } },
+    ],
+    cookingMethod: 'sauté_then_scramble',
+    spiceProfile: 'mild_indian',
+    prepMinutes: 5,
+    cookMinutes: 8,
+    servings: 1,
+    steps: {
+      en: [
+        'Heat ghee. Add cumin. Let crackle.',
+        'Add onion + tomato. Sauté until soft.',
+        'Add turmeric + steamed methi. Stir 1 min.',
+        'Add crumbled paneer. Mix gently, heat through 2 min.',
+        'Salt to taste.',
+        'Side: cucumber salad with lemon.',
+      ],
+      hi: [
+        'घी गरम करें. जीरा डालें.',
+        'प्याज + टमाटर डालकर नरम होने तक भूनें.',
+        'हल्दी + भापी मेथी डालें. 1 मिनट.',
+        'कुचला पनीर डालकर हल्के से मिलाएं. 2 मिनट गरम करें.',
+        'नमक.',
+        'साइड: खीरे का नींबू वाला सलाद.',
+      ],
+    },
+    benefits: {
+      en: 'Complete vegetarian protein. Fenugreek (methi) 4-hydroxyisoleucine improves insulin sensitivity (Broca, Diabetes 2000). Zero glucose load.',
+      hi: 'Complete शाकाहारी protein. मेथी का 4-hydroxyisoleucine insulin sensitivity बढ़ाता है. Zero glucose.',
+    },
+    bookEvidence: 'Chapter 12 — Severe Diabetic Substitute (vegetarian variant)',
+    diabetes_safe: true,
+    ckd_safe: false,
+    uric_acid_safe: true,
+    ibs_safe: true,
+    glycemic_index: 'low',
+    dietTypes: ['veg', 'eggetarian', 'pescatarian', 'non_veg'],
+    religiousFilters: ['all'],
+    seasonality: ['all'],
+    componentType: 'complete_plate',
+    sirPick: true,
+    difficulty: 'beginner',
+    familyScalable: true,
+  },
+
+  // ───────────────────────────────────────────────────────────────────────
+  // 🥗 SALAD COMPONENT — 1 starter (lunch + dinner 30%)
+  // ───────────────────────────────────────────────────────────────────────
+
+  {
+    id: 'salad_kachumber_classic',
+    cuisine: 'punjabi',
+    slot: 'lunch',
+    phase: ['clean', 'heal', 'maintain'],
+    name: { en: 'Classic Kachumber Salad', hi: 'क्लासिक कचुम्बर सलाद' },
+    description: {
+      en: 'North Indian raw salad — cucumber, tomato, onion, mooli, bell pepper. The "SALAD FIRST" foundation for lunch + dinner. Sir-pick.',
+      hi: 'उत्तर भारतीय कच्चा सलाद — खीरा, टमाटर, प्याज, मूली, शिमला मिर्च. Lunch + dinner का "SALAD FIRST" foundation.',
+    },
+    proteinSource: 'none',
+    proteinCategory: 'veg',
+    ingredients: [
+      { id: 'cucumber', amount: { en: '1 medium, diced', hi: '1 मध्यम, कटा' } },
+      { id: 'tomato', amount: { en: '1 medium, diced', hi: '1 मध्यम, कटा' } },
+      { id: 'onion', amount: { en: '¼ small, finely chopped', hi: '¼ छोटा, बारीक कटा' } },
+      { id: 'radish', amount: { en: '¼ medium, thinly sliced', hi: '¼ मध्यम, पतले slices' } },
+      { id: 'capsicum_green', amount: { en: '¼, diced', hi: '¼, कटा' } },
+      { id: 'lemon', amount: { en: '½, juiced', hi: '½, रस' } },
+      { id: 'rock_salt_himalayan', amount: { en: '¼ tsp', hi: '¼ चम्मच' } },
+      { id: 'black_pepper', amount: { en: 'pinch', hi: 'चुटकी' } },
+      { id: 'extra_virgin_olive_oil', amount: { en: '1 tsp', hi: '1 चम्मच' } },
+      { id: 'coriander', amount: { en: '1 tbsp chopped', hi: '1 चम्मच कटा' } },
+    ],
+    cookingMethod: 'no_cook',
+    spiceProfile: 'fresh',
+    prepMinutes: 7,
+    cookMinutes: 0,
+    servings: 1,
+    steps: {
+      en: [
+        'Wash + dice all vegetables fresh.',
+        'Combine in a bowl.',
+        'Dressing: juice of ½ lemon + rock salt + black pepper + 1 tsp olive oil.',
+        'Toss gently. Garnish with chopped coriander.',
+        'EAT FIRST — before any cooked food (book rule).',
+      ],
+      hi: [
+        'सभी सब्जियाँ धोकर ताज़ा काटें.',
+        'एक bowl में मिलाएं.',
+        'Dressing: ½ नींबू + सेंधा नमक + काली मिर्च + 1 चम्मच olive oil.',
+        'धीरे से mix करें. कटा धनिया garnish.',
+        'पहले खाएं — बाकी पकाए भोजन से पहले (book नियम).',
+      ],
+    },
+    benefits: {
+      en: 'Fiber arrives before cooked food → slows glucose absorption (book Ch.12 salad-first rule). Vitamin C. Phytonutrients. Hydration.',
+      hi: 'Fiber पहले पहुंचता है → glucose धीरे absorb होता है. Vitamin C + phytonutrients + hydration.',
+    },
+    bookEvidence: 'Chapter 12 — Salad First rule',
+    diabetes_safe: true,
+    ckd_safe: true,
+    uric_acid_safe: true,
+    ibs_safe: true,
+    glycemic_index: 'low',
+    dietTypes: ['veg', 'vegan', 'eggetarian', 'pescatarian', 'non_veg'],
+    religiousFilters: ['all'],
+    seasonality: ['all'],
+    componentType: 'salad',
+    sirPick: true,
+    difficulty: 'beginner',
+    familyScalable: true,
+  },
+
+  // ───────────────────────────────────────────────────────────────────────
+  // 🍳 PROTEIN COMPONENT — 1 starter (egg-based, lunch + dinner)
+  // ───────────────────────────────────────────────────────────────────────
+
+  {
+    id: 'protein_egg_podimas_curry_leaves',
+    cuisine: 'south_indian',
+    slot: 'lunch',
+    phase: ['clean', 'heal', 'maintain'],
+    name: { en: 'Tamil Egg Podimas with Curry Leaves', hi: 'तमिल अंडा पोडिमास' },
+    description: {
+      en: 'Tamil-style spiced scrambled eggs with mustard tempering + curry leaves + fresh coconut hint. Lunch OR dinner protein centerpiece (~22-30g protein per serving).',
+      hi: 'तमिलनाडु शैली की मसालेदार अंडे की भुर्जी — राई का तड़का + करी पत्ता. Lunch या dinner का protein centerpiece (~22-30g protein).',
+    },
+    proteinSource: 'eggs',
+    proteinCategory: 'egg',
+    ingredients: [
+      { id: 'eggs', amount: { en: '3 large with yolk', hi: '3 बड़े yolk सहित' } },
+      { id: 'curry_leaves', amount: { en: '15 leaves', hi: '15 पत्ते' } },
+      { id: 'mustard_seed', amount: { en: '½ tsp', hi: '½ चम्मच' } },
+      { id: 'green_chili', amount: { en: '1, chopped (optional)', hi: '1, कटी (optional)' } },
+      { id: 'onion', amount: { en: '1 small, finely chopped', hi: '1 छोटा, बारीक कटा' } },
+      { id: 'coriander', amount: { en: '2 tbsp chopped', hi: '2 चम्मच कटा' } },
+      { id: 'cold_pressed_coconut_oil', amount: { en: '1 tsp', hi: '1 चम्मच' } },
+      { id: 'turmeric', amount: { en: '¼ tsp', hi: '¼ चम्मच' } },
+      { id: 'rock_salt_himalayan', amount: { en: 'to taste', hi: 'स्वादानुसार' } },
+    ],
+    cookingMethod: 'temper_then_scramble',
+    spiceProfile: 'south_indian_tempering',
+    prepMinutes: 5,
+    cookMinutes: 7,
+    servings: 1,
+    steps: {
+      en: [
+        'Heat coconut oil in a kadhai. Add mustard seeds; let them splutter.',
+        'Add curry leaves and green chili. Sauté 10 seconds until aromatic.',
+        'Add chopped onion. Sauté until soft and translucent (2 min).',
+        'Add turmeric and rock salt. Stir once.',
+        'Crack eggs directly into the pan. Scramble gently with a wooden spatula until just set (do not overcook).',
+        'Garnish with coriander. Serve hot.',
+      ],
+      hi: [
+        'कढ़ाई में नारियल तेल गरम करें. राई डालें; तड़कने दें.',
+        'करी पत्ता + हरी मिर्च 10 सेकंड भूनें.',
+        'कटा प्याज डालें. पारदर्शी होने तक भूनें (2 मिनट).',
+        'हल्दी + सेंधा नमक. एक बार चलाएं.',
+        '3 अंडे फोड़कर डालें. लकड़ी की कलछुल से धीरे scramble करें. ज़्यादा न पकाएं.',
+        'धनिया garnish. गरम परोसें.',
+      ],
+    },
+    benefits: {
+      en: 'Complete protein (eggs). Medium-chain fat (coconut oil) direct energy. Curry leaves iron-rich + digestive. Zero-grain.',
+      hi: 'Complete protein (अंडे). नारियल तेल का MCT direct energy. करी पत्ता iron-rich + पाचक. Zero-grain.',
+    },
+    bookEvidence: 'Chapter 12 — Egg-with-yolk lunch protein',
+    diabetes_safe: true,
+    ckd_safe: false,
+    uric_acid_safe: true,
+    ibs_safe: true,
+    glycemic_index: 'low',
+    dietTypes: ['eggetarian', 'pescatarian', 'non_veg'],
+    religiousFilters: ['all'],
+    seasonality: ['all'],
+    componentType: 'protein',
+    sirPick: true,
+    difficulty: 'beginner',
+    familyScalable: true,
+  },
+];

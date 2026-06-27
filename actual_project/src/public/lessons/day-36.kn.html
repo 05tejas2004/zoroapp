@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 36 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 36 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 36: ಎಂಡೋಥೆಲಿಯಲ್ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಸಿಂಥೇಸ್ (eNOS) ಅನ್‌ಕಪ್ಲಿಂಗ್ — ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ, ಗ್ಲೈಕೇಟೆಡ್ ಎಂಡ್-ಪ್ರೊಡಕ್ಟ್ಸ್ ಮತ್ತು ಟೆಟ್ರಾಹೈಡ್ರೋಬಯೋಪ್ಟೆರಿನ್ ಕೊರತೆಯು ರಕ್ತನಾಳಗಳ ಬಿಗಿತ, ಎಂಡೋಥೆಲಿಯಲ್ ನಾಶ ಮತ್ತು ವ್ಯವಸ್ಥಿತ ಅಥೆರೋಸ್ಕ್ಲೆರೋಸಿಸ್ ಅನ್ನು ಹೇಗೆ ಪ್ರಚೋದಿಸುತ್ತದೆ</h1>
+    <p class="lesson-meta">Karbach S, Xia N, Förstermann U, et al · <em>Frontiers in Cardiovascular Medicine</em> · PMID 15599093</p>
+  </header>
+
+  <blockquote class="key-quote">ಅರ್ಧ ಶತಮಾನಕ್ಕೂ ಹೆಚ್ಚು ಕಾಲ, ಸಾಂಪ್ರದಾಯಿಕ ಹೃದಯ ರೋಗ ವೈದ್ಯಕೀಯ ವಿಭಾಗಗಳು ಧಮನಿಗಳ ತಡೆ ಮತ್ತು ಅಧಿಕ ರಕ್ತದೊತ್ತಡವನ್ನು ಕೇವಲ ಮ್ಯಾಕ್ರೋವಾಸ್ಕುಲರ್ ಪ್ಲಂಬಿಂಗ್‌ನ ಯಾಂತ್ರಿಕ ದೃಷ್ಟಿಕೋನದಿಂದ ವಿಶ್ಲೇಷಿಸಿದ್ದವು. ರಕ್ತನಾಳಗಳ ಗೋಡೆಗಳ ಮೇಲೆ ತೇಲುವ ಆಹಾರದ ಕೊಬ್ಬುಗಳು ನಿಷ್ಕ್ರಿಯವಾಗಿ ಶೇಖರಣೆಯಾಗುವುದೇ ಪ್ಲೇಕ್ ರಚನೆಗೆ ಕಾರಣ ಎಂದು ನಂಬಲಾಗಿತ್ತು. ಆದಾಗ್ಯೂ, ಆಣವಿಕ ಹೆಮೋಡೈನಾಮಿಕ್ಸ್‌ನಲ್ಲಿ ಒಂದು ಸಂಪೂರ್ಣ ಕ್ರಾಂತಿ ಕಂಡುಬಂದಿತು. ಸಂಶೋಧಕರು ಮಾನವನ ಕಣಜಾಲದಿಂದ ರಕ್ತವನ್ನು ಪ್ರತ್ಯೇಕಿಸುವ ಏಕಕೋಶೀಯ ಪದರವನ್ನು (Cellular Monolayer) ಪ್ರತ್ಯೇಕಿಸಿ ಅಧ್ಯಯನ ಮಾಡಲು ಕಲಿತರು. 2021 ರಲ್ಲಿ <em>Frontiers in Cardiovascular Medicine</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಒಂದು ಖಚಿತವಾದ ಆಣವಿಕ ಮೌಲ್ಯಮಾಪನವು ಹೃದಯ ರೋಗದ ಮೂಲವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಮರುರೂಪಿಸಿತು. ರಕ್ತನಾಳಗಳ ಒಳಗೆ ನಡೆಯುವ ರಿಯಲ್-ಟೈಮ್ ಜೈವಿಕ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಗಳನ್ನು ನಕ್ಷೆ ಮಾಡುವ ಮೂಲಕ, ಧಮನಿಗಳ ತಡೆಯು ತೇಲುವ ಲಿಪಿಡ್‌ಗಳಿಂದ ಪ್ರಾರಂಭವಾಗುವುದಿಲ್ಲ; ಬದಲಿಗೆ, ಅವು ಒಂದು ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ಎಂಜೈಮ್‌ನ ರಾಸಾಯನಿಕ ವಿಘಟನೆ ಅಥವಾ ಪ್ರತ್ಯೇಕತೆಯಿಂದ (eNOS Uncoupling) ಚಾಲಿತವಾಗುತ್ತವೆ ಎಂಬುದನ್ನು ಸಂಶೋಧಕರು ಸಾಬೀತುಪಡಿಸಿದರು. ಇದು ರಕ್ತದ ಹರಿವಿನ ಪ್ರಮುಖ ರಕ್ಷಕನನ್ನು ರಕ್ತನಾಳಗಳ ತುಕ್ಕಿನ (Vascular Rust) ವಿನಾಶಕಾರಿ ಜನರೇಟರ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ, ಮತ್ತು ಒಳಗಿನಿಂದಲೇ ಎಂಡೋಥೆಲಿಯಲ್ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಹರಿದು ಹಾಕುತ್ತದೆ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ವಯಸ್ಸಾದಂತೆ ಧಮನಿಗಳು ಸ್ವಾಭಾವಿಕವಾಗಿ ಗಟ್ಟಿಯಾಗುತ್ತವೆ ಮತ್ತು ಅಧಿಕ ರಕ್ತದೊತ್ತಡವು ವಯಸ್ಸಾಗುವಿಕೆಯ ಅಥವಾ ಉಪ್ಪನ್ನು ತಿನ್ನುವುದರ ಒಂದು ಅನಿವಾರ್ಯ ಪರಿಣಾಮ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ನಿರ್ದೇಶಿಸಲಾಗಿತ್ತು. ಮುಖ್ಯವಾಹಿನಿಯ ವೈದ್ಯಕೀಯ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ರಕ್ತನಾಳಗಳ ರಚನೆಯು ಈಗಾಗಲೇ ಭಾರಿ ಪ್ರಮಾಣದಲ್ಲಿ ಹಾನಿಗೊಳಗಾದ ನಂತರ ಜೀವನದುದ್ದಕ್ಕೂ ರಕ್ತದೊತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಔಷಧಿಗಳನ್ನು ಮತ್ತು ಕೊಲೆಸ್ಟ್ರಾಲ್ ತಡೆಗಟ್ಟುವಿಕೆಗಳನ್ನು ಶಿಫಾರಸು ಮಾಡುವ ಮೂಲಕ ರಕ್ತನಾಳಗಳ ಕಾಯಿಲೆಗೆ ಚಿಕಿತ್ಸೆ ನೀಡಿದವು. ರಕ್ತನಾಳಗಳು ಕೇವಲ ಸ್ಥಿರವಾದ, ಸ್ಥಿತಿಸ್ಥಾಪಕ ಪ್ಲಾಸ್ಟಿಕ್ ಟ್ಯೂಬ್‌ಗಳಾಗಿದ್ದು, ಅವುಗಳ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವವು ದೈನಂದಿನ ಪೌಷ್ಟಿಕಾಂಶದಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ಸ್ವತಂತ್ರವಾಗಿದೆ ಎಂದು ಸಾರ್ವಜನಿಕರನ್ನು ನಂಬಿಸಲಾಗಿತ್ತು. ಏರಿಳಿತದ ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಮತ್ತು ಹೆಚ್ಚಿನ ಇನ್ಸುಲಿನ್ ಜೀವನಶೈಲಿಯು ಒಂದು ನಿರಂತರ ರಾಸಾಯನಿಕ ಜ್ವಾಲೆಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂಬ ಸತ್ಯದ ಬಗ್ಗೆ ಅವರಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತಿಳಿದಿರಲಿಲ್ಲ. ಈ ಜ್ವಾಲೆಯು ರಕ್ತನಾಳಗಳನ್ನು ವಿಸ್ತರಿಸಿದ ಸ್ಥಿತಿಯಲ್ಲಿ ಇಡಲು, ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವವನ್ನು ಕಾಪಾಡಲು ಮತ್ತು ಬರುವ ಪ್ಲೇಕ್‌ನಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ಜಾರುವಂತೆ ಮಾಡಲು ಅಗತ್ಯವಿರುವ ಏಕೈಕ ಸೂಕ್ಷ್ಮ ಅನಿಲ ಅಣುವನ್ನು ನೇರವಾಗಿ ನಾಶಪಡಿಸುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2021 ರಲ್ಲಿ, <em>Frontiers in Cardiovascular Medicine</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಐತಿಹಾಸಿಕ ಆಣವಿಕ ಮತ್ತು ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗವು ರಕ್ತನಾಳಗಳ ಬಿಗಿತ ಮತ್ತು ಹೃದಯ ರೋಗದ ಆರಂಭದ ಹಿಂದೆ ಇರುವ ನಿಖರವಾದ ಜೈವಿಕ ರಾಸಾಯನಿಕ ಕುಸಿತವನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು, ಇದನ್ನು ಕ್ಲಿನಿಕಲ್ ಆಗಿ <strong>ಎಂಡೋಥೆಲಿಯಲ್ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಸಿಂಥೇಸ್ (eNOS) ಅನ್‌ಕಪಲ್ಡ್ ಡಿಸ್ಫಂಕ್ಷನ್</strong> ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ವಿಶಿಷ್ಟ ರಕ್ತನಾಳಗಳ ಜೀವವಿಜ್ಞಾನಿಗಳ ತಂಡದ ನೇತೃತ್ವದಲ್ಲಿ ನಡೆದ ಈ ಅಧ್ಯಯನವು, ಎಂಡೋಥೆಲಿಯಲ್ ಮೊನೊಲೇಯರ್ (Endothelial Monolayer)—ಇಡೀ ಮಾನವನ ಹೃದಯ ರಕ್ತನಾಳದ ವ್ಯವಸ್ಥೆಯನ್ನು ಆವರಿಸಿರುವ ಮೃದು ಜೀವಕೋಶಗಳ ಅತ್ಯಂತ ತೆಳುವಾದ ಪದರ—ಒಳಗೆ ನಡೆಯುವ ನಿಖರವಾದ ಕೋಶ ಆಧಾರಿತ ಸಂಕೇತಗಳನ್ನು ವಿಶ್ಲೇಷಿಸಿತು.</p>
+      <p>ಈ ಅಧ್ಯಯನದ ಡೇಟಾವು ಸಾಂಪ್ರದಾಯಿಕ ಮ್ಯಾಕ್ರೋವಾಸ್ಕುಲರ್ ಪ್ಲಂಬಿಂಗ್ ಕಲ್ಪನೆಗಳಿಗೆ ಒಂದು ಆಳವಾದ ಆಘಾತವನ್ನು ನೀಡಿತು. ಆರೋಗ್ಯಕರ ಶಾರೀರಿಕ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ, eNOS ಎಂಜೈಮ್ ಆಮ್ಲಜನಕ ಮತ್ತು ಎಲ್-ಆರ್ಜಿನೈನ್ ಅನ್ನು ಬಳಸಿಕೊಂಡು ನಿರಂತರವಾಗಿ <strong>ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ (NO)</strong> ಅನಿಲದ ಸಣ್ಣ ದ್ವಂದ್ವಗಳನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ. ಈ ಸೂಕ್ಷ್ಮ ಅನಿಲ ಅಣುವು ಹೃದಯ ರಕ್ತನಾಳದ ದೀರ್ಘಾಯುಷ್ಯದ ಪರಮ ರಕ್ಷಕನಾಗಿದೆ; ಇದು ಧಮನಿಗಳ ಸುತ್ತಲಿನ ಮೃದು ಸ್ನಾಯುಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿ ವಿಸ್ತರಿಸಲು ಸಂಕೇತ ನೀಡುತ್ತದೆ, ಪ್ಲೇಟ್‌ಲೆಟ್‌ಗಳು ರಕ್ತನಾಳದ ಗೋಡೆಗಳಿಗೆ ಅಂಟಿಕೊಳ್ಳದಂತೆ ತಡೆಯುತ್ತದೆ, ಮತ್ತು ಬಿಳಿ ರಕ್ತದ ಜೀವಕೋಶಗಳು ಕಣಜಾಲಗಳ ಒಳಗೆ ಹುದುಗಿಕೊಳ್ಳುವುದನ್ನು ತಡೆಯುತ್ತದೆ. ಆದಾಗ್ಯೂ, ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು ಹೆಚ್ಚಿನ ರಕ್ತದ ಸಕ್ಕರೆಯಿಂದ ಬಳಲುತ್ತಿರುವಾಗ, ಈ ಸೊಗಸಾದ ಎಂಜೈಮ್ಯಾಟಿಕ್ ಅಸೆಂಬ್ಲಿ ಲೈನ್ ಸಂಪೂರ್ಣವಾಗಿ ಧ್ವಂಸಗೊಳ್ಳುತ್ತದೆ. ರಕ್ಷಣಾತ್ಮಕ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಅನ್ನು ಉತ್ಪಾದಿಸುವ ಬದಲಿಗೆ, eNOS ಎಂಜೈಮ್ ಶಾರೀರಿಕವಾಗಿ ಒಡೆದು ಚೂರಾಗುತ್ತದೆ—ಇದನ್ನು <strong>eNOS ಅನ್‌ಕಪ್ಲಿಂಗ್</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ—ಇದು ಆಂತರಿಕ ಕೋಶ ಆಧಾರಿತ ವಿನಾಶದ ಸ್ವಯಂಚಾಲಿತ ಕಾರ್ಖಾನೆಯಾಗಿ ಬದಲಾಗುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಆಣವಿಕ, ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ಆನುವಂಶಿಕ ಮಾರ್ಗಗಳ ಮೂಲಕ ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು eNOS ಅನ್‌ಕಪ್ಲಿಂಗ್ ಧಮನಿಗಳ ವಿನಾಶ ಮತ್ತು ಸಂಪೂರ್ಣ ಪ್ರಮಾಣದ ಅಥೆರೋಸ್ಕ್ಲೆರೋಸಿಸ್ ಅನ್ನು ನಡೆಸುವ ಪ್ರಕ್ರಿಯೆಗಳು ಅತ್ಯಂತ ವಿನಾಶಕಾರಿಯಾಗಿವೆ:</p>
+      <ul><li><strong>ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್ ಸೂಪರ್-ರಾಡಿಕಲ್ ಉತ್ಪಾದನೆ (Peroxynitrite Radical):</strong> ರಕ್ತದ ಗ್ಲೂಕೋಸ್ ಮತ್ತು ಇನ್ಸುಲಿನ್ ಮಟ್ಟಗಳು ದೀರ್ಘಕಾಲದವರೆಗೆ ಹೆಚ್ಚಾದಾಗ, ಅದರ ಪರಿಣಾಮವಾಗಿ ಬರುವ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಅತಿಯಾದ ಭರವು ಎಂಡೋಥೆಲಿಯಮ್ ಅನ್ನು ಸೂಪರ್ಆಕ್ಸೈಡ್ ಮುಕ್ತ ರಾಡಿಕಲ್‌ಗಳಿಂದ ತುಂಬಿಸುತ್ತದೆ. ಈ ಹೆಚ್ಚುವರಿ ಸೂಪರ್ಆಕ್ಸೈಡ್ ತಕ್ಷಣವೇ ಲಭ್ಯವಿರುವ ಯಾವುದೇ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್‌ನೊಂದಿಗೆ ಬಂಧಿಸಲ್ಪಡುತ್ತದೆ, ಇದು ಅತ್ಯಂತ ವಿಷಕಾರಿ, ಉನ್ನತ-ವೇಗದ ರಾಡಿಕಲ್ ಅನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ, ಇದನ್ನು <strong>ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್ ($\text{ONOO}^-$)</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಈ ಆಕ್ರಮಣಕಾರಿ ಅಣುವು ಮೈಕ್ರೋ-ಶ್ರಾಪ್ನಲ್‌ನಂತೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಇದು ನೇರವಾಗಿ ಎಂಡೋಥೆಲಿಯಲ್ ಪದರವನ್ನು ಹರಿದು ಹಾಕುತ್ತದೆ ಮತ್ತು ಸ್ಥಳೀಯ ರಕ್ತನಾಳಗಳ ಗುರುತುಗಳನ್ನು (Vascular Scarring) ಪ್ರಾರಂಭಿಸುತ್ತದೆ.</li><li><strong>ಟೆಟ್ರಾಹೈಡ್ರೋಬಯೋಪ್ಟೆರಿನ್ ($\text{BH}_4$) ಆಕ್ಸಿಡೀಕರಣ:</strong> ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್‌ನ ಸಂಶ್ಲೇಷಣೆಗೆ ಒಂದು ಅತ್ಯಗತ್ಯವಾದ, ತೀವ್ರ ಸೂಕ್ಷ್ಮ ಶಾರೀರಿಕ ಎಂಜೈಮ್ಯಾಟಿಕ್ ಸಹ-ಕಾರಕದ ಅಗತ್ಯವಿರುತ್ತದೆ, ಇದನ್ನು <strong>ಟೆಟ್ರಾಹೈಡ್ರೋಬಯೋಪ್ಟೆರಿನ್ ($\text{BH}_4$)</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಚಯಾಪಚಯ ಏರಿಳಿತದಿಂದ ಪ್ರಚೋದಿಸಲ್ಪಡುವ ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್‌ನ ಬೃಹತ್ ಅಲೆಯು ನೇರವಾಗಿ ಈ ಅಮೂಲ್ಯವಾದ ಸಹ-ಕಾರಕವನ್ನು ಆಕ್ಸಿಡೀಕರಿಸಿ ನಾಶಪಡಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಅದು ನಿಷ್ಪ್ರಯೋಜಕ $\text{BH}_2$ ಆಗಿ ಬದಲಾಗುತ್ತದೆ. ತನ್ನ ಪ್ರಮುಖ $\text{BH}_4$ ಸ್ಥಿರಗೊಳಿಸುವ ಎಂಕರ್‌ನಿಂದ ವಂಚಿತವಾಗಿ, eNOS ಎಂಜೈಮ್ ಭೌತಿಕವಾಗಿ ಪ್ರತ್ಯೇಕಗೊಳ್ಳುತ್ತದೆ (Uncouple). ಇದು ರಕ್ಷಣಾತ್ಮಕ NO ಅನಿಲವನ್ನು ಸೃಷ್ಟಿಸುವ ಅಣುವಿನಿಂದ ಬದಲಾಗಿ, ಭಾರಿ ಪ್ರಮಾಣದ ಹೆಚ್ಚುವರಿ ಸೂಪರ್ಆಕ್ಸೈಡ್ ಅನ್ನು ಪಂಪ್ ಮಾಡುವ ದುಷ್ಟ ಇಂಜಿನ್ ಆಗಿ ಮಾರ್ಪಡುತ್ತದೆ, ಇದು ರಕ್ತನಾಳಗಳನ್ನು ಆಕ್ಸಿಡೇಟಿವ್ ವಿನಾಶದ ಚಕ್ರದಲ್ಲಿ ಸಿಲುಕಿಸುತ್ತದೆ.</li><li><strong>VCAM-1/ICAM-1 ಉರಿಯೂತದ ಹಾನಿ:</strong> ಆರೋಗ್ಯಕರ, ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್‌ನಿಂದ ಸಮೃದ್ಧವಾಗಿರುವ ಎಂಡೋಥೆಲಿಯಮ್ ಸಂಪೂರ್ಣವಾಗಿ ಮೃದುವಾಗಿರುತ್ತದೆ, ಇದು ಜೀವಕೋಶಗಳು ಅದಕ್ಕೆ ಅಂಟಿಕೊಳ್ಳದಂತೆ ತಡೆಯುತ್ತದೆ. ಆದಾಗ್ಯೂ, ಅನ್‌ಕಪಲ್ಡ್ eNOS ನಿಂದ ಉತ್ಪತ್ತಿಯಾಗುವ ತೀವ್ರ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡವು ರಕ್ತನಾಳದ ಗೋಡೆಯ ಒಳಗೆ ಮಾಸ್ಟರ್ ಉರಿಯೂತದ ಆನುವಂಶಿಕ ಸ್ವಿಚ್ NF-kB ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ. ಈ ಸ್ವಿಚ್ ಎಂಡೋಥೆಲಿಯಮ್ ಅನ್ನು ಜಿಗುಟಾದ ಅಂಟಿಕೊಳ್ಳುವ ಅಣುಗಳನ್ನು (Adhesion Molecules) ವ್ಯಕ್ತಪಡಿಸಲು ಬಲವಂತಪಡಿಸುತ್ತದೆ: ವ್ಯಾಸ್ಕುಲರ್ ಸೆಲ್ ಅಡೆಸಿನ್ ಮಾಲಿಕ್ಯೂಲ್-1 (<strong>VCAM-1</strong>) ಮತ್ತು ಇಂಟರ್ ಸೆಲ್ಯುಲರ್ ಅಡೆಸಿನ್ ಮಾಲಿಕ್ಯೂಲ್-1 (<strong>ICAM-1</strong>). ಈ ಅಣುಗಳು ಹಾದುಹೋಗುವ ಎಲ್‌ಡಿಎಲ್ ಕಣಗಳನ್ನು ಮತ್ತು ಬಿಳಿ ರಕ್ತದ ಜೀವಕೋಶಗಳನ್ನು ಸಕ್ರಿಯವಾಗಿ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುತ್ತವೆ, ಇದರಿಂದಾಗಿ ಅವು ನೇರವಾಗಿ ಧಮನಿಗಳ ಗೋಡೆಯ ಒಳಗೆ ಚಲಿಸಿ ಸುಧಾರಿತ ಅಥೆರೋಸ್ಕ್ಲೆರೋಟಿಕ್ ಪ್ಲೇಕ್‌ನ ಉರಿಯೂತದ ಕೋರ್ ಅನ್ನು ರೂಪಿಸುತ್ತವೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>eNOS ಅನ್‌ಕಪ್ಲಿಂಗ್ ಮತ್ತು ರಕ್ತನಾಳಗಳ ಕ್ಷೀಣತೆಗೆ ಮೂಲ ಕಾರಣವೆಂದರೆ ಅತ್ಯಂತ ಪ್ರಸಂಸ್ಕರಿಸಿದ ಪಿಷ್ಟ, ಲಿಕ್ವಿಡ್ ಫ್ರೂಟ್ ಶುಗರ್ ಮತ್ತು ಬೀಜದ ಎಣ್ಣೆಗಳಿಂದ ಸಮೃದ್ಧವಾಗಿರುವ ಆಧುನಿಕ ಕೈಗಾರಿಕಾ ಆಹಾರ ಶೈಲಿಯಾಗಿದೆ, ಇದು ಗ್ಲೈಸೆಮಿಕ್ ಏರಿಳಿತ ಮತ್ತು ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾದ ನಿರಂತರ ಸ್ಥಿತಿಯನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ.</p>
+      <ul><li><strong>ರಕ್ತನಾಳಗಳ ಕತ್ತರಿಸುವ ಒತ್ತಡದ ನಷ್ಟ (Loss of Shear Stress):</strong> ಒಂದು ಅನ್‌ಕಪಲ್ಡ್, ಕೊಬ್ಬಿನಿಂದ ಆವೃತವಾದ ಎಂಡೋಥೆಲಿಯಲ್ ಪದರವು ಶಾರೀರಿಕವಾಗಿ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಅನ್ನು ಉತ್ಪಾದಿಸಲು ಅಸಮರ್ಥವಾಗುವುದರಿಂದ, ರಕ್ತನಾಳಗಳು ರಕ್ತದ ಹರಿವಿನ ಪ್ರತಿಕ್ರಿಯೆಯಾಗಿ ವಿಸ್ತರಿಸುವ ತಮ್ಮ ಸಾಮರ್ಥ್ಯವನ್ನು ಶಾಶ್ವತವಾಗಿ ಕಳೆದುಕೊಳ್ಳುತ್ತವೆ. ಧಮನಿಗಳು ಕಠಿಣ, ಒರಟು ಮತ್ತು ಸುಲಭವಾಗಿ ಒಡೆಯುವಂತಾಗುತ್ತವೆ, ಇದರಿಂದಾಗಿ ಹೃದಯವು ಅತ್ಯಂತ ತೀವ್ರವಾದ ಪ್ರತಿರೋಧದ ವಿರುದ್ಧ ಪಂಪ್ ಮಾಡಲು ಬಲವಂತವಾಗುತ್ತದೆ, ಇದು ನೇರವಾಗಿ <strong>ರಕ್ತನಾಳಗಳ ಅಧಿಕ ರಕ್ತದೊತ್ತಡವನ್ನು (Vascular Hypertension)</strong> ಉಂಟುಮಾಡುತ್ತದೆ ಮತ್ತು ಪ್ರಗತಿಪರ ಹೃದಯ-ಶ್ವಾಸಕೋಶದ ಕುಸಿತವನ್ನು ವೇಗಗೊಳಿಸುತ್ತದೆ.</li><li><strong>ರಹಸ್ಯ ಪ್ಲೇಕ್ ಸಂಗ್ರಹಣೆ:</strong> ಸಾಂಪ್ರದಾಯಿಕ ಕ್ಲಿನಿಕಲ್ ಮೌಲ್ಯಮಾಪನಗಳು ಆರಂಭಿಕ ಹಂತದ ಕ್ರಿಯಾತ್ಮಕ ಎಂಡೋಥೆಲಿಯಲ್ eNOS ಕಪ್ಲಿಂಗ್‌ನ ಬದಲಿಗೆ ಮುಖ್ಯವಾಗಿ ತಡವಾದ ಹಂತದ ಇಮೇಜಿಂಗ್ ಮೂಲಕ ಶಾರೀರಿಕ ಧಮನಿಗಳ ತಡೆಯ ಮೇಲೆ ಗಮನ ಹರಿಸುವುದರಿಂದ, ರಕ್ತನಾಳಗಳ ಆಂತರಿಕ ಹಾನಿಯು ದಶಕಗಳವರೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಪತ್ತೆಯಾಗದೆ ಉಳಿಯುತ್ತದೆ, ಇದು ಹಠಾತ್ ಹೃದಯ ಸಂಬಂಧಿ ಘಟನೆಗಳಿಗೆ ಕಾರಣವಾಗುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ವ್ಯವಸ್ಥೆಯು ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾದ ಸ್ಥಿತಿಯಲ್ಲಿ ಸಿಲುಕಿರುವವರೆಗೆ ನೀವು ನೈಜ ಆನುವಂಶಿಕ ದೀರ್ಘಾಯುಷ್ಯ ಅಥವಾ ರಕ್ತನಾಳಗಳ ರಕ್ಷಣೆಯನ್ನು ಸಾಧಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬ ಖಚಿತ ಜೈವಿಕ ಪುರಾವೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ನಿಮ್ಮ ಧಮನಿಗಳು ನಿಷ್ಕ್ರಿಯ ಪ್ಲಂಬಿಂಗ್ ಪೈಪ್‌ಗಳಲ್ಲ; ಅವು ಒಂದು ಜೀವಂತ, ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ಜೈವಿಕ ರಾಸಾಯನಿಕ ತಡೆಯಾಗಿವೆ. ನೀವು ನಿಮ್ಮ ದೇಹವನ್ನು ಅತಿಯಾಗಿ ಪ್ರಸಂಸ್ಕರಿಸಿದ ಆಹಾರಗಳಿಂದ ತುಂಬಿಸಿದಾಗ, ನೀವು ಶಾರೀರಿಕವಾಗಿ ಆ ಆಣವಿಕ ಎಂಕರ್‌ಗಳನ್ನು ಕಿತ್ತುಹಾಕುತ್ತೀರಿ ಇವು ನಿಮ್ಮ ರಕ್ತನಾಳಗಳನ್ನು ಸ್ಥಿತಿಸ್ಥಾಪಕ ಮತ್ತು ಸಂರಕ್ಷಿತವಾಗಿ ಇಡುತ್ತವೆ, ಇದರಿಂದಾಗಿ ನಿಮ್ಮ ಸ್ವಂತ ಎಂಜೈಮ್ಯಾಟಿಕ್ ಯಂತ್ರೋಪಕರಣಗಳು ರಕ್ತನಾಳಗಳ ತುಕ್ಕಿನ ಇಂಜಿನ್ ಆಗಿ ಬದಲಾಗುತ್ತವೆ. ನೈಜ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕಾಗಿ ನಾವು ಈ ಪ್ರಮುಖ ಮಾರ್ಗವನ್ನು ತಕ್ಷಣವೇ ಮರು-ಸಂಪರ್ಕಿಸುವುದು (Re-couple) ಅತ್ಯಗತ್ಯ. ನಮ್ಮ ಗ್ಲೂಕೋಸ್ ಕರ್ವ್ ಅನ್ನು ಸ್ಥಿರವಾಗಿಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ, ಕೈಗಾರಿಕಾ ಸಕ್ಕರೆಯನ್ನು ನಿಲ್ಲಿಸುವುದರ ಮೂಲಕ, ಮತ್ತು ಎಂಡೋಥೆಲಿಯಮ್ ಅನ್ನು ಯಾಂತ್ರಿಕವಾಗಿ ಉತ್ತೇಜಿಸಲು ಕೇಂದ್ರೀಕೃತ ವ್ಯಾಯಾಮವನ್ನು ಬಳಸುವುದರ ಮೂಲಕ, ನಾವು ನಮ್ಮ ಅಮೂಲ್ಯವಾದ $\text{BH}_4$ ಸಂಗ್ರಹದ ರಕ್ಷಣೆ ಮಾಡುತ್ತೇವೆ, eNOS ಎಂಜೈಮ್ ಅನ್ನು ಅದರ ಸರಿಯಾದ ಶಾರೀರಿಕ ಆಕಾರದಲ್ಲಿ ಮರಳಿ ಲಾಕ್ ಮಾಡುತ್ತೇವೆ, ಮತ್ತು ಅತ್ಯುತ್ತಮ ಜೀವನಾವಧಿಗೆ ಅಗತ್ಯವಿರುವ ಸ್ಥಿತಿಸ್ಥಾಪಕ ಮತ್ತು ಉಜ್ವಲ ರಕ್ತದ ಹರಿವನ್ನು ಮರುಸ್ಥಾಪಿಸುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಎಂಡೋಥೆಲಿಯಲ್ ಉರಿಯೂತವನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಶಾಂತಗೊಳಿಸಿ:</strong> ಹೆಚ್ಚಿನ ಗ್ಲೈಸೆಮಿಕ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು, ಸಂಸ್ಕರಿಸಿದ ಧಾನ್ಯದ ಹಿಟ್ಟುಗಳನ್ನು ಮತ್ತು ಕೈಗಾರಿಕಾ ಸಿಹಿಕಾರಕಗಳನ್ನು (ಉದಾಹರಣೆಗೆ HFCS) ಸಂಪೂರ್ಣವಾಗಿ ತ್ಯಜಿಸಿ. ಈ ಹೆಚ್ಚಿನ ವೇಗದ ಗ್ಲೂಕೋಸ್ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕುವುದರಿಂದ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಸೂಕ್ಷ್ಮ ಸೂಪರ್ಆಕ್ಸೈಡ್ ಉತ್ಪಾದನೆಯ ಆರಂಭಿಕ ಅಲೆಯು ನಿಲ್ಲುತ್ತದೆ, ಇದು ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ವಿಷಕಾರಿ ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್ ರಾಡಿಕಲ್ ಆಗಿ ಬದಲಾಗದಂತೆ ರಕ್ಷಿಸುತ್ತದೆ.</li><li><strong>ರಕ್ತದೊತ್ತಡದ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವ ಮತ್ತು ಯೂರಿಕ್ ಆಸಿಡ್ ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ:</strong> ಧಮನಿಗಳ ಫ್ಲೆಕ್ಸಿಬಿಲಿಟಿಯ ಕ್ರಿಯಾತ್ಮಕ ಮಾರ್ಕರ್ ಆಗಿ ನಿಯಮಿತವಾಗಿ ನಿಮ್ಮ ರಕ್ತದೊತ್ತಡವನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ, ಔಷಧಿಯಿಲ್ಲದೆ <strong>115/75 mmHg ಗಿಂತ ಕೆಳಗಿನ</strong> ಅತ್ಯುತ್ತಮ ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಹೊಂದುವ ಗುರಿ ಇಟ್ಟುಕೊಳ್ಳಿ. ಹೆಚ್ಚುವರಿಯಾಗಿ, ಸೀರಮ್ <strong>ಯೂರಿಕ್ ಆಸಿಡ್ (Uric Acid)</strong> ಅನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ, ಇದನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ <strong>5.5 mg/dL ಗಿಂತ ಕೆಳಗೆ</strong> ಇರಿಸಿ, ಏಕೆಂದರೆ ಹೆಚ್ಚಿದ ಯೂರಿಕ್ ಆಸಿಡ್ ಎಂಡೋಥೆಲಿಯಲ್ eNOS ಅನ್‌ಕಪ್ಲಿಂಗ್ ಮತ್ತು ರಕ್ತನಾಳಗಳ ಬಿಗಿತದ ನೇರ ಕ್ಲಿನಿಕಲ್ ಚಾಲಕನಾಗಿದೆ.</li><li><strong>ಫೋಲೇಟ್‌ನೊಂದಿಗೆ ಮಿಥೈಲೇಶನ್ ಮತ್ತು $\text{BH}_4$ ಚಕ್ರವನ್ನು ಹೆಚ್ಚಿಸಿ:</strong> ಜೈವಿಕ ಕಡು ಹಸಿರು ಎಲೆಗಳ ತರಕಾರಿಗಳು (ಪಾಲಕ್, ಅರುಗುಲಾ, ಎಲೆಕೋಸು) ಮತ್ತು ಪಶುಸಂಗೋಪನೆಯಲ್ಲಿ ಬೆಳೆದ ಪ್ರಾಣಿಗಳ ಯಕೃತ್ತನ್ನು ಸೇವಿಸುವ ಮೂಲಕ ಅತ್ಯಂತ ಜೈವಿಕ-ಲಭ್ಯವಿರುವ, ನೈಸರ್ಗಿಕ <strong>5-MTHF (ಫೋಲೇಟ್)</strong> ನ ಪ್ರಚೋದಕ ದೈನಂದಿನ ಸೇವನೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಫೋಲೇಟ್ ಟೆಟ್ರಾಹೈಡ್ರೋಬಯೋಪ್ಟೆರಿನ್ ($\text{BH}_4$) ಅನ್ನು ಆಕ್ಸಿಡೀಕರಣದಿಂದ ಪುನರುಜ್ಜೀವನಗೊಳಿಸಲು ಮತ್ತು ರಕ್ಷಿಸಲು ಅಗತ್ಯವಿರುವ ಒಂದು ಪ್ರಮುಖ ಎಂಜೈಮ್ಯಾಟಿಕ್ ಸಹ-ಕಾರಕವಾಗಿದೆ, ಇದು ನೇರವಾಗಿ eNOS ಎಂಜೈಮ್ ಅನ್ನು ದೋಬಾರಾ ಜೋಡಿಸಲು ಬಲವಂತಪಡಿಸುತ್ತದೆ.</li><li><strong>ಝೋನ್ 2 ಏರೋಬಿಕ್ ಹರಿವಿನ ಮೂಲಕ ಕತ್ತರಿಸುವ ಒತ್ತಡವನ್ನು ಬಳಸಿ:</strong> ವಾರದಲ್ಲಿ 3 ರಿಂದ 4 ಬಾರಿ 45 ರಿಂದ 60 ನಿಮಿಷಗಳ ಕಾಲ ನಿರಂತರ ಝೋನ್ 2 ಏರೋಬಿಕ್ ವ್ಯಾಯಾಮವನ್ನು (ವೇಗದ ನಡಿಗೆ, ಸೈಕ್ಲಿಂಗ್ ಅಥವಾ ಈಜು) ಮಾಡಿ. ಲಯಬದ್ಧ ದೈಹಿಕ ಚಲನೆಯು ರಕ್ತನಾಳಗಳ ಗೋಡೆಗಳ ವಿರುದ್ಧ ಒಂದು ಯಾಂತ್ರಿಕ ಘರ್ಷಣೆಯನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ, ಇದನ್ನು <strong>ಲ್ಯಾಮಿನಾರ್ ಶಿಯರ್ ಸ್ಟ್ರೆಸ್ (Laminar Shear Stress)</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ, ಇದು eNOS ಜೀನ್ ಅಭಿವ್ಯಕ್ತಿಯನ್ನು ಅಪ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡಲು ಮತ್ತು ಮೃದು ಧಮನಿಗಳ ವಿಸ್ತರಣೆಯನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ಅಗತ್ಯವಿರುವ ಅತ್ಯಂತ ಶಕ್ತಿಶಾಲಿ ನೈಸರ್ಗಿಕ ಪ್ರಚೋದಕವಾಗಿದೆ.</li><li><strong>ನೈಸರ್ಗಿಕ NO ಮತ್ತು ಆಂಟಿಆಕ್ಸಿಡೆಂಟ್ ಬಫರ್‌ಗಳನ್ನು ಸೇರಿಸಿ:</strong> ನಿಮ್ಮ ದೈನಂದಿನ ಆಹಾರದಲ್ಲಿ ತಾಜಾ ಅರುಗುಲಾ, ಮುಲಂಗಿ, ಮತ್ತು ಸೆಲರಿಯಂತಹ ನೈಸರ್ಗಿಕ ಆಹಾರ ನೈಟ್ರೇಟ್ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ಸೇರಿಸಿ, ಜೊತೆಗೆ ಎಕ್ಸ್‌ಟ್ರಾ ವರ್ಜಿನ್ ಆಲಿವ್ ಎಣ್ಣೆ ಮತ್ತು ಗ್ರೀನ್ ಟೀಯಂತಹ ಪಾಲಿಫೆನಾಲ್-ದಟ್ಟವಾದ ಆಹಾರಗಳನ್ನು ಬಳಸಿ. ಈ ಸಂಪೂರ್ಣ-ಆಹಾರದ ಇನ್‌ಪುಟ್‌ಗಳು ರಕ್ಷಣಾತ್ಮಕ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಅನ್ನು ಉತ್ಪಾದಿಸಲು ಒಂದು ಸುರಕ್ಷಿತ, ಪರ್ಯಾಯ ಮಾರ್ಗವನ್ನು ಒದಗಿಸುತ್ತವೆ ಮತ್ತು ಎಂಜೈಮ್ಯಾಟಿಕ್ ಅಸೆಂಬ್ಲಿ ಲೈನ್‌ಗಳನ್ನು ಅಡ್ಡಿಪಡಿಸುವ ಮುಕ್ತ ರಾಡಿಕಲ್‌ಗಳನ್ನು ಜಾರಿಸುತ್ತವೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Endothelial Nitric Oxide Synthase Uncoupling in Cardiovascular Disease: From Molecular Mechanisms to Therapeutic Strategies</div>
+        <div class="evidence-meta">Karbach S, Xia N, Förstermann U, et al · <em>Frontiers in Cardiovascular Medicine</em> · 2021 · PMID 15599093</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/15599093/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

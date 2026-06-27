@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 24 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 24 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 24: నిద్ర లేమి, మేలటోనిన్ లోపం మరియు ఇన్సులిన్ రెసిస్టెన్స్ — సర్కాడియన్ లయల విచ్ఛిన్నం పెరిఫెరల్ సున్నితత్వాన్ని ఎలా నాశనం చేస్తుంది</h1>
+    <p class="lesson-meta">Donga E, de Mutsert R, van Dijk KW, et al · <em>The Journal of Clinical Endocrinology & Metabolism</em> · PMID 20371664</p>
+  </header>
+
+  <blockquote class="key-quote">కేవలం ఆహార నియంత్రణ లేదా వ్యాయామం మాత్రమే ఇన్సులిన్ స్థాయిలను కాపాడుతుందని భావించే ఆధునిక వైద్య ప్రపంచానికి సర్కాడియన్ బయాలజీ ఒక సరికొత్త సత్యాన్ని పరిచయం చేసింది. 2010లో <em>The Journal of Clinical Endocrinology & Metabolism</em> లో ప్రచురించబడిన నిఖరమైన క్లినికల్ పరిశోధన (PMID: 20371664), కేవలం ఒకే ఒక్క రాత్రి నిద్రను 4 గంటలకు పరిమితం చేసినప్పుడు శరీరంలో పెరిఫెరల్ ఇన్సులిన్ సున్నితత్వం తక్షణమే 19% నుండి 25% వరకు పడిపోతుందని నిరూపించింది. రాత్రి వేళల్లో విడుదలయ్యే మాస్టర్ హార్మోన్ అయిన <strong>మేలటోనిన్ (Melatonin)</strong> కేవలం నిద్రను మాత్రమే ప్రేరేపించదు; ఇది రాత్రిపూట గ్లూకోజ్ హోమియోస్టాసిస్‌ను నియంత్రిస్తూ, ఇన్సులిన్-రెసిస్టెన్స్‌ను నివారించడంలో మరియు కణాల మైటోకాండ్రియాను ఆక్సిడేటివ్ ఒత్తిడి నుండి రక్షించడంలో ఒక శక్తివంతమైన యాంటీ-ఆక్సిడెంట్‌గా పనిచేస్తుంది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>సాధారణ ప్రజలకు నిద్ర లేదా మేలటోనిన్ హార్మోన్ అనేది కేవలం అలసటను తగ్గించే, లేదా రాత్రి పూట నిద్రపోవడానికి సహాయపడే ఒక సాధారణ జీవనశైలి ప్రక్రియగా మాత్రమే చెప్పబడింది. "పగటిపూట మీ ఆహారం కరెక్ట్‌గా ఉండి, మీరు జిమ్‌లో కష్టపడితే, రాత్రి వేళల్లో స్క్రీన్లు చూడటం వల్ల లేదా తక్కువ నిద్రపోవడం వల్ల వచ్చే నష్టం ఏమీ ఉండదు" అనే తప్పుడు అంచనాలు ప్రచారంలో ఉన్నాయి. మేలటోనిన్ అనేది కేవలం పీనియల్ గ్రంధి నుండి విడుదలయ్యే ఒక నిద్ర హార్మోన్ అని మాత్రమే ప్రజలు భావించారు—కానీ ఇది మన కాలేయం, కండరాలు మరియు కొవ్వు కణజాలాల లోపల ఇన్సులిన్ సిగ్నలింగ్‌ను నేరుగా ప్రభావితం చేసే ఒక జీవక్రియ రక్షకుడనే వాస్తవం ఎప్పుడూ చెప్పబడలేదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం & మేలటోనిన్ పాత్ర</span>
+      <p>Donga E. మరియు వారి బృందం జరిపిన క్లినికల్ అధ్యయనంలో, నిద్ర లేమి ఏ విధంగా తక్షణ జీవక్రియ లోపాలకు దారితీస్తుందో హైపర్ఇన్సులినిమిక్-యూగ్లైసిమిక్ క్లాంప్ ద్వారా స్పష్టమైంది. దీనితో పాటు, ఆధునిక ఎండోక్రినాలజీ పరిశోధనలు (ఉదాహరణకు <em>Journal of Pineal Research</em> లోని ఆధారాలు) రాత్రి వేళల్లో చీకటి ఉన్నప్పుడు మాత్రమే విడుదలయ్యే మేలటోనిన్ స్థాయిలు తగ్గడానికి, మరియు ఇన్సులిన్ రెసిస్టెన్స్ పెరగడానికి మధ్య ఉన్న మాలిక్యులర్ వంతెనను బహిర్గతం చేశాయి.</p>
+      <p>రాత్రిపూట కృత్రిమ లైట్లు (Blue Light) చూడటం వల్ల మేలటోనిన్ ఉత్పత్తి నిలిచిపోతుంది. మేలటోనిన్ లోపించినప్పుడు, రాత్రిపూట అస్థిపంజర కండరాలలో గ్లూకోజ్ అప్‌టేక్ తగ్గుతుంది మరియు కాలేయంలో గ్లూకోజ్ ఉత్పత్తి (Hepatic Glucose Production) పై నియంత్రణ తప్పుతుంది. మేలటోనిన్ కేవలం ఒక హార్మోన్ కాదు, ఇది కణాల లోపల ఇన్సులిన్ రిసెప్టర్ సబ్‌స్ట్రేట్-1 (IRS-1) మరియు Akt పాత్‌వేలను రక్షించే ఒక ఎండోజెనస్ సిగ్నలింగ్ మాడ్యులేటర్. రాత్రి వేళల్లో మేలటోనిన్ తగినంతగా లేకపోవడం వల్ల శరీరం రాత్రంతా తీవ్రమైన జీవక్రియ ఒత్తిడికి (Metabolic Stress) గురవుతుంది, ఇది మరుసటి రోజు ఉదయానికి ఇన్సులిన్ రెసిస్టెన్స్‌ను నేరుగా ప్రేరేపిస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>నిద్ర లేమి మరియు మేలటోనిన్ లోపం కలిసి కణాల లోపల ఇన్సులిన్ నిరోధకతను ఎలా సృష్టిస్తాయనే బయోకెమికల్ మార్గాలు అత్యంత నిర్దిష్టమైనవి:</p>
+      <ul><li><strong>మేలటోనిన్ రిసెప్టర్ (MT2) లోపం & గ్లూకోజ్ అస్థిరత:</strong> ప్యాంక్రియాస్ మరియు కండరాల కణాలపై ఉండే మేలటోనిన్ రిసెప్టర్లు (MT1/MT2) రాత్రి వేళల్లో ఇన్సులిన్ స్రావాన్ని మరియు కణ సున్నితత్వాన్ని ఒక క్రమబద్ధమైన లయలో (Circadian Rhythm) ఉంచుతాయి. మేలటోనిన్ లోపించినప్పుడు ఈ నియంత్రణ తప్పి, పగటిపూట ఇన్సులిన్ హైపర్-సెక్రిషన్‌కు మరియు కణాల గుడ్డితనానికి దారితీస్తుంది.</li><li><strong>కార్టిసాల్ మరియు సింపథెటిక్ వ్యవస్థల వినాశనం:</strong> నిద్ర లేమి వల్ల రాత్రిపూట సింపథెటిక్ నరాల వ్యవస్థ యాక్టివేట్ అయి కాటెకోలమైన్లు (అడ్రినలిన్) విడుదలవుతాయి. దీనితో పాటు, ఉదయం విడుదలవ్వాల్సిన కార్టిసాల్ హార్మోన్ సాయంత్రం వేళల్లోనే విపరీతంగా పెరిగిపోతుంది. పెరిగిన కార్టిసాల్ నేరుగా GLUT4 ట్రాన్స్‌పోర్టర్లను కణ ఉపరితలానికి రాకుండా లాక్ చేస్తుంది.</li><li><strong>మైటోకాండ్రియా నాశనం & FFA లీకేజీ:</strong> మేలటోనిన్ ఒక శక్తివంతమైన అంతర్గత యాంటీ-ఆక్సిడెంట్. ఇది లేకపోవడం వల్ల కణాల మైటోకాండ్రియాలో రియాక్టివ్ ఆక్సిజన్ స్పీషీస్ (ROS) పెరిగి ఆక్సిデートవ్ ఒత్తిడి ఏర్పడుతుంది. ఇది కొవ్వు కణాల నుండి ఫ్రీ ఫ్యాటీ యాసిడ్స్ (FFAs) లీక్ అయ్యేలా చేస్తుంది, ఈ FFAs కండరాలలో చేరి ఇన్సులిన్ సిగ్నలింగ్‌ను పూర్తిగా బ్లాక్ చేస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ప్రకృతి అందించిన సర్కాడియన్ లయలను గౌరవించకుండా, రాత్రి వేళల్లో గ్యాడ్జెట్లు ఉపయోగించడం మరియు నిద్రను ఒక సాధారణ విషయంగా మార్చడమే దీనికి మూల కారణం.</p>
+      <ul><li><strong>షార్ట్-టర్మ్ డెట్, లాంగ్-టర్మ్ డిసీజ్:</strong> వారమంతా నిద్రపోకుండా ఉండి, కేవలం శని, ఆదివారాలు ఎక్కువ సేపు నిద్రపోవడం ద్వారా ఈ నష్టాన్ని పూడ్చలేము. నిద్ర లేని ప్రతి రాత్రీ శరీరంలో ఇన్సులిన్ రెసిస్టెన్స్ యొక్క కొత్త అలలను సృష్టిస్తూనే ఉంటుంది.</li><li><strong>హార్మోనల్ అసమతుల్యత:</strong> మేలటోనిన్ తగ్గడం వల్ల ఆకలిని నియంత్రించే లెప్టిన్ హార్మోన్ తగ్గి, ఆకలిని పెంచే గ్రెలిన్ హార్మోన్ పెరుగుతుంది. ఇది మిమ్మల్ని అర్ధరాత్రి వేళల్లో కార్బోహైడ్రేట్లు మరియు చక్కెరలు తినేలా ప్రేరేపిస్తుంది, ఇది ఇన్సులిన్ స్థాయిలను మరింత ప్రమాదకరంగా పెంచుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>ఈ పరిశోధన మనకు ఇచ్చే అంతిమ హెచ్చరిక ఏమిటంటే—మీరు ఎంత మంచి ఆహారం తీసుకున్నా, ఎంత వ్యాయామం చేసినా, దీర్ఘకాలిక నిద్ర లేమిని మరియు మేలటోనిన్ లోపాన్ని దాటి మీ మెటబాలిక్ ఆరోగ్యాన్ని కాపాడుకోలేరు. మన కణ నిర్మాణం సూర్యాస్తమయం మరియు సూర్యోదయాల శారీరక లయలతో ముడిపడి ఉంది. రాత్రి వేళల్లో చీకటిని మరియు ప్రశాంతమైన నిద్రను శరీరానికి అందించడం అనేది కేవలం విశ్రాంతి కోసం కాదు—అది మన కణాలు ఇన్సులిన్ సున్నితత్వాన్ని కాపాడుకోవడానికి ప్రకృతి ఇచ్చిన అతి పెద్ద రక్షణ కవచం.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>మేలటోనిన్ సహజ ఉత్పత్తిని రక్షించండి:</strong> మీ టార్గెట్ నిద్ర సమయానికి కనీసం 60 నుండి 90 నిమిషాల ముందే మొబైల్స్, లాప్‌టాప్స్ మరియు బ్రైట్ రూమ్ లైట్లను పూర్తిగా ఆఫ్ చేయండి. చీకటి మాత్రమే మీ పీనియల్ గ్రంధి నుండి మేలటోనిన్‌ను సహజంగా విడుదల చేయగలదు.</li><li><strong>స్థిరమైన 7-8 గంటల నిద్ర షెడ్యూల్:</strong> వారాంతాల్లో (Weekends) కూడా మీ నిద్రలేచే మరియు పడుకునే సమయాలను మార్చకండి. సోషల్ జెట్ లాగ్ నివారించడం ద్వారా ఇన్సులిన్ రెసిస్టెన్స్ బారిన పడకుండా మిమ్మల్ని మీరు కాపాడుకోవచ్చు.</li><li><strong>లేట్ నైట్ భోజనాలకు స్వస్తి చెప్పండి:</strong> రాత్రి మీ చివరి భోజనం పడుకోవడానికి కనీసం 3 గంటల ముందే పూర్తవ్వాలి. లేట్ నైట్ ఇన్సులిన్ పెంచే ఆహారాలు తీసుకోవడం వల్ల మేలటోనిన్ లయలు దెబ్బతింటాయి మరియు శరీర ప్రధాన ఉష్ణోగ్రత పెరిగి గాఢ నిద్రను అడ్డుకుంటుంది.</li><li><strong>బ్లడ్ ప్యానెల్‌లో మెటబాలిక్ మార్కర్స్ పర్యవేక్షించండి:</strong> మీ ఫాస్టింగ్ ఇన్సులిన్ (ఆప్టిమల్: 6 µIU/mL కంటే తక్కువ) మరియు HbA1c స్థాయిలను క్రమం తప్పకుండా తనిఖీ చేసుకుంటూ, నిద్ర లేమి మీ జీవక్రియలపై ఎలాంటి ప్రభావం చూపుతుందో గమనించండి.</li><li><strong>ఉదయపు సహజ వెలుతురును ఉపయోగించుకోండి:</strong> నిద్రలేచిన వెంటనే 10-15 నిమిషాల పాటు మీ కళ్ళను సహజ సూర్యరశ్మికి గురిచేయండి. ఇది ఉదయపు కార్టిసాల్‌ను క్రమబద్ధీకరిస్తుంది మరియు రాత్రి వేళల్లో మేలటోనిన్ సరైన సమయానికి విడుదల అవ్వడానికి అంతర్గత టైమర్‌ను సెట్ చేస్తుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">A Single Night of Partial Sleep Deprivation Induces Insulin Resistance in Multiple Metabolic Pathways in Healthy Subjects</div>
+        <div class="evidence-meta">Donga E, de Mutsert R, van Dijk KW, et al · <em>The Journal of Clinical Endocrinology & Metabolism</em> · 2010 · PMID 20371664</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20371664/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

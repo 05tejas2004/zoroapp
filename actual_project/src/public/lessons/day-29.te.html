@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 29 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 29 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 29: పోస్ట్‌ప్రాండియల్ ఎండోటాక్సిమియా (Postprandial Endotoxemia) — ప్రేగుల పారగమ్యత (Leaky Gut) జీవక్రియ వాపును మరియు వ్యవస్థాగత ఇన్సులిన్ రెసిస్టెన్స్‌ను ఎలా ప్రేరేపిస్తుంది</h1>
+    <p class="lesson-meta">Cani PD, Amar J, Iglesias MA, et al · <em>Diabetes</em> · PMID 17456850</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాలుగా, క్లినికల్ గ్యాస్ట్రోఎంటరాలజీ మరియు మెటబాలిక్ మెడిసిన్ విభాగాలు జీర్ణకోశ నాళం యొక్క శారీరక అడ్డంకులను మరియు ప్యాంక్రియాస్ యొక్క హార్మోన్ల సిగ్నలింగ్‌ను పూర్తిగా వేర్వేరు జీవక్రియ విభాగాలుగా భావించాయి. వ్యవస్థాగత తక్కువ-స్థాయి వాపు (Low-Grade Inflammation) టైప్ 2 మధుమేహానికి ప్రాథమిక ఇంధనంగా గుర్తించబడినప్పటికీ, మానవ కణజాలంలోకి దాని ప్రవేశ బిందువు ఒక రహస్యంగానే మిగిలిపోయింది. 2007లో <em>Diabetes</em> జర్నల్‌లో ప్రచురించబడిన ఒక విప్లవాత్మకమైన మెకానిస్టిక్ అధ్యయనం జీవక్రియ వ్యాధికి సరికొత్త కారణాన్ని కనుగొనడం ద్వారా ఈ వేర్పాటును అంతం చేసింది. అధిక కొవ్వు, అధిక కేలరీల పరిస్థితులలో ప్రేగుల అవరోధం (Gut Barrier) క్షీణించడాన్ని ట్రాక్ చేయడం ద్వారా, జీవక్రియ లోపాలు ప్రేగులలోని నిర్మాణపరమైన ఉల్లంఘన ద్వారా ప్రేరేపించబడతాయని పరిశోధకులు నిరూపించారు. నిర్మాణపరమైన లీకీ గట్ ఏ విధంగా నేరుగా వ్యవస్థాగత ఇన్సులిన్ రెసిస్టెన్స్‌ను ప్రేరేపిస్తుందో వివరించడానికి "మెటబాలిక్ ఎండోటాక్సిమియా" (Metabolic Endotoxemia) అనే క్లినికల్ పదాన్ని పరిచయం చేశారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>జీర్ణక్రియ ఆరోగ్యం మరియు "లీకీ గట్" (Leaky Gut) వంటి పరిస్థితులు పూర్తిగా స్థానిక జీర్ణకోశ సమస్యలని, వాటికి రక్తంలో చక్కెర, బరువు పెరగడం లేదా జీవక్రియ వ్యాధులతో ఎటువంటి సంబంధం లేదని ప్రజలకు సాంప్రదాయకంగా బోధించబడింది. ఆహారం పూర్తిగా ఉపయోగకరమైన పోషకాలుగా విచ్ఛిన్నమయ్యే వరకు జీర్ణనాళం లోపల సురక్షితంగా వేరు చేయబడి ఉంటుందని, కేవలం తీవ్రమైన ఇన్ఫెక్షన్లలో మాత్రమే ప్రేగుల గోడలు దెబ్బతింటాయని సాధారణ వైద్య సలహాలు సూచించాయి. దీర్ఘకాలిక జీవక్రియ వాపు కేవలం కొవ్వు కణాల (Adipose Cells) అధిక భారం వల్ల మాత్రమే వస్తుందనే తప్పుడు అంచనాలో ప్రజలను ఉంచారు. తమ రోజువారీ ఆహార ఎంపికల వల్ల బ్యాక్టీరియా టాక్సిన్లు నేరుగా వారి ప్రేగుల నుండి రక్తప్రవాహంలోకి లీక్ అవుతాయనే వాస్తవం ప్రజలకు ఎప్పుడూ చెప్పబడలేదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2007లో, <em>Diabetes</em> లో ప్రచురించబడిన ఒక మైలురాయి లాంటి అధ్యయనం <strong>మెటబాలిక్ ఎండోటాక్సిమియా</strong> యొక్క ఫ్రేమ్‌వర్క్‌ను పరిచయం చేయడం ద్వారా జీవక్రియ వ్యాధి యొక్క మూలాలను పూర్తిగా పునర్నిర్వచించింది. ప్రముఖ జీవక్రియ పరిశోధకుల నేతృత్వంలో సాగిన ఈ అధ్యయనం, అధిక-సంతృప్త-కొవ్వు మరియు అధిక-రిఫైన్డ్-కార్బోహైడ్రేట్ ఆహారాలు ప్రేగులలోని మైక్రోబయోమ్ సమతుల్యతను తీవ్రంగా దెబ్బతీస్తాయని మరియు ప్రేగుల అస్తరు యొక్క బిగుతుగా ఉండే కీళ్లను (Tight Junctions) శారీరకంగా బలహీనపరుస్తాయని నిరూపించింది.</p>
+      <p>ఈ క్లినికల్ డేటా ఒక ప్రమాదకరమైన జీవసంబంధ క్రాస్‌ఓవర్‌ను బహిర్గతం చేసింది. ప్రేగుల అవరోధం యొక్క నిర్మాణ సమగ్రత దెబ్బతిన్నప్పుడు, గ్రామ్-నెగటివ్ ప్రేగు బ్యాక్టీరియా లోపల సహజంగా ఉండే <strong>లిపోపాలిసాకరైడ్స్ (LPS)</strong> అనే అత్యంత విషపూరిత బ్యాక్టీరియా గోడ ముక్కలు లీక్ అవుతాయి. ఇవి ప్రేగుల లోపల సురక్షితంగా ఉండటానికి బదులుగా, భోజనం తర్వాత నిరంతరం పోర్టల్ సిర (Portal Vein) ప్రసరణలోకి ప్రవేశిస్తాయి. రక్తప్రవాహంలోకి ఎల్‌పీఎస్ (LPS) యొక్క ఈ దీర్ఘకాలిక తక్కువ-స్థాయి వరద తక్షణ, వ్యవస్థాగత వాపు ప్రతిస్పందనను ప్రేరేపిస్తుందని అధ్యయనం నిరూపించింది. ఇది నేరుగా కాలేయం మరియు కొవ్వు కణజాలాలలోకి మాక్రోఫేజ్ చొరబాటుకు కారణమవుతుంది, దీనివల్ల శరీరం మొత్తంలో ఇన్సులిన్ రిసెప్టర్లు వేగంగా మొద్దుబారిపోతాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>ప్రేగుల అవరోధం విఫలం కావడం వల్ల లిపోపాలిసాకరైడ్ లీకేజీ మరియు దీర్ఘకాలిక ఇన్సులిన్ రెసిస్టెన్స్ ఏర్పడే బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు అత్యంత నిర్దిష్టమైనవి:</p>
+      <ul><li><strong>చిలోమైక్రాన్ ట్రాన్స్‌లోకేషన్ వాహనం (Chylomicron Translocation):</strong> ఆరోగ్యకరమైన పరిస్థితులలో, ప్రేగుల గోడ పెద్ద బ్యాక్టీరియా ముక్కలకు వ్యతిరేకంగా ఒక అభేద్యమైన కవచంగా పనిచేస్తుంది. అయితే, పారిశ్రామిక కొవ్వులతో కూడిన రిఫైన్డ్ పిండి పదార్థాలను తినడం వల్ల ప్రేగుల పారగమ్యత మారిపోతుంది మరియు చిలోమైక్రాన్ల (కొవ్వును రవాణా చేసే కణాలు) అధిక ఉత్పత్తిని ప్రేరేపిస్తుంది. LPS అణువులు తలతలా లాడే కొవ్వులో కరిగేవి (Lipophilic); ఇవి కొత్తగా ఏర్పడే చిలోమైక్రాన్లపై భౌతికంగా అంటుకుని, వాటిని ఒక 'ట్రోజన్ హార్స్' లాగా ఉపయోగించుకుని నేరుగా రక్తప్రవాహంలోకి ప్రవేశిస్తాయి.</li><li><strong>TLR-4 యాక్టివేషన్ కాస్కేడ్:</strong> ప్రసరణ వ్యవస్థలోకి ప్రవేశించిన తర్వాత, ప్రవహించే LPS అణువులు నేరుగా <strong>టోల్-లైక్ రిసెప్టర్ 4 (TLR-4)</strong> అనే ప్రత్యేక రోగనిరోధక రిసెప్టర్‌తో బంధించబడతాయి. ఇది మాక్రోఫేజ్‌లు, కాలేయ కణాలు మరియు అడిపోసైట్‌లపై భారీగా వ్యక్తమవుతుంది. TLR-4తో LPS యొక్క ఈ బంధం ఒక పెద్ద మెటబాలిక్ అలారంగా పనిచేస్తుంది, ఇది తక్షణమే మాస్టర్ ఇన్‌ఫ్లమేటరీ ట్రాన్స్‌క్రిప్షన్ ఫ్యాక్టర్ NF-kBని ఆన్ చేస్తుంది.</li><li><strong>IKKβ మరియు IRS-1 సెరిన్ బ్లాకేడ్:</strong> ప్రేగుల టాక్సిన్లు లీక్ కావడం వల్ల TLR-4 నిరంతరం యాక్టివేట్ అవ్వడం వలన కణం ఇన్‌ఫ్లమేటరీ కైనేస్‌లను, ముఖ్యంగా <strong>IKKβ</strong> మరియు JNKలను ఉత్పత్తి చేయడానికి బలవంతం చేయబడుతుంది. ఈ వాపును కలిగించే ఎంజైమ్‌లు నేరుగా కణం యొక్క ఇన్సులిన్ రిసెప్టర్ యంత్రాంగానికి ప్రయాణించి <strong>ఇన్సులిన్ రిసెప్టర్ సబ్‌స్ట్రేట్-1 (IRS-1)</strong> పై సెరిన్ ఫాస్ఫోరిలేషన్‌ను ప్రేరేపిస్తాయి. ఈ నిర్దిష్ట మాలిక్యులర్ మార్పు తదుపరి టైరోసిన్ ఫాస్ఫోరిలేషన్‌ను పూర్తిగా అడ్డుకుంటుంది, దీనితో కణం వచ్చే ఇన్సులిన్ సంకేతాల పట్ల పూర్తిగా గుడ్డిగా మారిపోతుంది మరియు శరీరం దీర్ఘకాలిక హైపర్ఇన్సులినిమియా స్థితిలో చిక్కుకుపోతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ప్రేగుల యొక్క రక్షణ శ్లేష్మ పొరను (Mucous Lining) తుడిచిపెట్టేసే మరియు టైట్ జంక్షన్ల నిర్మాణాన్ని దెబ్బతీసే అల్ట్రా-ప్రాసెస్డ్ ఆహారాలను నిరంతరం తీసుకోవడమే మెటబాలిక్ ఎండోటాక్సిమియాకు మూల కారణం.</p>
+      <ul><li><strong>పోస్ట్‌ప్రాండియల్ స్లంప్ (భోజనం తర్వాత సుస్తు):</strong> అధికంగా ప్రాసెస్ చేయబడిన, తక్కువ ఫైబర్ ఉన్న ఆహారాన్ని తీసుకున్న 1 నుండి 2 గంటల తర్వాత చాలా మంది అనుభవించే తీవ్రమైన అలసట, బ్రైన్ ఫాగ్ మరియు వ్యవస్థాగత వాపు అనేది ఒక సాధారణ "ఫూడ్ కోమా" కాదు—అది బ్యాక్టీరియా టాక్సిన్లు వారి రక్తనాళాల వ్యవస్థను ముంచెత్తడం వల్ల వచ్చే తీవ్రమైన పోస్ట్‌ప్రాండియల్ ఎండోటాక్సిమియా యొక్క ప్రత్యక్ష క్లినికల్ ప్రతిబింబం.</li><li><strong>నిశ్శబ్ద లీకీ గట్ డ్రైవర్:</strong> ప్రాండీయల్ మెటబాలిక్ ప్యానెల్‌లు కేవలం ఫాస్టింగ్ బ్లడ్ గ్లూకోజ్ లేదా లిపిడ్ నంబర్ల వంటి స్థిర మార్కర్లను మాత్రమే తనిఖీ చేస్తాయి కాబట్టి, ప్రేగుల అవరోధం యొక్క అంతర్గత నిర్మాణ వినాశనం దశాబ్దాల తరబడి గుర్తించబడకుండా ఉండిపోతుంది, ఇది పూర్తి స్థాయి మెటబాలిక్ పతనానికి దారితీసే తక్కువ-స్థాయి వాపు మంటను నిశ్శబ్దంగా పెంచుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ ప్రేగుల అవరోధం నిర్మాణపరంగా దెబ్బతిన్నట్లయితే మీరు నిజమైన మెటబాలిక్ స్థితిస్థాపకతను సాధించలేరని ఈ పరిశోధన ఒక అద్భుతమైన జీవసంబంధ హెచ్చరికను ఇస్తోంది. మీ ప్రేగుల అస్తరు ఒక ముఖ్యమైన ఇమ్యునొ-మెటబాలిక్ ద్వారపాలకుడు; మీరు ప్రాసెస్డ్ పిండి పదార్థాలు, రిఫైన్డ్ చక్కెరలు మరియు పారిశ్రామిక సీడ్ ఆయిల్స్‌తో దాని నిర్మాణాన్ని దెబ్బతీసినప్పుడు, మీరు టాక్సిక్ బ్యాక్టీరియా ముక్కలను మీ రక్తప్రవాహాన్ని హైజాక్ చేయడానికి మరియు మీ ఇన్సులిన్ రిసెప్టర్లను పంగుపరచడానికి అనుమతిస్తారు. నిజమైన మెటబాలిక్ హీలింగ్ కోసం మనం ఈ కణ సరిహద్దు రేఖను చురుగ్గా రక్షించుకోవాలి. మన మైక్రోబయోమ్‌ను ఫెర్మెంటబుల్ ప్రీబయోటిక్ ఫైబర్లతో నింపడం ద్వారా, ఇన్‌ఫ్లమేటరీ ఆహారాలను తొలగించడం ద్వారా మరియు ప్రేగుల అవరోధ సమగ్రతను పునరుద్ధరించడం ద్వారా మనం లీకేజీలను మూసివేసి, ఇన్సులిన్ సున్నితత్వాన్ని జీవితాంతం కాపాడుకోవచ్చు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>హై-ఫ్యాట్, హై-కార్బ్ ప్రాసెసింగ్ ఉచ్చును ఆపండి:</strong> పారిశ్రామిక కొవ్వులతో కూడిన రిఫైన్డ్ కార్బోహైడ్రేట్లను కలిపి తీసుకునే ఆహారాలకు (డీప్-ఫ్రైడ్ పిండి పదార్థాలు, ఫాస్ట్-ఫుడ్ పేస్ట్రీలు లేదా భారీగా ప్రాసెస్ చేయబడిన స్నాక్స్ వంటివి) పూర్తిగా దూరంగా ఉండండి. ఈ నిర్దిష్ట మాక్రోన్యూట్రియెంట్ కలయిక చిలోమైక్రాన్ మార్గం ద్వారా వేగవంతమైన LPS శోషణకు ప్రాథమిక ఉత్ప్రేరకంగా పనిచేస్తుంది.</li><li><strong>ఫెర్మెంటబుల్ ప్రీబయోటిక్ ఫైబర్లను పుష్కలంగా తీసుకోండి:</strong> ప్రతిరోజూ కనీసం 30 నుండి 40 గ్రాముల వైవిధ్యమైన, సంపూర్ణ-ఆహార డైటరీ ఫైబర్‌ను తీసుకోండి. ఉడికించి చల్లార్చిన బంగాళాదుంపలు, వెల్లుల్లి, ఉల్లిపాయలు మరియు లీక్స్ వంటి ప్రీబయోటిక్ స్టార్చ్‌లు సమృద్ధిగా ఉన్న ఆహారాలకు ప్రాధాన్యత ఇవ్వండి, వీటిని ప్రేగు బ్యాక్టీరియా బ్యూటిరేట్ వంటి షార్ట్-చైన్ ఫ్యాటీ యాసిడ్స్ (SCFAs)గా ఫెర్మెంట్ చేసి ప్రేగుల కీళ్లను నిర్మాణపరంగా బిగుతుగా మారుస్తుంది.</li><li><strong>పాలిఫెనాల్-దట్టమైన మ్యూకోసల్ రక్షకాలను చేర్చండి:</strong> పాలిఫెనాల్స్ అధికంగా ఉండే సహజ రంగులు గల సంపూర్ణ ఆహారాలను (ఆర్గానిక్ బ్లూబెర్రీస్, దానిమ్మ, గ్రీన్ టీ మరియు డార్క్ కోకో వంటివి) చేర్చండి. పాలిఫెనాల్స్ <em>Akkermansia muciniphila</em> వంటి ప్రత్యేక ప్రేగు బ్యాక్టీరియా వృద్ధిని చురుగ్గా ప్రేరేపిస్తాయి, ఇది ప్రేగుల యొక్క మందపాటి, రక్షణ శ్లేష్మ పొరను నిర్మిస్తుంది మరియు నిర్వహిస్తుంది.</li><li><strong>లక్ష్యంగా ప్రేగులను నయం చేసే అమినో యాసిడ్లను ఉపయోగించండి:</strong> మీ దైనందిన పోషకాహారంలో తగినంత మొత్తంలో ఎల్-గ్లుటామైన్, గ్లైసిన్ మరియు ప్రోలిన్ (ఇవి అధిక-నాణ్యత గల బోన్ బ్రోత్ మరియు కొల్లాజెన్-దట్టమైన మాంసంలో సమృద్ధిగా లభిస్తాయి) ఉండేలా చూసుకోండి. ఎల్-గ్లుటామైన్ ప్రేగు కణాలకు ప్రాథమిక ఇంధన వనరుగా పనిచేస్తూ, దెబ్బతిన్న ప్రేగుల టైట్ జంక్షన్ల నిర్మాణ మరమ్మత్తులో నేరుగా సహాయపడుతుంది.</li><li><strong>hs-CRP ద్వారా వ్యవస్థాగత వాపును పర్యవేక్షించండి:</strong> మీ సాధారణ బ్లడ్ రిపోర్టులలో హై-సెన్సిటివిటీ సి-రియాక్టివ్ ప్రొటీన్ (hs-CRP) మార్కర్‌ను చేర్చండి, దీనిని 1.0 mg/L కంటే తక్కువ ఆరోగ్యకరమైన బేస్‌లైన్‌లో ఉంచాలని లక్ష్యంగా పెట్టుకోండి. ఎటువంటి తీవ్రమైన గాయం లేనప్పటికీ దీర్ఘకాలికంగా పెరిగిన hs-CRP స్థాయి ఉండటం అనేది నిశ్శబ్ద, తక్కువ-స్థాయి మెటబాలిక్ ఎండోటాక్సిమియా యొక్క ప్రాథమిక క్లినికల్ సూచిక.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Metabolic Endotoxemia Initiates Obesity and Insulin Resistance</div>
+        <div class="evidence-meta">Cani PD, Amar J, Iglesias MA, et al · <em>Diabetes</em> · 2007 · PMID 17456850</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/17456850/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

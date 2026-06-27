@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 10 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 10 · Heal From The Root</div>
+    <h1 class="lesson-title">Warburg Effect — कैंसर कोशिकाएँ सामान्य कोशिकाओं से 10-15 गुना तेज़ी से glucose कैसे उपयोग करती हैं</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">Otto Warburg (ऑटो वारबर्ग) — जर्मन biochemist, cellular respiration के लिए Nobel जीते — ने 1920 के दशक में कैंसर कोशिकाओं में एक विचित्र गुण देखा: वे असाधारण गति से glucose लेती हैं, और oxygen पर्याप्त होने पर भी ऐसा करती हैं — यह pattern "aerobic glycolysis" कहलाता है। दशकों के अनुसरण-अध्ययनों ने इसकी पुष्टि की। 1956 Science में Warburg ने अपने प्रमाण संश्लेषित किए। कैंसर का पसंदीदा ईंधन हमें वास्तव में क्या बताता है — कैंसर कोशिकाएँ कैसे जीती हैं इसके बारे में?</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• Warburg Effect — कैंसर कोशिकाएँ सामान्य कोशिकाओं से 10-15 गुना तेज़ी से glucose कैसे उपयोग करती हैं</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Warburg ने कैंसर कोशिकाओं में कौन-सा ईंधन-pattern पहचाना</span>
+      <p>इस खोज पर पड़ताल से पहले, ढाँचा स्पष्ट होना चाहिए: यह पाठ वर्णनात्मक विज्ञान है — कैंसर कोशिकाएँ glucose को कैसे चयापचय करती हैं, यह बताता है, लगभग एक सदी से दर्ज विषय। यह पाठ कैंसर उपचार की सिफ़ारिश नहीं है। कैंसर उपचार — नैदानिक imaging, biopsy, आणविक संकेतक, आधुनिक तरीक़ों (शल्य चिकित्सा, कीमोथेरेपी, रेडिएशन, लक्षित चिकित्सा, immunotherapy) से काम करने वाले योग्य कैंसर विशेषज्ञों (oncologists) का क्षेत्र है। यह पाठ "अकेला आहार कैंसर का इलाज करता है" तर्क नहीं है। Warburg हों या आधुनिक कैंसर चयापचय अनुसंधान, उचित ढंग से पढ़ने पर वे यह समर्थन नहीं देते। यह पाठ वास्तव में क्या है: कई स्थितियों में चयापचय नियंत्रण क्यों महत्वपूर्ण है, यह समझने में मदद करने वाला मूल विज्ञान — पुस्तक के 9वें अध्याय में चर्चित विस्तृत सूजन गठिका प्रगति समेत।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Glucose भूख — कैंसर कोशिकाएँ सामान्य कोशिकाओं से अलग कैसे व्यवहार करती हैं</span>
+      <p>Otto Heinrich Warburg (ऑटो हाइनरिख़ वारबर्ग) 20वीं सदी की शुरुआत में बर्लिन में काम करने वाले जर्मन शरीर शास्त्री थे। 1924 में, कैंसर कोशिकाएँ जैव रासायनिक रूप से कैसे व्यवहार करती हैं — इसकी पड़ताल करते हुए अप्रत्याशित बात दर्ज की: oxygen पर्याप्त होने पर भी कैंसर कोशिकाएँ सामान्य कोशिकाओं की तुलना में glucose को असाधारण गति से उपयोग करती हैं। Warburg Effect — ऐतिहासिक काल रेखा: 1924 — Warburg ने अपनी मूल पड़ताल प्रकाशित की; कैंसर कोशिकाएँ सामान्य से 10-15 गुना तेज़ी से glucose उपयोग करती हैं, oxygen होने पर भी किण्वन की तरह मार्ग पसंद करती हैं (अब इसे Warburg Effect कहते हैं)। 1931 — Otto Warburg को शरीर शास्त्र/चिकित्सा में Nobel पुरस्कार। 1956 — "On the Origin of Cancer Cells" Science में प्रकाशित — Warburg Effect को आधिकारिक रूप से दर्ज करने वाला मील का पत्थर पत्र। आज — Warburg Effect आधुनिक कैंसर पहचान को PET (Positron Emission Tomography) स्कैन के ज़रिए चलाता है। PET स्कैन शरीर में डाला गया रेडियोधर्मी glucose (FDG) उपयोग करता है। आसपास के ऊतक की तुलना में 10-15 गुना तेज़ी से glucose उपयोग करने वाली कैंसर कोशिकाएँ स्कैन पर "चमक उठती हैं"। पुस्तक की नोट (9वाँ अध्याय): "रेडियोधर्मी glucose डालने पर कैंसर कोशिकाएँ स्कैन पर चमकती हैं। क्यों? वे glucose पी रही हैं। कैंसर का ईंधन विज्ञान ख़ुद हमें दिखा रहा है।"</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• कैंसर निवारण में refined carbs, चीनी की क्या भूमिका है</span>
+      <p>पुस्तक का 9वाँ अध्याय ("सूजन, गठिकाएँ, कैंसर — एक ही कथा, अलग नाम") Warburg खोज को एक व्यापक कथा के ढाँचे में उपयोग करता है — लंबी बीमारी अक्सर क्रमवार बढ़ती है, बढ़ोतरी जारी रहेगी या रुकेगी यह शरीर का चयापचय वातावरण तय करता है।</p>
+      <p>पुस्तक 9वाँ अध्याय प्रगति — उलटना कहाँ संभव:</p>
+      <p>पुस्तक 9वाँ अध्याय: "इस प्रगति में अंतिम चरण से पहले, हर चरण पूरी तरह उलट सकता है। जितनी जल्दी हस्तक्षेप, उतना पूरी तरह शरीर ठीक होता है।"</p>
+      <p>Warburg ने जो दिखाया उसका दायरा: Warburg खोज विशिष्ट बात कहती है — कैंसर कोशिकाएँ सामान्य कोशिकाओं से अलग glucose उपयोग करती हैं। इससे आधुनिक शोधकर्ताओं ने कैंसर चयापचय पर दशकों का काम बनाया (Hanahan & Weinberg "Hallmarks of Cancer" को 11वाँ पाठ देखता है)। लेकिन Warburg ने ख़ुद "कम कार्बोहाइड्रेट आहार कैंसर का इलाज करता है" नहीं कहा। उन्होंने एक चयापचय भेद देखा। उस पड़ताल से कैंसर जीवविज्ञान समझने में शक्तिशाली सुझाव — आधुनिक PET imaging की नींव यही। उस ज्ञान से चिकित्सीय देखभाल में क्या करें — यह अगला अर्थ — कैंसर विशेषज्ञों का क्षेत्र है, आहार सलाह का नहीं।</p>
+      <p>महत्वपूर्ण कैंसर उपचार सुरक्षा: आपको या आपके प्रियजनों को कैंसर है या चिकित्सीय जोखिम है: योग्य कैंसर विशेषज्ञों (oncologists) से नज़दीकी से काम कीजिए। आधुनिक कैंसर उपचार — शल्य, कीमोथेरेपी, रेडिएशन, लक्षित आणविक चिकित्सा, immunotherapy — कई कैंसर के लिए अर्थपूर्ण नतीजे लाए हैं। आपके कैंसर विशेषज्ञ की बताई हर सिफ़ारिश की देखभाल को ठीक वैसा ही जारी रखिए। Warburg खोज इनमें से किसी को रद्द नहीं करती, किसी का विकल्प नहीं। पुस्तक का दवा की निरंतरता नियम कैंसर उपचार में पूरी तरह लागू: "निर्धारित दवाएँ अपने आप कभी बंद मत कीजिए। कमी मार्गदर्शन में।" कैंसर उपचार में यह नियम बिना समझौते का।</p>
+      <p>कैंसर से छुए हर परिवार को — निदान, उपचार, उबरने में प्रियजनों को जाते देखा हर व्यक्ति को — यह पाठ सम्मान के साथ समर्पित है। Otto Warburg की 1924 खोज मानव समझ में एक मूक क़दम। उसने रोकथाम का वादा नहीं किया। उसने एक जैविक तथ्य दर्ज किया। पुस्तक इसे एक व्यापक तस्वीर के हिस्से के रूप में सामने रखती है: लंबी बीमारी वातावरण में पनपती है, और चयापचय वातावरण मायने रखता है। गहरी करुणा आसान जवाब देने में नहीं है; वह उनके लिए सावधान, विशेषज्ञ-नेतृत्व वाली देखभाल का सहारा बनने में है जिन्हें इसकी सबसे ज़्यादा ज़रूरत है।</p>
+      <ul><li>सूजन — पूरी तरह उलट सकती है</li><li>लिपोमा/फ़ाइब्रॉइड/सिस्ट — पहली चेतावनी · उलट सकती है</li><li>गठिका (कैंसर-पूर्व) — अभी भी उलट सकती है</li><li>कैंसर — कैंसर-नेतृत्व देखभाल आवश्यक</li><li>Warburg Effect को मूल विज्ञान के रूप में समझिए — कैंसर उपचार सलाह के रूप में नहीं। कैंसर कोशिकाएँ सामान्य से अलग glucose उपयोग करती हैं — यह जानना व्यापक चयापचय समझ का हिस्सा। यह कैंसर के इलाज को नहीं बदलता; वह क्षेत्र योग्य कैंसर विशेषज्ञों का है।</li><li>आपको या निकट किसी को कैंसर है, तो सबसे महत्वपूर्ण क़दम योग्य कैंसर विशेषज्ञों के साथ नज़दीकी से काम करना, निर्धारित उपचार के तरीक़ों का पालन करना, कोई पोषण या जीवनशैली बातचीत उस उपचार के साथ — उसके बदले कभी नहीं।</li><li>सामान्य चयापचय स्वास्थ्य के लिए, Warburg पड़ताल रिफाइंड कार्बोहाइड्रेट, मिलाई गई चीनी की भूमिका पर — सूजन, insulin resistance, लिवर की चर्बी, चयापचय दोष चलाने में — विस्तृत अनुसंधान से मेल खाती है। रिफाइंड कार्बोहाइड्रेट कम करना व्यापक चयापचय स्वास्थ्य के लिए मदद करता है — सही ढाँचा यही है।</li><li>अगर दिलचस्पी हो तो Warburg 1956 पत्र और आधुनिक update सीधे पढ़िए — "On the Origin of Cancer Cells" PubMed पर है (1956), और 11वाँ पाठ Hanahan & Weinberg 2011 ("Hallmarks of Cancer" — Cell) को देखेगा, जो चयापचय पुनर्प्रोग्रामिंग को कैंसर जीवविज्ञान का एक मूल लक्षण मानकर पुष्टि करता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• यह शोध-पत्र पढ़ें</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/13298683/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

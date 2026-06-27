@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 28 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 28 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 28: ಸಾರ್ಕೋಪೀನಿಕ್ ಸ್ಥೂಲಕಾಯತೆ ಮತ್ತು ಮಯೋಸ್ಟೀಟೋಸಿಸ್ — ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಸ್ನಾಯುಗಳ ಕ್ಷೀಣತೆ ಮತ್ತು ಇಂಟ್ರಾಮಾಸ್ಕುಲರ್ ಕೊಬ್ಬಿನ ನುಗ್ಗುವಿಕೆಯನ್ನು ಹೇಗೆ ಪ್ರಚೋದಿಸುತ್ತದೆ</h1>
+    <p class="lesson-meta">Donini LM, Busetto L, Bischoff SC, et al. / Baracos VE, et al · <em>The Journal of Cachexia, Sarcopenia and Muscle</em> · PMID 30065268</p>
+  </header>
+
+  <blockquote class="key-quote">ತಲೆಮಾರುಗಳಿಂದ, ಕ್ಲಿನಿಕಲ್ ಪೌಷ್ಟಿಕಾಂಶ ಮತ್ತು ಮುಖ್ಯವಾಹಿನಿಯ ತೂಕ ನಷ್ಟದ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ಶಾರೀರಿಕ ಆರೋಗ್ಯವನ್ನು ಕೇವಲ ತೂಕ ಅಳೆಯುವ ಯಂತ್ರದ ಸಂಕುಚಿತ ದೃಷ್ಟಿಕೋನದಿಂದ ನೋಡಿದ್ದವು. ಚಯಾಪಚಯ ಅಪಾಯವನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡಲು ಅವು ಕೇವಲ ಸಾಮಾನ್ಯ ಬಾಡಿ ಮಾಸ್ ಇಂಡೆಕ್ಸ್ (BMI) ಟ್ರ್ಯಾಕಿಂಗ್ ಅನ್ನು ಅವಲಂಬಿಸಿದ್ದವು. ಆದಾಗ್ಯೂ, ಬಾಡಿ ಕಂಪೋಸಿಷನ್ ಇಮೇಜಿಂಗ್ ಸಂಶೋಧಕರಿಗೆ ಬಾಹ್ಯ ತೂಕಕ್ಕಿಂತ ಆಳವಾಗಿ ನೋಡಲು ಅನುಮತಿಸಿದಾಗ ಒಂದು ಬೃಹತ್ ಶಾರೀರಿಕ ಬದಲಾವಣೆ ಕಂಡುಬಂದಿತು. 2018 ರಲ್ಲಿ <em>The Journal of Cachexia, Sarcopenia and Muscle</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಒಂದು ಖಚಿತವಾದ ಅಧ್ಯಯನವು ಸಾಂಪ್ರದಾಯಿಕ ದೇಹದ ಕೊಬ್ಬಿನ ಕಲ್ಪನೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತಿರಸ್ಕರಿಸಿತು. "ಸಾರ್ಕೋಪೀನಿಕ್ ಸ್ಥೂಲಕಾಯತೆ" (Sarcopenic Obesity) ಯ ಕ್ಲಿನಿಕಲ್ ಚೌಕಟ್ಟನ್ನು ಪರಿಚಯಿಸುವ ಮೂಲಕ, ಚಯಾಪಚಯ ದೋಷದ ನೈಜ ಅಪಾಯವು ಕೇವಲ ಚರ್ಮದ ಕೆಳಗಿನ ಕೊಬ್ಬಿನ ವಿಸ್ತರಣೆಯಲ್ಲ, ಬದಲಿಗೆ ಕಂಕಾಳ ಸ್ನಾಯುಗಳ ದ್ರವ್ಯರಾಶಿಯ (Skeletal Muscle Mass) ಏಕಕಾಲದ ಕ್ಷೀಣತೆ ಮತ್ತು ಅದರಲ್ಲಿ ಕೊಬ್ಬಿನ ವಿಷಕಾರಿ ನುಗ್ಗುವಿಕೆಯಾಗಿದೆ—ಇದರಿಂದಾಗಿ ಸ್ನಾಯುಗಳ ಕ್ಷರಣದ ಒಂದು ರಹಸ್ಯ ಶಾರೀರಿಕ ಸ್ಥಿತಿ ಉಂಟಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಸಂಶೋಧಕರು ಸಾಬೀತುಪಡಿಸಿದರು, ಇದನ್ನು ಮಯೋಸ್ಟೀಟೋಸಿಸ್ (Myosteatosis) ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಸ್ನಾಯುಗಳ ನಷ್ಟವು ಕೇವಲ ಅತ್ಯಂತ ದುರ್ಬಲ, ಕಡಿಮೆ ತೂಕವಿರುವ ವೃದ್ಧರಿಗೆ ಅಥವಾ ತೀವ್ರವಾದ ಹಸಿವಿನಿಂದ ಬಳಲುತ್ತಿರುವ ವ್ಯಕ್ತಿಗಳಿಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿರುವ ಒಂದು ಸಾಮಾನ್ಯ ಮತ್ತು ದೂರದ ಸಮಸ್ಯೆಯಾಗಿದೆ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಕಲಿಸಲಾಗಿತ್ತು. ತೂಕ ಹೆಚ್ಚಾಗುವುದನ್ನು ಅಥವಾ ಸ್ಥೂಲಕಾಯತೆಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವಾಗ, ಕೊಬ್ಬು ಕೇವಲ ಆರೋಗ್ಯಕರ ಸ್ನಾಯುಗಳ ಅಂಗಾಂಶದ ಮೇಲೆ ಯಾವುದೇ ಹಾನಿಯಿಲ್ಲದೆ ಸಂಗ್ರಹವಾಗುತ್ತದೆ ಎಂದು ಸಾರ್ವಜನಿಕರು ನಂಬುವಂತೆ ಮಾಡಲಾಗಿತ್ತು. ಫಿಟ್‌ನೆಸ್ ಮಾಧ್ಯಮಗಳು ತೂಕದ ಯಂತ್ರದ ಮೇಲೆ ಒಟ್ಟು ದೇಹದ ತೂಕವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವುದು ಆರೋಗ್ಯದ ಒಂದು ವಿಶ್ವಾಸಾರ್ಹ ಸೂಚಕ ಎಂಬ ಕಲ್ಪನೆಯನ್ನು ಉತ್ತೇಜಿಸಿದವು. ಒಬ್ಬ ವ್ಯಕ್ತಿಯ ತೂಕ ಸಂಪೂರ್ಣವಾಗಿ ಸ್ಥಿರವಾಗಿದ್ದರೂ, ಅಥವಾ ಅವನು ಬಾಹ್ಯವಾಗಿ ಸಣ್ಣಗಿದ್ದಂತೆ ಕಂಡರೂ, ಅವನ ಕಂಕಾಳ ಸ್ನಾಯುಗಳು ಒಳಗಿನಿಂದ ಸಕ್ರಿಯವಾಗಿ ಕೊಬ್ಬಾಗಿ ಬದಲಾಗುತ್ತಿವೆ ಎಂಬ ಶಾರೀರಿಕ ಸತ್ಯದ ಬಗ್ಗೆ ಸಾರ್ವಜನಿಕರಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತಿಳಿದಿರಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2018 ರಲ್ಲಿ, <em>The Journal of Cachexia, Sarcopenia and Muscle</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಐತಿಹಾಸಿಕ ಒಮ್ಮತದ ಅಧ್ಯಯನವು ದೇಹದ ರಚನೆ ಮತ್ತು ಚಯಾಪಚಯ ಆರೋಗ್ಯದ ನಮ್ಮ ತಿಳುವಳಿಕೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಮರುಪರಿಭಾವಿಸಿತು. ಕ್ಲಿನಿಕಲ್ ಡೇಟಾದಿಂದ ತಿಳಿದುಬಂದಂತೆ, ವಯಸ್ಸಾಗುವಿಕೆ ಮತ್ತು ಚಯಾಪಚಯ ದೋಷಗಳು ಹೆಚ್ಚಾಗಿ ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಸ್ಥಿತಿಗೆ ತಿರುಗುತ್ತವೆ, ಇದನ್ನು <strong>ಸಾರ್ಕೋಪೀನಿಕ್ ಸ್ಥೂಲಕಾಯತೆ</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಈ ಸ್ಥಿತಿಯು ಕೊಬ್ಬಿನ ಅಂಗಾಂಶದ (Adipose Tissue) ಸಂಗ್ರಹಣೆಯಲ್ಲಿನ ಹೆಚ್ಚಳದೊಂದಿಗೆ ಕಂಕಾಳ ಸ್ನಾಯುಗಳ ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ಸ್ನಾಯುಗಳ ಕ್ರಿಯೆಯ ಪ್ರಗತಿಪರ ನಷ್ಟವು ಏಕಕಾಲದಲ್ಲಿ ಸಂಭವಿಸಿದಾಗ ಉಂಟಾಗುತ್ತದೆ.</p>
+      <p>ಮುಖ್ಯವಾಗಿ, ಈ ಅಧ್ಯಯನವು <strong>ಮಯೋಸ್ಟೀಟೋಸಿಸ್</strong> ನ ಆಣವಿಕ ರಚನೆಯನ್ನು ನಕ್ಷೆ ಮಾಡಿತು—ಇದು ಕಂಕಾಳ ಸ್ನಾಯುಕೋಶಗಳ ಒಳಗೆ ನೇರವಾಗಿ ಲಿಪಿಡ್ (ಕೊಬ್ಬು) ಗಳ ಶೇಖರಣೆಯಾಗಿದೆ. ವ್ಯಕ್ತಿಗಳು ದೀರ್ಘಕಾಲದ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್‌ನಿಂದ ಬಳಲುತ್ತಿರುವಾಗ, ಕೊಬ್ಬು ಇನ್ನು ಮುಂದೆ ಸಾಮಾನ್ಯ ಕೊಬ್ಬಿನ ಅಂಗಾಂಶಗಳಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಸಂಗ್ರಹವಾಗಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ ಎಂಬುದನ್ನು ಸಂಶೋಧಕರು ಪತ್ತೆಹಚ್ಚಿದರು. ಬದಲಿಗೆ, ಅದು ಓವರ್‌ಫ್ಲೋ ಆಗಿ ಸ್ನಾಯುಗಳ ರಚನೆಯೊಳಗೆ ಸಕ್ರಿಯವಾಗಿ ಪ್ರವೇಶಿಸುತ್ತದೆ, ಸ್ನಾಯುವಿನ ಎಳೆಗಳ ಒಳಗಡೆ ಬೀಳುತ್ತದೆ (ಇಂಟ್ರಾಮಯೋಸೆಲ್ಯುಲರ್ ಲಿಪಿಡ್) ಮತ್ತು ಸ್ನಾಯುಗಳ ಕಟ್ಟುಗಳ ನಡುವೆ ಹೆಣೆಯಲ್ಪಡುತ್ತದೆ. ಈ ಶಾರೀರಿಕ ನುಗ್ಗುವಿಕೆಯು ಸ್ನಾಯುಗಳ ಸಂಕೋಚನದ ಸಾಮರ್ಥ್ಯವನ್ನು ನಾಶಪಡಿಸುತ್ತದೆ, ಚಯಾಪಚಯ ದರವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ವ್ಯಕ್ತಿಯನ್ನು ದುರ್ಬಲ, ಕೊಬ್ಬು-ಮಿಶ್ರಿತ ಸ್ನಾಯುಗಳೊಂದಿಗೆ ಬಿಡುತ್ತದೆ, ಇವುಗಳು ರಕ್ತಪ್ರವಾಹದಿಂದ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಸ್ವಚ್ಛಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ಕೋಶ ಆಧಾರಿತ ಮಾರ್ಗಗಳ ಮೂಲಕ ಇನ್ಸು信ನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಮಯೋಸ್ಟೀಟೋಸಿಸ್ ಮತ್ತು ಸ್ನಾಯುಗಳ ಕ್ಷೀಣತೆಯನ್ನು (Atrophy) ಪ್ರಚೋದಿಸುವ ಪ್ರಕ್ರಿಯೆಯು ಪ್ರಗತಿಪರ ಮತ್ತು ಪರಸ್ಪರ ಸಂಬಂಧ ಹೊಂದಿದೆ:</p>
+      <ul><li><strong>ಗ್ಲೂಕೋಲಿಪೊಟಾಕ್ಸಿಕ್ ಇಂಟರ್ಸ್ಟಿಷಿಯಲ್ ನುಗ್ಗುವಿಕೆ:</strong> ಆರೋಗ್ಯಕರ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ, ಕಂಕಾಳ ಸ್ನಾಯುಗಳ ಅಂಗಾಂಶಗಳು ರಕ್ತದ ಸಕ್ಕರೆಯನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸುವ ಪ್ರಾಥಮಿಕ ಮಾಧ್ಯಮವಾಗಿವೆ, ಇವು ಇನ್ಸುಲಿನ್-ಪ್ರಚೋದಿತ GLUT4 ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟರ್‌ಗಳ ಮೂಲಕ ಊಟದ ನಂತರದ 80% ಕ್ಕಿಂತ ಹೆಚ್ಚು ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಹೀರಿಕೊಳ್ಳುತ್ತವೆ. ಸ್ನಾಯುಕೋಶಗಳು ಇನ್ಸುಲಿನ್-ರೆಸಿಸ್ಟೆಂಟ್ ಆದಾಗ, ಗ್ಲೂಕೋಸ್ ಹೀರಿಕೊಳ್ಳುವಿಕೆ ನಿಲ್ಲುತ್ತದೆ. ಇದರ ನಂತರ ಮುಕ್ತ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳ (FFAs) ಭಾರಿ ಹರಿವು ಉಂಟಾಗುತ್ತದೆ, ಇದು ನೇರವಾಗಿ ಸ್ನಾಯುಕೋಶದ ಮ್ಯಾಟ್ರಿಕ್ಸ್‌ನ ಒಳಗೆ ಸಂಗ್ರಹವಾಗುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಸ್ನಾಯುಗಳ ಒಳಗೆ ಕೊಬ್ಬಿನ ಶೇಖರಣೆಯ ವಿಷಕಾರಿ ವಾತಾವರಣ ನಿರ್ಮಾಣವಾಗುತ್ತದೆ.</li><li><strong>ಅಟ್ರೋಗಿನ್-1 ಮತ್ತು MuRF1 ಯುಬಿಕ್ವಿಟಿನ್ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆ:</strong> ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾವು ಸ್ವಾಭಾವಿಕವಾಗಿ ವ್ಯವಸ್ಥಿತ ಕಣಜಾಲಗಳ ಉರಿಯೂತಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ. ಉರಿಯೂತವನ್ನು ಉಂಟುಮಾಡುವ ಸೈಟೊಕಿನ್‌ಗಳ (TNF-alpha ಮತ್ತು IL-6) ಹೆಚ್ಚಿನ ಮಟ್ಟಗಳು ಕಂಕಾಳ ಸ್ನಾಯುಗಳ ಒಳಗೆ ಪರಮಾಣು ಪ್ರತಿಲೇಖನ ಕಾರಕವಾದ NF-kB ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತವೆ. ಈ ಮಾಲಿಕ್ಯೂಲರ್ ಅಲಾರಾಂ ನಿರ್ದಿಷ್ಟ ಪ್ರೋಟೀನ್-ಅಪಘಟನ (Protein-Degrading) ಮಾರ್ಗಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ, ಅವುಗಳ ಹೆಸರು ಅಟ್ರೋಗಿನ್-1 (Atrogin-1)缚ಮತ್ತು ಮಸಲ್ ರಿಂಗ್ ಫಿಂಗರ್ 1 (MuRF1). ಇವು ಸ್ನಾಯುಗಳ ಪ್ರೋಟೀನ್ ಎಳೆಗಳನ್ನು ವೇಗವಾಗಿ ನಾಶಪಡಿಸುತ್ತವೆ, ಇದರಿಂದಾಗಿ ಸ್ನಾಯುಗಳ ವ್ಯರ್ಥತೆ ತೀವ್ರಗೊಳ್ಳುತ್ತದೆ.</li><li><strong>ಮೈಟೊಕಾಂಡ್ರಿಯದ ಆಟೋಫಾಗಿ ಮತ್ತು ಎಟಿಪಿ ವೈಫಲ್ಯ:</strong> ಸ್ನಾಯುಗಳ ಒಳಗೆ ಲಿಪಿಡ್‌ಗಳ ರಚನೆಯಿಂದ ಸ್ನಾಯುವಿನ ಎಳೆಗಳ ಒಳಗೆ ಡಯಾಸಿಲ್‌ಗ್ಲಿಸರಾಲ್ಸ್ (DAGs) ಮತ್ತು ಸೆರಾಮೈಡ್‌ಗಳ ಹೆಚ್ಚಿನ ಶೇಖರಣೆ ಉಂಟಾಗುತ್ತದೆ. ಈ ವಿಷಕಾರಿ ಲಿಪಿಡ್ ಇಂಟರ್ಮೀಡಿಯೇಟ್ಸ್ ನೇರವಾಗಿ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಎಲೆಕ್ಟ್ರಾನ್ ಸಾರಿಗೆ ಸರಣಿಯನ್ನು ಬಾಧಿಸುತ್ತವೆ. ಸಾಮಾನ್ಯ ಕೋಶ ಶ್ವಾಸಕ್ರಿಯೆಯಿಂದ ವಂಚಿತವಾದ ಮೈಟೊಕಾಂಡ್ರಿಯಾಗಳು ತೀವ್ರ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡವನ್ನು ಅನುಭವಿಸುತ್ತವೆ, ಇದರಿಂದಾಗಿ ಎಟಿಪಿ (ATP) ಶಕ್ತಿಯ ಬಿಕ್ಕಟ್ಟು ಉಂಟಾಗುತ್ತದೆ, ಇದು ಸ್ನಾಯುಗಳು ಹೊಸ ಪ್ರೋಟೀನ್ ಅನ್ನು ಸಂಶ್ಲೇಷಿಸುವುದನ್ನು ತಡೆಯುತ್ತದೆ ಮತ್ತು ಎಳೆಗಳ ಸಾವಿಗೆ ಕಾರಣವಾಗುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಸಾರ್ಕೋಪೀನಿಕ್ ಸ್ಥೂಲಕಾಯತೆಗೆ ಮೂಲ ಕಾರಣವೆಂದರೆ ದೀರ್ಘಕಾಲದ ದೈಹಿಕ ನಿಷ್ಕ್ರಿಯತೆಯಾಗಿದೆ, ಇದು ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಮತ್ತು ಕಡಿಮೆ ಪ್ರೋಟೀನ್ ಜೀವನಶೈಲಿಯೊಂದಿಗೆ ಜೋಡಿಸಲ್ಪಟ್ಟಿದ್ದು ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಹೆಚ್ಚಾಗಿ ಇಡುತ್ತದೆ.</p>
+      <ul><li><strong>ಚಯಾಪಚಯ ಬಲೆ:</strong> ಮಯೋಸ್ಟೀಟೋಸಿಸ್ ಆರೋಗ್ಯಕರ ಸ್ನಾಯುಗಳ ಎಳೆಗಳನ್ನು ನಾಶಪಡಿಸಿ ಅವುಗಳನ್ನು ಕೊಬ್ಬಿನಿಂದ ಬದಲಾಯಿಸಿದಂತೆ, ದೇಹವು ಗ್ಲೂಕೋಸ್ ಸ್ವಚ್ಛಗೊಳಿಸಲು ತನ್ನ ಅತ್ಯಂತ ದೊಡ್ಡ ಚಯಾಪಚಯ ಸಿಂಕ್ (Metabolic Sink) ಅನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ. ಈ ನಷ್ಟವು ಮೇದೋಜೀರಕ ಗ್ರಂಥಿಯನ್ನು ಅದೇ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಭರವನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ಇನ್ನಷ್ಟು ಹೆಚ್ಚಿನ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಪಂಪ್ ಮಾಡಲು ಒತ್ತಾಯಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ವ್ಯಕ್ತಿಯು ಹದಗೆಡುತ್ತಿರುವ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಮತ್ತು ಸ್ನಾಯುಗಳ ತ್ವರಿತ ಕ್ಷೀಣತೆಯ ಚಕ್ರದಲ್ಲಿ ಸಿಲುಕಿಕೊಳ್ಳುತ್ತಾನೆ.</li><li><strong>ರಹಸ್ಯ ಸಾರ್ಕೋಪೀನಿಯಾ:</strong> ಕೊಬ್ಬು ದಟ್ಟವಾದ ಸ್ನಾಯುಗಳ ಅಂಗಾಂಶಕ್ಕಿಂತ ಹೆಚ್ಚು ಶಾರೀರಿಕ ಜಾಗವನ್ನು ತೆಗೆದುಕೊಳ್ಳುವುದರಿಂದ, ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ಒಂದು ದಶಕದಲ್ಲಿ ತೀವ್ರವಾದ ಸ್ನಾಯುಗಳ ನಷ್ಟ ಮತ್ತು ಕೊಬ್ಬಿನ ನುಗ್ಗುವಿಕೆಗೆ ಒಳಗಾಗಬಹುದು, ಆದರೆ ಅವನ ಒಟ್ಟು ದೇಹದ ತೂಕ ಸಂಪೂರ್ಣವಾಗಿ ಬದಲಾಗದೆ ಉಳಿಯುತ್ತದೆ, ಇದರಿಂದಾಗಿ ತೂಕದ ಯಂತ್ರದ ಹಿಂದೆ ಒಂದು ಗಂಭೀರ ಚಯಾಪಚಯ ಸಂಕಷ್ಟ ರಹಸ್ಯವಾಗಿ ಉಳಿಯುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ದೀರ್ಘಾಯುಷ್ಯವನ್ನು ರಕ್ಷಿಸಲು ಸ್ನಾಯುಗಳ ಸಾಂದ್ರತೆಯ ಮೇಲೆ ಗಮನ ಹರಿಸುವುದು ಅತ್ಯಗತ್ಯ, ಕೇವಲ ಯಂತ್ರದ ಮೇಲೆ ತೂಕ ಕಡಿಮೆ ಮಾಡಿಕೊಳ್ಳುವುದಲ್ಲ ಎಂಬ ಆಳವಾದ ಶಾರೀರಿಕ ನೆನಪೋಲೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ಸ್ನಾಯು ಕೇವಲ ದೈಹಿಕ ಚಲನೆಯ ಅಂಗವಲ್ಲ; ಇದು ಮಧುಮೇಹ ಮತ್ತು ವ್ಯವಸ್ಥಿತ ಕುಸಿತದ ವಿರುದ್ಧ ನಿಮ್ಮ ಅಂತಿಮ ಚಯಾಪಚಯ ರಕ್ಷಣಾ ಕವಚವಾಗಿದೆ. ನೀವು ಜಡ ಜೀವನಶೈಲಿಯನ್ನು ನಡೆಸಿದಾಗ ಮತ್ತು ಇನ್ಸುಲಿನ್ ಹೆಚ್ಚಿಸುವ ಆಹಾರಗಳಿಂದ ಇಂಧನ ನೀಡಿದಾಗ, ನೀವು ನಿಮ್ಮ ಆಂತರಿಕ ರಚನೆಗೆ ಗಂಭೀರವಾದ ಹಾನಿಯನ್ನು ಉಂಟುಮಾಡುತ್ತೀರಿ. ಈ ಶಾರೀರಿಕ ಕ್ಷಯದ ವಿರುದ್ಧ ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಹೋರಾಡುವುದು ಅತ್ಯಗತ್ಯ. ತೂಕ ಎತ್ತುವುದರ ಮೂಲಕ, ಅಗತ್ಯವಿರುವಷ್ಟು ಅಮೈನೋ ಆಸಿಡ್ ಸೇವಿಸುವುದರ ಮೂಲಕ ಮತ್ತು ಬೇಸ್‌ಲೈನ್ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಕಡಿಮೆ ಇಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ ನಾವು ನಮ್ಮ ಸ್ನಾಯುಗಳ ಎಳೆಗಳ ಶಾರೀರಿಕ ಸಾಂದ್ರತೆಯನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳುತ್ತೇವೆ ಮತ್ತು ಜೀವನದುದ್ದಕ್ಕೂ ನಮ್ಮ ಚಯಾಪಚಯ ಯುವ ಶಕ್ತಿಯನ್ನು ಕಾಯ್ದುಕೊಳ್ಳುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಸಾಮಾನ್ಯ ಕಾರ್ಡಿಯೋಗಿಂತ ಪ್ರತಿರೋಧ ತರಬೇತಿಗೆ (Resistance Training) ಆದ್ಯತೆ ನೀಡಿ:</strong> ವಾರದಲ್ಲಿ ಕನಿಷ್ಠ 3 ರಿಂದ 4 ಬಾರಿ ಪ್ರಗತಿಪರ ಪ್ರತಿರೋಧ ತರಬೇತಿಯಲ್ಲಿ (ತೂಕ ಎತ್ತುವುದು, ಬಾಡಿವೇಟ್ ಕ್ಯಾಲಿಸ್ಟೆನಿಕ್ಸ್, ಅಥವಾ ಬ್ಯಾಂಡ್ ವರ್ಕ್) ತೊಡಗಿಸಿಕೊಳ್ಳಿ. ಸ್ನಾಯುಗಳನ್ನು ನಾಶಪಡಿಸುವ ಜೀನ್ (ಅಟ್ರೋಗಿನ್-1) ಅನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಸ್ನಾಯುಗಳ ಪ್ರೋಟೀನ್ ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಒತ್ತಾಯಿಸಲು ಮೆಕ್ಯಾನಿಕಲ್ ಲೋಡಿಂಗ್ ಅತ್ಯಂತ ಪ್ರಾಥಮಿಕ ಪ್ರಚೋದನೆಯಾಗಿದೆ.</li><li><strong>ದೈನಂದಿನ ಅಗತ್ಯ ಅಮೈನೋ ಆಸಿಡ್ ಸೇವನೆಯನ್ನು ಉತ್ತಮಗೊಳಿಸಿ:</strong> ನಿಮ್ಮ ಆದರ್ಶ ದೇಹದ ತೂಕದ ಪ್ರತಿ ಕಿಲೋಗ್ರಾಂಗೆ ಪ್ರತಿದಿನ ಕನಿಷ್ಠ 1.6 ಗ್ರಾಂ ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಪ್ರೋಟೀನ್ ಸೇವಿಸುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಸ್ನಾಯುಗಳ ದುರಸ್ತಿಗಾಗಿ mTOR ಮಾರ್ಗವನ್ನು ಸರಿಯಾಗಿ ಪ್ರಚೋದಿಸಲು ಲ್ಯೂಸಿನ್-ಸಮೃದ್ಧವಾದ, ಸಂಪೂರ್ಣ ಪ್ರೋಟೀನ್ ಮೂಲಗಳ (ಉದಾಹರಣೆಗೆ ಕಾಡು ಮೀನು, ಹುಲ್ಲುಗಾವಲಿನಲ್ಲಿ ಬೆಳೆದ ಕೋಳಿ ಮೊಟ್ಟೆ ಮತ್ತು ಹುಲ್ಲು ತಿನ್ನುವ ಪ್ರಾಣಿಗಳ ಮಾಂಸ) ಮೇಲೆ ಗಮನ ಹರಿಸಿ.</li><li><strong>ತೂಕದ ಯಂತ್ರದ ಬದಲಿಗೆ ಬಾಡಿ ಕಂಪೋಸಿಷನ್ ಅನ್ನು ಬಳಸಿ:</strong> ಕೇವಲ ಒಟ್ಟು ದೇಹದ ತೂಕದ ಮೇಲೆ ಅವಲಂಬಿತವಾಗುವುದನ್ನು ನಿಲ್ಲಿಸಿ. ನಿಮ್ಮ ನಿಖರವಾದ ಕಂಕಾಳ ಸ್ನಾಯುವಿನ ದ್ರವ್ಯರಾಶಿಯ ಸೂಚಿ ಮತ್ತು ವಿಸರಲ್ ಕೊಬ್ಬಿನ ಅನುಪಾತವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಲು ಡ್ಯುಯಲ್-ಎನರ್ಜಿ ಎಕ್ಸ್-ರೇ ಅಬ್ಸಾರ್ಪ್ಶಿಯೋಮೆಟ್ರಿ (DEXA) ಸ್ಕ್ಯಾನ್ ಅಥವಾ ಬಯೋಎಲೆಕ್ಟ್ರಿಕಲ್ ಇಂಪೆಡೆನ್ಸ್ ಅನಾಲಿಸಿಸ್ (BIA) ನಂತಹ ಸುಧಾರಿತ ಮೇಲ್ವಿಚಾರಣಾ ಸಾಧನಗಳನ್ನು ಬಳಸಿ.</li><li><strong>ಸ್ನಾಯುಗಳನ್ನು ರಕ್ಷಿಸುವ ಇಂಟರ್ಮಿಟೆಂಟ್ ಫಾಸ್ಟಿಂಗ್ ವಿಂಡೋಗಳನ್ನು ಬಳಸಿ:</strong> ಸಂರಚನಾ ಪ್ರತಿರೋಧ ತರಬೇತಿಯನ್ನು 14 ರಿಂದ 16 ಗಂಟೆಗಳ ದೈನಂದಿನ ಉಪವಾಸದ ಅವಧಿಗಳೊಂದಿಗೆ (Fasting Windows) ಸಂಯೋಜಿಸಿ. ಈ ಹಾರ್ಮೋನಲ್ ವಿಂಡೋ ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ಮಟ್ಟವನ್ನು ಎಷ್ಟು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಎಂದರೆ, ದೇಹವು ಸ್ನಾಯುಗಳನ್ನು ಮುರಿಯದೆಯೇ ವಿಷಕಾರಿ ಸ್ನಾಯುಗಳ ಕೊಬ್ಬಿನ ನಿಕ್ಷೇಪಗಳನ್ನು (ಮಯೋಸ್ಟೀಟೋಸಿಸ್) ಸಜ್ಜುಗೊಳಿಸಲು ಮತ್ತು ಸುಡಲು ಅನುಮತಿಸುತ್ತದೆ.</li><li><strong>ಉರಿಯೂತವನ್ನು ಉಂಟುಮಾಡುವ ಆಹಾರಗಳನ್ನು ನಿಲ್ಲಿಸಿ:</strong> ಸಂಸ್ಕರಿಸಿದ ಬೀಜದ ಎಣ್ಣೆಗಳನ್ನು, ಕೈಗಾರಿಕಾ ಹೈ-ಫ್ರಕ್ಟೋಸ್ ಕಾರ್ನ್ ಸಿರಪ್ ಮತ್ತು ಅಲ್ಟ್ರಾ-ಪ್ರೊಸೆಸ್ಡ್ ಪಿಷ್ಟ ಪದಾರ್ಥಗಳನ್ನು ನಿಮ್ಮ ಜೀವನದಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಿ. ಇವು ನೇರವಾಗಿ ವ್ಯವಸ್ಥಿತ ಉರಿಯೂತವನ್ನು ಪ್ರಚೋದಿಸುತ್ತವೆ, ಇದು ಸ್ನಾಯುಗಳನ್ನು ನಾಶಪಡಿಸುವ ಯುಬಿಕ್ವಿಟಿನ್ ಮಾರ್ಗಗಳನ್ನು ಚಾಲೂ ಮಾಡುತ್ತದೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Sarcopenic obesity: time for a new consensus and diagnostic criteria</div>
+        <div class="evidence-meta">Donini LM, Busetto L, Bischoff SC, et al. / Baracos VE, et al · <em>The Journal of Cachexia, Sarcopenia and Muscle</em> · 2018 · PMID 30065268</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/30065268/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

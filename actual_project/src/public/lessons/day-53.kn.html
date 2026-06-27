@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 53 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 53 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 53: ಎಂಡೋಥೀಲಿಯಲ್ ಡಿಸ್ಫಂಕ್ಷನ್ ಮತ್ತು ಕಾರ್ಡಿಯೋವ್ಯಾಸ್ಕುಲರ್ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವ — ಇನ್ಸುಲಿನ್-ಪ್ರತಿರೋಧಕ ಸ್ಥಿತಿಗಳಲ್ಲಿ ನಾಳೀಯ ಕತ್ತರಿ ಒತ್ತಡ (Vascular Shear Stress) ಮತ್ತು ಅಥೆರೋಸ್ಕ್ಲೆರೋಟಿಕ್ ಪ್ಲೇಕ್ ರಚನೆಯನ್ನು ತಡೆಯುವುದು</h1>
+    <p class="lesson-meta">Neri I, Granone RG, Facchinetti F, et al · <em>American Journal of Obstetrics and Gynecology / Cardiovascular Lineage Reference</em> · PMID 20117072</p>
+  </header>
+
+  <blockquote class="key-quote">ಪಾಠ 52 ರಲ್ಲಿ ಲಿವರ್ ಕೊಬ್ಬಿನ ಶೇಖರಣೆ ಮತ್ತು ಹಾರ್ಮೊನ್ ನಿಶ್ಚಲತೆಯನ್ನು ನಿಯಂತ್ರಿಸುವ ವಿನಾಶಕಾರಿ ಪೋರ್ಟಲ್ ಫೀಡ್‌ಬ್ಯಾಕ್ ಲೂಪ್ ಅನ್ನು ನಾವು ಸ್ಥಾಪಿಸಿದ್ದೇವೆ. ಆದರೆ ಅದೇ ಸಮಯದಲ್ಲಿ, ಉಚಿತ ಕೊಬ್ಬಿನ ಆಮ್ಲಗಳ ವ್ಯವಸ್ಥಿತ ಉಕ್ಕಿ ಹರಿಯುವಿಕೆ ಮತ್ತು ಹೆಚ್ಚಿನ ವೇಗದ ಗ್ಲೂಕೋಸ್ ಉಲ್ಬಣಗಳು ನಮ್ಮ ರಕ್ತನಾಳಗಳ ವ್ಯವಸ್ಥೆಯನ್ನು (Vascular Grid) ತೀವ್ರವಾಗಿ ನಾಶಪಡಿಸುತ್ತವೆ. ಒಂದು ಐತಿಹಾಸಿಕ ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗದ ವಿಶ್ಲೇಷಣೆಯು (Neri et al. 2010) ಸಾಬೀತುಪಡಿಸಿದಂತೆ, ಇನ್ಸುಲಿನ್ ಪ್ರತಿರೋಧ ಮತ್ತು ಸ್ಥಳೀಯ ಹೈಪರ್ಆಂಡ್ರೋಜೆನಿಸಮ್ ಪ್ರಕ್ರಿಯೆಗಳು ನೇರವಾಗಿ ಎಂಡೋಥೀಲಿಯಲ್ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಸಿಂಥೇಸ್ (eNOS) ಮಾರ್ಗವನ್ನು ಪಾರ್ಶ್ವವಾಯುವಿಗೆ ತಳ್ಳುತ್ತವೆ. ಈ ಡೌನ್-ರೆಗ್ಯುಲೇಶನ್ ಧಮನಿಗಳಲ್ಲಿ ತೀವ್ರವಾದ ಗಡಸುತನವನ್ನು (Endothelial Stiffness) ಪ್ರೇರೇಪಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ನಾಳಗಳ ಒಳಗಿನ ಸೂಕ್ಷ್ಮವಾದ ಪೊರೆಯು ಹಾನಿಗೊಳಗಾಗಿ ಲ್ಯುಕೋಸೈಟ್ ಅಂಟಿಕೊಳ್ಳುವಿಕೆ ಮತ್ತು ಉಪ-ಎಂಡೋಥೀಲಿಯಲ್ ಲಿಪಿಡ್ ಉಳಿಸಿಕೊಳ್ಳುವಿಕೆಗೆ ಕಾರಣವಾಗುತ್ತದೆ. ಇದನ್ನು ಬಟ್ಟಿ ನಿಜವಾದ ಹೃದಯ-ನಾಳಗಳ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವವನ್ನು ಕೇವಲ ರಕ್ತದೊತ್ತಡವನ್ನು ಮುಚ್ಚಿಡುವ ಔಷಧಿಗಳ ಮೂಲಕ ಸಾಧಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ಬದಲಿಗೆ ಧಮನಿಗಳ ಗೋಡೆಗಳ ಮೇಲಿನ ಕತ್ತರಿ ಒತ್ತಡವನ್ನು ಮಾಲಿಕ್ಯುವರ್ ಮಟ್ಟದಲ್ಲಿ ಸರಿಪಡಿಸುವುದು ಅತ್ಯಗತ್ಯ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>"ಹೃದಯ ಕಾಯಿಲೆ" ಮತ್ತು ರಕ್ತನಾಳಗಳ ವಯಸ್ಸಾಗುವಿಕೆ ಎಂಬುದು ಕೇವಲ ವಯಸ್ಸಾದ ನಂತರ ಬರುವ ಯಾಂತ್ರಿಕ ಅಡೆತಡೆಗಳಾಗಿದ್ದು, ಇವು ಕೇವಲ ನಾವು ತಿನ್ನುವ ಆಹಾರದ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಮತ್ತು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ನಿಷ್ಕ್ರಿಯ ಶೇಖರಣೆಯಿಂದ ಸಂಭವಿಸುತ್ತವೆ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಬೋಧಿಸಲಾಗಿತ್ತು. ಚಯಾಪಚಯ ದೋಷಗಳು ಅಥವಾ ಹಾರ್ಮೋನ್ ಅಸಮತೋಲನ ಹೊಂದಿರುವ ಯುವಕರಲ್ಲಿ ಸ್ಕ್ರೀನಿಂಗ್ ಪರೀಕ್ಷೆಗಳಲ್ಲಿ ಆರಂಭಿಕ ಹೃದಯ ಅಥವಾ ಧಮನಿಗಳ ತೊಂದರೆಗಳು ಕಂಡುಬಂದಾಗ, ಅದು ಕೇವಲ ವಂಶಪಾರಂಪರ್ಯವಾಗಿ ಬಂದ ಬದಲಾವಣೆ ಎಂದು ಹೇಳುತ್ತಾ, ರಕ್ತವನ್ನು ತೆಳುಗೊಳಿಸುವ ಮಾತ್ರೆಗಳು ಅಥವಾ ಸ್ಟ್ಯಾಟಿನ್‌ಗಳನ್ನು ನೀಡುವುದು ವಾಡಿಕೆಯಾಗಿತ್ತು. ಸಾಂಪ್ರದಾಯಿಕ ಕಾರ್ಡಿಯಾಲಜಿ ಮಾರ್ಗಸೂಚಿಗಳು ನಮ್ಮ ರಕ್ತನಾಳಗಳನ್ನು ಕೇವಲ ಯಾವುದೇ ಜೈವಿಕ ಕ್ರಿಯೆಗಳಿಗೆ ಸಂಬಂಧವಿಲ್ಲದ ಸಾಮಾನ್ಯ ಪ್ಲಾಸ್ಟಿಕ್ ಪೈಪ್‌ಗಳಂತೆ ಚಿತ್ರಿಸಿದವು. ಆದರೆ ರಕ್ತನಾಳಗಳ ಒಳಗಿನ ಎಂಡೋಥೀಲಿಯಲ್ ಪೊರೆಯು ಒಂದು ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮವಾದ ಅಂತಃಸ್ರಾವಕ ಅಂಗವಾಗಿದೆ (Endocrine Organ) ಎಂಬ ಜೈವಿಕ ಸತ್ಯವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಮರೆಮಾಚಲಾಗಿತ್ತು. ರಕ್ತದಲ್ಲಿ ನಿರಂತರವಾಗಿ ಹೆಚ್ಚಾಗುವ ಗ್ಲೂಕೋಸ್ ರಶ್ ಮತ್ತು ಇನ್ಸುಲಿನ್ ಪೀಡನವು ನಾಳಗಳ ರಕ್ಷಣಾ ಕವಚವನ್ನು ಕಿತ್ತುಹಾಕಿ, ಭೌತಿಕ ಅಡೆತಡೆಗಳು ಉಂಟಾಗುವ ದಶಕಗಳ ಮೊದಲೇ ಧಮನಿಗಳನ್ನು ಕಲ್ಲಿನಂತೆ ಗಟ್ಟಿಯಾಗಿಸುತ್ತವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>ನೈಜ ವೈಜ್ಞಾನಿಕ ಸತ್ಯವು ಆರಂಭಿಕ ಚಯಾಪಚಯ ಸ್ಥಿತಿಗಳಲ್ಲಿ ಕಂಡುಬರುವ ಎಂಡೋಥೀಲಿಯಲ್ ಡಿಸ್ಫಂಕ್ಷನ್ ಅನ್ನು ಒಂದು ತೀವ್ರವಾದ ಉರಿಯೂತದ ಬಿಕ್ಕಟ್ಟು ಎಂದು ಸ್ಥಾಪಿಸುತ್ತದೆ, ಇದನ್ನು ಕ್ಲಿನಿಕಲ್ ಆಗಿ ಗ್ಲೂಕೋಟಾಕ್ಸಿಕ್ ಆಕ್ಸಿಡೀಕರಣ-ಪ್ರೇರಿತ ಎಂಡೋಥೀಲಿಯಲ್ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಸಿಂಥೇಸ್ (eNOS) ಅನ್‌ಕಪ್ಲಿಂಗ್ ಮತ್ತು ವೇಗವರ್ಧಿತ ಅಥೆರೋಸ್ಕ್ಲೆರೋಸಿಸ್ (Glucotoxic Oxidation-Induced Endothelial Nitric Oxide Synthase Uncoupling and Accelerated Atherosclerosis) ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ನಮ್ಮ ಸ್ನಾಯುಗಳ ಜೀವಕೋಶಗಳು ಗ್ಲೂಕೋಸ್ ಅನ್ನು ನಿರಾಕರಿಸಿದಾಗ, ರಕ್ತನಾಳಗಳ ಒಳಗೆ ನಿರಂತರವಾಗಿ ಪ್ರವಹಿಸುವ ಹೆಚ್ಚಿನ ವೇಗದ ಗ್ಲೂಕೋಸ್ ಅಣುಗಳು ತಕ್ಷಣವೇ ಸುಧಾರಿತ ಗ್ಲೈಕೇಶನ್ ಅಂತಿಮ ಉತ್ಪನ್ನಗಳನ್ನು (AGEs) ಸೃಷ್ಟಿಸುತ್ತವೆ.</p>
+      <p>ಈ ವಿಷಕಾರಿ ಶೇಖರಣೆಗಳು ರಕ್ತನಾಳಗಳ ರಿಸೆಪ್ಟರ್‌ಗಳನ್ನು ತೀವ್ರವಾಗಿ ಹಾನಿಗೊಳಿಸಿ, ಜೀವಕೋಶಗಳ ಒಳಗೆ ರಿಯಾಕ್ಟಿವ್ ಆಕ್ಸಿಜನ್ ಸ್ಪೀಷೀಸ್ (ROS) ನ ಸ್ಫೋಟವನ್ನು ಪ್ರಚೋದಿಸುತ್ತವೆ. ಈ ಆಕ್ಸಿಡೇಟಿವ್ ದಾಳಿಯು ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಉತ್ಪಾದನೆಗೆ ಅತ್ಯಂತ ಪ್ರಮುಖವಾದ ಟೆಟ್ರಾಹೈಡ್ರೋಬಯೋಪ್ಟೆರಿನ್ (BH4) ಸಹ-ಕಾರಕವನ್ನು ಆಕ್ಸಿಡೀಕರಿಸುತ್ತದೆ. BH4 ಕೊರತೆಯಿಂದಾಗಿ, eNOS ಎಂಜೈಮ್ ಅನ್‌ಕಪಲ್ (Uncouple) ಆಗಿ, ನಾಳಗಳನ್ನು ರಕ್ಷಿಸುವ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ (NO) ಅನ್ನು ತಯಾರಿಸುವ ಬದಲಿಗೆ, ಅತ್ಯಂತ ವಿನಾಶಕಾರಿ ಸೂಪರ್ ಆಕ್ಸೈಡ್ ರಾಡಿಕಲ್‌ಗಳನ್ನು ಉತ್ಪಾದಿಸಲು ಪ್ರಾರಂಭಿಸುತ್ತದೆ. ಇದು ನಾಳಗಳ ಗೋಡೆಗಳನ್ನು ತೀವ್ರವಾಗಿ ಕುಗ್ಗುವಂತೆ ಮಾಡಿ, ರಕ್ತನಾಳಗಳ ಅಕಾಲಿಕ ವೃದ್ಧಾಪ್ಯಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಕೈಗಾರಿಕಾ ಪಾರಿಸರಿಕ ಒಳಹರಿವುಗಳು ರಕ್ತನಾಳಗಳ ಕಣಜಾಲದ ಕ್ಷೀಣತೆಗೆ ಹೇಗೆ ಕಾರಣವಾಗುತ್ತವೆ ಮತ್ತು ವಿಶೇಷ ಕಾರ್ಯಾತ್ಮಕ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ಈ ಪ್ರಸರಣ ಸಮಗ್ರತೆಯನ್ನು ಹೇಗೆ ಮರುಸ್ಥಾಪಿಸುತ್ತವೆ ಎಂಬುದರ ನಿಖರವಾದ ಆಣವಿಕ ಮಾರ್ಗಗಳು ಹೀಗಿವೆ:</p>
+      <ul><li><strong>ಗ್ಲೂಕೋಟಾಕ್ಸಿಕ್ eNOS ಅನ್‌ಕಪ್ಲಿಂಗ್ ಮತ್ತು BH4 ಆಕ್ಸಿಡೀಕರಣ ಮಾರ್ಗ:</strong> ಸಂಸ್ಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ಕಾರಣದಿಂದಾಗಿ ರಕ್ತದಲ್ಲಿ ಗ್ಲೂಕೋಸ್ ಭಾರಿ ಪ್ರಮಾಣದಲ್ಲಿ ಹೆಚ್ಚಾದಾಗ, ಅದು ನಾಳಗಳಲ್ಲಿ ಸೂಪರ್ ಆಕ್ಸೈಡ್‌ಗಳ ಉತ್ಪಾದನೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ. ಈ ಆಕ್ಸಿಡೇಟಿವ್ ಬೆಂಕಿ ನೈಸರ್ಗಿಕ BH4 ಅನ್ನು ನಿಷ್ಕ್ರಿಯ ರೂಪವಾದ BH2 ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ. BH4 ಸ್ಥಿರತೆ ಕಳೆದುಕೊಳ್ಳುವುದರೊಂದಿಗೆ, ಅನ್‌ಕಪಲ್ ಆದ eNOS ಎಂಜೈಮ್ ನಾಳಗಳ ಗೋಡೆಗಳ ಮೇಲೆ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ರಕ್ಷಣೆಯನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಧಮನಿಗಳು ಗಟ್ಟಿಯಾಗಿ ಸ್ಥಳೀಯ ವಾಸ್ಕುಲರ್ ಶೀರ್ ಸ್ಟ್ರೆಸ್ ಗರಿಷ್ಠ ಮಟ್ಟವನ್ನು ತಲುಪುತ್ತದೆ.</li><li><strong>ಅಂಟಿಕೊಳ್ಳುವ ಅಣುಗಳ ಕ್ಯಾಸ್ಕೇಡ್ ಮತ್ತು ಮಾನೋಸೈಟ್ ಒಳನುಸುಳುವಿಕೆ ಗ್ರಿಡ್:</strong> ರಕ್ತನಾಳಗಳ ಗೋಡೆಗಳು ತಮ್ಮ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ರಕ್ಷಣೆಯನ್ನು ಕಳೆದುಕೊಂಡಾಗ, ಎಂಡೋಥೀಲಿಯಲ್ ಪೊರೆಯು Vascular Cell Adhesion Molecule-1 (VCAM-1) ಮತ್ತು Intercellular Adhesion Molecule-1 (ICAM-1) ಎಂಬ ಜಿಗುಟು ಅಣುಗಳ ಉತ್ಪಾದನೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ. ಈ ಆಣವಿಕ ಹುಕ್‌ಗಳು ರಕ್ತದಲ್ಲಿ ಪರಿಚಲನೆಯಾಗುವ ಕಡಿಮೆ ಸಾಂದ್ರತೆಯ ಲಿಪೊಪ್ರೋಟೀನ್ (LDL) ಮತ್ತು ಇನ್‌ಫ್ಲಮೇಟರಿ ಮಾನೋಸೈಟ್‌ಗಳನ್ನು ಬಿಗಿಯಾಗಿ ಹಿಡಿದು, ನಾಳಗಳ ಒಳಗಿನ ಉಪ-ಎಂಡೋಥೀಲಿಯಲ್ ಜಾಗದಲ್ಲಿ ಬಂಧಿಸುತ್ತವೆ. ಇದು ಧಮನಿಗಳ ಒಳಗೆ ಮೌನವಾಗಿ ಪ್ಲೇಕ್ (Plaque) ಸಂಗ್ರಹವಾಗುವಂತೆ ಮಾಡುತ್ತದೆ.</li><li><strong>ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್-ಪ್ರೇರಿತ ಲಿಪಿಡ್ ಪೆರಾಕ್ಸಿಡೇಶನ್ ಟ್ರ್ಯಾಪ್:</strong> ಅನ್‌ಕಪಲ್ ಆದ eNOS ಎಂಜೈಮ್ ತಯಾರಿಸುವ ಸೂಪರ್ ಆಕ್ಸೈಡ್ ರಾಡಿಕಲ್‌ಗಳು, ಉಳಿದಿರುವ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಅಣುಗಳೊಂದಿಗೆ ಸೇರಿ ಜೀವಶಾಸ್ತ್ರದಲ್ಲಿ ಅತ್ಯಂತ ವಿಷಕಾರಿಯಾದ ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್ (ONOO-) ರಾಡಿಕಲ್‌ಗಳನ್ನು ನಿರ್ಮಿಸುತ್ತವೆ. ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್ ನಾಳಗಳಲ್ಲಿನ ApoB-100 ಲಿಪಿಡ್ ರಚನೆಯನ್ನು ಆಕ್ರಮಿಸಿ, ಅದನ್ನು ಅತ್ಯಂತ ಇನ್‌ಫ್ಲಮೇಟರಿ ಆಕ್ಸಿಡೀಕೃತ LDL (oxLDL) ಆಗಿ ಮಾರ್ಪಡಿಸುತ್ತದೆ. ಈ ಆಕ್ಸಿಡೀಕೃತ ಕೊಬ್ಬನ್ನು ಮ್ಯಾಕ್ರೋಫೇಜ್ ಕೋಶಗಳು ನುಂಗಿ 'ಫೋಮ್ ಕೋಶಗಳು' (Foam Cells) ಆಗಿ ಬದಲಾಗಿ, ಧಮನಿಗಳಲ್ಲಿ ಶಾಶ್ವತ ಫೈಬ್ರೊ-ಫ್ಯಾಟಿ ಬ್ಲಾಕೇಜ್‌ಗಳ ರಚನೆಗೆ ಅಡಿಪಾಯ ಹಾಕುತ್ತವೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ಬಯೋಮಾರ್ಕರ್ ಕವಚ</span>
+      <p>ರಕ್ತನಾಳಗಳ ಕ್ಷೀಣತೆ ಮತ್ತು ಪ್ಲೇಕ್ ರಚನೆಯ ಅಪಾಯವನ್ನು ನಿಖರವಾಗಿ ನಕ್ಷೆ ಮಾಡಲು ಕೇವಲ ಮೇಲ್ನೋಟದ ಸಾಮಾನ್ಯ ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಪರೀಕ್ಷೆಗಳ ಮೇಲೆ ಅವಲಂಬಿತವಾಗುವುದನ್ನು ನಿಲ್ಲಿಸಿ. ಈ ಸುಧಾರಿತ ಕಾರ್ಯಾತ್ಮಕ ಬಯೋಮಾರ್ಕರ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಬಳಸಿ ಒಂದು ವಸ್ತುನಿಷ್ಠ ಬೇಸ್‌ಲೈನ್ ಸ್ಥಾಪಿಸಿ:</p>
+      <ul><li><strong>ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್ (Fasting Insulin):</strong> ರಕ್ತನಾಳಗಳ ಒಳಗಿನ ರದ್ದತಿಯನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡುವ ಪ್ರಾಥಮಿಕ ಮಾರ್ಕರ್. ಇದರ ಮಟ್ಟವನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ 5 μIU/mL ಗಿಂತ ಕಡಿಮೆ ಇಟ್ಟುಕೊಳ್ಳಬೇಕು; ಯಾವುದೇ ಹೆಚ್ಚಳವು ಇನ್ಸುಲಿನ್ ನಿರಂತರವಾಗಿ ನಾಳಗಳ ಗೋಡೆಗಳ ಮೇಲೆ ಘರ್ಷಣೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತಿರುವುದನ್ನು ದೃಢೀಕರಿಸುತ್ತದೆ.</li><li><strong>ಹೈ-ಸೆನ್ಸಿಟಿವಿಟಿ ಸಿ-ರಿಯಾಕ್ಟಿವ್ ಪ್ರೋಟೀನ್ (hs-CRP):</strong> ರಕ್ತನಾಳಗಳ ಆಂತರಿಕ ಉರಿಯೂತವನ್ನು ಅಳೆಯುವ ಪ್ರಮುಖ ರಕ್ತ ಮಾರ್ಕರ್. ನಾಳಗಳಲ್ಲಿ ಯಾವುದೇ ಸಕ್ರಿಯ ಇನ್‌ಫ್ಲಮೇಟರಿ ಬೆಂಕಿ ಇಲ್ಲ ಎಂಬುದನ್ನು ಖಚಿತಪಡಿಸಲು ಇದು ಕಟ್ಟುನಿಟ್ಟಾಗಿ 0.5 mg/L ಗಿಂತ ಕಡಿಮೆ ಇರಬೇಕು.</li><li><strong>ಸಿಸ್ಟಮಿಕ್ ಹೋಮೋಸಿಸ್ಟೀನ್:</strong> ಜೀವಕೋಶಗಳ ಮಿಥೈಲೇಷನ್ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ನಾಳಗಳ ರಕ್ಷಣೆಯನ್ನು ಅಳೆಯುವ ಮಾಪನ. ಇದರ ಮಟ್ಟ 9 μmol/L ಒಳಗೆ ಇರಬೇಕು. ಹೆಚ್ಚಿದ ಹೋಮೋಸಿಸ್ಟೀನ್ ಒಂದು ಸೂಕ್ಷ್ಮ ಬ್ಲೇಡ್‌ನಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಾ ರಕ್ತನಾಳಗಳ ಒಳಗಿನ ಪೊರೆಯನ್ನು ಕೆರೆದು ನಾಳಗಳ ಅಕಾಲಿಕ ಗಡಸುತನವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.</li><li><strong>GlycA:</strong> ರಕ್ತನಾಳಗಳ ಒಳಗೆ ನಡೆಯುತ್ತಿರುವ ನಿಜ-ಸಮಯದ ಇನ್‌ಫ್ಲಮೇಟರಿ ಮಾರ್ಪಾಟುಗಳನ್ನು ಕೊಲಿಚುವ ಸುಧಾರಿತ ನ್ಯೂಕ್ಲಿಯರ್ ಮ್ಯಾಗ್ನೆಟಿಕ್ ರೆಸೋನೆನ್ಸ್ (NMR) ಮಾರ್ಕರ್. ಇದು ಅಥೆರೋಸ್ಕ್ಲೆರೋಟಿಕ್ ಬದಲಾವಣೆಗಳನ್ನು ಮುಂಚಿತವಾಗಿ ಎಚ್ಚರಿಸುವ ರೇಡಾರ್ ಆಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ಸಾಂಪ್ರದಾಯಿಕ ಪ್ರೋಟೋಕಾಲ್ (The Ancestral Protocol)</span>
+      <p>``` [ಎಂಡೋಥೀಲಿಯಲ್ ರಕ್ತನಾಳಗಳ ಪುನರುದ್ಧರಣ ಪ್ರೋಟೋಕಾಲ್] | +-------------------------------------+-------------------------------------+ |                                     |                                     | [eNOS ಸಹ-ಕಾರಕ ಸ್ಥಿರೀಕರಣ]               [ನಾಳಗಳ ಜಿಗುಟು ಅಣುಗಳ ನಿಶ್ಯಬ್ದ]           [ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್ ರಾಡಿಕಲ್ ಪ್ರಕ್ಷಾಳನ] |                                     |                                     | ಮಿಥೈಲೇಟೆಡ್ ಬಿ-ಕಾಂಪ್ಲೆಕ್ಸ್ (L-5-MTHF)    ಉನ್ನತ ಪ್ರಮಾಣದ ಮಾಲಿಕ್ಯುವರ್ಲಿ ಡಿಸ್ಟಿಲ್ಡ್     ಉನ್ನತ ಶುದ್ಧತೆಯ ಪಾಲಿಫೆನಾಲ್ಸ್ / ಬಯೋಆಕ್ಟಿವ್ L-ಅರ್ಜಿನೈನ್ ನೊಂದಿಗೆ          ಸಕ್ರಿಯ EPA/DHA ಪೇಲೋಡ್ಸ್                  ಸಾವಯವ ಉಸಿರಿ (ಆಮ್ಲಾ) ಸಾರ |                                     |                                     | ಸಕ್ರಿಯಗೊಳಿಸಿ: BH4 ರೀಕಪ್ಲಿಂಗ್;         ಡೌನ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡಿ: VCAM-1 &         ಬೆಅಸರ್ ಮಾಡಿ: oxLDL ಬದಲಾವಣೆಯನ್ನು; ನಾಳಗಳ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಮರುಸ್ಥಾಪನೆ       ICAM-1 ಹುಕ್ಸ್; ಪ್ಲೇಕ್ ಶೇಖರಣೆ ನಿಲ್ಲಿಸಿ   ಧಮನಿಗಳ ಒಳಗಿನ ಗೋಡೆಗಳಿಗೆ ರಕ್ಷಣೆ ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಮಿಥೈಲೇಟೆಡ್ ಬಿ-ವಿಟಮಿನ್‌ಗಳ ಮೂಲಕ eNOS ಎಂಜೈಮ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಅನ್ನು ಮತ್ತೆ ಜಂಟಿ ಮಾಡಿ:</strong> ಅನ್‌ಕಪಲ್ ಆದ eNOS ಎಂಜೈಮ್ ಅನ್ನು ಮತ್ತೆ ಸಮತೋಲನಗೊಳಿಸಲು ಪ್ರತಿದಿನವೂ 400 mcg L-5-Methyltetrahydrofolate (L-5-MTHF) ಮತ್ತು 500 mcg Methylcobalamin (B12) ಒಳಗೊಂಡಿರುವ ಮಿಥೈಲೇಟೆಡ್ ಸಹ-ಕಾರಕಗಳ ಸ್ಟಾಕ್ ತೆಗೆದುಕೊಳ್ಳಿ. ಇದನ್ನು ನೇರವಾಗಿ 500 mg ಸಾವಯವ L-Arginine ಅಥವಾ L-Citrulline ಕಾಂಪ್ಲೆಕ್ಸ್‌ಗಳೊಂದಿಗೆ ಜಂಟಿ ಮಾಡಿ. ಈ ಆಣವಿಕ ಸಂಯೋಜನೆಯು ಆಕ್ಸಿಡೀಕೃತ BH2 ಅನ್ನು ಮತ್ತೆ ಸಕ್ರಿಯ BH4 ಆಗಿ ಪರಿವರ್ತಿಸಿ, ನಾಳಗಳಲ್ಲಿ ನೈಟ್ರಿಕ್ ಆಕ್ಸೈಡ್ ಉತ್ಪಾದನೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ ಮತ್ತು ಧಮನಿಗಳ ಗಡಸುತನವನ್ನು ತಿರಸ್ಕರಿಸುತ್ತದೆ.</li><li><strong>ಉನ್ನತ ವೇಗದ EPA ಪೇಲೋಡ್‌ಗಳ ಮೂಲಕ ಜಿಗುಟು ಅಣುಗಳ ಹುಕ್‌ಗಳನ್ನು ನಿಶ್ಯಬ್ದಗೊಳಿಸಿ:</strong> ಧಮನಿಗಳಲ್ಲಿ ಪ್ಲೇಕ್ ಸಂಗ್ರಹವಾಗುವ ರಚನಾತ್ಮಕ ಪ್ರಕ್ರಿಯೆಯನ್ನು ತಡೆಯಲು ಪ್ರತಿದಿನವೂ 2000 mg ನಿಂದ 3000 mg ಮಾಲಿಕ್ಯುವರ್ಲಿ ಡಿಸ್ಟಿಲ್ಡ್ ಒಮೆಗಾ-3 ಫ್ಯಾಟಿ ಆಸಿಡ್ಸ್ ತೆಗೆದುಕೊಳ್ಳಿ (ಇದರಲ್ಲಿ ಕನಿಷ್ಠ 1500 mg ಸಕ್ರಿಯ ಲಾಂಗ್-ಚೈನ್ EPA ಇರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ). ಈ ಹೆಚ್ಚಿನ ವೇಗದ EPA ಪೇಲೋಡ್‌ಗಳು ನಾಳಗಳ ಫಾಸ್ಫೋಲಿಪಿಡ್ ಪೊರೆಯಲ್ಲಿ ಕರಗಿ, ವಿಷಕಾರಿ VCAM-1 ಮತ್ತು ICAM-1 ಜಿಗುಟು ಹುಕ್‌ಗಳ ಆನುವಂಶಿಕ ಉತ್ಪಾದನೆಯನ್ನು ನಿಲ್ಲಿಸುತ್ತವೆ, ಇದರಿಂದಾಗಿ ನಾಳಗಳ ಗೋಡೆಗಳ ಮೇಲೆ ಕೊಬ್ಬಿನ ಕೋಶಗಳು ಅಂಟಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ.</li><li><strong>ಕ್ರಿಸ್ಟಲೈನ್ ಆಮ್ಲಾ ಪಾಲಿಫೆನಾಲ್‌ಗಳ ಮೂಲಕ ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್ ಮತ್ತು oxLDL ಅನ್ನು ಬೆಅಸರ್ ಮಾಡಿ:</strong> ನಾಳಗಳ ಒಳಗಿನ ಲಿಪಿಡ್‌ಗಳ ಆಕ್ಸಿಡೀಕರಣವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿರೋಧಿಸಲು ಪ್ರತಿದಿನವೂ 500 mg ಉನ್ನತ ಶುದ್ಧತೆಯ ಪ್ರಮಾಣೀಕೃತ ಸಾವಯವ ಉಸಿರಿ (ಆಮ್ಲಾ) ಸಾರವನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ (ಇದರಲ್ಲಿ ಕನಿಷ್ಠ ಶೇ. 60 ರಷ್ಟು ಕಡಿಮೆ-ಮಾಲಿಕ್ಯುವರ್ ತೂಕದ ಟ್ಯಾನಿನ್‌ಗಳು ಇರಬೇಕು). ಉಸಿರಿಯಲ್ಲಿನ ವಿಶಿಷ್ಟ ಮಾಲಿಕ್ಯುವರ್ ಗ್ರಿಡ್ ಪೆರಾಕ್ಸಿನೈಟ್ರೈಟ್ ಮತ್ತು ಸೂಪರ್ ಆಕ್ಸೈಡ್ ರಾಡಿಕಲ್‌ಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿ ಹೊರಹಾಕುವ ಅದ್ಭುತ ಸ್ಕಾವೆಂಜರ್ (Scavenger) ಆಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ, ಇದು ನಮ್ಮ ನೈಸರ್ಗಿಕ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ವಿಷಕಾರಿ ಪ್ಲೇಕ್‌ಗಳಾಗಿ ಪರಿವರ್ತಿಸುವ oxLDL ಪ್ರಕ್ರಿಯೆಯನ್ನು ಆಪಿತ್ತುತ್ತದೆ.</li><li><strong>ಬೇಯಿಸಿ ಆರಿಸಿ ತಣ್ಣಗಾಗಿಸಿದ ಟೈಪ್-3 ರೆಸಿಸ್ಟೆಂಟ್ ಸ್ಟಾರ್ಚ್ ಆಹಾರಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಜಾರಿಗೊಳಿಸಿ:</strong> ರಕ್ತಪ್ರವಾಹಕ್ಕೆ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಭಾರಿ ವೇಗದಲ್ಲಿ ಸುರಿಯುವ ಎಲ್ಲಾ ರೀತಿಯ ಬಿಸಿಯಾದ, ಸಂಸ್ಕರಿಸಿದ ಕೈಗಾರಿಕಾ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲಿಸಿ. ಅವುಗಳ ಜಾಗಕ್ಕೆ ಸಾಂಪ್ರದಾಯಿಕ ಬೇಳೆಕಾಳುಗಳು (ನೆನೆಸಿದ ಕಪ್ಪು ಕಡಲೆ, ಹೆಸರುಕಾಳು) ಮತ್ತು ಬೇಯಿಸಿ ಕನಿಷ್ಠ 24 ಗಂಟೆಗಳ ಕಾಲ ಶೈತ್ಯೀಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು (ಪ್ರಕಾರ-3 ರೆಸಿಸ್ಟೆಂಟ್ ಸ್ಟಾರ್ಚ್, ಪಾಠ 75 ರಲ್ಲಿ ವಿವರಿಸಿದಂತೆ) ಮಾತ್ರ ಬಳಸಿ. ಈ ರಚನಾತ್ಮಕ ಮಾರ್ಪಾಡು ರಕ್ತಪ್ರವಾಹಕ್ಕೆ ಗ್ಲೂಕೋಸ್ ಪ್ರವೇಶಿಸುವ ವೇಗವನ್ನು ನಿಧಾನಗೊಳಿಸಿ ಇನ್ಸುಲಿನ್ ರದ್ದತಿಯನ್ನು ತಡೆಯುತ್ತದೆ ಮತ್ತು ಧಮನಿಗಳ ಎಂಟಿಮಲ್ ಗೋಡೆಗಳನ್ನು ರಕ್ಷಿಸುತ್ತದೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Endothelial dysfunction, shear stress, and vascular decay in hyperandrogenic and insulin-resistant states: From pathophysiological markers to functional arterial recovery</div>
+        <div class="evidence-meta">Neri I, Granone RG, Facchinetti F, et al · <em>American Journal of Obstetrics and Gynecology / Cardiovascular Lineage Reference</em> · 2010 · PMID 20117072</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20117072/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 8 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 8 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 8: Up To One Egg a Day Is Not Associated With Coronary or Stroke Risk</h1>
+    <p class="lesson-meta">Rong Y, Chen L, Zhu T, et al · <em>BMJ (British Medical Journal)</em> · PMID 23295181</p>
+  </header>
+
+  <blockquote class="key-quote">For decades, the egg yolk was widely treated as a cardiovascular danger because of its cholesterol content. Many people removed yolks entirely or limited eggs to a few per week. By the 2010s, large prospective cohorts tracking egg intake against actual cardiovascular events had accumulated. A landmark meta-analysis evaluating 3.1 million person-years of follow-up demonstrated that consuming up to one egg per day carries no significant cardiovascular signal in the general population. The yolk fear was based on a 1970s mechanistic guess that did not survive contact with the population data.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 What the Public Was Told</span>
+      <p>For decades, the egg yolk was widely treated as a cardiovascular danger because of its cholesterol content. Many people removed yolks entirely or limited eggs to a few per week to protect their hearts. Generations grew up in a strict "egg-white-only" era, which ultimately proved to be nutritionally costly. This widespread avoidance was driven by a 1970s mechanistic assumption rather than long-term clinical or population data.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 The Scientific Reality</span>
+      <p>In 2013, Ying Rong and a multi-institution Chinese research team led from Huazhong University of Science and Technology published a systematic review and dose-response meta-analysis in the BMJ (<em>British Medical Journal</em>). The team analyzed 17 prospective cohort studies where adults' regular egg intake was recorded and participants were followed over years to track actual coronary heart disease (CHD) and stroke events. Together, the data represented 3.1 million person-years of follow-up, documenting more than 5,800 CHD events and 4,800 stroke events.</p>
+      <p>Instead of simply comparing egg-eaters to non-eaters, the team executed a precise dose-response analysis, modeling how risk profiles adjusted across varying levels of intake. This method represents the most informative approach to uncovering specific dietary thresholds and relationships. Their findings proved that eating up to one egg per day is completely free from any association with increased risk of coronary heart disease or stroke in the general population. The pooled relative risks for both clinical endpoints were entirely neutral.</p>
+      <p>The investigators did observe a specific subgroup correlation: among cohorts of people with diabetes, higher egg intake was linked with a modest increase in CHD signal. However, this was a smaller, less robust subset finding that requires further scientific study. For the general, non-diabetic population, the population-level data did not support the legacy warning against eating whole eggs.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ The Mechanism</span>
+      <p>The traditional anti-cholesterol narrative relied on intuitive but flawed logic: cholesterol in food translated directly to cholesterol in blood, cholesterol in arteries, and eventually a heart attack. This formula omitted a foundational element of human physiology: the body produces roughly 80% of its own circulating cholesterol, and internal hepatic production is strictly regulated to maintain a stable target baseline. When dietary cholesterol intake increases, the liver compensates by synthesizing less; when dietary intake falls, the liver responds by synthesizing more. For the vast majority of healthy adults, this system successfully maintains strict relative homeostasis.</p>
+      <p>Furthermore, avoiding the yolk carries a heavy nutritional penalty. A single whole egg delivers high-quality protein (around 6 g), choline (vital for brain and liver function), B-vitamins, small amounts of vitamin D, selenium, lutein, and zeaxanthin. Because these critical micronutrients are concentrated almost entirely within the yolk, discarding it removes the most nutrient-dense part of the food. Aside from specific clinical exceptions like familial hypercholesterolaemia or true dietary hyper-responders, the modern evidence firmly supports returning whole eggs to standard dietary patterns.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ Practical Actions</span>
+      <ol class="actions-list"><li><strong>Incorporate Whole Eggs Safely:</strong> Understand that population-level evidence fully supports eating up to one whole egg per day for the general adult population.</li><li><strong>Retain the Yolk for Nutrition:</strong> Keep the yolk intact during preparation, as it contains nearly all of the egg’s vital micronutrients, including choline, vitamin D, and protective carotenoids.</li><li><strong>Prioritize Stable Cooking Methods:</strong> Prepare your eggs using stable options like boiling, poaching, scrambling, or traditional Indian preparations (such as a vegetable omelette, egg curry, or anda bhurji) cooked in modest amounts of butter or ghee.</li><li><strong>Avoid High-Heat Deep Refining:</strong> Minimize deep-frying eggs in highly refined industrial seed oils, which introduces the trans-fat and lipid oxidation concerns that actively harm blood vessels.</li><li><strong>Address Diabetic and High-Risk Subgroups:</strong> If you have been diagnosed with diabetes, have an existing lipid disorder, or have a strong family history of premature cardiovascular disease, coordinate directly with your physician to evaluate your personalized egg intake.</li><li><strong>Compensate if Following Plant-Based Diets:</strong> If you choose to avoid eggs due to cultural, religious, or personal vegetarian and vegan choices, ensure you structurally source your missing complete proteins, choline, B12, and vitamin D from other valid sources under a dietitian's guidance.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 The Evidence</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Egg consumption and risk of coronary heart disease and stroke: dose-response meta-analysis of prospective cohort studies</div>
+        <div class="evidence-meta">Rong Y, Chen L, Zhu T, et al · <em>BMJ (British Medical Journal)</em> · 2013 · PMID 23295181</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/23295181/" target="_blank" rel="noopener">Open on PubMed →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

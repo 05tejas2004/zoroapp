@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 35 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 35 · Heal From The Root</div>
+    <h1 class="lesson-title">Zinc की कमी विश्व भर में लगभग 200 करोड़ लोगों को प्रभावित करती है — प्रतिरक्षा, प्रजनन और घाव-भरने को क्षीण करती है (Prasad 2013)</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">मनुष्यों में zinc कमी को 1961 तक आधिकारिक रूप से नहीं पहचाना गया — Ananda Prasad (आनंद प्रसाद), Iran में dwarfism मरीज़ों पर काम करते हुए, उनकी विकास-समस्या zinc कमी से थी यह सिद्ध किया। पचास साल बाद, zinc कमी कितनी व्यापक है, क्या करती है, किसे जोखिम — इन सब पर यह क्षेत्र क्या सीखा? Prasad ने ख़ुद 50-साल समीक्षा लिखी।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• Zinc की कमी विश्व भर में लगभग 200 करोड़ लोगों को प्रभावित करती है — प्रतिरक्षा, प्रजनन और घाव-भरने को क्षीण करती है (Prasad 2013)</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Prasad ने zinc कमी पर 50 साल अनुसंधान कैसे संश्लेषित किया</span>
+      <p>मनुष्यों में पहचाना गया अंतिम "पारंपरिक" अत्यावश्यक सूक्ष्म-खनिज zinc ही था। सार्वजनिक जागरूकता अब भी पीछे है — पौध-प्रधान आहारों में, विशेषकर कम मिट्टी-zinc वाले क्षेत्रों में, zinc की कमी आम है, पर सामान्य देखभाल में इसकी जाँच या उपचार कम ही होता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Zinc शरीर में कितने कामों में भाग लेता है — क्यों ज़रूरी</span>
+      <p>मनुष्यों में zinc की कमी को औपचारिक रूप से 1961 तक नहीं पहचाना गया था, जब Ananda Prasad (आनंद प्रसाद) ने ईरानी बौनेपन (dwarfism) के रोगियों के साथ काम करते हुए दिखाया कि उनकी वृद्धि-विफलता zinc की कमी के कारण थी। पचास वर्ष बाद, 2013 में स्वयं Prasad ने Advances in Nutrition में एक पुनरावलोकन (retrospective) प्रकाशित किया, जिसमें इस क्षेत्र की सीख समेटी गई — यह भी कि विश्व भर में लगभग 200 करोड़ लोगों में zinc की कमी या अपर्याप्तता है, और zinc हर अंग-तंत्र में फैले 300+ enzymes के लिए आवश्यक है। Prasad ने दशकों के शोध को समेटते हुए zinc-कमी के व्यापक परिणाम दिखाए — क्षीण प्रतिरक्षा (घटा हुआ T-cell कार्य, कमज़ोर टीका-प्रतिक्रिया), धीमा घाव-भरना, घटी हुई शुक्राणु-संख्या और गतिशीलता, बच्चों में वृद्धि-विफलता, स्वाद और गंध की क्षीणता, insulin-संकेतन का दोष, और क्षीण antioxidant रक्षा। सबसे अधिक व्यापकता उन कम-आय वाले देशों में है जहाँ मुख्यतः पौध-आधारित आहार हैं, क्योंकि पादप zinc-स्रोतों में phytates होते हैं जो अवशोषण को रोकते हैं। भारत और दक्षिण एशिया विशेष रूप से प्रभावित हैं — शाकाहारी आहार-पद्धतियों के कारण और इसलिए भी कि मिट्टी की zinc-क्षीणता फ़सल की मात्रा को प्रभावित करती है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Zinc कहाँ मिलता है — कद्दू के बीज, मांस, दालें</span>
+      <p>zinc की स्थिति को आमतौर पर जितना मिलता है, उससे अधिक clinical और सार्वजनिक-स्वास्थ्य ध्यान मिलना चाहिए। शाकाहारी और vegan आहार, बढ़ती उम्र, गर्भावस्था और स्तनपान, पुरानी GI स्थितियाँ, और कुछ दवाइयाँ (PPIs) — सब जोखिम बढ़ाते हैं। पादप-भोजन को भिगोना और fermenting (इडली, दोसा, fermented दालें) phytate को घटाकर अवशोषण को बेहतर करता है — पारंपरिक तैयारी-विधियाँ कुछ हद तक ठीक इसी कारण विकसित हुईं। विशिष्ट चिंताओं (बार-बार संक्रमण, प्रजनन-समस्याएँ, धीमा घाव-भरना) के लिए, चिकित्सक के साथ serum या RBC zinc की जाँच कराना उचित है।</p>
+      <ul><li>zinc-समृद्ध भोजन शामिल कीजिए — कद्दू के बीज, तिल, काजू, साबुत दालें (चना, राजमा), साबुत अनाज। पशु-स्रोत (अंडे, डेयरी, मांस, मछली) अधिक जैव-उपलब्ध (bioavailable) हैं।</li><li>शाकाहारियों और vegan लोगों के लिए, पारंपरिक तैयारी-विधियाँ अपनाइए: दालें भिगोइए, इडली/दोसा का घोल fermenting कीजिए। ये phytate को घटाकर zinc-अवशोषण को बेहतर करते हैं।</li><li>विशिष्ट चिंताओं (बार-बार संक्रमण, प्रजनन-समस्याएँ, लगातार त्वचा या बाल की समस्याएँ) के लिए, जाँच पर चिकित्सक से चर्चा कीजिए। अधिक-मात्रा स्व-पूरकता से बचिए — >50 mg/day लगातार लेने से copper की कमी हो सकती है। रुचि हो तो Prasad 2013 के मूल पत्र को PubMed पर पढ़िए।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• यह शोध-पत्र पढ़ें</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/23493534/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

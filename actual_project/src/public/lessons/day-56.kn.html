@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 56 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 56 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 56: ಭಾರತದಲ್ಲಿ ವಿಟಮಿನ್ D ಸಾಂಕ್ರಾಮಿಕ — ಸಮೃದ್ಧ ಬಿಸಿಲಿದ್ದರೂ ಉಪ-ಉಷ್ಣವಲಯದ ದೇಶದ ಶೇ. 70-90 ರಷ್ಟು ಜನಸಂಖ್ಯೆ ತೀವ್ರ ಕೊರತೆ ಎದುರಿಸುತ್ತಿರುವುದು ಹೇಗೆ?</h1>
+    <p class="lesson-meta">Aparna P, Muthathal S, Nongkynrih B, Gupta SK · <em>Journal of Family Medicine and Primary Care</em> · PMID 29915743</p>
+  </header>
+
+  <blockquote class="key-quote">ಭಾರತದಲ್ಲಿ ಹೇರಳವಾಗಿ ಸೂರ್ಯನ ಬೆಳಕು ಸಿಗುವುದರಿಂದ ದೇಶದ ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ವಿಟಮಿನ್ D ನೈಸರ್ಗಿಕವಾಗಿಯೇ ಲಭ್ಯವಿರುತ್ತದೆ ಎಂದು ಸಾಂಪ್ರದಾಯಿಕ ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ವಿಭಾಗಗಳು ಭಾವಿಸಿದ್ದವು. ಆದಾಗ್ಯೂ, ದೇಶವ್ಯಾಪ್ತಿ ಎಪಿಡೆಮಿಯೋಲಾಜಿಕಲ್ ಸಮೀಕ್ಷೆಗಳನ್ನು ನಡೆಸಿದಾಗ ಒಂದು ಆಘಾತಕಾರಿ ಮಾದರಿ ಬದಲಾವಣೆ ಸಂಭವಿಸಿತು. <em>Journal of Family Medicine and Primary Care</em> ನಿಯತಕಾಲಿಕೆಯಲ್ಲಿ ಅಪರ್ಣ ಮತ್ತು ತಂಡದವರು ಪ್ರಕಟಿಸಿದ ಸಮಗ್ರ ವಿಮರ್ಶೆಯು, ಭಾರತದ ಎಲ್ಲಾ ಭೌಗೋಳಿಕ ಪ್ರದೇಶಗಳಲ್ಲಿ ಶೇ. 70-90 ರಷ್ಟು ಭಾರತೀಯರು ತೀವ್ರವಾದ ವಿಟಮಿನ್ D ಕೊರತೆಯಿಂದ ಬಳಲುತ್ತಿದ್ದಾರೆ ಎಂಬುದನ್ನು ದಾಖಲಿಸಿದೆ. ಗಾಢವಾದ ಚರ್ಮದ ಬಣ್ಣ (ಮೆಲನಿನ್), ಜಡ ಒಳಗಿನ (ಇಂಡೋರ್) ಜೀವನಶೈಲಿ, ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಪುಗಳ ಪದ್ಧತಿ, ಯುಬಿವಿ (UVB) ಕಿರಣಗಳನ್ನು ತಡೆಯುವ ವಾಯು ಮಾಲಿನ್ಯ ಮತ್ತು ಆಹಾರದಲ್ಲಿ ಸರಿಯಾದ ವಿಟಮಿನ್ D ಮೂಲಗಳು ಇಲ್ಲದಿರುವುದು ಈ ತೀವ್ರ ಹಾರ್ಮೋನ್ ಬಿಕ್ಕಟ್ಟಿಗೆ ಮುಖ್ಯ ಕಾರಣಗಳಾಗಿವೆ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಭಾರತವು ಉಷ್ಣವಲಯದ ದೇಶವಾಗಿರುವುದರಿಂದ, ಬಿಸಿಲಿನಲ್ಲಿ ಸ್ವಲ್ಪ ಸಮಯ ಓಡಾಡಿದರೆ ಅಥವಾ ದೈನಂದಿನ ಮನೆಗೆಲಸಗಳನ್ನು ಮಾಡಿದರೆ ವಿಟಮಿನ್ D ದೇಹಕ್ಕೆ ದಾನಾಗಿಯೇ ಸಿಗುತ್ತದೆ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಕಲಿಸಲಾಗಿತ್ತು. ಮುಖ್ಯವಾಹಿನಿಯ ವೈದ್ಯಕೀಯ ಪ್ರಯೋಗಾಲಯಗಳು ಮತ್ತು ಹಳೆಯ ಉಲ್ಲೇಖದ ಶ್ರೇಣಿಗಳು ರಕ್ತದಲ್ಲಿ ವಿಟಮಿನ್ D ಮಟ್ಟ 20-30 ng/mL ಇದ್ದರೆ ಸಾಕು, ಅದು ಆರೋಗ್ಯಕರ ಮತ್ತು "ಸಾಮಾನ್ಯ" (Normal) ಎಂದು ರೋಗಿಗಳಿಗೆ ಭರವಸೆ ನೀಡಿದ್ದವು. ನಮ್ಮ ಪೂರ್ವಜರ ಸಾಂಪ್ರದಾಯಿಕ ಆಹಾರ ಶೈಲಿ ಮತ್ತು ಭಾರತದ ಭೌಗೋಳಿಕ ಸ್ಥಿತಿಯಿಂದಾಗಿ ನಮಗೆ ಯಾವುದೇ ಹೆಚ್ಚುವರಿ ವಿಟಮಿನ್ D ಸಪ್ಲಿಮೆಂಟ್‌ಗಳ ಅಗತ್ಯವಿಲ್ಲ ಎಂದು ಬಿಂಬಿಸಲಾಗಿತ್ತು. ಆದರೆ, ಆಧುನಿಕ ನಗರೀಕರಣ ಮತ್ತು ಕೈಗಾರಿಕಾ ಹೊಗೆಯಿಂದಾಗಿ ಭೂಮಿಯನ್ನು ತಲುಪುವ ಸೂರ್ಯನ ಬೆಳಕಿನಲ್ಲಿ ರೋಗನಿರೋಧಕ ಶಕ್ತಿಯನ್ನು ಹೆಚ್ಚಿಸುವ ನಿರ್ದಿಷ್ಟ ಕಿರಣಗಳು ನಾಶವಾಗುತ್ತಿವೆ ಮತ್ತು ನಮ್ಮ ಜೀವಕೋಶಗಳು ವಿಟಮಿನ್ D ಹಸಿವಿನಿಂದ ಬಳಲುತ್ತಿವೆ ಎಂಬ ಶಾರೀರಿಕ ಸತ್ಯದ ಬಗ್ಗೆ ಅವರನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಕುರುಡರನ್ನಾಗಿ ಮಾಡಲಾಗಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2018 ರಲ್ಲಿ, <em>Journal of Family Medicine and Primary Care</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಖಚಿತವಾದ ಸಾಂಕ್ರಾಮಿಕ ರೋಗಶಾಸ್ತ್ರ ವಿಮರ್ಶೆ ಮತ್ತು ದೇಶವ್ಯಾಪ್ತಿ ಮೆಟಾ-ವಿಶ್ಲೇಷಣೆಯು, ಸಮೃದ್ಧ ಸೂರ್ಯನ ಬೆಳಕಿದ್ದರೂ ಭಾರತೀಯರಲ್ಲಿ ವ್ಯಾಪಕವಾಗಿರುವ ವಿಟಮಿನ್ D ಕೊರತೆಯ ಹಿಂದೆ ಇರುವ ನಿಖರವಾದ ಆಣವಿಕ ಮತ್ತು ಶಾರೀರಿಕ ಯಾಂತ್ರಿಕತೆಯನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು, ಇದನ್ನು ಕ್ಲಿನಿಕಲ್ ಆಗಿ <strong>ಉಷ್ಣವಲಯದ ವಿಟಮಿನ್ D ವಿರೋಧಾಭಾಸ ಮತ್ತು ಅಂತರ್ಜಾತ ಹಾರ್ಮೋನ್ ಸಂಶ್ಲೇಷಣೆಯ ಪತನ (Tropical Vitamin D Paradox and Endocrine Synthesis Failure)</strong> ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ಈ ಅಧ್ಯಯನವು ಭಾರತೀಯ ಚರ್ಮದ ರಚನೆ ಮತ್ತು ಆಧುನಿಕ ಪರಿಸರದ ಮಾಲಿನ್ಯವು ಒಟ್ಟಾಗಿ ದೇಹದ ಅತ್ಯಂತ ಪ್ರಮುಖ ಜೀವಕೋಶದ ಹಾರ್ಮೋನ್ ಕಾರ್ಖಾನೆಯನ್ನು ಹೇಗೆ ಪಾರ್ಶ್ವವಾಯುವಿಗೆ ತಳ್ಳುತ್ತಿದೆ ಎಂಬುದನ್ನು ವಿಶ್ಲೇಷಿಸಿತು.</p>
+      <p>ಈ ಅಧ್ಯಯನದ ಡೇಟಾವು ಸಾಂಪ್ರದಾಯಿಕ ಭೌಗೋಳಿಕ ನಂಬಿಕೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಧ್ವಂಸಗೊಳಿಸುವ ಅತ್ಯಂತ ಆತಂಕಕಾರಿ ಅಂತಃಸ್ರಾವಕ ದೌರ್ಬಲ್ಯವನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು. ವಿಟಮಿನ್ D ಎಂಬುದು ಕೇವಲ ಮೂಳೆಯ ಸಾಂದ್ರತೆಯನ್ನು ಕಾಪಾಡುವ ಒಂದು ಸಾಮಾನ್ಯ ಪೌಷ್ಟಿಕಾಂಶವಲ್ಲ; ಅದು ಮಾನವನ ಚಯಾಪಚಯ ಮತ್ತು ರೋಗನಿರೋಧಕ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ 2,000 ಕ್ಕೂ ಹೆಚ್ಚು ವಿಶಿಷ್ಟ ಜೀನ್‌ಗಳನ್ನು ನೇರವಾಗಿ ನಿಯಂತ್ರಿಸುವ ಒಂದು ಶಕ್ತಿಶಾಲಿ <strong>ಸೆಕೋಸ್ಟೆರಾಯ್ಡ್ ಹಾರ್ಮೋನ್ (Secosteroid Hormone)</strong> ಆಗಿದೆ. ನಮ್ಮ ದೇಹವು ಈ ಹಾರ್ಮೋನ್‌ನಿಂದ ವಂಚಿತವಾದಾಗ, ಅದು ಸ್ವಯಂ-ಆಕ್ರಮಣಕಾರಿ ರೋಗನಿರೋಧಕ ಬೆಂಕಿ ಮತ್ತು ಸ್ಥಳೀಯ ಇನ್ಸುಲಿನ್ ಮರಗಟ್ಟುವಿಕೆಯ ವಿರುದ್ಧ ತನ್ನ ಪ್ರಾಥಮಿಕ ಆನುವಂಶಿಕ ಕವಚವನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ—ಇದು ಇಡೀ ವ್ಯವಸ್ಥೆಯನ್ನು ಪ್ರಗತಿಪರ ಚಯಾಪಚಯ ಕುಸಿತದ ಸ್ಥಿತಿಗೆ ತಳ್ಳುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಗಾಢವಾದ ಚರ್ಮದ ಬಣ್ಣ ಮತ್ತು ಆಧುನಿಕ ಕೈಗಾರಿಕಾ ಅಡೆತಡೆಗಳು ವಿಟಮಿನ್ D ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಸ್ತಂಭನಗೊಳಿಸುವ ಪ್ರಕ್ರಿಯೆಗಳು ಅತ್ಯಂತ ನಿರ್ದಿಷ್ಟವಾಗಿವೆ:</p>
+      <ul><li><strong>ಮೆಲನಿನ್ ಹಸ್ತಕ್ಷೇಪದ ಫಿಲ್ಟರ್ ಮತ್ತು UVB ಕ್ಷೀಣತೆ:</strong> ಭಾರತೀಯ ಉಪಖಂಡದ ಜನರ ಚರ್ಮದಲ್ಲಿ ವಿಕಾಸದ ನಿಯಮದಂತೆ <strong>ಮೆಲನಿನ್ (Melanin)</strong> ವರ್ಣದ್ರವ್ಯವು ದಟ್ಟವಾಗಿರುತ್ತದೆ. ಮೆಲನಿನ್ ಸೂರ್ಯನ ಹಾನಿಕಾರಕ ಕಿರಣಗಳಿಂದ ಚರ್ಮದ ಡಿಎನ್‌ಎ ಅನ್ನು ರಕ್ಷಿಸಲು ಅತ್ಯಂತ ಸಹಕಾರಿಯಾಗಿದ್ದರೂ, ಅದು ವಿಟಮಿನ್ D ಸಂಶ್ಲೇಷಣೆಗೆ ಬೇಕಾದ ಅತ್ಯಂತ ಕಿರಿದಾದ <strong>ಯುಬಿವಿ ವಿಕಿರಣವನ್ನು (UVB - 290–315 nm)</strong> ಹೀರಿಕೊಂಡು ಚರ್ಮದ ಒಳಪದರಕ್ಕೆ ಹೋಗದಂತೆ ತಡೆಯುವ ಆಕ್ರಮಣಕಾರಿ ಭೌತಿಕ ಕವಚವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಪರಿಣಾಮವಾಗಿ, ಬಿಳಿ ಚರ್ಮದ ಜನರಿಗೆ ಹೋಲಿಸಿದರೆ ಭಾರತೀಯರು ಅದೇ ಪ್ರಮಾಣದ ಹಾರ್ಮೋನ್ ನಿಧಿಯನ್ನು ತಯಾರಿಸಲು <strong>5 ರಿಂದ 10 ಪಟ್ಟು ಹೆಚ್ಚು ಸಮಯ ಸತತವಾಗಿ ಬಿಸಿಲಿಗೆ ಒಡ್ಡಿಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ</strong>.</li><li><strong>ವಾತಾವರಣದ ಹೊಗೆ ಕವಚ ಮತ್ತು ಫೋಟೋಕೆಮಿಕಲ್ ನಿಷ್ಕ್ರಿಯತೆ:</strong> ಆಧುನಿಕ ನಗರಗಳ ವಾಯು ಮಾಲಿನ್ಯ—ವಿಶೇಷವಾಗಿ ಸೂಕ್ಷ್ಮ ಕಣಗಳು (PM2.5), ಸಾರಜನಕ ಡೈಆಕ್ಸೈಡ್ ($NO_2$), ಮತ್ತು ಟ್ರೋಪೋಸ್ಫೆರಿಕ್ ಓಜೋನ್‌ನ ಅತಿಯಾದ ವಾತಾವರಣದ ಸಾಂದ್ರತೆಯು—ನಗರಗಳ ಆಕಾಶದ ಮೇಲೆ ಒಂದು ಕಠಿಣ ರಾಸಾಯನಿಕ ಫಿಲ್ಟರ್‌ನಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಈ ಕೈಗಾರಿಕಾ ಕಣಗಳು ಸೂರ್ಯನ ಕಿರಣಗಳು ಚರ್ಮವನ್ನು ತಲುಪುವ ಮೊದಲೇ ಯುಬಿವಿ ಫೋಟಾನ್‌ಗಳನ್ನು ಆಯ್ದವಾಗಿ ಹೀರಿಕೊಂಡು ಚದುರಿಸುತ್ತವೆ, ಇದರಿಂದಾಗಿ ಮಧ್ಯಾಹ್ನದ ಉರಿಬಿಸಿಲು ಸಹ ಚರ್ಮದಲ್ಲಿ 7-ಡಿಹೈಡ್ರೋಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಪ್ರಿ-ವಿಟಮಿನ್ D3 ಆಗಿ ಪರಿವರ್ತಿಸಲು ಸಂಪೂರ್ಣವಾಗಿ ನಿಷ್ಪ್ರಯೋಜಕವಾಗುತ್ತದೆ.</li><li><strong>ಕೋಶ ಆಧಾರಿತ ವಿಟಮಿನ್ D ರಿಸೆಪ್ಟರ್‌ಗಳ (VDR) ಆನುವಂಶಿಕ ಮರಗಟ್ಟುವಿಕೆ:</strong> ದೀರ್ಘಕಾಲದ ವ್ಯವಸ್ಥಿತ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು ಸಕ್ಕರೆಯ ಏರಿಳಿತಗಳು ಕঙ্কালের ಸ್ನಾಯು, ಪ್ಯಾಂಕ್ರಿಯಾಟಿಕ್ ಬೀಟಾ-ಕೋಶಗಳು ಮತ್ತು ರೋಗನಿರೋಧಕ ಲೈನ್‌ಗಳ ಒಳಗೆ <strong>ವಿಟಮಿನ್ D ರಿಸೆಪ್ಟರ್ (VDR)</strong> ಗಳ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಮರಗಟ್ಟಾಗಿಸುತ್ತವೆ ಮತ್ತು ಡೌನ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡುತ್ತವೆ. ರಕ್ತಪರಿಚಲನೆಯಲ್ಲಿ ಹಾರ್ಮೋನ್ ಇನ್‌ಪುಟ್ ಕೊರತೆಯಿಂದಾಗಿ, ಜೀವಕೋಶಗಳು ತಮ್ಮ ಸ್ವಯಂಚಾಲಿತ ಉರಿಯೂತ-ವಿರೋಧಿ ಮತ್ತು ಗ್ಲೂಕೋಸ್-ಸಂವೇದನಾ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ರನ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ, ಇದು ಇಡೀ ಚೌಕಟ್ಟನ್ನು ಚಯಾಪಚಯ ದಿಗ್ಬಂಧನದಲ್ಲಿ ಲಾಕ್ ಮಾಡುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಲಕ್ಷಾಂತರ ಜನರಲ್ಲಿ ಉಂಟಾಗಿರುವ ಈ ಅಜ್ಞಾತ, ಮೌನ ಹಾರ್ಮೋನ್ ಪತನಕ್ಕೆ ಸಂಪೂರ್ಣ ಮೂಲ ಕಾರಣವೆಂದರೆ ಆಧುನಿಕ ಇಂಟರ್ನಲ್-ಬೌಂಡ್, ಅಲ್ಟ್ರಾ-ಸ್ಟೆರೈಲ್ ಕೈಗಾರಿಕಾ ಜೀವನಶೈಲಿಯಾಗಿದೆ. ಇದು ಪರಿಸರದ ಕಠಿಣ ಅಡೆತಡೆಗಳೊಂದಿಗೆ ಸೇರಿ ಮಾನವನ ಚರ್ಮ ಮತ್ತು ಸೌರಶಕ್ತಿಯ ನಡುವಿನ ಸಾಂಪ್ರದಾಯಿಕ ಸಂಬಂಧವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಕತ್ತರಿಸಿ ಹಾಕಿದೆ.</p>
+      <ul><li><strong>ಆಟೋಇಮ್ಯೂನ್ ಸರಣಿ ಬೆಂಕಿ:</strong> ಜೀವಕೋಶದ VDR ಲೈನ್‌ಗಳು ತಮ್ಮ ಮೂಲ ಸೆಕೋಸ್ಟೆರಾಯ್ಡ್ ಲಿಗ್ಯಾಂಡ್‌ನಿಂದ ವಂಚಿತವಾದಾಗ, ರೋಗನಿರೋಧಕ ವ್ಯವಸ್ಥೆಯು ತನ್ನ ಮಾಸ್ಟರ್ ನಿಯಂತ್ರಕ ಬ್ರೇಕ್‌ಗಳನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ. ಇದು ನೇರವಾಗಿ ಆಕ್ರಮಣಕಾರಿ Th17 ಕೊಲೆಗಾರ ಕೋಶಗಳ ಅತಿಯಾದ ಬೆಳವಣಿಗೆಯನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ ಮತ್ತು ರಕ್ಷಣಾತ್ಮಕ ನಿಯಂತ್ರಕ ಟಿ-ಕೋಶಗಳನ್ನು (<strong>Tregs</strong>) ಸಂಪೂರ್ಣವಾಗಿ ಪಾರ್ಶ್ವವಾಯುವಿಗೆ ತಳ್ಳುತ್ತದೆ. ಇದು ದೀರ್ಘಕಾಲದ ಆಟೋಇಮ್ಯೂನ್ ಬೆಂಕಿ, ಥೈರಾಯ್ಡ್ ಮತ್ತು ಕೀಲುಗಳ ಕ್ಷಿಪ್ರ ವಿನಾಶಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ.</li><li><strong>ಪ್ರಮಾಣಿತ ಲ್ಯಾಬ್ ಶ್ರೇಣಿಯ ಕುರುಡುತನ:</strong> ವಾಣಿಜ್ಯ ರೋಗನಿರ್ಣಯದ ಪ್ರಯೋಗಾಲಯಗಳು ಕೇವಲ ರಿಕೆಟ್ಸ್‌ನಂತಹ ಮೂಳೆಯ ಕಾಯಿಲೆಗಳನ್ನು ತಡೆಯಲು ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ಹಳೆಯ, ಕಡಿಮೆ-ಮಿತಿಯ ಉಲ್ಲೇಖಗಳನ್ನು ಬಳಸುವುದರಿಂದ, ಆರಂಭಿಕ ಹಂತದ ಚಯಾಪಚಯ ಮತ್ತು ರೋಗನಿರೋಧಕ ಕುಸಿತವು ದಶಕಗಳವರೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಪತ್ತೆಯಾಗದೆ ಉಳಿಯುತ್ತದೆ. ಆಣವಿಕ ಅಂತಃಸ್ರಾವಶಾಸ್ತ್ರದ ಮಾದರಿಗಳ ಪ್ರಕಾರ, <strong>ದೀರ್ಘಕಾಲದ NF-κB ಉರಿಯೂತದ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ಬಲವಂತವಾಗಿ ಹತ್ತಿಕ್ಕಲು ಮತ್ತು ಇನ್ಸುಲಿನ್ ರಿಸೆಪ್ಟರ್ ಸಂವೇದನೆಯನ್ನು ಗರಿಷ್ಠಗೊಳಿಸಲು, ರಕ್ತದಲ್ಲಿ 25-ಹೈಡ್ರಾಕ್ಸಿವಿಟಮಿನ್ D [25(OH)D] ಮಟ್ಟವನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ 60-80 ng/mL ನ ಉನ್ನತ-ವೈದ್ಯಕೀಯ ಮಿತಿಯೊಳಗೆ ಕಾಯ್ದುಕೊಳ್ಳಬೇಕು</strong>.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ರಕ್ತದಲ್ಲಿ ವಿಟಮಿನ್ D ಹಾರ್ಮೋನ್ ಮಟ್ಟವನ್ನು ಒಂದು ಅತ್ಯುತ್ತಮ ಥೆರಪ್ಯೂಟಿಕ್ ಬೇಸ್‌ಲೈನ್‌ಗೆ ತರದ ಹೊರತು ನೀವು ನೈಜ ಹಾರ್ಮೋನ್‌ಗಳ ಸಮತೋಲನ, ಆಳವಾದ ಚಯಾಪಚಯ ಪುನರುಜ್ಜೀವನ ಅಥವಾ ಸಂಪೂರ್ಣ ರೋಗನಿರೋಧಕ ರಕ್ಷಣೆಯನ್ನು ಸಾಧಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬ ಖಚಿತ ಜೈವಿಕ ಪುರಾವೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ನಿಮ್ಮ ಜೀವಕೋಶಗಳು ಹಾರ್ಮೋನ್ ಶೂನ್ಯತೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡಲು ನಿರ್ಮಿಸಲ್ಪಟ್ಟ ಸ್ವತಂತ್ರ ಘಟಕಗಳಲ್ಲ; ಅವು ತಮ್ಮ ಆಂತರಿಕ ಸ್ವಯಂ-ಶುದ್ಧೀಕರಣ ಮತ್ತು ಮರುಬಳಕೆಯ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ರನ್ ಮಾಡಲು ಈ ಸೌರ-ವ್ಯುತ್ಪನ್ನ ಕೀಲಿಯ ನಿರಂತರ ಉಪಸ್ಥಿತಿಯನ್ನು ಬಯಸುತ್ತವೆ. ನೀವು ಒಂದು ಬಂಜೆ ಇಂಡೋರ್ ಮರುಭೂಮಿಯೊಳಗೆ ಸಿಲುಕಿಕೊಂಡಿರುವಾಗ ಸಾಂಪ್ರದಾಯಿಕ ಭೌಗೋಳಿಕ ಪುರಾಣಗಳ ಮೇಲೆ ನಂಬಿಕೆ ಇಟ್ಟರೆ, ನೀವು ನಿಮ್ಮ ರಕ್ತನಾಳಗಳ ಹೆದ್ದಾರಿ ಮತ್ತು ಚಯಾಪಚಯ ದ್ವಾರಗಳನ್ನು ಕೈಗಾರಿಕಾ ತುಕ್ಕಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಒಡ್ಡುತ್ತೀರಿ. ನೈಜ ಜೀವಕೋಶದ ಉಳಿವಿಗಾಗಿ ನಾವು ಈ ವೈದ್ಯಕೀಯ ಹಾರ್ಮೋನ್ ವಾಲ್ಟ್ ಅನ್ನು ಗರಿಷ್ಠಗೊಳಿಸುವುದು ಅಗತ್ಯವಾಗಿದೆ. ನಮ್ಮ ಗ್ಲೂಕೋಸ್ ಕರ್ವ್ ಅನ್ನು ಸ್ಥಿರವಾಗಿಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ, ಪರಿಸರದ ಬ್ಲಾಕ್‌ಗಳನ್ನು ಸರಿಪಡಿಸುವುದರ ಮೂಲಕ ಮತ್ತು ನಮ್ಮ ರಕ್ತದ ಮಟ್ಟವನ್ನು ಇಷ್ಟವಾದ ವೈದ್ಯಕೀಯ ವಲಯಕ್ಕೆ ಕೊಂಡೊಯ್ಯಲು ಲಕ್ಷಿತ ಸಪ್ಲಿಮೆಂಟ್‌ಗಳನ್ನು ಬಳಸುವುದರ ಮೂಲಕ, ನಾವು ನಮ್ಮ VDR ಮಾರ್ಗಗಳನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡುತ್ತೇವೆ, ಆಟೋಇಮ್ಯೂನ್ ಕ್ರಾಸ್‌ಫೈರ್ ಅನ್ನು ಶಾಂತಗೊಳಿಸುತ್ತೇವೆ ಮತ್ತು ಜೀವನ ಪೂರ್ತಿ ಒಂದು ಬಲವಾದ ಜೈವಿಕ ಚೌಕಟ್ಟನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಲಕ್ಷಿತ, ಉನ್ನತ ಡೋಸೇಜ್ ವಿಟಮಿನ್ D3 (Cholecalciferol) ಥೆರಪಿಯನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸಿ:</strong> ಭಾರತದ ಇಂದಿನ ಪರಿಸರದಲ್ಲಿ ಕೇವಲ ಬಿಸಿಲಿನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿ ತೀವ್ರ ಕೊರತೆಯನ್ನು ಸರಿಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಿಮ್ಮ ಬೇಸ್‌ಲೈನ್ ಕೊರತೆಯನ್ನು ಆಧರಿಸಿ ವೈದ್ಯರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ 8 ರಿಂದ 12 ವಾರಗಳವರೆಗೆ ವಾರಕ್ಕೊಮ್ಮೆ ಮೌಖಿಕ <strong>60,000 IU ವಿಟಮಿನ್ D3</strong> ಅನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ, ಆ ಬಳಿಕ ನಿಮ್ಮ ಆಂತರಿಕ ಚಯಾಪಚಯ ಕವಚಗಳನ್ನು ಕಾಯ್ದುಕೊಳ್ಳಲು ಸ್ವಚ್ಛವಾದ, ತೈಲ-ಆಧಾರಿತ ಚೋಲಿಕಾಲ್ಸಿಫೆರಾಲ್‌ನ <strong>5,000-10,000 IU</strong> ನ ದೈನಂದಿನ ನಿರ್ವಹಣಾ ಪ್ರಮಾಣವನ್ನು ಮುಂದುವರಿಸಿ.</li><li><strong>ರಕ್ತನಾಳಗಳ ತುಕ್ಕುಹಿಡಿಯುವಿಕೆಯನ್ನು (Vascular Rust) ತಡೆಯಲು ವಿಟಮಿನ್ K2 (MK-7) ಮತ್ತು ಮೆಗ್ನೀಸಿಯಮ್‌ನೊಂದಿಗೆ ಕಡ್ಡಾಯವಾಗಿ ಜೋಡಿಸಿ:</strong> ವಿಟಮಿನ್ D3 ಅನ್ನು ಎಂದಿಗೂ ಒಂಟಿಯಾಗಿ ಸೇವಿಸಬೇಡಿ. ಪ್ರತಿಯೊಂದು ಡೋಸ್ ಅನ್ನು ಕಡ್ಡಾಯವಾಗಿ <strong>180-200 mcg ವಿಟಮಿನ್ K2 (as MK-7)</strong> ಮತ್ತು <strong>400 mg ಅತ್ಯಂತ ಜೈವಿಕ-ಲಭ್ಯವಿರುವ ಮೆಗ್ನೀಸಿಯಮ್ ಗ್ಲೈಸಿನೇಟ್</strong> ನೊಂದಿಗೆ ಜೋಡಿಸಲಾಗಿದೆಯೇ ಎಂಬುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಮೆಗ್ನೀಸಿಯಮ್ ಯಕೃತ್ತು ಮತ್ತು ಮೂತ್ರಪಿಂಡಗಳಲ್ಲಿ ವಿಟಮಿನ್ D ನ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಗೆ ಅಗತ್ಯವಾದ ಕೋ-ಫ್ಯಾಕ್ಟರ್ ಆಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ, ಆದರೆ ವಿಟಮಿನ್ K2 ರಕ್ತದಲ್ಲಿನ ಕ್ಯಾಲ್ಸಿಯಂ ಅನ್ನು ರಕ್ತನಾಳಗಳ ಗೋಡೆಗಳಿಂದ ದೂರ ತಳ್ಳಿ ನೇರವಾಗಿ ಮೂಳೆಯ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಒಳಗೆ ಸುರಕ್ಷಿತವಾಗಿ ಸಾಗಿಸುವ ಜೈವಿಕ ಸಂಚಾರ ನಿಯಂತ್ರಕವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ.</li><li><strong>60-80 ng/mL ನ ಉನ್ನತ-ವೈದ್ಯಕೀಯ ಲ್ಯಾಬ್ ಗುರಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ ಮತ್ತು ಸುರಕ್ಷಿತಗೊಳಿಸಿ:</strong> 30 ng/mL ನ ಸಾಮಾನ್ಯ ಲ್ಯಾಬ್ ಬೇಸ್‌ಲೈನ್‌ನೊಂದಿಗೆ ತೃಪ್ತಿಪಡಬೇಡಿ. ನಿಖರವಾದ ಪ್ರಯೋಗಾಲಯದ ಫಲಿತಾಂಶಗಳ ಮೂಲಕ ನಿಯಮಿತವಾಗಿ ನಿಮ್ಮ ಸೀರಮ್ <strong>25-ಹೈಡ್ರಾಕ್ಸಿ ವಿಟಮಿನ್ D [25(OH)D]</strong> ಮಟ್ಟವನ್ನು ಅಳೆಯಿರಿ, ನಿಮ್ಮ ದೈನಂದಿನ ಪ್ರೋಟೋಕಾಲ್ ಅನ್ನು ನಿಮ್ಮ ಮೌಲ್ಯಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ <strong>60-80 ng/mL</strong> ನ ಅತ್ಯುತ್ತಮ ವೈದ್ಯಕೀಯ ವಿಂಡೋದಲ್ಲಿ ಲಾಕ್ ಮಾಡಲು ಹೊಂದಿಸಿ—ಇದು ಪರಮಾಣು <strong>NF-κB</strong> ಮಾರ್ಗವನ್ನು ಶಾಂತಗೊಳಿಸಲು ಮತ್ತು ಇನ್ಸುಲಿನ್ ಸಂವೇದನೆಯನ್ನು ಗರಿಷ್ಠಗೊಳಿಸಲು ಅಗತ್ಯವಿರುವ ನಿಖರವಾದ ಆಣವಿಕ ಮಿತಿಯಾಗಿದೆ.</li><li><strong>ನಿಮ್ಮ ದಿನದ ಅತ್ಯಂತ ಹೆವಿ, ಕೊಬ್ಬು-ದಟ್ಟವಾದ ಆಹಾರದೊಂದಿಗೆ ಹಾರ್ಮೋನ್ ಸೇವನೆಯನ್ನು ಸಿಂಕ್ರೊನೈಸ್ ಮಾಡಿ:</strong> ವಿಟಮಿನ್ D3 ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಕೊಬ್ಬಿನಲ್ಲಿ ಕರಗುವ (ಲಿಪೊಫಿಲಿಕ್) ಪ್ರವೃತ್ತಿ ಹೊಂದಿರುವುದರಿಂದ, ನಿಮ್ಮ ಸಪ್ಲಿಮೆಂಟ್ ಅನ್ನು ಎಂದಿಗೂ ಬರಿ ನೀರಿನೊಂದಿಗೆ ಅಥವಾ ಖಾಲಿ ಹೊಟ್ಟೆಯಲ್ಲಿ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ. ಡೋಸ್ ಅನ್ನು ಯಾವಾಗಲೂ ದಿನದ ಅತ್ಯಂತ ದೊಡ್ಡ ಆಹಾರದೊಂದಿಗೆ ತೆಗೆದುಕೊಳ್ಳಿ, ಇದರಲ್ಲಿ ಸ್ವಚ್ಛವಾದ, ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಕೊಬ್ಬುಗಳು (ಉದಾಹರಣೆಗೆ ಮನೆಯಲ್ಲಿ ಹೆಪ್ಪುಹಾಕಿದ ಮೊಸರು, ಎ2 ತುಪ್ಪ, ಅಥವಾ ಆವಕಾಡೊ) ಸೇರಿರಬೇಕು. ಇದು ತಕ್ಷಣವೇ ಮೇಲಿನ ಕರುಳಿನಲ್ಲಿ ಅತ್ಯುತ್ತಮ ಮಿಸೆಲ್ಲರ್ ರಚನೆಯನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ, ಇದರಿಂದ ಹಾರ್ಮೋನ್‌ನ ಜೈವಿಕ ಹೀರಿಕೊಳ್ಳುವಿಕೆಯ ದರವು <strong>ಶೇ. 55 ಕ್ಕಿಂತ ಹೆಚ್ಚು</strong> ಹೆಚ್ಚಾಗುತ್ತದೆ.</li><li><strong>ಸನ್‌ಸ್ಕ್ರೀನ್ ಇಲ್ಲದ ಚರ್ಮದ ಮೇಲೆ ಮಧ್ಯಾಹ್ನದ ಯುವಿಬಿ ಸೂರ್ಯನ ಬೆಳಕಿನ ಬಳಕೆಯನ್ನು ಪ್ರಯತ್ನಿಸಿ:</strong> ವಾಯು ಮಾಲಿನ್ಯದ ಮಟ್ಟ ಕಡಿಮೆಯಿರುವ ದಿನಗಳಲ್ಲಿ, ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ನಿಮ್ಮ ದೇಹದ ದೊಡ್ಡ ರಚನಾತ್ಮಕ ಭಾಗಗಳನ್ನು (ಬೆನ್ನು, ಕೈಗಳು ಮತ್ತು ಕಾಲುಗಳು) <strong>ಬೆಳಿಗ್ಗೆ 11:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 2:00 ರ ನಡುವೆ</strong> 20 ರಿಂದ 30 ನಿಮಿಷಗಳ ಕಾಲ ನೇರ ಸೂರ್ಯನ ಬೆಳಕಿಗೆ ಒಡ್ಡಿಕೊಳ್ಳಿ—ಇದು ಭೂಮಿಯ ಮೇಲೆ ಯುವಿಬಿ ಕಿರಣಗಳ ಕೋನವು ಅದರ ಗರಿಷ್ಠ ಮಟ್ಟದಲ್ಲಿರುವ ಸೌರ ವಿಂಡೋ ಆಗಿದೆ. ಈ ಸಣ್ಣ ಅವಧಿಯಲ್ಲಿ ಯಾವುದೇ ರಾಸಾಯನಿಕ ಸನ್‌ಸ್ಕ್ರೀನ್ ಹಚ್ಚುವುದನ್ನು ತಪ್ಪಿಸಿ, ಇದರಿಂದ ನಿಮ್ಮ ಚರ್ಮವು ರಕ್ತನಾಳಗಳ ಲೈನಿಂಗ್ ಅನ್ನು ಗ್ಲೈಕೇಶನ್ ತುಕ್ಕಿನಿಂದ ರಕ್ಷಿಸಲು ನೈಸರ್ಗಿಕವಾಗಿ ಅಂತರ್ಜಾತ ವಿಟಮಿನ್ D3 ಸಲ್ಫೇಟ್ ಅನ್ನು ಸಂಶ್ಲೇಷಿಸಲು ಸಹಾಯವಾಗುತ್ತದೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Vitamin D deficiency in India</div>
+        <div class="evidence-meta">Aparna P, Muthathal S, Nongkynrih B, Gupta SK · <em>Journal of Family Medicine and Primary Care</em> · 2018 · PMID 29915743</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/29915743/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

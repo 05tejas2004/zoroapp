@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 56 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 56 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 56: భారతదేశంలో విటమిన్ D మహమ్మారి — సమృద్ధిగా ఎండ ఉన్నప్పటికీ 70-90% జనాభా తీవ్ర లోపాన్ని ఎలా ఎదుర్కొంటోంది</h1>
+    <p class="lesson-meta">Aparna P, Muthathal S, Nongkynrih B, Gupta SK · <em>Journal of Family Medicine and Primary Care</em> · PMID 29915743</p>
+  </header>
+
+  <blockquote class="key-quote">భారతదేశంలో సమృద్ధిగా ఉండే సూర్యరశ్మి కారణంగా దేశ జనాభా అందరికీ విటమిన్ D సహజంగానే పుష్కలంగా లభిస్తుందని సాంప్రదాయక ప్రజారోగ్య విభాగాలు భావించాయి. అయితే, దేశవ్యాప్త ఎపిడెమియోలాజికల్ సర్వేలు నిర్వహించినప్పుడు ఒక షాకింగ్ నమూనా మార్పు (Paradigm Shift) సంభవించింది. <em>Journal of Family Medicine and Primary Care</em> లో అపర్ణ ఎట్ అల్. ద్వారా ప్రచురించబడిన ఒక సమగ్ర సమీక్ష, భారతదేశంలోని అన్ని భౌగోళిక ప్రాంతాలలో 70-90% మంది భారతీయులు తీవ్రమైన విటమిన్ D లోపంతో బాధపడుతున్నారని డాక్యుమెంట్ చేసింది. గాఢమైన చర్మ వర్ణద్రవ్యం (మెలనిన్), నిశ్చల ఇండోర్ జీవనశైలి, సంప్రదాయ దుస్తుల విధానాలు, UVB కిరణాలను అడ్డుకునే వాయు మాలిన్యము మరియు సరైన ఆహార వనరులు లేకపోవడం ఈ తీవ్ర సంక్షోభానికి ప్రధాన కారణాలుగా నిరూపితమయ్యాయి.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• ప్రజాలకు ఏమి చెప్పారు?</span>
+      <p>భారతదేశం ఒక ఉష్ణమండల దేశం కాబట్టి, కేవలం ఎండలో కాసేపు తిరిగితే లేదా రోజువారీ పనులు చేసుకుంటే విటమిన్ D దానంతట అదే శరీరానికి అందుతుందని ప్రజలకు పదే పదే బోధించబడింది. ప్రధాన స్రవంతి వైద్య సలహాలు ల్యాబ్ రిపోర్టులలో విటమిన్ D స్థాయి 20-30 ng/mL ఉంటే చాలు "నార్మల్" అని రొటీన్‌గా రోగులకు భరోసా ఇచ్చాయి. మన పూర్వీకుల సాంప్రదాయక ఆహారం మరియు సమృద్ధిగా ఉన్న ఎండ కారణంగా భారతీయులకు ఎటువంటి అదనపు విటమిన్ D సప్లిమెంటేషన్ అవసరం లేదని బింబించారు. కానీ, ఆధునిక పట్టణీకరణ మరియు గాలి కాలుష్యం వల్ల వచ్చే సూర్యకాంతిలో ప్రాణాధారమైన UVB కిరణాలు మన చర్మాన్ని చేరడం లేదనే శారీరక సత్యం ప్రజలకు ఎప్పుడూ చెప్పబడలేదు. మన చర్మంలో ఉండే మెలనిన్ (Melanin) సూర్యరశ్మి నుండి విటమిన్ D తయారీని 90% క్కింత హెచ్చు అడ్డుకుంటుందనే బయోకెమికల్ వాస్తవాన్ని ప్రజల నుండి పూర్తిగా దాచిపెట్టారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>2018లో, <em>Journal of Family Medicine and Primary Care</em> లో ప్రచురించబడిన ఒక చారిత్రాత్మక క్లినికల్ సమీక్ష మరియు దేశవ్యాప్త మెటా-విశ్లేషణ, సూర్యరశ్మి సమృద్ధిగా ఉన్నప్పటికీ భారతీయులలో విస్తృతంగా ఉన్న విటమిన్ D లోపం వెనుక గల ఖచ్చితమైన మాలిక్యులర్ మరియు శారీరక యంత్రాంగాన్ని బయటపెట్టింది. దీనినే క్లినికల్ గా <strong>ఉష్ణమండల విటమిన్ D పారడాక్స్ మరియు ఎండోక్రైన్ సంశ్లేషణ వైఫల్యం (Tropical Vitamin D Paradox and Endocrine Synthesis Failure)</strong> అని పిలుస్తున్నారు. ఈ అధ్యయనం, భారతీయ చర్మ నిర్మాణం మరియు ఆధునిక పర్యావరణ పరిస్థితులు కలిసి శరీరంలో అత్యంత ముఖ్యమైన సెల్యులార్ హార్మోన్ ఉత్పత్తిని ఎలా స్తంభింపజేస్తున్నాయో విశ్లేషించింది.</p>
+      <p>ఈ పరిశోధన డేటా సాంప్రదాయ పర్యావరణ నమ్మకాలను పూర్తిగా తిప్పికొట్టే ఒక వినాశకరమైన హార్మోన్ లోపాన్ని వెల్లడించింది. విటమిన్ D అనేది కేవలం ఎముకల ఆరోగ్యానికి సంబంధించిన ఒక సాధారణ విటమిన్ కాదు; ఇది మానవ జన్యువులలో 2,000 కంటే ఎక్కువ జీవక్రియ మరియు రోగనిరోధక మార్గాలను నియంత్రించే ఒక శక్తివంతమైన <strong>సెక్యోస్టెరాయిడ్ హార్మోన్ (Secosteroid Hormone)</strong>. క్ర౉నిక ఇన్సులిన్ రెసిస్టెన్స్ మరియు ఆటోఇమ్యూన్ మంటను అణిచివేసేందుకు ఇది అత్యంత కీలకమైన రక్షణ కవచం. అయితే, భారతీయ జనాభాలో ఈ హార్మోన్ స్థాయిలు అత్యంత ప్రమాదకరమైన రీతిలో పడిపోయాయని, ఇది దేశంలో ఊబకాయం, ఇన్సులిన్ రెసిస్టెన్స్, డయాబెటిస్ మరియు థైరాయిడ్ రుగ్మతలు వేగంగా పెరగడానికి ఒక అదృశ్య చావటిలా పనిచేస్తోందని అధ్యయనం నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>భారతీయ చర్మ రంగు మరియు జీవనశైలి కారణంగా సూర్యరశ్మి ఉన్నప్పటికీ విటమిన్ D సంశ్లేషణ కుప్పకూలడానికి దారితీసే ఖచ్చితమైన మాలిక్యులర్, బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు అత్యంత స్పష్టమైనవు:</p>
+      <ul><li><strong>మెలనిన్ ఫిల్ట్రేషన్ బారియర్ మరియు UVB అటెన్యూయేషన్:</strong> భారతీయ చర్మంలో సహజంగానే <strong>మెలనిన్ (Melanin)</strong> వర్ణద్రవ్యం దట్టంగా ఉంటుంది. ఈ మెలను సూర్యరశ్మిలోని హానికారక UV కిరణాల నుండి చర్మాన్ని రక్షించడానికి ఉపయోగపడినప్పటికీ, ఇది విటమిన్ D సంశ్లేషణకు అవసరమైన <strong>UVB (290-315 nm)</strong> తరంగదైర్ఘ్యం గల కిరణాలను చర్మం లోపలి పొరలలోకి వెళ్లకుండా తీవ్రంగా అడ్డుకుంటుంది. తెల్ల చర్మం గల వారితో పోలిస్తే, భారతీయుల చర్మంలో అదే ప్రమాణంలో విటమిన్ D తయారు కావడానికి సัปดาheatmap లో కనీసం 5 నుండి 10 పట్టు ఎక్కువ సమయం ఎండలో గడపవలసి ఉంటుంది.</li><li><strong>వాయు కాలుష్యం మరియు ఓజోన్ UVB అబ్సార్ప్షన్:</strong> భారతీయ నగరాలలో దట్టంగా ఉండే పారిశ్రామిక పొగమంచు, సూక్ష్మ కణాలు (PM2.5) మరియు ట్రోపోస్ఫెరిక్ ఓజోన్ కాలుష్యం భూమిని చేరే సూర్యకాంతిని వడపోస్తాయి. ఈ కాలుష్య కణాలు వాతావరణంలోనే విూటమిన్ D ని ఉత్పత్తి చేసే కీలకమైన UVB కిరణాలను పూర్తిగా శోషించుకుంటాయి లేదా చెదరగొడతాయి, దీనివల్ల మధ్యాహ్నం వేళ ఎండలో నిలబడినప్పటికీ చర్మంలో 7-డీహైడ్రోకొలెస్ట్రాల్ (7-Dehydrocholesterol) హార్మోన్‌గా మారే ప్రక్రియ సంపూర్ణంగా నిలిచిపోతుంది.</li><li><strong>VDR రిసెప్టర్ మొద్దుబారడం మరియు సెల్యులార్ రెసిస్టెన్స్:</strong> శరీరంలో విటమిన్ D స్థాయిలు దీర్ఘకాలం పాటు తక్కువగా ఉన్నప్పుడు, కణాల ఉపరితలంపై ఉండే <strong>VDR (Vitamin D Receptor)</strong> లు మొద్దుబారిపోతాయి. దీనితో పాటు, భారతీయులలో విస్తృతంగా ఉండే క్రానిక్ హైపర్ఇన్సులినిమియా మరియు గ్లైసిమిక్ ఒత్తిడి VDR జన్యు వ్యక్తమవడాన్ని డౌన్-రెగ్యులేట్ చేస్తాయి. దీనివల్ల రక్తంలో విటమిన్ D కొద్దిగా ఉన్నప్పటికీ, అది కణాల లోపలికి ప్రవేశించి తన యాంటీ-ఇన్‌ఫ్లమేటరీ మరియు ఇన్సులిన్-సెన్సిటైజింగ్ స్క్రిప్ట్‌లను రన్ చేయలేక చట్టబద్ధమైన పక్షవాతానికి గురవుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఆధునిక ఇండోర్-బౌండ్ జీవనశైలి, సన్‌స్క్రీన్ లోషన్ల మితిమీరిన వాడకం మరియు కాలుష్య వాతావరణమే భారతదేశంలో ఈ నిశ్శబ్ద హార్మోన్ పతనానికి సంపూర్ణ మూల కారణం, ఇది శరీరం యొక్క ప్రాథమిక రక్షణ ఇంజిన్లను నిష్క్రియం చేస్తుంది.</p>
+      <ul><li><strong>రోగనిరోధక పతనం మరియు ఆటోఇమ్యూన్ దాడి:</strong> కణాలలో విటమిన్ D హార్మోన్ లోపించిన తక్షణమే, రోగనిరోధక వ్యవస్థ తన సమతుల్యతను కోల్పోతుంది. ఇది Th17 కణాల దూకుడును పెంచి రక్షణాత్మక Treg లైన్లను పంగుపరుస్తుంది (పాఠం 48 లో చూసినట్లు), దీనివల్ల శరీరం తన సొంత కణజాలాలపైనే దాడి చేయడం ప్రారంభిస్తుంది. ఇది హషిమోటోస్, సోరియాసిస్ మరియు తీవ్రమైన రుమటాయిడ్ నొప్పులకు దారితీస్తుంది.</li><li><strong>స్టాండర్డ్ ల్యాబ్ రేంజ్ ల గుడ్డితనం:</strong> సాంప్రదాయ వైద్య ల్యాబ్‌లు 30 ng/mL స్థాయిని "సరిపోతుంది" (Sufficient) అని పేర్కొన్నప్పటికీ, ఆణవిక మరియు ఎండోక్రైన్ పరిశోధనల ప్రకారం, <strong>వ్యవస్థాగత ఇన్సులిన్ రెసిస్టెన్స్‌ను హిమ్మెట్టించడానికి మత్తు ఆటోఇమ్యూన్ మంటను పూర్తిగా ఆపడానికి సీరమ్ విటమిన్ D స్థాయిలు కచ్చితంగా 60-80 ng/mL మధ్య ఉండాలి</strong>. ఈ ఉన్నత స్థాయి లేకపోవడం వల్లే మిలియన్ల మంది భారతీయులు సరైన ఆహారం తింటున్నప్పటికీ నిరంతర జీవక్రియ దివాలాను ఎదుర్కొంటున్నారు.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ రక్తంలో విటమిన్ D హార్మోన్ స్థాయిలను ఒక అత్యుత్తమ థెరప్యూటిక్ బేస్‌లైన్‌కు చేర్చEstablish నంత కాలం నీవు నిజమైన హార్మోన్ల సమతుల్యతను, లోతైన జీవక్రియ పునరుద్ధరణను లేదా సంపూర్ణ క్యాన్సర్ నిరోధక రక్షణను సాధించలేరనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ కణాలు ఈ ప్రాణాధారమైన సెక్యోస్టెరాయిడ్ హార్మోన్ లేకుండా పనిచేయడానికి నిర్మించబడలేదు; అవి తమ అంతర్గత ఆటోఫాగి మత్తు రీసైక్లింగ్ స్క్రిప్ట్‌లను రన్ చేయడానికి ఈ మాలిక్యులర్ కీ పైనే ఆధారపడతాయి. మన గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, పారిశ్రామిక ప్లాస్టిసైజర్లను దూరం పెట్టడం ద్వారా, మరియు లక్షిత కొవ్వులో కరిగే విటమిన్ల జోడింపుతో మన హార్మోన్ నిల్వలను పెంచడం ద్వారా, మనం VDR రిసెప్టర్లను అన్‌లాక్ చేస్తాము, కణజాలాల మమ్మీకరణను ఆపుతాము, మరియు జీవితాంతం అత్యంత స్థితిస్థాపకత గల, తిరుగులేని జీవక్రియ ఇంజిన్‌ను కాపాడుకుంటాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>లక్షిత విటమిన్ D3 (Cholecalciferol) థెరపీని తప్పనిసరి చేయండి:</strong> భారతదేశంలో కేవలం ఎండపైనే ఆధారపడి విటమిన్ D స్థాయిలను పెంచడం ఆచరణాత్మకంగా అసాధ్యం కాబట్టి, మీ బేస్‌లైన్ లోపాన్ని బట్టి వైద్యుల పర్యవేక్షణలో వారానికి <strong>60,000 IU విటమిన్ D3</strong> నోటి ద్వారా (కనీసం 8 నుండి 12 వారాల పాటు) తీసుకోండి. ఆ తర్వాత రోజువారీ నిర్వహణ మోతాదుగా 5,000 IU ను కొనసాగించండి.</li><li><strong>కచ్చితంగా విటమిన్ K2 (MK-7) మరియు మెగ్నీషియంతో మాత్రమే జోడించండి:</strong> విటమిన్ D3 ని ఎల్లప్పుడూ ఒంటరిగా తీసుకోకండి. దానితో పాటు ప్రతిరోజూ <strong>180-200 mcg విటమిన్ K2 (MK-7)</strong> మరియు <strong>400 mg మెగ్నీషియం గ్లైసినేట్</strong> ను కచ్చితంగా చేర్చండి. మెగ్నీషియం కాలేయం మరియు కిడ్నీలలో విటమిన్ D ని చురుకైన హార్మోన్‌గా మార్చడానికి అవసరమైన కో-ఫ్యాక్టర్‌లా పనిచేస్తుంది, కాగా K2 రక్తంలోని కాల్షియంను ధమనులలో పేరుకుపోకుండా నేరుగా ఎముకలలోకి తరలించి వాస్కులర్ గట్టిదనాన్ని నిరోధిస్తుంది.</li><li><strong>ఆప్టిమల్ థెరప్యూటిక్ ల్యాబ్ మార్కర్లను కఠినంగా ట్రాక్ చేయండి:</strong> మీ ల్యాబ్ నివేదికలలో కేవలం 30 ng/mL మార్కుతో సంతృప్తి పడకండి. మీ సీరమ్ <strong>25-Hydroxy Vitamin D [25(OH)D]</strong> స్థాయిలను కచ్చితంగా <strong>60-80 ng/mL</strong> మధ్య ఉంచడానికి లక్ష్యంగా పెట్టుకోండి. ఈ ఉన్నత థెరప్యూటిక్ శ్రేణి మాత్రమే కణాంతర NF-κB వాపు మార్గాన్ని (పాఠం 53 లో చూసినట్లు) జన్యుపరంగా అణిచివేస్తుంది.</li><li><strong>సప్లిమెంట్లను రాత్రి వేళ కాకుండా భారీ కొవ్వు భోజనంతో పాటు తీసుకోండి:</strong> విటమిన్ D3 ఒక కొవ్వులో కరిగే (Fat-soluble) హార్మోన్. కాబట్టి మీ సప్లిమెంట్లను ఖాళీ కడుపుతో లేదా కేవలం నీటితో తీసుకోకండి. మీ రోజువారీ అత్యంత భారీ, స్వచ్ఛమైన కొవ్వులు (నెయ్యి, కొబ్బరి ఎణ్ణె అథవా పెరుగు) ఉన్న భోజనంతో పాటు దీనిని తీసుకోండి. ఇది ప్రేగులలో మిసెల్లర్ నిర్మాణాన్ని ప్రేరేపించి, హార్మోన్ శోషణ సామర్థ్యాన్ని <strong>50% కంటే ఎక్కువ</strong> పెంచుతుంది.</li><li><strong>మధ్యాహ్నం వేళ కనీసం 20-30 నిమిషాల నియంత్రిత సూర్యరశ్మి బహిర్గతాన్ని ప్రయత్నించండి:</strong> వీలైతే, వాయు కాలుష్యం తక్కువగా ఉన్న రోజుల్లో, మధ్యాహ్నం 11 నుండి 2 గంటెగళ మధ్య (UVB కిరణాలు గరిష్టంగా ఉండే సమయం) ముఖం, చేతులు మరియు కాళ్లకు ఎటువంటి సన్‌స్క్రీన్ లేకుండా కనీసం 20 నిమిషాల పాటు సూర్యకాంతి తగిలేలా చూసుకోండి. ఇది శరీరంలో సహజ ఎండోజెనస్ విటమిన్ D3 సల్ఫేట్ ఉత్పత్తిని ప్రేరేపిస్తుంది, ఇది రక్తనాళాల లైనింగ్‌ను గ్లైకేషన్ తుప్పు నుండి రక్షిస్తుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Vitamin D deficiency in India</div>
+        <div class="evidence-meta">Aparna P, Muthathal S, Nongkynrih B, Gupta SK · <em>Journal of Family Medicine and Primary Care</em> · 2018 · PMID 29915743</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/29915743/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

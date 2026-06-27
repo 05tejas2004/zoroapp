@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 6 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 6 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 6: ಫ್ಯಾಟಿ ಲಿವರ್ ಕಾಯಿಲೆಯ ಹೆಸರನ್ನು ಅದರ ನಿಜವಾದ ಕಾರಣಕ್ಕೆ ಅಧಿಕೃತವಾಗಿ ಬದಲಾಯಿಸಿದಾಗ</h1>
+    <p class="lesson-meta">Rinella ME, Lazarus JV, Ratziu V, et al · <em>Journal of Hepatology</em> · PMID 37363821</p>
+  </header>
+
+  <blockquote class="key-quote">ನಾಲ್ಕು ದಶಕಗಳ ಕಾಲ, ಫ್ಯಾಟಿ ಲಿವರ್ ಕಾಯಿಲೆಯನ್ನು 'ನಾನ್-ಆಲ್ಕೋಹಾಲಿಕ್ ಫ್ಯಾಟಿ ಲಿವರ್ ಡಿಸೀಸ್' (NAFLD) ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು—ಈ ಹೆಸರು ಕಾಯಿಲೆಯು ದೆನಿಂದ ಬಂದಿಲ್ಲ (ಆಲ್ಕೋಹಾಲ್ ಸಂಬಂಧಿತವಲ್ಲದ್ದು) ಎಂಬುದರ ಆಧಾರದ ಮೇಲೆ ಇತ್ತೇ ಹೊರತು, ನಿಜವಾಗಿ ಅದಕ್ಕೆ ಕಾರಣವೇನು ಎಂಬುದನ್ನು ತಿಳಿಸುತ್ತಿರಲಿಲ್ಲ. 2023 ರಲ್ಲಿ, ಯಕೃತ್ತು (ಲಿವರ್) ಕಾಯಿಲೆಗಳ ತಜ್ಞರ ಅಂತರರಾಷ್ಟ್ರೀಯ ಒಕ್ಕೂಟವು (Multinational Consortium) ಈ ಹೆಸರನ್ನು ನಿಜವಾದ ವಿಜ್ಞಾನಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಯಿಸಿತು. ಅತ್ಯಂತ ಪ್ರಮುಖ ವೈಚಾರಿಕ ಬದಲಾವಣೆ: "ನಾನ್-ಆಲ್ಕೋಹಾಲಿಕ್" ಎಂಬ ಪದವನ್ನು ಕೈಬಿಟ್ಟು, "ಮೆಟಬಾಲಿಕ್ ಡಿಸ್ಫಂಕ್ಷನ್" (ಮೆಟಬಾಲಿಕ್ ಲೋಪ) ಅನ್ನು ಈ ಕಾಯಿಲೆಯ ಹೆಸರಿನ ಕೇಂದ್ರವಾಗಿ ಇರಿಸಲಾಯಿತು. ಇದರ ಮೂಲಕ 'ಮೆಟಬಾಲಿಕ್ ಡಿಸ್ಫಂಕ್ಷನ್-ಅಸೋಸಿಯೇಟೆಡ್ ಸ್ಟೀಟೋಟಿಕ್ ಲಿವರ್ ಡಿಸೀಸ್' (MASLD) ಅನ್ನು ಅಧಿಕೃತ ರೋಗನಿರ್ಣಯದ ಹೆಸರನ್ನಾಗಿ ಮಾಡಲಾಯಿತು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• ಐತಿಹಾಸಿಕ ಹಿನ್ನೆಲೆ</span>
+      <p>1980 ರಲ್ಲಿ, ಲಿವರ್‌ನ ಸ್ಥಿತಿಗೆ ಅದು ದೆನಿಂದ ಬಂದಿಲ್ಲ ಎಂದು ಹೆಸರಿಸುವುದು—"ನಾನ್-ಆಲ್ಕೋಹಾಲಿಕ್"—ಆ ಕಾಲದ ಕ್ಲಿನಿಕಲ್ ಒಪ್ಪಂದವಾಗಿ ಅರ್ಥಪೂರ್ಣವಾಗಿತ್ತು. ಏಕೆಂದರೆ ಆಲ್ಕೋಹಾಲ್‌ನಿಂದ ಬರುವ ಫ್ಯಾಟಿ ಲಿವರ್ ಬಗ್ಗೆ ಆಗಲೇ明 ಸ್ಪಷ್ಟವಾದ ತಿಳುವಳಿಕೆ ಇತ್ತು, ಅದೇ ಸಮಯದಲ್ಲಿ ಮದ್ಯಪಾನ ಮಾಡದ ವ್ಯಕ್ತಿಗಳಲ್ಲೂ ಸಹ ಅದೇ ರೀತಿಯ ಲಕ್ಷಣಗಳು ಕಂಡುಬರುವುದನ್ನು ಗುರುತಿಸಲಾಗಿತ್ತು. ಆ ಸಮಯದಲ್ಲಿ, ಈ ಸ್ಥಿತಿಗೆ ಕಾರಣವಾದ ನಿಜವಾದ ಕಾರಕ ಯಾವುದೆಂದು ಸ್ಪಷ್ಟವಾಗಿರಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಆಲ್ಕೋಹಾಲ್ ಸೇವಿಸದಿರುವುದೇ ಏಕೈಕ ವ್ಯತ್ಯಾಸವಾಗಿತ್ತು.</p>
+      <p>ಆದರೆ, 2010 ರ ದಶಕದ ಹೊತ್ತಿಗೆ, ಈ ಹಳೆಯ ಹೆಸರಿನಿಂದ ಹಲವಾರು ವಾಸ್ತವಿಕ ಸಮಸ್ಯೆಗಳು ಉಂಟಾಗುತ್ತಿರುವುದನ್ನು ವೈದ್ಯಕೀಯ ಕ್ಷೇತ್ರವು ಗುರುತಿಸಿತು: ಇದು ಮದ್ಯಪಾನ ಮಾಡದ ರೋಗಿಗಳನ್ನು ಆಲ್ಕೋಹಾಲ್ ಹೆಸರಿನಿಂದ ಕೀಳಾಗಿ ನೋಡುವಂತೆ (Stigmatize) ಮಾಡುತ್ತಿತ್ತು, ವೈದ್ಯರು ಮತ್ತು ರೋಗಿಗಳಿಗೆ ಕಾಯಿಲೆಯ ನಿಜವಾದ ಶಾರೀರಿಕ ಪ್ರಕ್ರಿಯೆಯನ್ನು (Physiological Mechanism) ಮರೆಮಾಚುತ್ತಿತ್ತು, ಇನ್ಶೂರೆನ್ಸ್ ಕೋಡಿಂಗ್ ಅನ್ನು ಸಂಕೀರ್ಣಗೊಳಿಸುತ್ತಿತ್ತು ಮತ್ತು ಚಿಕಿತ್ಸೆಗೆ ಪ್ರಮುಖ ಆಧಾರವಾಗಿರಬೇಕಾದ ಮೆಟಬಾಲಿಕ್ ಸಿಂಡ್ರೋಮ್‌ನೊಂದಿಗಿನ ಆಳವಾದ ಸಂಬಂಧವನ್ನು ನಿರ್ಲಕ್ಷಿಸುತ್ತಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2023 ರಲ್ಲಿ, ಮೇರಿ ಇ. ರಿನೆಲ್ಲಾ ಮತ್ತು ಮೂರು ಪ್ರಮುಖ ಹೆಪಟಾಲಜಿ ಸೊಸೈಟಿಗಳು—ಯುರೋಪಿಯನ್ ಅಸೋಸಿಯೇಷನ್ ಫಾರ್ ದಿ ಸ್ಟಡಿ ಆಫ್ ದಿ ಲಿವರ್ (EASL), ಅಮೇರಿಕನ್ ಅಸೋಸಿಯೇಷನ್ ಫಾರ್ ದಿ ಸ್ಟಡಿ ಆಫ್ ಲಿವರ್ ಡಿಸೀಸಸ್ (AASLD), ಮತ್ತು ಅಸೋಸಿಯಾಸಿಯೋನ್ ಲ್ಯಾಟಿನೋಅಮೆರಿಕಾನಾ ಪ್ಯಾರಾ ಎಲ್ ಎಸ್ಟುಡಿಯೋ ಡೆಲ್ ಹಿಗಾಡೋ (ALEH)—ಸಹ-ಪ್ರಾಯೋಜಿಸಿದ ಲಿವರ್ ಕಾಯಿಲೆಗಳ ಜಾಗತಿಕ ತಜ್ಞರ ಒಕ್ಕೂಟವು ಒಂದು ಐತಿಹಾಸಿಕ ಒಮ್ಮತದ ಹೇಳಿಕೆಯನ್ನು (Consensus Statement) ಪ್ರಕಟಿಸಿತು.</p>
+      <p>ಅಧಿಕೃತ, ಬಹು-ಹಂತದ ಡೆಲ್ಫಿ ಒಮ್ಮತದ ಪದ್ಧತಿಯನ್ನು (Delphi consensus methodology) ಬಳಸಿಕೊಂಡು, 56 ದೇಶಗಳ 236 ತಜ್ಞರು ಈ ಹಳೆಯ ಹೆಸರನ್ನು ಬದಲಾಯಿಸಲು ಮತ ಚಲಾಯಿಸಿದರು. ಈ ಪ್ಯಾನೆಲ್‌ನಲ್ಲಿ ಹೆಪಟಾಲಜಿಸ್ಟ್‌ಗಳು, ಗ್ಯಾಸ್ಟ್ರೋಎಂಟರಾಲಜಿಸ್ಟ್‌ಗಳು, ಎಂಡೋಕ್ರಿನಾಲಜಿಸ್ಟ್‌ಗಳು, ಪ್ಯಾಥಾಲಜಿಸ್ಟ್‌ಗಳು, ರೇಡಿಯಾಲಜಿಸ್ಟ್‌ಗಳು ಮತ್ತು ರೋಗಿಗಳ ಪ್ರತಿನಿಧಿಗಳು ಸೇರಿದ್ದರು. ಈ ಜಾಗತಿಕ ಒಮ್ಮತವು ಒಂದು ಹೊಸ ಅಧಿಕೃತ ಛತ್ರಿ ಪದವನ್ನು (Umbrella Term) ಸ್ಥಾಪಿಸಿತು: ಸ್ಟೀಟೋಟಿಕ್ ಲಿವರ್ ಡಿಸೀಸ್ (SLD). ಇದರ ಅಡಿಯಲ್ಲಿ, NAFLD ಅನ್ನು ಅಧಿಕೃತವಾಗಿ <strong>ಮೆಟಬಾಲಿಕ್ ಡಿಸ್ಫಂಕ್ಷನ್-ಅಸೋಸಿಯೇಟೆಡ್ ಸ್ಟೀಟೋಟಿಕ್ ಲಿವರ್ ಡಿಸೀಸ್ (MASLD)</strong> ಎಂದು ಬದಲಾಯಿಸಲಾಯಿತು, ಮತ್ತು NASH ಸ್ಥಾನದಲ್ಲಿ <strong>ಮೆಟಬಾಲಿಕ್ ಡಿಸ್ಫಂಕ್ಷನ್-ಅಸೋಸಿಯೇಟೆಡ್ ಸ್ಟೀಟೋಹೆಪಟೈಟಿಸ್ (MASH)</strong> ಬಂದಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಇದರ ಮೂಲ ಕಾರಣ</span>
+      <p>ನಾಲ್ಕು ದಶಕಗಳ ಸಂಶೋಧನೆಯು ಈ ಸ್ಥಿತಿಯು ನೇರವಾಗಿ ಸಿಸ್ಟಮಿಕ್ ಮೆಟಬಾಲಿಕ್ ಲೋಪದಿಂದ (Systemic Metabolic Dysfunction) ಉಂಟಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಿದೆ. ವಿಶೇಷವಾಗಿ, ಇದು ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್, ಲಿವರ್‌ನಲ್ಲಿ ವಿಪರೀತವಾದ ಡಿ ನೋವೊ ಲಿಪೊಜೆನೆಸಿಸ್ (ಲಿವರ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳಿಂದ ಕೊಬ್ಬನ್ನು ತಯಾರಿಸುವುದು), ವಿಸರಲ್ ಕೊಬ್ಬು (Visceral adiposity), ಡಿಸ್ಲಿಪಿಡೆಮಿಯಾ ಮತ್ತು ಮೆಟಬಾಲಿಕ್ ಸಿಂಡ್ರೋಮ್ ಎಂದು ಕರೆಯಲಾಗುವ ಪರಿಸ್ಥಿತಿಗಳ ಗುಂಪಿನಿಂದ ಉಂಟಾಗುತ್ತದೆ. ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು, ಪ್ರಮುಖವಾಗಿ ಫ್ರಕ್ಟೋಸ್ ಒಳಗೊಂಡ ಸಕ್ಕರೆಗಳ ಬಳಕೆಯು ಲಿವರ್‌ನಲ್ಲಿ ಈ ಕೊಬ್ಬಿನ ಸಂಶ್ಲೇಷಣೆಗೆ ಪ್ರಮುಖ ಆಹಾರದ ಕಾರಣವೆಂದು ಪದೇ ಪದೇ ನಿರೂಪಿಸಲ್ಪಟ್ಟಿದೆ. ಹೊಸ ಹೆಸರು MASLD, ವೈದ್ಯರಿಗೆ ಮತ್ತು ರೋಗಿಗಳಿಗೆ ಒಳಗೆ ಏನು ನಡೆಯುತ್ತಿದೆ ಎಂಬುದನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿಸುತ್ತದೆ: ಮೆಟಬಾಲಿಕ್ ಲೋಪದಿಂದಾಗಿ ಲಿವರ್‌ನಲ್ಲಿ ಕೊಬ್ಬು (Steatosis) ಸಂಗ್ರಹವಾಗಿದೆ, ಅಂದರೆ ಚಿಕಿತ್ಸೆಯ ಸಂಪೂರ್ಣ ಗಮನವು ಆ ಮೂಲ ಮೆಟಬಾಲಿಕ್ ಲೋಪವನ್ನು ಸರಿಪಡಿಸುವುದರ ಮೇಲಿರಬೇಕು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>1980 ರ ಹೆಸರು ಕಾಯಿಲೆಯು ದೆನಿಂದ ಬಂದಿಲ್ಲ ಎಂದು ಹೇಳುತ್ತಿತ್ತು, ಆದರೆ 2023 ರ ಹೆಸರು ಕಾಯಿಲೆಯು ನಿಜವಾಗಿ ಏನಾಗಿದೆ ಎಂಬುದನ್ನು ನಿಖರವಾಗಿ ಹೇಳುತ್ತದೆ. MASLD ಎಂಬುದು ಕೇವಲ ಲಿವರ್‌ಗೆ ಸೀಮಿತವಾದ ಯಾವುದೇ ರಹಸ್ಯ ಅಥವಾ ಪ್ರತ್ಯೇಕ ಸಮಸ್ಯೆಯಲ್ಲ; ಇದು ಟೈಪ್ 2 ಮಧುಮೇಹ, ಬೊಜ್ಜು, ಅಧಿಕ ರಕ್ತದೊತ್ತಡ ಮತ್ತು ಡಿಸ್ಲಿಪಿಡೆಮಿಯಾವನ್ನು ಉಂಟುಮಾಡುವ ಅದೇ ಸಿಸ್ಟಮಿಕ್ ಮೆಟಬಾಲಿಕ್ ಶಕ್ತಿಗಳ ಅಭಿವ್ಯಕ್ತಿಯಾಗಿದೆ. ಅದೃಷ್ಟವಶಾತ್, ಲಿವರ್‌ನಲ್ಲಿ ಗಂಭೀರವಾದ ಫೈಬ್ರೋಸಿಸ್ (Fibrosis) ಉಂಟಾಗುವ ಮುನ್ನ ಆರಂಭಿಕ ಹಂತದಲ್ಲೇ ಗುರುತಿಸಿದರೆ MASLD ಅನ್ನು ಹೆಚ್ಚಿನ ಸಂದರ್ಭಗಳಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ಗುಣಪಡಿಸಬಹುದು (Reversible). ಇದನ್ನು ಸರಿಪಡಿಸಲು ಕೇವಲ ಯಾವುದಾದರೂ ಒಂದು ಅಂಶದ ಮೇಲೆ ಗಮನ ಹರಿಸುವ ಬದಲು ಇನ್ಸುಲಿನ್ ಸೆನ್ಸಿಟಿವಿಟಿಯನ್ನು ಸುಧಾರಿಸಲು ಮತ್ತು ಲಿವರ್‌ನಲ್ಲಿ ಕೊಬ್ಬನ್ನು ಉತ್ಪಾದಿಸುವ ಆಹಾರದ ಘಟಕಗಳನ್ನು ಇಲ್ಲದಾಗಿಸಲು ಗಮನ ಹರಿಸಬೇಕು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಕಾಯಿಲೆಯನ್ನು ಮೆಟಬಾಲಿಕ್ ಲೋಪವೆಂದು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ:</strong> ಅಲ್ಟ್ರಾಸೌಂಡ್, ಎಂಆರ್‌ಐ ಅಥವಾ ಬ್ಲಡ್ ಟೆಸ್ಟ್‌ನಲ್ಲಿ ಫ್ಯಾಟಿ ಲಿವರ್ (ಈಗ ಅಧಿಕೃತವಾಗಿ MASLD) ಎಂದು ಕಂಡುಬಂದರೆ, ಅದು ನೇರವಾಗಿ ನಿಮ್ಮ ಮೆಟಬಾಲಿಕ್ ಆರೋಗ್ಯಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ ಎಂಬುದನ್ನು ತಿಳಿಯಿರಿ, ಇದರ ಸಂಬಂಧವು ಟೈಪ್ 2 ಮಧುಮೇಹ, ಬೊಜ್ಜು, ಅಧಿಕ ರಕ್ತದೊತ್ತಡ ಮತ್ತು ಡಿಸ್ಲಿಪಿಡೆಮಿಯಾದೊಂದಿಗೆ ಇರುತ್ತದೆ.</li><li><strong>ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಗುಣಮಟ್ಟಕ್ಕೆ ಆದ್ಯತೆ ನೀಡಿ:</strong> ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ಸಕ್ಕರೆಯ (Added Sugar) ಕಡೆಗೆ ವಿಶೇಷ ಗಮನ ಹರಿಸಿ, ಏಕೆಂದರೆ ಇವು ನೇರವಾಗಿ ಲಿವರ್‌ನಲ್ಲಿ ಕೊಬ್ಬಿನ ನಿರ್ಮಾಣವನ್ನು (DNL) ವೇಗಗೊಳಿಸುತ್ತವೆ. ಸಿಹಿ ಪಾನೀಯಗಳು, ಸಕ್ಕರೆ ಹೆಚ್ಚಿರುವ ಪ್ಯಾಕ್ ಮಾಡಿದ ಆಹಾರಗಳು ಮತ್ತು ರಿಫೈನ್ಡ್ ಧಾನ್ಯಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು ಅತ್ಯಂತ ದೊಡ್ಡ ಆಹಾರದ ಬದಲಾವಣೆಯಾಗಿದೆ.</li><li><strong>ಮೂರು ಸ್ತಂಭಗಳ ಮೇಲೆ ಗಮನ ಹರಿಸಿ:</strong> ಆಹಾರದ ಗುಣಮಟ್ಟ (ವಿಶೇಷವಾಗಿ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್), ನಿಯಮಿತ ದೈಹಿಕ ಸಕ್ರಿಯತೆ (ಇದು ಇನ್ಸುಲಿನ್ ಸೆನ್ಸಿಟಿವಿಟಿಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ), ಮತ್ತು ನಿದ್ರೆ ಅಥವಾ ಒತ್ತಡದ ನಿರ್ವಹಣೆ (ಇದು ಕಾರ್ಟಿಸೋಲ್ ಮತ್ತು ಇನ್ಸುಲಿನ್ ಅನ್ನು ಸಮತೋಲನಗೊಳಿಸುತ್ತದೆ) ಇವುಗಳ ಮೇಲೆ ಒಟ್ಟಿಗೆ ಕೆಲಸ ಮಾಡಿ.</li><li><strong>ಕ್ಲಿನಿಕಲ್ ತಪಾಸಣೆ ಮಾಡಿಸಿಕೊಳ್ಳಿ:</strong> ಕಾಯಿಲೆಯ ಸರಿಯಾದ ಸ್ಥಿತಿಯನ್ನು ತಿಳಿಯಲು ಫೈಬ್ರೋಸ್ಕಾನ್ (FibroScan) ಅಥವಾ ಸುಧಾರಿತ ಇಮೇಜಿಂಗ್ ಮತ್ತು ಬ್ಲಡ್ ಮಾರ್ಕರ್‌ಗಳ ಸಹಾಯದಿಂದ ಒಬ್ಬ ಅರ್ಹ ಗ್ಯಾಸ್ಟ್ರೋಎಂಟರಾಲಜಿಸ್ಟ್ ಅಥವಾ ಹೆಪಟಾಲಜಿಸ್ಟ್‌ನಿಂದ ಸಲಹೆ ಪಡೆಯಿರಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">A multisociety Delphi consensus statement on new fatty liver disease nomenclature</div>
+        <div class="evidence-meta">Rinella ME, Lazarus JV, Ratziu V, et al · <em>Journal of Hepatology</em> · 2023 · PMID 37363821</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/37363821/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

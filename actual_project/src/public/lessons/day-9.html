@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 9 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 9 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 9: Dietary Cholesterol Has Minimal Effect on Blood Cholesterol – The Liver Regulates It</h1>
+    <p class="lesson-meta">Berger S, Raman G, Vishwanathan R, Jacques PF, Johnson EJ · <em>American Journal of Clinical Nutrition (AJCN)</em> · PMID 26109578</p>
+  </header>
+
+  <blockquote class="key-quote">Eggs, shellfish, organ meats, and dairy fats all contain cholesterol. For 50 years, public-health advice asked the population to limit dietary cholesterol to $300\text{ mg/day}$. By the 2010s, a broader and deeper evidence base had accumulated about how the body handles cholesterol intake. A comprehensive systematic review in 2015 demonstrated that dietary cholesterol intake produced small, often statistically insignificant changes in blood lipid markers, and was not consistently associated with coronary heart disease or stroke risk in the general population. The body's internal homeostatic regulation absorbs most of the dietary variation.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 What the Public Was Told</span>
+      <p>For half a century, the core directive of public-health advice was to fear and restrict dietary cholesterol. The public was instructed to limit daily intake to a strict cap of $300\text{ mg/day}$. Because of this warning, generations of families avoided or heavily restricted nutrient-dense whole foods like whole eggs, shellfish, organ meats, ghee, butter, and full-fat dairy out of concern that eating cholesterol would directly raise blood cholesterol and drive up cardiovascular risk.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 The Scientific Reality</span>
+      <p>In 2015, researchers Samantha Berger, Gowri Raman, Roshini Vishwanathan, Paul F. Jacques, and Elizabeth J. Johnson from Tufts University and the Friedman School of Nutrition Science and Policy published a comprehensive systematic review in the <em>American Journal of Clinical Nutrition (AJCN)</em>. They evaluated a massive body of evidence spanning both randomised controlled trials and prospective cohorts, analyzing the relationships between dietary cholesterol, blood lipid markers, and hard clinical endpoints like coronary heart disease and stroke events.</p>
+      <p>The review revealed that dietary cholesterol produced small, often statistically insignificant changes in blood lipids. The classic, rigid predictive formulas asserting that a specific milligram of dietary cholesterol raises blood cholesterol by a set amount did not hold up in broader clinical analysis. Crucially, across the long-term prospective cohort data, dietary cholesterol intake showed no consistent association with coronary heart disease or stroke risk in the general population. This landmark paper served as a primary independent input for the 2015 US Dietary Guidelines Advisory Committee to formally drop the multi-decade $300\text{ mg/day}$ restriction, famously declaring that "cholesterol is not a nutrient of concern for overconsumption".</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ The Mechanism</span>
+      <p>Human physiology requires cholesterol to survive; it serves as an indispensable structural component of every single cell membrane, the mandatory precursor for crucial steroid hormones (including testosterone, oestrogen, cortisol, and aldosterone), the structural substrate for bile acid synthesis needed for fat digestion, and the direct parent molecule of vitamin D. Because it is entirely essential, human biology does not rely on regular dietary intake. Instead, the liver synthesizes roughly 80% of the body's circulating cholesterol internally via a tightly regulated feedback pathway governed by the key regulatory enzyme HMG-CoA reductase.</p>
+      <p>This pathway operates on a strict principle of homeostatic self-regulation:</p>
+      <ul><li>When dietary cholesterol intake rises, the liver directly detects the availability and down-regulates its internal synthesis.</li></ul>
+      <ul><li>When dietary cholesterol intake drops, the liver compensates by up-regulating its internal synthesis to safely maintain its target baseline levels.</li></ul>
+      <p>While approximately 75% of adults are "normo-responders" who experience negligible variations in blood cholesterol from dietary shifts, roughly 25% are classified as "hyper-responders" whose circulating values can shift more dynamically. However, even among hyper-responders, the clinical risk is not straightforward, as the resulting LDL-cholesterol response is predominantly concentrated in larger, buoyant, and less atherogenic particles. Modern clinical practice recognizes that isolated dietary cholesterol is not the primary lever for reducing cardiovascular events; instead, real-world risk reduction is achieved by targeting refined carbohydrate intake, insulin resistance, blood pressure, smoking, sleep quality, and chronic stress.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 Closing Insight</span>
+      <p>The long-standing public-health campaign to micro-manage dietary cholesterol was built upon a simplistic linear logic that did not survive contact with large-scale human outcome data. The 2015 review brought official dietary guidelines into direct alignment with decades of physiological data. For daily nutrition, this means naturally cholesterol-rich whole foods do not deserve reflexive avoidance and can be safely welcomed back into unrefined, traditional cooking patterns.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ Practical Actions</span>
+      <ol class="actions-list"><li><strong>Re-incorporate Nutrient-Dense Whole Foods:</strong> Understand that ancestral whole foods containing natural cholesterol—such as whole eggs, full-fat dairy, shellfish, organ meats, traditional butter, and pure cow ghee—do not need to be avoided based on their cholesterol content alone.</li><li><strong>Prioritize Unprocessed Versions:</strong> Ensure that when consuming naturally cholesterol-containing fats, you select unprocessed, traditional, and whole-food versions rather than industrially processed or chemically altered substitutes.</li><li><strong>Shift Dietary Focus to Refined Carbohydrates:</strong> Focus your primary nutritional vigilance away from cholesterol counts and toward minimizing refined carbohydrate intake (added sugars and refined grains), which modern research identifies as the leading dietary driver of cardiovascular and metabolic risk.</li><li><strong>Maintain Prescribed Clinical Routines:</strong> If you are currently taking a statin or any other cholesterol-lowering medication, do not adjust or discontinue your dosage based on dietary changes. These pharmaceuticals work by directly inhibiting internal liver synthesis (HMG-CoA reductase) and interact distinctly with overall systemic baseline patterns under direct physician oversight.</li><li><strong>Seek Personalized Evaluation for Specific Disorders:</strong> For individuals diagnosed with complex lipid conditions—such as familial hypercholesterolaemia, mixed dyslipidaemia, or verified hyper-responder status—always work closely with your physician to design a personalized therapeutic plan tailored to your genetic and clinical history.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 The Evidence</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Dietary cholesterol and cardiovascular disease: a systematic review and meta-analysis</div>
+        <div class="evidence-meta">Berger S, Raman G, Vishwanathan R, Jacques PF, Johnson EJ · <em>American Journal of Clinical Nutrition (AJCN)</em> · 2015 · PMID 26109578</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/26109578/" target="_blank" rel="noopener">Open on PubMed →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

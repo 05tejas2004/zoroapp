@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 3 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 3 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 3: सैचुरेटेड फैट पर बहस – 3,50,000 मरीजों के विश्लेषण ने क्या खुलासा किया</h1>
+    <p class="lesson-meta">Siri-Tarino PW, Sun Q, Hu FB, Krauss RM · <em>American Journal of Clinical Nutrition (AJCN)</em> · PMID 20071648</p>
+  </header>
+
+  <blockquote class="key-quote">चार दशकों तक, सार्वजनिक स्वास्थ्य संदेशों में सैचुरेटेड फैट (संतृप्त वसा) को दिल की बीमारी का मुख्य विलेन माना गया। साल 2010 तक, लाखों लोगों पर नज़र रखने वाले बड़े अध्ययन एकत्र हो चुके थे। 21 कड़े कोहोर्ट अध्ययनों (Cohort Studies) के डेटा को मिलाकर एक ऐतिहासिक मेटा-एनालिसिस किया गया, जिसमें 3,47,747 वयस्क शामिल थे और जिनका 23 वर्षों तक फॉलो-अप किया गया था। इस विश्लेषण ने एक निर्णायक सवाल पूछा: क्या भोजन में मौजूद सैचुरेटेड फैट वास्तव में हृदय रोग के जोखिम को बढ़ाता है? इसका मुख्य निष्कर्ष बिल्कुल स्पष्ट था—भोजन में सैचुरेटेड फैट के सेवन और कोरोनरी हार्ट डिजीज, स्ट्रोक, या समग्र रूप से हृदय रोग (CVD) के जोखिम के बीच कोई महत्वपूर्ण संबंध नहीं था।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>लगभग आधी सदी तक, मुख्यधारा के पोषण का मुख्य निर्देश सरल था: अपने दिल को बचाने के लिए भोजन से सैचुरेटेड फैट को पूरी तरह से हटा दें। भारत और दुनिया भर के करोड़ों परिवारों ने इसी विश्वास के आधार पर अपनी रसोई की आदतों को पूरी तरह बदल दिया। गाय का शुद्ध घी, मक्खन, फुल-क्रीम दूध और अंडे की जर्दी जैसी पारंपरिक चीजों को व्यवस्थित निशाना बनाया गया और उन्हें खतरनाक घोषित कर दिया गया। सुपरमार्केट के शेल्फ रिफाइंड औद्योगिक वनस्पति तेलों और लो-फैट प्रोसेस्ड फूड्स से भर गए, जिनमें प्राकृतिक फैट की जगह लेने के लिए अत्यधिक कार्बोहाइड्रेट मिलाए गए थे।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2010 में, शोधकर्ता पैटी डब्ल्यू. सिरी-तारिनो, ची सुन, फ्रैंक बी. हू और रोनाल्ड एम. क्रॉस ने पोषण विज्ञान के प्रतिष्ठित जर्नल <em>American Journal of Clinical Nutrition (AJCN)</em> में एक व्यापक व्यवस्थित समीक्षा और मेटा-एनालिसिस प्रकाशित किया। उन्होंने 21 स्वतंत्र संभावित कोहोर्ट्स (Prospective Cohorts) के डेटा का विश्लेषण किया, जिसमें 3,47,747 वयस्कों के स्वास्थ्य पर 5 से 23 वर्षों तक बारीक नज़र रखी गई थी।</p>
+      <p>जब दिल के दौरे (Heart Attacks), स्ट्रोक और हृदय रोग से होने वाली मौतों जैसे कड़े क्लीनिकल एंडपॉइंट्स का मूल्यांकन किया गया, तो शोधकर्ताओं ने पाया कि अधिक सैचुरेटेड फैट खाने वाले समूहों में कम सैचुरेटेड फैट खाने वाले समूहों की तुलना में कोई अतिरिक्त जोखिम नहीं था। प्राकृतिक सैचुरेटेड फैट के खिलाफ दशकों पुरानी वैश्विक चेतावनी को दीर्घकालिक वैज्ञानिक डेटा का कोई समर्थन नहीं मिला।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 मूल कारण और सेलुलर मैकेनिज्म</span>
+      <p>फैट-विरोधी मूल परिकल्पना एक सरल तर्क पर आधारित थी: सैचुरेटेड फैट रक्त कोलेस्ट्रॉल को बढ़ाता है, कोलेस्ट्रॉल से धमनियों में रुकावट (Plaque) बनती है, इसलिए सैचुरेटेड फैट से दिल की बीमारी होती है। आधुनिक लिपिड रिसर्च (Lipid Research) एक बहुत ही अलग और वैज्ञानिक तंत्र को प्रकट करती है:</p>
+      <ul><li><strong>LDL पार्टिकल का अंतर:</strong> सैचुरेटेड फैट बड़े, तैरने वाले (Large, Buoyant) LDL पार्टिकल्स को बढ़ाते हैं, जो मेटाबॉलिक रूप से हानिरहित होते हैं और धमनियों को नुकसान नहीं पहुँचाते।</li><li><strong>असली गुनहगार:</strong> रिफाइंड कार्बोहाइड्रेट और एडेड शुगर छोटे, घने (Small, Dense) LDL पार्टिकल्स के निर्माण को बढ़ावा देते हैं, जो आसानी से ऑक्सीडाइज्ड हो जाते हैं और धमनियों में प्लाक बनाने की प्रक्रिया शुरू करते हैं।</li><li><strong>HDL का समर्थन:</strong> प्राकृतिक सैचुरेटेड फैट HDL ("अच्छा" कोलेस्ट्रॉल) को भी बढ़ाते हैं, जिससे समग्र लिपिड प्रोफाइल संतुलित रहता है।</li></ul>
+      <p>डेटा स्पष्ट रूप से पुष्टि करता है कि मेटाबॉलिक खराबी, इंसुलिन रेजिस्टेंस, फैटी लीवर और टाइप 2 डायबिटीज के असली कारण रिफाइंड कार्बोहाइड्रेट और एडेड शुगर हैं—ये वही चीजें हैं जिन्होंने लो-फैट के दौर में पारंपरिक अच्छे फैट्स की जगह ली थी।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>केवल सैचुरेटेड फैट की मौजूदगी किसी पारंपरिक वसा को सेहत के लिए असुरक्षित नहीं बनाती। उन परिवारों के लिए जो पीढ़ियों से गाय के घी, कोल्ड-प्रेस्ड तेलों और संपूर्ण खाद्य पदार्थों (Whole Foods) का उपयोग कर रहे हैं, यह विज्ञान एक बहुत बड़ा प्रमाण है। हृदय रोग के जोखिम को कम करने के लिए इंसुलिन रेजिस्टेंस को ठीक करना, रिफाइंड कार्बोहाइड्रेट को कम करना, नींद में सुधार करना और क्रॉनिक इन्फ्लेमेशन (पुरानी सूजन) को प्रबंधित करना सबसे प्रभावी तरीका है—न कि प्राकृतिक सैचुरेटेड वसा के एक-एक ग्राम को कम करना।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>पारंपरिक फैट्स का पुनर्मूल्यांकन करें:</strong> समझें कि शुद्ध गाय का घी, नारियल का तेल, सरसों का तेल या मक्खन जैसे प्राकृतिक वसा केवल अपने सैचुरेटेड फैट प्रोफाइल के कारण स्वाभाविक रूप से खतरनाक नहीं हैं।</li><li><strong>आइसोलेटेड मार्कर्स के बजाय वास्तविक स्वास्थ्य पर ध्यान दें:</strong> पुरानी, अलग-थलग टोटल कोलेस्ट्रॉल की रीडिंग के बजाय अपने समग्र कार्डियोवैस्कुलर और मेटाबॉलिक स्वास्थ्य मानकों (जैसे इंसुलिन संवेदनशीलता और ट्राइग्लिसराइड्स) को देखें।</li><li><strong>रिफाइंड कार्बोहाइड्रेट पर ध्यान केंद्रित करें:</strong> अपने आहार में एडेड शुगर, मीठे कमर्शियल पेय पदार्थों और रिफाइंड अनाजों को न्यूनतम करने पर ध्यान दें, जो सीधे प्लाक और इंसुलिन रेजिस्टेंस को बढ़ाते हैं।</li><li><strong>अपने डॉक्टर से सलाह लें:</strong> अपनी आहार संबंधी आदतों में कोई भी बड़ा बदलाव करने से पहले हमेशा अपने विशिष्ट ब्लड प्रोफाइल, पारिवारिक इतिहास और व्यक्तिगत क्लीनिकल बेसलाइन की समीक्षा एक योग्य डॉक्टर से कराएं, विशेष रूप से यदि आपको पहले से कोई लिपिड या मेटाबॉलिक समस्या है।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Meta-analysis of prospective cohort studies evaluating the association of saturated fat with cardiovascular disease</div>
+        <div class="evidence-meta">Siri-Tarino PW, Sun Q, Hu FB, Krauss RM · <em>American Journal of Clinical Nutrition (AJCN)</em> · 2010 · PMID 20071648</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20071648/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

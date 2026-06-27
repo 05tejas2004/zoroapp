@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 75 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 75 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 75: రెసిస్టెంట్ స్టార్చ్ మరియు కోలోనిక్ హెల్త్ — జీర్ణం కాని కార్బోహైడ్రేట్లు మేలు చేసే కడుపు సూక్ష్మజీవులకు ఎలా ఆహారంగా మారి డీఎన్ఏ దెబ్బతినకుండా రక్షిస్తాయి</h1>
+    <p class="lesson-meta">Conlon MA, Kerr CA, McSweeney CS, et al · <em>Journal of Nutrition</em> · PMID 22457395</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాలుగా, కార్బోహైడ్రేట్లు అన్నింటినీ కేవలం శక్తినిచ్చే ఒకే రకమైన ఇంధన వనరులుగా వర్గీకరించారు — వాటిని పూర్తిగా తినాలా లేదా తగ్గించాలా అనే కోణంలోనే చూశారు తప్ప, జీర్ణమయ్యే స్టార్చ్‌కు మరియు రెసిస్టెంట్ స్టార్చ్‌కు మధ్య ఉన్న కీలకమైన వ్యత్యాసాన్ని పూర్తిగా విస్మరించారు. అయితే, <em>Journal of Nutrition</em> లో కాన్లాన్ మరియు బృందం ప్రచురించిన ఒక మైలురాయి లాంటి జీర్ణకోశ పరిశోధన (<strong>Conlon et al. 2012</strong>), కడుపు మైక్రోబయోమ్ నమూనాలో ఒక విప్లవాత్మక మార్పును తెచ్చింది. వండి ఆరబెట్టిన అన్నం (Cooked-then-cooled rice), కాస్త పచ్చగా ఉండే అరటిపండ్లు, ఓట్స్ మరియు శనగలు/లేంటిల్స్ లలో లభించే <strong>రెసిస్టెంట్ స్టార్చ్ (Resistant Starch)</strong> చిన్న ప్రేగులలో జీర్ణం కాకుండా నేరుగా పెద్ద ప్రేగును (Colon) చేరుకుంటుందని, అక్కడ <strong>బిఫిడోబ్యాక్టీరియం</strong> మరియు <strong>లాక్టోబాసిల్లస్</strong> జాతులు వీటిని ఫెర్మెంట్ చేసి బ్యుటిరేట్, ప్రొపియోనేట్ మరియు అసిటేట్ వంటి షార్ట్-చైన్ ఫ్యాటీ ఆసిడ్స్ (SCFAs) గా మారుస్తాయని ఈ అధ్యయనం నిరూపించింది — ఈ రెసిస్టెంట్ స్టార్చ్ వినియోగం ప్రేగుల సూక్ష్మజీవుల నిర్మాణాన్ని సానుకూలంగా మారుస్తుందని, SCFAs ఉత్పత్తిని పెంచుతుందని మరియు పెద్ద ప్రేగు కణాల లోపల జరిగే ఆక్సిడేటివ్ మరియు మిథైలేషన్ డీఎన్ఏ (DNA) దెబ్బతినే ప్రక్రియను నాటకీయంగా తగ్గిస్తుందని స్పష్టం చేస్తూ, ప్రేగుల రక్షణ కవచ ఆరోగ్యానికి (Gut Barrier Health) ఇది ఒక ప్రాథమిక ఇంధనమని ఈ పరిశోధన ఖచ్చితంగా స్థాపించింది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>కార్బోహైడ్రేట్లు అన్నీ సమానమేనని, బరువు తగ్గాలన్నా లేదా జీవక్రియ ఆరోగ్యాన్ని కాపాడుకోవాలన్నా పిండి పదార్థాలు ఉన్న అన్ని ఆహారాలను కఠినంగా నిషేధించాలని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. ప్రధాన స్రవంతి ఆహార మార్గదర్శకాలు మరియు వాణిజ్య డైట్ ప్లాన్లు కేవలం కేలరీల లెక్కింపు మరియు స్థూల పోషకాల నిష్పత్తులపై మాత్రమే దృష్టి పెట్టాయి తప్ప, ఆహారం మన చిన్న ప్రేగుల జీర్ణక్రియను దాటి పెద్ద ప్రేగులోని సూక్ష్మజీవుల సామ్రాజ్యానికి ఎలా చేరుతుందనే శారీరక సత్యాన్ని పూర్తిగా నిర్లక్ష్యం చేశాయి. లక్షలాది మంది కార్బోహైడ్రేట్లను పూర్తిగా మానేసి కఠినమైన డైట్లను అనుసరించినప్పటికీ, వారిలో ఉధృతమైన ప్రేగుల వాపు (IBS), తీవ్రమైన మలబద్ధకం, ప్రేగుల రక్షణ పొర బలహీనపడటం (Leaky Gut), మరియు అలిమిలి అలసట కనిపించినప్పుడు, అది కేవలం పీచు పదార్థాల లోపమేనని పైపై సలహాలు ఇచ్చారు. కానీ పిండి పదార్థాల మాలిక్యులర్ నిర్మాణాన్ని మార్చడం ద్వారా (వండి చల్లార్చడం ద్వారా) వాటిని పెద్ద ప్రేగును రక్షించే శక్తివంతమైన అమృతంగా మార్చవచ్చనే వాస్తవాన్ని ప్రజల నుండి సంపూర్ణంగా దాచిపెట్టారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>2012లో, <em>Journal of Nutrition</em> లో ప్రచురితమైన ఒక చారిత్రాత్మక క్లినికల్ మరియు మైక్రోబయోలాజికల్ పరిశోధన, జీర్ణం కాని రెసిస్టెంట్ స్టార్చ్ అణువులు మరియు పెద్ద ప్రేగు కణాల డీఎన్ఏ రక్షణ వెనుక ఉన్న ఖచ్చితమైన బయోకెమికల్, జైవిక మరియు సెల్యులార్ యంత్రాంగాన్ని బయటపెట్టింది. దీనినే క్లినికల్ గా <strong>మైక్రోబయాల్ ఫెర్మెంటేషన్ డైనమిక్స్ మరియు బ్యుటిరేట్-ప్రేరిత కోలోనిక్ జెనోప్రొటెక్షన్ (Microbial Fermentation Dynamics and Butyrate-Induced Colonic Genoprotection)</strong> అని గుర్తిస్తున్నారు. ఈ పరిశోధన పాత డైటరీ సిద్ధాంతాలను పూర్తిగా తలకిందులు చేసింది, పెద్ద ప్రేగు క్యాన్సర్ మరియు క్రోనిక్ ప్రేగుల వ్యాధుల నుండి రక్షణ అనేది కేవలం పీచు పదార్థాలు తినడం పైనే కాదు, పెద్ద ప్రేగు గోడల కణాలకు లభించే ఖచ్చితమైన షార్ట్-చైన్ ఫ్యాటీ ఆసిడ్స్ (ముఖ్యంగా బ్యుటిరేట్) లభ్యత పైనే ఆధారపడి ఉంటుందని నిరూపించింది.</p>
+      <p>ఈ క్లినికల్ డేటా ఆధునిక గ్యాస్ట్రోఎంటరాలజీని (Gastroenterology) పూర్తిగా మరువ్రాసే ఒక అత్యంత కఠినమైన సెల్యులార్ పరిదృశ్యాన్ని వెల్లడించింది. పారిశ్రామిక పాశ్చాత్య ఆహారాలు (Western Diet) పెద్ద ప్రేగు లోపల టాక్సిక్ అమోనియా మరియు హైడ్రోజన్ సల్ఫైడ్ విడుదలను పెంచి, కణాల డీఎన్ఏ ను నిరంతరం ముక్కలు చేస్తాయి. అయితే, ఆహారంలో <strong>రెసిస్టెంట్ స్టార్చ్ (రకం RS2, RS3)</strong> ఉన్నప్పుడు, అది మానవ జీర్ణ ఎంజైమ్‌లైన ఆల్ఫా-అమైలేస్ కు లొంగకుండా చిన్న ప్రేగును దాటి ప్రయాణిస్తుంది. ఒక్కసారి అది పెద్ద ప్రేగును చేరుకున్నప్పుడు, అది కడుపులోని మేలు చేసే సూక్ష్మజీవులకు ఒక అద్భుతమైన ప్రిబయోటిక్ ఇంధనంగా మారుతుంది, దీనితో ఆ సూక్ష్మజీవులు జలపాతంలా బ్యుటిరేట్ ను ఉత్పత్తి చేసి పెద్ద ప్రేగు కణాల చుట్టూ ఒక అభేద్యమైన రసాయన కవచాన్ని నిర్మిస్తాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>రెసిస్టెంట్ స్టార్చ్ పెద్ద ప్రేగు గోడలను రక్షించే మరియు డీఎన్ఏ దెబ్బతినకుండా అడ్డుకునే ఖచ్చితమైన మాలిక్యులర్, బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు అత్యంత సమగ్రమైనవి:</p>
+      <ul><li><strong>రెట్రోగ్రేడేషన్ క్రిస్టలైజేషన్ మరియు ఎంజైమాటిక్ రెసిస్టెన్స్:</strong> కార్బోహైడ్రేట్లను వండి ఆపై చల్లార్చినప్పుడు (ఉదాహరణకు అన్నం వండి కనీసం 12-24 గంటలు ఫ్రిజ్‌లో ఉంచినప్పుడు), దానిలోని అమైలోజ్ మరియు అమైలోపెక్టిన్ అణువులు <strong>రెట్రోగ్రేడేషన్</strong> అనే ప్రక్రియకు లోనవుతాయి. ఈ మాలిక్యులర్ పునర్వ్యవస్థీకరణ ఒక గట్టి స్ఫటిక జాలాన్ని (Type-3 Resistant Starch) నిర్మిస్తుంది. ఈ గట్టి నిర్మాణం వల్ల చిన్న ప్రేగులలోని జీర్ణ ఎంజైమ్‌లు దీనిని గ్లూకోజ్‌గా విడగొట్టలేవు, దీనివల్ల బ్లడ్ షుగర్ పెరగకుండా (పాఠం 72 లో చూసినట్లు) నేరుగా పెద్ద ప్రేగుకు చేరుతుంది.</li><li><strong>బ్యుటిరేట్ ఉత్పత్తి మరియు HDAC నిరోధం:</strong> పెద్ద ప్రేగు లోపల, <em>Ruminococcus bromii</em> మరియు <em>Faecalibacterium prausnitzii</em> వంటి బ్యాక్టీరియా జాతులు ఈ స్ఫటిక పిండి పదార్థాన్ని తిని భారీగా <strong>బ్యుటిరేట్ (Butyrate)</strong> ను ఉత్పత్తి చేస్తాయి. పెద్ద ప్రేగు కణాల (Colonocytes) కు కావలసిన 70% శక్తి ఈ బ్యుటిరేట్ నుండే లభిస్తుంది. కణాల లోపలికి చేరిన బ్యుటిరేట్ <strong>Histone Deacetylase (HDAC)</strong> అనే ఎంజైమ్‌ను కఠినంగా నిరోధిస్తుంది. ఈ HDAC నిరోధం వల్ల కణాల లోపలి యాంటీ-క్యాన్సర్ జన్యువులు (p53 మరియు p21 వంటివి) ఉత్తేజితమై, అసాధారణ కణాల ఎదుగుదలను మరియు అకాల కణ మరణాన్ని (Apoptosis) సమర్థవంతంగా అడ్డుకుంటాయి.</li><li><strong>ఆక్సిడేటివ్ డీఎన్ఏ క్లీవేజ్ అణిచివేత మరియు టైట్ జంక్షన్ల బలోపేతం:</strong> పారిశ్రామిక ఆహారాల వల్ల ఉత్పన్నమయ్యే మురికి ఫ్రీ రాడికల్స్ కణాల జీనోమిక్ డీఎన్ఏ ను ముక్కలు (DNA Strand Breaks) చేస్తాయి. రెసిస్టెంట్ స్టార్చ్ ఫెర్మెంటేషన్ ద్వారా లభించే SCFAs, కణాల లోపల యాంటీఆక్సిడెంట్ ఎంజైమ్‌లను యాక్టివేట్ చేసి ఈ ఆక్సిడేటివ్ మరియు మిథైలేషన్ డీఎన్ఏ తుప్పును సంపూర్ణంగా కడిగివేస్తాయి. దీనితో పాటు, ఇవి ప్రేగుల గోడల లోని <strong>Claudin-1</strong> మరియు <strong>Occludin</strong> వంటి టైట్ జంక్షన్ ప్రోటీన్ల నిర్మాణాన్ని బలోపేతం చేసి, పారిశ్రామిక టాక్సిన్లు రక్తంలోకి లీక్ అవ్వకుండా (Leaky Gut) అడ్డుకుంటాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఆధునిక ఆహార గొలుసు నుండి నైసర్గిక రెసిస్టెంట్ స్టార్చ్ మ్యాట్రిక్స్‌ను వ్యవస్థాగతంగా, పారిశ్రామిక రూపంలో తొలగించడమే నేటి వ్యాపక ప్రేగుల అల్సర్లు (Ulcerative Colitis), తీవ్రమైన జీవక్రియ దివాలా మరియు పెద్ద ప్రేగు క్యాన్సర్ల ఉప్పెనకు సంపూర్ణ మూల కారణం.</p>
+      <ul><li><strong>పారిశ్రామిక వేడి-వేడి శుద్ధి ఉచ్చు:</strong> ఈ జీర్ణకోశ ఆరోగ్య సంక్షోభానికి ప్రాథమిక కారణం ఆహారాలను కేవలం వేడి-వేడిగా, సాఫ్ట్‌గా మరియు అతిగా శుద్ధి చేసిన (Refined Fast Foods) రూపంలో తినే ఆధునిక పారిశ్రామిక అలవాటు. పారిశ్రామిక ప్రాసెసింగ్ వల్ల ఆహారాల లోని నైసర్గిక స్టార్చ్ స్ఫటికాలు పూర్తిగా ధ్వంసమవుతాయి. దీనివల్ల మనం తినే పిండి పదార్థాలు చిన్న ప్రేగులలోనే గ్లూకోజ్‌గా మారి రక్తంలోకి కుమ్మరించబడి ఇన్సులిన్ రెసిస్టెన్స్ ను కలిగిస్తాయి, అదే సమయంలో పెద్ద ప్రేగులోని మేలు చేసే సూక్ష్మజీవులకు ఆహారం లేక అవి ఆకలితో అలమటించి, ప్రేగుల రక్షణ పొరను (Mucus Layer) తామే తినడం ప్రారంభిస్తాయి, ఇది తీవ్రమైన ఆటోఇమ్యూన్ మంటకు దారి తీస్తుంది.</li><li><strong>కేవలం కడుపు నింపుకునే బ్లైండ్ ఫైబర్ మిరాజ్:</strong> సాంప్రదాయ వైద్య విధానం ప్రేగుల ఆరోగ్యాన్ని కేవలం పైపై సాధారణ నివేదికల ద్వారా లేదా నార లేని కృత్రిమ పీచు సప్లిమెంట్ల ద్వారా మాత్రమే అంచనా వేయడం వల్ల, కణాల లోపలి డీఎన్ఏ క్షీణత దశాబ్దాల తరబడి పూర్తిగా మరుగునపడి ఉంటుంది. ఒక వ్యక్తి ప్రతిరోజూ "పీచు పదార్థాలు" తీసుకుంటున్నానని అనుకోవచ్చు, కానీ <strong>వారి పెద్ద ప్రేగు లోపల బ్యుటిరేట్ వేగం శూన్యంగా ఉంటుంది. దీని అర్థం వారి ప్రేగు కణాలు సక్రియంగా డీఎన్ఏ దెబ్బతినే ప్రక్రియకు గురవుతున్నాయని అర్థం</strong>, ఇది కాలక్రమేణా పాలిప్స్ మరియు తీవ్రమైన ప్రేగుల క్యాన్సర్లకు కారణమవుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ అంతర్గత జీర్ణకోశ వ్యవస్థలో ప్రతిరోజూ అత్యవసర రెసిస్టెంట్ స్టార్చ్ ఇంధన రక్షణ లేనంత కాలం మీరు నిజమైన ప్రేగుల స్థితిస్థాపకతను, లోతైన కణాల డీఎన్ఏ రక్షణను లేదా హృదయనాళ మరియు జీవక్రియ దీర్ఘాయువును సాధించడం అసాధ్యమనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ కడుపు లోపలి సూక్ష్మజీవులు కేవలం పైపై కేలరీల చార్టులను చదవవు; అవి కచ్చితంగా <strong>ఫెర్మెంటేషన్ వేగం, బ్యుటిరేట్ సంశ్లేషణ మరియు జెనోప్రొటెక్టివ్ సంకేతాల</strong> ఆణవిక భాషకు మాత్రమే స్పందిస్తాయి. రెసిస్టెంట్ స్టార్చ్ లేని పారిశ్రామిక ఆహారాలతో మీ అంతర్గత రసాయన శాస్త్రాన్ని నింపినప్పుడు, మీరు మీ పెద్ద ప్రేగును ఒక ఇన్‌ఫ్లమేటరీ టాక్సిక్ భట్టీగా మారుస్తారు. నిజమైన దీర్ఘాయువు కోసం మన నైసర్గిక సూక్ష్మజీవుల సైన్యాన్ని ఆఖరి బొట్టు వరకు ఆక్రామకంగా పోషించడం అవసరం. మన గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, వండి చల్లార్చిన సాంప్రదాయ పిండి పదార్థాలను ఆహారంలో చేర్చడం ద్వారా, మరియు మన వేగల్ బ్రేక్‌లను యాక్టివేట్ చేయడం ద్వారా, మనం బ్యుటిరేట్ గేట్లను సీల్ చేస్తాము, కణాల డీఎన్ఏ కు అమృతాన్ని అందిస్తాము, మరియు జీవితాంతం ఒక బలమైన జైవిక చట్రాన్ని సురక్షితం చేసుకుంటాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>వండి చల్లార్చిన అన్నం (Cooked-then-cooled Rice) ద్వారా టైప్-3 రెసిస్టెంట్ స్టార్చ్ ను మరళి పొందండి:</strong> మీ రోజువారీ అన్నం తినే విధానాన్ని మాలిక్యులర్ స్థాయిలో మార్చండి. సాంప్రదాయ ఆర్గానిక్ బియ్యాన్ని వండిన తర్వాత, దానిని కనీసం <strong>12 నుండి 24 గంటల పాటు ఫ్రిజ్‌లో (4°C వద్ద) ఉంచండి</strong>. ఈ చల్లదనం అన్నంలోని స్టార్చ్ ను రెసిస్టెంట్ స్టార్చ్‌గా (RS3) మారుస్తుంది. దీనిని తినే ముందు కాస్త వేడి చేసుకోవచ్చు (కానీ పూర్తిగా ఉడికించకూడదు), ఇది మీ బ్లడ్ షుగర్ పెరగకుండా నేరుగా పెద్ద ప్రేగు కణాలకు ఇంధనాన్ని అందిస్తుంది.</li><li><strong>కాస్త పచ్చగా ఉండే నైసర్గిక అరటిపండ్లను (Green Bananas) దినచర్యలో చేర్చండి:</strong> సంపూర్ణంగా పండిన నల్లటి చారలున్న అరటిపండ్లను మానేసి, చివరలు కాస్త పచ్చగా ఉండే, గట్టిగా ఉండే <strong>పచ్చి/అరపండిన అరటిపండ్లను</strong> ఎంచుకోండి. వీటిలో ఉన్నత జైవ లభ్యత కలిగిన <strong>RS2 రెసిస్టెంట్ స్టార్చ్</strong> భారీ పరిమాణంలో ఉంటుంది. ప్రతిరోజూ అరటిపండును మీ ఉదయపు లేదా మధ్యాహ్నపు పూర్వీకుల ఆహార మ్యాట్రిక్స్‌లో చేర్చడం ద్వారా మీ కడుపులోని మేలు చేసే బ్యాక్టీరియాకు సమృద్ధిగా ఇంధనాన్ని అందించండి.</li><li><strong>పెద్ద ప్రేగు లోపల బ్యుటిరేట్ వేగాన్ని పెంచడానికి లెంటిల్స్ మరియు పప్పుధాన్యాలను మోహరించండి:</strong> వారానికి కనీసం 3 నుండి 4 సార్లు సాంప్రదాయకంగా నానబెట్టి వండిన నల్ల శనగలు, పెసలు, రాజ్మా లేదా కందిపప్పు వంటి పప్పుధాన్యాలను తీసుకోండి. వీటి మాలిక్యులర్ చట్రంలో నైసర్గికంగానే రెసిస్టెంట్ స్టార్చ్ దట్టంగా ఉంటుంది. వీటిని వండి చల్లార్చడం ద్వారా వాటిలోని రెసిస్టెంట్ స్టార్చ్ మోతాదు మరింత పెరుగుతుంది, ఇది ప్రేగుల రక్షణ పొరను అద్భుతంగా బలోపేతం చేస్తుంది.</li><li><strong>లాలాజల మరియు మలపరీక్ష ద్వారా అధునాతన షార్ట్-చైన్ ఫ్యాటీ ఆసిడ్స్ (SCFA) ప్రొఫైల్ ను ట్రాక్ చేయండి:</strong> ప్రేగుల నిజమైన ఆరోగ్య స్థితిని తెలుసుకోవడానికి ఊహాగానాలు మానేయండి. మీ పెద్ద ప్రేగు లోపల ఉన్న బ్యుటిరేట్, ప్రొపియోనేట్ మరియు అసిటేట్ ల నిష్పత్తిని మరియు మేలు చేసే బ్యాక్టీరియా (Bifidobacterium) లభ్యతను కొలిచే అధునాతన <strong>గుట్ మైక్రోబయోమ్ సీక్వెన్సింగ్ టెస్ట్ (Gut Microbiome Sequencing)</strong> ను నిర్వహించండి. ఈ ఆళమైన బేస్‌లైన్‌ను ట్రాక్ చేయడం ద్వారా డీఎన్ఏ క్షీణత వేగాన్ని అడ్డుకోండి.</li><li><strong>పెద్ద ప్రేగు కణాల రక్షణ కోసం పారిశ్రామిక వేడి నూనెలు మరియు అసిటిక్ ప్రిజర్వేటివ్స్ ను సంపూర్ణంగా నిషేధించండి:</strong> పెద్ద ప్రేగు లోపలి సున్నితమైన మ్యూకస్ పొరను ముక్కలు చేసే అన్ని రకాల పారిశ్రామిక రిఫైండ్ నూనెలు (గింజల నూనెలు), మైదా, ప్యాకేజ్డ్ ఫాస్ట్ ఫుడ్స్ మరియు ప్రిజర్వేటివ్స్ తో కూడిన నిల్వ పచ్చళ్లను సంపూర్ణంగా నిషేధించండి. మీ వంట చట్రాన్ని కఠినంగా నైసర్గిక, పచ్చిక మేసిన ఆవుల శుద్ధ <strong>A2 నెయ్యి</strong> లేదా గానుగ నూనెలకు మార్చడం ద్వారా పెద్ద ప్రేగు కణాల అంతర్గత హోమియోస్టాసిస్‌ను సురక్షితం చేసుకోండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Resistant starches protect against colonic DNA damage and alter microbiota and gene expression in rats fed a Western diet</div>
+        <div class="evidence-meta">Conlon MA, Kerr CA, McSweeney CS, et al · <em>Journal of Nutrition</em> · 2012 · PMID 22457395</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/22457395/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

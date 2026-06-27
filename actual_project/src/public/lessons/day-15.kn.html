@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 15 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 15 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 15: ವಿಮೆನ್ಸ್ ಹೆಲ್ತ್ ಇನಿಶಿಯೇಟಿವ್ (WHI) — ಕಡಿಮೆ ಕೊಬ್ಬಿನ (Low-fat) ಆಹಾರವು ಸ್ತನ ಕ್ಯಾನ್ಸರ್ ಅಪಾಯವನ್ನು ಕಡಿಮೆ ಮಾಡಲಿಲ್ಲ</h1>
+    <p class="lesson-meta">Prentice RL, Caan B, Chlebowski RT, et al · <em>JAMA</em> · PMID 16467232</p>
+  </header>
+
+  <blockquote class="key-quote">ದಶಕಗಳ ಕಾಲ, ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಆಹಾರವು ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಸಲಹೆಯ ಚಿನ್ನದ ಮಾನದಂಡವಾಗಿತ್ತು (Gold Standard), ವಿಶೇಷವಾಗಿ ಕ್ಯಾನ್ಸರ್ ತಡೆಗಟ್ಟುವಿಕೆಗೆ ಸಂಬಂಧಿಸಿದಂತೆ. ವಿಮೆನ್ಸ್ ಹೆಲ್ತ್ ಇನಿಶಿಯೇಟಿವ್ (WHI) ಡಯಟರಿ ಮಾಡಿಫಿಕೇಶನ್ ಟ್ರಯಲ್, ಪೌಷ್ಟಿಕಾಂಶ ವಿಜ್ಞಾನದಲ್ಲಿ ಇಲ್ಲಿಯವರೆಗೆ ನಡೆಸಲಾದ ಅತಿದೊಡ್ಡ ಮತ್ತು ಅತ್ಯಂತ ದುಬಾರಿ ರಾಂಡಮೈಸ್ಡ್ ಕಂಟ್ರೋಲ್ಡ್ ಪ್ರಯೋಗಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ. ಇದರ ಫಲಿತಾಂಶಗಳು 2006 ರಲ್ಲಿ <em>JAMA</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾದಾಗ, ಅದು ಎಲ್ಲರಿಗೂ ಆಘಾತ ನೀಡಿತು: ಒಟ್ಟು ಕೊಬ್ಬಿನ ಸೇವನೆಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಕಡಿಮೆ ಮಾಡಿ, ತರಕಾರಿಗಳು, ಹಣ್ಣುಗಳು ಮತ್ತು ಧಾನ್ಯಗಳ ಸೇವನೆಯನ್ನು ಹೆಚ್ಚಿಸಿದ ಈ ಆಹಾರ ಪದ್ಧತಿಯು, 8.1 ವರ್ಷಗಳ ಸರಾಸರಿ ಫಾಲೋ-ಅಪ್‌ನಲ್ಲಿ ಇನ್ವೇಸಿವ್ ಸ್ತನ ಕ್ಯಾನ್ಸರ್‌ನ ಹರಡುವಿಕೆಯಲ್ಲಿ ಯಾವುದೇ ಗಮನಾರ್ಹ ಇಳಿಕೆಯನ್ನು ತೋರಿಸಲಿಲ್ಲ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಕ್ಯಾನ್ಸರ್ ತಡೆಗಟ್ಟುವಿಕೆಯ ಪ್ರಾಥಮಿಕ ತಂತ್ರವಾಗಿ ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಆಹಾರ ಪದ್ಧತಿಯನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳುವಂತೆ ಸಾರ್ವಜನಿಕರಿಗೆ ಪದೇ ಪದೇ ಒತ್ತಾಯಿಸಲಾಯಿತು. ಒಟ್ಟು ಕೊಬ್ಬಿನ ಸೇವನೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರ ಮೂಲಕ ಮತ್ತು ಹಣ್ಣುಗಳು, ತರಕಾರಿಗಳು ಹಾಗೂ ಧಾನ್ಯಗಳ ಸೇವನೆಯನ್ನು ಹೆಚ್ಚಿಸುವುದರ ಮೂಲಕ ಮಹಿಳೆಯರು ಸ್ತನ ಕ್ಯಾನ್ಸರ್ ಬರುವ ಜೀವನಪರ್ಯಂತದ ಅಪಾಯವನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಕಡಿಮೆ ಮಾಡಬಹುದು ಎಂಬುದು ಪ್ರಮುಖ ಸಂದೇಶವಾಗಿತ್ತು. ಸಾರ್ವಜನಿಕ ನೀತಿ ಮತ್ತು ಮಾಧ್ಯಮಗಳೆರಡರಲ್ಲೂ "ಲೋ-ಫ್ಯಾಟ್" ಎಂದರೆ "ಆರೋಗ್ಯಕರ" ಮತ್ತು "ಕ್ಯಾನ್ಸರ್-ವಿರೋಧಿ" ಎಂಬ ಅರ್ಥ ಬರುವಂತೆ ಮಾಡಲಾಯಿತು, ಇದು ವರ್ಷಗಳ ಕಾಲ ಲಕ್ಷಾಂತರ ಜನರ ಖರೀದಿ ಅಭ್ಯಾಸದ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>ವಿಮೆನ್ಸ್ ಹೆಲ್ತ್ ಇನಿಶಿಯೇಟಿವ್ (WHI) ಎಂಬುದು ನ್ಯಾಷನಲ್ ಇನ್‌ಸ್ಟಿಟ್ಯೂಟ್ ಆಫ್ ಹೆಲ್ತ್ (NIH) ನಿಂದ ಹಣಕಾಸು ಒದಗಿಸಲ್ಪಟ್ಟ ಒಂದು ಬೃಹತ್ ಮತ್ತು ದೀರ್ಘಕಾಲೀನ ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಅಧ್ಯಯನವಾಗಿತ್ತು. ಈ ಡಯಟರಿ ಮಾಡಿಫಿಕೇಶನ್ ಟ್ರಯಲ್‌ನಲ್ಲಿ 48,835 ಮಂದಿ ಋತುಬಂಧದ ನಂತರದ (Postmenopausal) ಮಹಿಳೆಯರು ಭಾಗವಹಿಸಿದ್ದರು, ಅವರನ್ನು ಎರಡು ಗುಂಪುಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಯಿತು. ಒಂದು ಗುಂಪಿಗೆ ಒಟ್ಟು ಕೊಬ್ಬಿನ ಸೇವನೆಯನ್ನು ಕ್ಯಾಲೋರಿಗಳ 20% ಗೆ ಇಳಿಸಲು ಮತ್ತು ತರಕಾರಿಗಳು, ಹಣ್ಣುಗಳು ಹಾಗೂ ಧಾನ್ಯಗಳ ಸೇವನೆಯನ್ನು ಹೆಚ್ಚಿಸಲು ತೀವ್ರವಾದ ಆಪ್ತ ಸಮಾಲೋಚನೆ ನೀಡಲಾಯಿತು. ಇನ್ನೊಂದು ಗುಂಪು ತಮ್ಮ ಸಾಮಾನ್ಯ ಆಹಾರ ಸೇವನೆಯನ್ನು ಮುಂದುವರಿಸಿತು.</p>
+      <p>8.1 ವರ್ಷಗಳ ನಿಕಟ ನಿಗಾದ ನಂತರ, ಸಂಶೋಧಕರು ಎರಡೂ ಗುಂಪುಗಳಲ್ಲಿ ಸ್ತನ ಕ್ಯಾನ್ಸರ್‌ನ ಹರಡುವಿಕೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿದರು. ಆಹಾರ ಪದ್ಧತಿಯ ಬದಲಾವಣೆ ಮಾಡಿದ ಗುಂಪು ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಸೇವನೆಯನ್ನು ಸಾಧಿಸಿದ್ದರೂ, ಎರಡೂ ಗುಂಪುಗಳ ನಡುವೆ ಸ್ತನ ಕ್ಯಾನ್ಸರ್ ದರದಲ್ಲಿ ಯಾವುದೇ ಗಮನಾರ್ಹ ವ್ಯತ್ಯಾಸ ಕಂಡುಬರಲಿಲ್ಲ. ಈ ಬೃಹತ್ ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗವು ಆ ಸಮಯದಲ್ಲಿ ಲಭ್ಯವಿದ್ದ ಅತ್ಯಂತ ನಿಖರವಾದ ಡೇಟಾವನ್ನು ನೀಡಿತು, ಇದು ಕೇವಲ ಒಟ್ಟು ಕೊಬ್ಬನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು—ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ಗುಣಮಟ್ಟ ಅಥವಾ ಆಹಾರದ ಉರಿಯೂತದ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಪರಿಗಣಿಸದೆ—ಸ್ತನ ಕ್ಯಾನ್ಸರ್ ತಡೆಗಟ್ಟುವ ಕ್ರಮವಾಗಿ ಸಂಪೂರ್ಣ ಅಪ್ರಸ್ತುತವಾಗಿದೆ ಎಂದು ಸಾಬೀತುಪಡಿಸಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಈ ಅಧ್ಯಯನದ ಫಲಿತಾಂಶಗಳು ಸ್ತನ ಕ್ಯಾನ್ಸರ್ ಅಪಾಯವು ಬಹುಮುಖಿ ಕಾರಣಗಳನ್ನು ಹೊಂದಿದೆ ಮತ್ತು ಇದು ಕೇವಲ ಒಟ್ಟು ಆಹಾರದ ಕೊಬ್ಬಿನಂತಹ ಒಂದೇ ಪೋಷಕಾಂಶದಿಂದ (Macronutrient) ನಿರ್ಧರಿಸಲ್ಪಡುವುದಿಲ್ಲ ಎಂದು ತೋರಿಸಿಕೊಟ್ಟವು.</p>
+      <ul><li><strong>ಕೊಬ್ಬಿನ ಮೇಲೆ ಅತಿಯಾದ ಒತ್ತು:</strong> ಕೇವಲ ಒಟ್ಟು ಕೊಬ್ಬಿನ ಕಡಿತದ ಮೇಲೆ ಗಮನ ಹರಿಸುವ ಮೂಲಕ, WHI ಪ್ರಯೋಗವು ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು (Refined carbohydrates), ಇನ್ಸುಲಿನ್ ಸ್ಪೈಕ್‌ಗಳು ಮತ್ತು ದೀರ್ಘಕಾಲದ ಉರಿಯೂತದ ಪಾತ್ರವನ್ನು ನಿರ್ಲಕ್ಷಿಸಿತು. ಆಧುನಿಕ ಸಂಶೋಧನೆಗಳ ಪ್ರಕಾರ ಇವೇ ಕ್ಯಾನ್ಸರ್ ಜೀವಶಾಸ್ತ್ರದಲ್ಲಿ ದೊಡ್ಡ ಪಾತ್ರವನ್ನು ವಹಿಸುತ್ತವೆ.</li><li><strong>"ಆರೋಗ್ಯಕರ ಆಹಾರ" ಎಂಬ ತಪ್ಪು ಕಲ್ಪನೆ:</strong> ಕೊಬ್ಬನ್ನು ಅತ್ಯಧಿಕವಾಗಿ ಸಂಸ್ಕರಿಸಿದ, ಕಡಿಮೆ ಕೊಬ್ಬಿನ ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳೊಂದಿಗೆ ಬದಲಾಯಿಸುವುದರಿಂದ "ಲೋ-ಫ್ಯಾಟ್" ಆರೋಗ್ಯ ಮಾದರಿಯು ಭರವಸೆ ನೀಡಿದ ಚಯಾಪಚಯ ರಕ್ಷಣೆ ಲಭಿಸಲಿಲ್ಲ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>WHI ಡಯಟರಿ ಮಾಡಿಫಿಕೇಶನ್ ಟ್ರಯಲ್ ಪೌಷ್ಟಿಕಾಂಶ ವಿಜ್ಞಾನದಲ್ಲಿ ಒಂದು ಪ್ರಮುಖ ತಿರುವು ನೀಡಿತು. "ಕಡಿಮೆ ಕೊಬ್ಬು" ಎಂದರೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ "ಕಡಿಮೆ ಕ್ಯಾನ್ಸರ್" ಎಂದರ್ಥವಲ್ಲ ಎಂದು ಅದು ನಮಗೆ ಕಲಿಸಿತು. ಸ್ತನ ಕ್ಯಾನ್ಸರ್ ತಡೆಗಟ್ಟುವಿಕೆಯು ಕೇವಲ ಒಂದು ಪೋಷಕಾಂಶದ ಮೇಲ್ನೋಟದ ಕಡಿತವಲ್ಲ, ಇದು ಸಂಕೀರ್ಣವಾದ ಹಾರ್ಮೋನ್ ಮತ್ತು ಚಯಾಪಚಯ ಕ್ರಿಯೆಗಳಲ್ಲಿ ಅಡಗಿದೆ. ನಾವು ಮುಂದೆ ಸಾಗುತ್ತಿರುವಾಗ, ನಮ್ಮ ಗಮನವು ಆಹಾರ ನಿರ್ಬಂಧಗಳು ಅಥವಾ ಕೇವಲ ಒಂದೇ ಪೋಷಕಾಂಶದ ನಿಯಮಗಳಿಂದ ದೂರವಾಗಿ, ಚಯಾಪಚಯ ಸ್ಥಿರತೆ, ಹಾರ್ಮೋನ್ ಸಮತೋಲನ ಮತ್ತು ಒಟ್ಟಾರೆ ಪೌಷ್ಟಿಕಾಂಶದ ಸಾಂದ್ರತೆಯತ್ತ ಹರಿಯಬೇಕು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>"ಲೋ-ಫ್ಯಾಟ್" ಲೇಬಲ್ ಆಚೆಗೆ ನೋಡಿ:</strong> "ಆರೋಗ್ಯಕರ" ಆಹಾರಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ಕೊಬ್ಬಿನ ಅಂಶವನ್ನು ನಿಮ್ಮ ಪ್ರಾಥಮಿಕ ಫಿಲ್ಟರ್ ಆಗಿ ಬಳಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ. ಕಡಿಮೆ ಕೊಬ್ಬಿನ ಸಂಸ್ಕರಿಸಿದ ಕುಕೀ ಅಥವಾ ಸಕ್ಕರೆ ಪಾನೀಯವು ಬಾದಾಮಿ ಅಥವಾ ಆವಕಾಡೋದಂತಹ ನೈಸರ್ಗಿಕ ಕೊಬ್ಬಿನ ಮೂಲಕ್ಕಿಂತ ಆರೋಗ್ಯಕರವಲ್ಲ.</li><li><strong>ಚಯಾಪಚಯ ಆರೋಗ್ಯಕ್ಕೆ ಆದ್ಯತೆ ನೀಡಿ:</strong> ಆಹಾರದ ಗುಣಮಟ್ಟದ ಮೂಲಕ ರಕ್ತದಲ್ಲಿನ ಗ್ಲೂಕೋಸ್ ಮತ್ತು ಇನ್ಸುಲಿನ್ ಮಟ್ಟವನ್ನು ಸ್ಥಿರವಾಗಿಡಲು ಗಮನ ಹರಿಸಿ. ಅತಿಯಾಗಿ ಸಂಸ್ಕರಿಸಿದ ಸಕ್ಕರೆಗಳು ಮತ್ತು ಪಿಷ್ಟಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಿ, ನಾರಿನಂಶವಿರುವ ತರಕಾರಿಗಳು, ಸಾಕಷ್ಟು ಪ್ರೊಟೀನ್ ಮತ್ತು ಆರೋಗ್ಯಕರ ಕೊಬ್ಬನ್ನು ಸೇವಿಸಿ.</li><li><strong>ಕ್ಯಾನ್ಸರ್ ಅಪಾಯವನ್ನು ಸಮಗ್ರವಾಗಿ ಮೌಲ್ಯಮಾಪನ ಮಾಡಿ:</strong> ಕ್ಯಾನ್ಸರ್ ತಡೆಗಟ್ಟುವಿಕೆ ಎಂದರೆ ಕೇವಲ ಆಹಾರವಲ್ಲ. ನಿಮ್ಮ ಪೌಷ್ಟಿಕಾಂಶದ ಆಯ್ಕೆಗಳ ಜೊತೆಗೆ ನಿಯಮಿತ ಸ್ಕ್ರೀನಿಂಗ್, ದೈಹಿಕ ಚಟುವಟಿಕೆ, ವಿಷಕಾರಿ ಅಂಶಗಳಿಂದ ದೂರವಿರುವುದು ಮತ್ತು ಉತ್ತಮ ನಿದ್ರೆಯನ್ನು ಆದ್ಯತೆಯಾಗಿ ಪರಿಗಣಿಸಿ.</li><li><strong>ನಿಮ್ಮ ವೈದ್ಯರೊಂದಿಗೆ ಪೌಷ್ಟಿಕಾಂಶದ ತಂತ್ರದ ಬಗ್ಗೆ ಚರ್ಚಿಸಿ:</strong> ಸ್ತನ ಕ್ಯಾನ್ಸರ್ ಅಪಾಯದ ಬಗ್ಗೆ ನಿಮಗೆ ಆತಂಕವಿದ್ದರೆ, ಸಾಮಾನ್ಯ "ಲೋ-ಫ್ಯಾಟ್" ಸಲಹೆಗಳ ಮೇಲೆ ಅವಲಂಬಿತರಾಗುವ ಬದಲು, ನಿಮ್ಮ ಕುಟುಂಬದ ಇತಿಹಾಸ ಮತ್ತು ಚಯಾಪಚಯ ಆರೋಗ್ಯವನ್ನು ಒಳಗೊಂಡಿರುವ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಅಪಾಯದ ಪ್ರೊಫೈಲ್ ಬಗ್ಗೆ ನಿಮ್ಮ ವೈದ್ಯರೊಂದಿಗೆ ಚರ್ಚಿಸಿ.</li><li><strong>ಪೌಷ್ಟಿಕಾಂಶದ ಸಾಂದ್ರತೆಯ ಮೇಲೆ ಗಮನ ಹರಿಸಿ:</strong> ಏನು ಕಡಿಮೆ ಮಾಡಬೇಕು ಎಂಬುದಕ್ಕಿಂತ, ಏನು ಸೇರಿಸಬೇಕು ಎಂಬುದರ ಮೇಲೆ ಗಮನ ಹರಿಸಿ: ಒಟ್ಟಾರೆ ದೈಹಿಕ ಸಾಮರ್ಥ್ಯವನ್ನು ಹೆಚ್ಚಿಸುವ ಪೌಷ್ಟಿಕಾಂಶ ಮತ್ತು ಆಂಟಿಆಕ್ಸಿಡೆಂಟ್‌ಗಳಿಂದ ಸಮೃದ್ಧವಾದ ನೈಸರ್ಗಿಕ ಆಹಾರಗಳನ್ನು ಸೇವಿಸಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Low-Fat Dietary Pattern and Risk of Invasive Breast Cancer: The Women's Health Initiative Randomized Controlled Dietary Modification Trial</div>
+        <div class="evidence-meta">Prentice RL, Caan B, Chlebowski RT, et al · <em>JAMA</em> · 2006 · PMID 16467232</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/16467232/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

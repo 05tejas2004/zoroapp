@@ -1,0 +1,8 @@
+{
+  "name": "Zoro NutriDiet",
+  "description": "Heal From The Root — India's AI-powered Root Cause health coach for chronic disease, built on Dr. Srinivas Patel Punyala's clinically proven approach. Get personalized diet plans, food logging, AI health coaching, and medical report analysis in your language.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

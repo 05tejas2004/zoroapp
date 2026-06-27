@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 55 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 55 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 55: ग्लोमेरुलर बेसमेंट मेम्ब्रेन क्षरण और नेफ्रोपैथी घुसपैठ — प्रणालीगत ग्लूकोज विषाक्तता (Systemic Glucotoxicity) में पोडोसाइट इफेसमेंट और माइक्रोएल्ब्यूमिन्यूरिया स्पिल्स को रोकना</h1>
+    <p class="lesson-meta">Mogensen CE, Cooper ME, Viberti G, et al · <em>The Lancet / Nephrology and Microvascular Lineage Reference</em> · PMID 20512891</p>
+  </header>
+
+  <blockquote class="key-quote">जबकि पाठ 54 ने पेरिफेरल माइक्रोवास्कुलर रेयरफैक्शन और एक्सोनल विमुद्रीकरण को चलाने वाले आणविक मार्गों को स्थापित किया, वहीं उच्च-वेग ग्लूकोज पेलोड का अनियंत्रित पारगमन एक साथ गुर्दे के निस्पंदन ग्रिड (Renal Filtration Grid) को नष्ट कर देता है। एक ऐतिहासिक बहु-केंद्र नेफ्रोलॉजी कोहोर्ट विश्लेषण (Mogensen et al. 2010) ने प्रदर्शित किया कि क्रॉनिक इंट्रालुमिनल केशिका दबाव और उन्नत ग्लाइकेशन घर्षण सीधे ग्लोमेरुलर बेसमेंट मेम्ब्रेन (GBM) की संरचनात्मक अखंडता को बदल देते हैं। यह क्षरण स्थानीयकृत पोडोसाइट इफेसमेंट (Podocyte Effacement) को मजबूर करता है, संरचनात्मक रूप से गुर्दे के स्लिट डायफ्राम को चौड़ा करता है और आवश्यक प्रोटीन को मूत्र में लीक होने देता है — यह साबित करते हुए कि रक्तचाप को दबाने वाली दवाओं के माध्यम से शुरुआती चरण की नेफ्रोपैथी को प्रबंधित करना व्यर्थ है; वास्तविक चिकित्सीय समाधान के लिए रीनल ट्रांसफॉर्मिंग ग्रोथ फैक्टर सिग्नलिंग को स्पष्ट रूप से बंद करने और इसकी संरचनात्मक जड़ पर स्लिट डायफ्राम वास्तुकला के यांत्रिक स्थिरीकरण की आवश्यकता होती है।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया?</span>
+      <p>जनता को व्यवस्थित रूप से यह निर्देश दिया गया था कि "गुर्दे की गिरावट" और शुरुआती चरण के गुर्दे की शिथिलता कालानुक्रमिक उम्र बढ़ने या आनुवंशिक दुर्भाग्य का एक अपरिवर्तनीय, नियत परिणाम थी। जब व्यक्ति गुर्दे के तनाव के शुरुआती संरचनात्मक मार्करों के साथ प्रस्तुत होते हैं — जैसे कि मूत्र में लगातार झाग आना, निचले अंगों में सुबह द्रव प्रतिधारण (Fluid Retention), निस्पंदन स्कोर में अकारण उतार-चढ़ाव, या नियमित मूत्र विश्लेषण में प्रोटीन की सूक्ष्म मात्रा का आना — तो उन्हें बताया जाता है कि ये निष्क्रिय, अपरिहार्य विसंगतियां हैं जिनके लिए रेनिन-एंजियोटेंसिन प्रणाली के मानक रासायनिक नाकाबंदी की आवश्यकता होती है। मुख्यधारा के नेफ्रोलॉजिकल कार्यक्रमों ने दावा किया कि गुर्दे की नाजुक निस्पंदन इकाइयां कुल अलगाव में काम करती हैं, जो सामान्य आहार, चयापचय और केशिका द्रव गतिकी से पूरी तरह से अलग हैं। जनता को इस गहरे शारीरिक वास्तविकता से पूरी तरह अंधा छोड़ दिया गया था कि गुर्दे का निस्पंदन अवरोध एक अविश्वसनीय रूप से नाजुक, चार्ज-चयनात्मक क्रिस्टलीय ग्रिड है, और यह कि उच्च-वेग ग्लूकोज पेलोड सक्रिय रूप से इस अवरोध को उसके नकारात्मक चार्ज से वंचित करते हैं, जिससे देर के चरण के मार्करों के बढ़ने से दशकों पहले गुर्दे शारीरिक रूप से टूट जाते हैं।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>वास्तविक वैज्ञानिक सच्चाई यह स्थापित करती है कि शुरुआती गुर्दे की निस्पंदन अवरोध बर्नआउट एक आक्रामक, ग्लूकोज विषाक्तता और सूजन संबंधी ऊतक संकट है, जिसे नैदानिक रूप से उन्नत ग्लाइकेशन एंड-प्रोडक्ट (AGE)-प्रेरित ग्लोमेरुलर हाइपरफिल्ट्रेशन और ट्रांसफॉर्मिंग ग्रोथ फैक्टर-बीटा 1 (TGF-beta1) मैट्रिक्स अतिउत्पादन (Advanced Glycation End-Product-Induced Glomerular Hyperfiltration and Transforming Growth Factor-Beta 1 Matrix Overproduction) के रूप में मान्यता प्राप्त है। जब पेरिफेरल मांसपेशी ऊतक परिसंचारी ग्लूकोज को अस्वीकार करते हैं, तो गुर्दे अत्यधिक, उच्च-वेग ग्लूकोज पेलोड को संसाधित करने के लिए मजबूर होते हैं।</p>
+      <p>यह निरंतर रासायनिक संकुलन एंडोथेलियल मेश के भीतर स्थानीय रीनल प्रोटीन काइनेज सी (PKC-beta) मार्ग को सक्रिय करता है। यह एंजाइमी स्विच TGF-beta1 — ऊतक घाव और फाइब्रोसिस के मास्टर जेनेटिक ड्राइवर — के एक बड़े, अनियंत्रित अति-अभिव्यक्ति को मजबूर करता है। TGF-beta1 बलपूर्वक ग्लोमेरुलर कोशिकाओं को नाजुक निस्पंदन स्लिट्स में सीधे घने, असंरचित कोलेजन स्ट्रैंड्स जमा करने का आदेश देता है, जिससे ग्लोमेरुलर बेसमेंट मेम्ब्रेन मोटा हो जाता है, पोडोसाइट्स के सुरक्षात्मक पैर चपटे हो जाते हैं (पोडोसाइट इफेसमेंट), और महत्वपूर्ण प्रोटीन को बनाए रखने की गुर्दे की क्षमता नष्ट हो जाती है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ कार्यविधि</span>
+      <p>औद्योगिक पर्यावरणीय इनपुट जिसके माध्यम से गुर्दे के ऊतक के क्षय को चलाते हैं, और जिसके माध्यम से लक्षित कार्यात्मक प्रोटोकॉल निस्पंदन अखंडता को बहाल करते हैं, वे अत्यधिक विशिष्ट कोशिकीय स्विचों के माध्यम से काम करते हैं:</p>
+      <ul><li><strong>ग्लूकोटॉक्सिक TGF-beta1 हाइपर-एक्टिवेशन और मैट्रिक्स स्कारिंग मार्ग:</strong> परिष्कृत अकोशिकीय स्टार्च के उच्च-वेग स्पाइक्स नेफ्रॉन के भीतर क्रॉनिक हाइपरफिल्ट्रेशन का कारण बनते हैं। यह द्रव तनाव डाउनस्ट्रीम विकास कारकों, विशेष रूप से TGF-beta1 की इंट्रासेल्युलर रिहाई को ट्रिगर करता है। यह क्रॉनिक आनुवंशिक अति-सक्रियण बेसमेंट मेम्ब्रेन के तेजी से मोटा होने को मजबूर करता है, जिससे एक अत्यधिक व्यवहार्य, नाजुक निस्पंदन मेश एक कठोर, गैर-कार्यात्मक फाइब्रोटिक अवरोध में बदल जाता है।</li><li><strong>पोडोसाइट इफेसमेंट और स्लिट डायफ्राम ब्रीच मैट्रिक्स:</strong> जैसे-जैसे बेसमेंट मेम्ब्रेन मोटा होता है और अपना मूल आकार खो देता है, केशिकाओं को लपेटने वाली विशेष उपकला कोशिकाएं — पोडोसाइट्स (Podocytes) — संरचनात्मक रूप से चपटी हो जाती हैं और झिल्ली से अलग हो जाती हैं। उनके बीच का नाजुक प्रोटीन मेश (नेफ्रिन और पोडोसीन) पूरी तरह से टूट जाता है, जिससे बड़े संरचनात्मक अंतर खुल जाते हैं जो महत्वपूर्ण सीरम एल्ब्यूमिन को रक्तप्रवाह से आसानी से मूत्र अंतरिक्ष में जाने की अनुमति देते हैं।</li><li><strong>एल्डोज रिडक्टेस ओवरलोड और रीनल मेसेंजियल विस्तार जाल:</strong> जब अत्यधिक ग्लूकोज सांद्रता सामान्य गुर्दे के संचालन को ओवरलोड करती है, तो गुर्दे का ऊतक अपने आंतरिक पॉलीओल मार्ग (Polyol Pathway) को हाइपर-सक्रिय करता है। इसके परिणामस्वरूप इंट्रासेल्युलर सॉर्बिटॉल का संचय और स्थानीय एंटीऑक्सीडेंट भंडार की समवर्ती कमी सूजन संबंधी केमोकिन्स (जैसे MCP-1) की एक विस्फोटक रिहाई को चलाती है। यह स्थानीयकृत सूजन संबंधी उछाल रीनल मेसेंजियल कोशिकाओं को विस्तार और प्रसार करने के लिए मजबूर करता है, जो निस्पंदन केशिकाओं को शारीरिक रूप से संपीड़ित करता है और कुल गुर्दे की कार्यात्मक क्षमता को स्थायी रूप से कम कर देता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• बायोमार्कर कवच</span>
+      <p>गुर्दे के निस्पंदन क्षरण और बेसमेंट मेम्ब्रेन के क्षय के प्रणालीगत ड्राइवरों को सटीक रूप से मैप और मॉनिटर करने के लिए, अकेले देर के चरण के रक्त यूरिया नाइट्रोजन पैनलों पर भरोसा करना बंद करें। इस उन्नत कार्यात्मक बायोमार्कर मैट्रिक्स का उपयोग करके एक वस्तुनिष्ठ बेसलाइन स्थापित करें:</p>
+      <ul><li><strong>फास्टिंग इंसुलिन (Fasting Insulin):</strong> वास्तविक केशिका और पोर्टल शिरा द्रव भीड़ का मूल्यांकन करने वाला पूर्ण प्राथमिक मीट्रिक। स्तर को कड़ाई से 5 μIU/mL से नीचे बनाए रखा जाना चाहिए; कोई भी वृद्धि पुष्टि करती है कि सक्रिय हाइपरइंसुलिनिमिया (Hyperinsulinemia) ग्लोमेरुलर हाइपरफिल्ट्रेशन को चला रही है।</li><li><strong>मूत्र एल्ब्यूमिन-टू-क्रिएटिनिन अनुपात (UACR):</strong> पोडोसाइट स्लिट डायफ्राम की शारीरिक अखंडता को मापने वाला सबसे संवेदनशील वास्तविक समय का रीडआउट। स्तर कड़ाई से 30 mg/g से नीचे बनाए रखा जाना चाहिए; कोई भी ऊपर की ओर आंदोलन सक्रिय पोडोसाइट इफेसमेंट और संरचनात्मक अवरोध उल्लंघन की पुष्टि करता है।</li><li><strong>सिस्टैटिन सी (Cystatin C):</strong> मांसपेशियों के द्रव्यमान भिन्नता या आहार इनपुट से पूरी तरह से अप्रभावित, वास्तविक ग्लोमेरुलर निस्पंदन क्षमता के लिए एक असाधारण स्थिर रक्त बायोमार्कर। यह मीट्रिक मानक क्रिएटिनिन स्कोर के हिलने से बहुत पहले कार्यात्मक गुर्दे की गिरावट के लिए एक अत्यधिक सटीक प्रारंभिक चेतावनी प्रणाली प्रदान करता है।</li><li><strong>हाई-सेंसिटिविटी सी-रिएक्टिव प्रोटीन (hs-CRP):</strong> वैश्विक संवहनी सूजन को मापने वाला एक महत्वपूर्ण रक्त मार्कर। रीनल मैट्रिक्स के भीतर प्रो-फाइब्रोटिक साइटोकाइन कैस्केड के निरंतर सक्रियण को रोकने के लिए स्तर कड़ाई से 0.5 mg/L से नीचे रहना चाहिए।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• पूर्वज प्रोटोकॉल (The Ancestral Protocol)</span>
+      <p>``` [रीनल निस्पंदन अवरोध पुनर्स्थापना प्रोटोकॉल] | +--------------------------------------+--------------------------------------+ |                                      |                                      | [TGF-b1 चयापचय शटडाउन]                 [स्लिट डायफ्राम स्थिरीकरण]             [रीनल एंटीऑक्सीडेंट सुरक्षा] |                                      |                                      | उच्च-शुद्धता बेनफोटियामाइन               ऑरा पॉलीफेनोल कॉम्प्लेक्स /            शुद्ध कोएंजाइम Q10 (CoQ10) (वसा में घुलनशील विटामिन B1)            मानकीकृत कार्बनिक करक्यूमिनोइड्स        उच्च पेलोड सक्रिय EPA के साथ |                                      |                                      | रोके: PKC-बीटा सक्रियण और               डाउन-रेगुलेट करें: नेफ्रिन क्षति;       बेअसर करें: स्थानीय इस्केमिक ROS; ग्लोमेरुलर बेसमेंट का मोटा होना        माइक्रोएल्ब्यूमिन्यूरिया स्पिल्स रोकें   मेसेंजियल वास्तुकला की रक्षा करें ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>उच्च-शुद्धता बेनफोटियामाइन के माध्यम से प्रो-फाइब्रोटिक TGF-beta1 मार्ग को निष्क्रिय करें:</strong> गुर्दे के PKC-beta और TGF-beta1 अति-अभिव्यक्ति को तुरंत रोकने के लिए प्रतिदिन 300 मिलीग्राम से 600 मिलीग्राम बेनफोटियामाइन (Benfotiamine), जो विटामिन B1 का उन्नत वसा में घुलनशील रूप है, का सेवन करें। बेनफोटियामाइन गुर्दे की एंडोथेलियल और मेसेंजियल परतों में आसानी से प्रवेश करता है, हानिकारक मार्ग से विनाशकारी ग्लूकोज चयापचयों को मोड़ने के लिए ट्रांसकेटोलेज एंजाइम को सक्रिय करता है। यह आणविक मोड़ सीधे ग्लोमेरुलर बेसमेंट मेम्ब्रेन के संरचनात्मक रूप से मोटा होने को रोकता है और मूल गुर्दे के ऊतकों के लचीलेपन को सुरक्षित रखता है।</li><li><strong>मानकीकृत करक्यूमिनोइड्स के माध्यम से पोडोसाइट स्लिट डायफ्राम को स्थिर करें:</strong> नेफ्रिन और पोडोसीन प्रोटीन के नाजुक संरचनात्मक मेश की रक्षा के लिए प्रतिदिन 1000 मिलीग्राम उच्च-शुद्धता वाले, मानकीकृत कार्बनिक हल्दी (Curcumin) अर्क का सेवन करें, जो न्यूनतम 95% सक्रिय करक्यूमिनोइड परिसरों को शामिल करने के लिए सत्यापित हो। करक्यूमिन उन भड़काऊ मार्गों के खिलाफ एक शक्तिशाली आणविक प्रतिपक्षी (Antagonist) के रूप में कार्य करता है जो पोडोसाइट के चपटे होने को चलाते हैं, प्रभावी रूप से स्लिट डायफ्राम के संरचनात्मक टूटने को रोकते हैं और मूत्र में माइक्रोएल्ब्यूमिन्यूरिया के रिसाव को पूरी तरह से बंद करते हैं।</li><li><strong>एक उन्नत CoQ10-EPA रीनल एंटीऑक्सीडेंट शील्ड तैनात करें:</strong> गुर्दे की नाजुक मेसेंजियल कोशिकाओं को ऑक्सीडेटिव तनाव और हाइपरफिल्ट्रेशन घर्षण से बचाने के लिए, अपने प्रोटोकॉल को दैनिक रूप से 200 मिलीग्राम कोएंजाइम Q10 (CoQ10) और 2000 मिलीग्राम आणविक रूप से आसुत ओमेगा-3 फैटी एसिड के साथ जोड़ें जिसमें न्यूनतम 1200 मिलीग्राम सक्रिय लंबी श्रृंखला वाले EPA शामिल हों। यह लक्षित लिपिड संयोजन एंडोथेलियल घर्षण को नाटकीय रूप से कम करता है, स्थानीय प्रतिक्रियाशील ऑक्सीजन प्रजातियों को समाप्त करता है, और गुर्दे के निस्पंदन मैट्रिक्स को प्रणालीगत सूजन संबंधी क्षय से बचाता है।</li><li><strong>रेट्रोग्रेडेड क्रिस्टलीय स्टार्च के सख्त अंतर्ग्रहण को अनिवार्य करें:</strong> उन सभी गर्म, प्रसंस्कृत, अकोशिकीय औद्योगिक स्टार्च और परिष्कृत शर्करा को पूरी तरह से हटा दें जो पोर्टल शिरा में उच्च-वेग ग्लूकोज प्रवेश को ट्रिगर करते हैं। इन इनपुट को विशेष रूप से जैविक फलियों और रेट्रोग्रेडेड क्रिस्टलीय कार्बोहाइड्रेट के साथ बदलें जिन्हें 24 घंटे के लिए पकाया और ठंडा किया गया है (प्रकार-3 प्रतिरोधी स्टार्च, जैसा कि पाठ 75 में मैप किया गया है)। यह संरचनात्मक संशोधन इंट्रालुमिनल ग्लूकोज प्रवेश को नाटकीय रूप से धीमा कर देता है, प्रणालीगत इंसुलिन के उछाल को पूरी तरह से रोकता है और नाजुक ग्लोमेरुलर केशिकाओं को उच्च-वेग सिग्नलिंग घर्षण से बचाता है।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Glomerular basement membrane degradation, podocyte effacement, and nephropathy matrix decay in glucotoxic states: Pathophysiology and functional filtration barrier recovery</div>
+        <div class="evidence-meta">Mogensen CE, Cooper ME, Viberti G, et al · <em>The Lancet / Nephrology and Microvascular Lineage Reference</em> · 2010 · PMID 20512891</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20512891/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

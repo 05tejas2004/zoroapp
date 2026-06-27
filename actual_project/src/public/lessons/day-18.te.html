@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 18 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 18 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 18: Sarcopenic Obesity — The Crucial Phenotype of Low Muscle Mass Combined with High Fat Mass in Aging</h1>
+    <p class="lesson-meta">Batsis JA, Villareal DT · PMID 18827572</p>
+  </header>
+
+  <blockquote class="key-quote">శరీర బరువు మరియు బాడీ మాస్ ఇండెక్స్ (BMI) ఆధారంగా మాత్రమే ఆరోగ్య ప్రమాదాలను అంచనా వేయడం దశాబ్దాలుగా వైద్య రంగంలోనూ, ప్రజల్లోనూ ఒక ఆనవాయితీగా వస్తోంది. అయితే, సాధారణ బరువు త్రాసులు పూర్తిగా గుర్తించలేని ఒక రహస్య శారీరక స్థితిని పరిశోధకులు నిరూపించినప్పుడు ఈ ఆలోచనా విధానంలో ఒక పెద్ద మార్పు వచ్చింది: అదే అస్థిపంజర కండర ద్రవ్యరాశి (Skeletal Muscle Mass) వేగంగా క్షీణించడం మరియు అదే సమయంలో కొవ్వు కణజాలం (Adipose Tissue) అధికంగా పేరుకుపోవడం. 'సార్కోపెనిక్ ఒబేసిటీ' (Sarcopenic Obesity) అని పిలవబడే ఈ ప్రత్యేక మెటబాలిక్ ఫినోటైప్ ఒక ప్రమాదకరమైన కూడలి లాంటిది, ఇక్కడ వృద్ధాప్యం వల్ల బలహీనపడే కండరాలు అధిక శరీర కొవ్వు వల్ల జరిగే మెటబాలిక్ నష్టాన్ని మరింత వేగవంతం చేస్తాయి, తద్వారా శారీరక క్షీణత, గుండె జబ్బులు మరియు మరణాల ప్రమాదాన్ని తీవ్రంగా పెంచుతాయి.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ఆరోగ్యంగా ఉండటం అంటే కేవలం బరువు పెరగకుండా చూసుకోవడం లేదా సాధారణ బీఎంఐ (BMI) ని కలిగి ఉండటం అని దశాబ్దాలుగా ప్రజలకు చెప్పబడింది. బరువు తగ్గితే చాలు లేదా బరువు స్థిరంగా ఉంటే శరీరం లోపల అంతా బాగున్నట్లేనని అందరూ భావించేవారు. ఒక వ్యక్తి లావుగా లేకపోతే, వారికి ఊబకాయం వల్ల వచ్చే గుండె జబ్బులు లేదా మధుమేహం వంటి ప్రమాదాలు ఉండవని నమ్మేవారు. బరువు వెనుక దాగున్న అసలైన కండరాల నాణ్యతను విస్మరించి, కేవలం బరువు తగ్గడం పైనే అందరూ దృష్టి పెట్టేలా చేశారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>వృద్ధాప్య వైద్య విజ్ఞానంలో కండరాల క్షీణత (సార్కోపీనియా) మరియు కొవ్వు పెరుగుదల (ఊబకాయం) కలిసి వచ్చే ప్రమాదంపై నిరంతరం ఆధారాలు సేకరించబడ్డాయి. శరీర బరువు స్థిరంగా ఉన్నప్పటికీ శారీరక నిర్మాణంలో భారీ మార్పులు జరగవచ్చనే ఒక నిశ్శబ్ద మహమ్మారిని క్లినికల్ పరిశోధనలు వివరించాయి.</p>
+      <p>వయస్సు పెరగడం, నిశ్చల అలవాట్లు లేదా సరైన పోషకాహారం తీసుకోకపోవడం వల్ల కండరాల పరిమాణం తగ్గినప్పుడు, ఆ ఖాళీ స్థానాన్ని కొవ్వు కణజాలం భర్తీ చేస్తుంది. కండరాల బరువు తగ్గడం, కొవ్వు బరువు పెరగడం రెండూ సమానంగా జరగడం వల్ల సాధారణ త్రాసులో బరువు పూర్తిగా స్థిరంగా చూపిస్తుంది మరియు వైద్యుని చార్ట్‌లో బీఎంఐ సాధారణంగా కనిపిస్తుంది. కేవలం ఊబకాయం లేదా కేవలం కండరాల కొరత ఉన్నదాని కంటే ఈ సార్కోపెనిక్ ఒబేసిటీ అనేది చాలా పెద్ద మెటబాలిక్ ముప్పును కలిగిస్తుందని, ఇది కంటికి కనిపించకుండా శారీరక వైకల్యాన్ని, దీర్ఘకాలిక మెటబాలిక్ సిండ్రోమ్‌ను మరియు గుండె జబ్బుల వల్ల వచ్చే మరణాల ప్రమాదాన్ని పెంచుతుందని ఈ అధ్యయనం నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>సార్కోపెనిక్ ఒబేసిటీ అనేది ఒకదానికొకటి పెంచే ఒక ప్రమాదకరమైన బయోలాజికల్ విషవలయం లాగా పనిచేస్తుంది:</p>
+      <ul><li><strong>మెటబాలిక్ సింక్ క్షీణత:</strong> శరీరంలో గ్లూకోజ్‌ను ఉపయోగించుకోవడానికి మరియు బేసల్ మెటబాలిక్ రేట్‌ను బలంగా ఉంచడానికి అస్థిపంజర కండరాలే ప్రధాన వనరు. కండరాలు తగ్గినప్పుడు,  ఖర్చు చేసే బేస్‌లైన్ శక్తి గణనీయంగా పడిపోతుంది, దీనివల్ల ఆహారం ఎక్కువగా తీసుకోకపోయినా కొవ్వు సులభంగా పేరుకుపోతుంది.</li><li><strong>కొవ్వు వల్ల కండరాల నాశనం:</strong> పేరుకుపోయిన కొవ్వు కణాలు, ముఖ్యంగా పొత్తికడుపులోని అంతర్గత కొవ్వు, నిరంతరం వాపును కలిగించే రసాయనాలను (TNF-alpha మరియు IL-6 వంటి సైటోకిన్స్) విడుదల చేస్తాయి. ఈ దీర్ఘకాలిక వాపు కండరాల ప్రోటీన్ తయారీని దెబ్బతీసి, కండరాలు మరింత కరిగిపోయేలా చేస్తుంది.</li><li><strong>లిపోటాక్సిక్ కాస్కేడ్:</strong> కొవ్వు కణాల నుండి అదనపు ఫ్యాటీ యాసిడ్లు బయటకు వచ్చి మిగిలి ఉన్న కండర తంతువులలోకి ప్రవేశిస్తాయి (ఇంట్రామస్కులర్ లిపిడ్స్). ఈ అసాధారణ కొవ్వు చేరడం వల్ల కండరాల లోపల మైటోకాండ్రియల్ పనిచేరు దెబ్బతింటుంది, ఇది ఇన్సులిన్ రెసిస్టెన్స్‌ను కలిగిస్తూ కండరాల సంకోచ సామర్థ్యాన్ని నాశనం చేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఆహారంలో తగినంత ప్రోటీన్ తీసుకోకపోవడం మరియు కండరాల ఆరోగ్యానికి అవసరమైన వ్యాయామాలు చేయకపోవడమే ఈ పరిస్థితికి మూల కారణం.</p>
+      <ul><li><strong>శారీరక వైకల్యం:</strong> బలహీనపడుతున్న కండరాల చట్రంపై ఎక్కువ కొవ్వు బరువును మోయడం వల్ల శారీరక సామర్థ్యం వేగంగా పడిపోతుంది, దీనివల్ల నడక వేగం తగ్గడం, సంతులనం దెబ్బతినడం మరియు పడిపోయే ప్రమాదాలు తీవ్రంగా పెరుగుతాయి.</li><li><strong>వేగవంతమైన కార్డియో-మెటబాలిక్ వైఫల్యం:</strong> గ్లూకోజ్‌ను క్లియర్ చేసే కండరాలు కరిగిపోవడం మరియు ఇన్ఫ్లమేటరీ కొవ్వు పెరగడం వల్ల ప్యాంక్రియాస్ నిరంతరం ఇన్సులిన్‌ను ఎక్కువగా ఉత్పత్తి చేయాల్సి వస్తుంది, ఇది టైప్ 2 మధుమేహం మరియు రక్తనాళాల దెబ్బతినడాన్ని వేగవంతం చేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ ఆరోగ్యాన్ని కేవలం ఒక సాధారణ బరువు త్రాసుతో కొలవలేరని ఈ పరిశోధన మనకు హెచ్చరిస్తోంది. మీరు కోల్పోతున్న బరువు మీ శరీరానికి ఆధారమైన, మిమ్మల్ని స్వతంత్రంగా ఉంచే కండరాల ద్రవ్యరాశి అయితే ఆ బరువు తగ్గడం ఎంతమాత్రం విజయం కాదు. గుండె ఆరోగ్యాన్ని కాపాడుకునే అంతే తీవ్రతతో మన కండరాల నిర్మాణాన్ని కూడా కాపాడుకోవడం అవసరం. మన దృష్టిని కేవలం ఆహార నియంత్రణ పైనే కాకుండా, శరీర పునాదిని బలోపేతం చేసే పోషకాలను అందించడం పై ఉంచాలి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>సాధారణ బరువు త్రాసుపై మాత్రమే ఆధారపడటం ఆపండి:</strong> బరువును మాత్రమే ఆరోగ్య కొలమానంగా భావించకండి. శరీరంలో కొవ్వు మరియు కండరాల ఖచ్చితమైన శాతాన్ని తెలుసుకోవడానికి డెక్సా (DXA) స్కాన్ లేదా బయోఎలక్ట్రికల్ ఇంపిడెన్స్ అనాలిసిస్ వంటి అధునాతన పద్ధతులను ఉపయోగించండి.</li><li><strong>ప్రోటీన్ సమృద్ధిని నిర్ధారించుకోండి:</strong> కండరాల ప్రోటీన్ తయారీని ప్రేరేపించడానికి మీ ఆహారంలో తగినంత అమైనో ఆమ్లాలు ఉండేలా చూసుకోండి. ప్రతిరోజూ మీ శరీర బరువులో ప్రతి కిలోకు 1.2 నుండి 1.5 గ్రాముల నాణ్యమైన ప్రోటీన్‌ను మీ భోజనంలో సమానంగా అందేలా ప్లాన్ చేయండి.</li><li><strong>ప్రోగ్రెసివ్ రెసిస్టెన్స్ ట్రైనింగ్‌కు ప్రాధాన్యత ఇవ్వండి:</strong> సార్కోపేనియాను అడ్డుకోవడానికి కేవలం నడక లేదా సాధారణ కార్డియో వ్యాయామాలు సరిపోవని గ్రహించండి. కండరాల బలాన్ని మరియు పరిమాణాన్ని కాపాడుకోవడానికి వారానికి కనీసం 2 నుండి 3 సార్లు రెసిస్టెన్స్ ట్రైనింగ్ (బరువులు ఎత్తడం, బాడీవెయిట్ వ్యాయామాలు) చేయండి.</li><li><strong>సహ-పోషకాల స్థాయిలను ఆప్టిమైజ్ చేయండి:</strong> కండరాల ఆరోగ్యం మరియు రిపేర్‌కు అవసరమైన మైక్రాన్యుట్రియెంట్లను శరీరానికి అందించండి. కండరాల సంకోచాన్ని ప్రభావితం చేసే విటమిన్ డి స్థాయిలను మరియు ప్రోటీన్ సంశ్లేషణకు తోడ్పడే మెగ్నీషియం పరిమాణాన్ని సరైన స్థాయిలో ఉంచండి.</li><li><strong>వైద్యుల పర్యవేక్షణలో వ్యాయామం చేయండి:</strong> మీకు ఇప్పటికే కీళ్ల నొప్పులు, మెటబాలిక్ సమస్యలు లేదా కదలికల పరిమితులు ఉంటే, మీ శారీరక సామర్థ్యానికి అనుగుణంగా వ్యాయామ మరియు పోషకాహార ప్రణాళికను రూపొందించడానికి అర్హత కలిగిన ఫిజీషియన్ లేదా ఫిజియోథెరపిస్ట్‌తో కలిసి పనిచేయండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Sarcopenic obesity: a review of the clinical and health consequences</div>
+        <div class="evidence-meta">Batsis JA, Villareal DT · PMID 18827572</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/18827572/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

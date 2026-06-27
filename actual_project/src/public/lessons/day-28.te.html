@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 28 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 28 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 28: సార్కోపెనిక్ ఊబకాయం మరియు మయోస్టీటోసిస్ — ఇన్సులిన్ రెసిస్టెన్స్ కండరాల క్షీణతను మరియు ఇంట్రామస్క్యులర్ కొవ్వు చొరబాటును ఎలా ప్రేరేపిస్తుంది</h1>
+    <p class="lesson-meta">Donini LM, Busetto L, Bischoff SC, et al. / Baracos VE, et al · <em>The Journal of Cachexia, Sarcopenia and Muscle</em> · PMID 30065268</p>
+  </header>
+
+  <blockquote class="key-quote">తరతరాలుగా, క్లినికల్ పోషకాహారం మరియు సాధారణ బరువు తగ్గే ప్రోటోకాల్స్ శారీరక ఆరోగ్యాన్ని కేవలం బాత్రూమ్ బరువు తూచే యంత్రం యొక్క ఇరుకైన కోణం నుండి మాత్రమే చూశాయి. జీవక్రియ ప్రమాదాన్ని అంచనా వేయడానికి అవి కేవలం సాధారణ బాడీ మాస్ ఇండెక్స్ (BMI) ట్రాకింగ్‌పై ఆధారపడేవి. అయితే, బాడీ కంపోజిషన్ ఇమేజింగ్ పరిశోధకులను పైపైన కనిపించే బరువు కంటే లోతుగా చూడటానికి అనుమతించినప్పుడు ఒక పెద్ద నిర్మాణపరమైన మార్పు వచ్చింది. 2018లో <em>The Journal of Cachexia, Sarcopenia and Muscle</em> లో ప్రచురించబడిన ఒక ఖచ్చితమైన అధ్యయనం సాంప్రదాయ శరీర కొవ్వు నమ్మకాలను పూర్తిగా పటాపంచలు చేసింది. "సార్కోపెనిక్ ఊబకాయం" (Sarcopenic Obesity) యొక్క క్లినికల్ ఫ్రేమ్‌వర్క్‌ను పరిచయం చేయడం ద్వారా, మెటబాలిక్ లోపాల యొక్క అసలైన ప్రమాదం కేవలం చర్మం కింద కొవ్వు పెరగడం మాత్రమే కాదు, అస్థిపంజర కండరాల ద్రవ్యరాశి (Skeletal Muscle Mass) ఏకకాలంలో క్షీణించడం మరియు దానిలోకి కొవ్వు యొక్క టాక్సిక్ చొరబాటు అని పరిశోధకులు నిరూపించారు—దీనివల్ల కండరాల క్షీణత యొక్క నిశ్శబ్ద శారీరక స్థితి ఏర్పడుతుంది, దీనినే మయోస్టీటోసిస్ (Myosteatosis) అంటారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>కండరాల నాలెడ్జ్ లేదా కండరాల నష్టం అనేది కేవలం బలహీనంగా, తక్కువ బరువుతో ఉన్న వృద్ధులకు లేదా తీవ్రమైన ఆకలితో బాధపడే వ్యక్తులకు మాత్రమే పరిమితమైన ఒక సాధారణ సమస్య అని ప్రజలకు క్రమబద్ధంగా బోధించబడింది. బరువు పెరగడం లేదా ఊబకాయాన్ని ట్రాక్ చేసేటప్పుడు, కొవ్వు కేవలం ఆరోగ్యకరమైన కండరాల కణజాలం పైన ఎటువంటి హాని చేయకుండా పేరుకుపోతుందని ప్రజలు నమ్మేలా చేశారు. సాధారణ ఫిట్‌నెస్ మీడియా బరువు తూచే యంత్రంపై మొత్తం శరీర బరువును ట్రాక్ చేయడం ఆరోగ్యానికి నమ్మకమైన కొలమానం అనే భావనను ప్రోత్సహించింది. ఒక వ్యక్తి బరువు పూర్తిగా స్థిరంగా ఉన్నప్పటికీ, లేదా వారు పైకి సన్నగా కనిపించినప్పటికీ, వారి అస్థిపంజర కండరాలు లోపలి నుండి చురుగ్గా కొవ్వుగా మారుతున్నాయనే (Myosteatosis) శారీరక సత్యం ప్రజలకు ఎప్పుడూ తెలియదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2018లో, <em>The Journal of Cachexia, Sarcopenia and Muscle</em> లో ప్రచురించబడిన ఒక మైలురాయి లాంటి ఒక団体 ఒకతాత్పర్య అధ్యయనం, శరీర నిర్మాణం మరియు మెటబాలిక్ ఆరోగ్యంపై మన అవగాహనను పూర్తిగా పునర్నిర్వచించింది. క్లినికల్ డేటా వెల్లడించిన ప్రకారం, వయస్సు పెరగడం మరియు మెటబాలిక్ లోపాలు తరచుగా కలిసి ఒక అత్యంత ప్రమాదకరమైన స్థితికి దారితీస్తాయి, దీనినే <strong>సార్కోపెనిక్ ఊబకాయం</strong> అంటారు. అడిపోస్ (కొవ్వు) కణజాల నిల్వలు పెరగడంతో పాటు అస్థిపంజర కండరాల ద్రవ్యరాశి మరియు కండరాల పనితీరు క్రమంగా కోల్పోవడం ఏకకాలంలో సంభవించినప్పుడు ఈ పరిస్థితి ఏర్పడుతుంది.</p>
+      <p>ముఖ్యంగా, ఈ అధ్యయనం <strong>మయోస్టీటోసిస్</strong> యొక్క మాలిక్యులర్ నిర్మాణాన్ని మ్యాపింగ్ చేసింది—ఇది అస్థిపంజర కండర కణాల లోపల నేరుగా లిపిడ్ల (కొవ్వు) శేఖరణ. వ్యక్తులు దీర్ఘకాలిక ఇన్సులిన్ రెసిస్టెన్స్‌తో బాధపడుతున్నప్పుడు, కొవ్వు ఇకపై సాధారణ కొవ్వు కణజాలాలలో సురక్షితంగా నిల్వ చేయబడదని పరిశోధకులు కనుగొన్నారు. బదులుగా, అది ఓవర్‌ఫ్లో అయి కండరాల నిర్మాణంలోకి చురుగ్గా చొరబడుతుంది, కండరాల పోగుల లోపల పడిపోతుంది (ఇంట్రామయోసెల్యులర్ లిపిడ్స్) మరియు కండరాల కట్టల మధ్య అల్లుకుపోతుంది. ఈ నిర్మాణపరమైన చొరబాటు కండరాల సంకోచ సామర్థ్యాన్ని నాశనం చేస్తుంది, మెటబాలిక్ రేటును తగ్గిస్తుంది మరియు వ్యక్తిని బలహీనమైన, కొవ్వుతో కూడిన కండరాలతో వదిలివేస్తుంది, ఇవి రక్తప్రవాహం నుండి గ్లూకోజ్‌ను సమర్థవంతంగా క్లియర్ చేయలేవు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>ఇన్సులిన్ రెసిస్టెన్స్ మయోస్టీటోసిస్ మరియు కండరాల క్షీణతను (Atrophy) ప్రేరేపించే బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు క్రమబద్ధమైనవి మరియు పరస్పర సంబంధం ఉన్నవి:</p>
+      <ul><li><strong>గ్లూకోలిపోటాక్సిక్ ఇంటర్‌స్టీషియల్ చొరబాటు:</strong> ఆరోగ్యకరమైన పరిస్థితులలో, అస్థిపంజర కండర కణజాలం రక్తంలో చక్కెరను క్లియర్ చేయడానికి ప్రాథమిక కేంద్రం, ఇది ఇన్సులిన్-ప్రేరిత GLUT4 ట్రాన్స్‌పోర్టర్ల ద్వారా భోజనం తర్వాత 80% కంటే ఎక్కువ గ్లూకోజ్‌ను గ్రహిస్తుంది. కండరాల కణాలు ఇన్సులిన్-రెసిస్టెంట్ అయినప్పుడు, గ్లూకోజ్ గ్రహణశక్తి ఆగిపోతుంది. దీని తర్వాత రక్తంలో తిరిగే ఫ్రీ ఫ్యాటీ యాసిడ్స్ (FFAs) భారీగా వచ్చి నేరుగా కండరాల కణాల మ్యాట్రిక్స్ లోపల పూల్ అవుతాయి, ఇది కండరాల లోపల కొవ్వు నిల్వ యొక్క టాక్సిక్ వాతావరణాన్ని సృష్టిస్తుంది.</li><li><strong>అట్రోగిన్-1 మరియు MuRF1 యుబిక్విటిన్ యాక్టివేషన్:</strong> దీర్ఘకాలిక హైపర్ఇన్సులినిమియా సహజంగానే వ్యవస్థాగత కణజాల వాపుతో (Inflammation) ముడిపడి ఉంటుంది. వాపును కలిగించే సైటోకిన్ల (TNF-alpha మరియు IL-6) అధిక స్థాయిలు అస్థిపంజర కండరాల లోపల న్యూక్లియర్ ట్రాన్స్‌క్రిప్షన్ ఫ్యాక్టర్ NF-kBని యాక్టివేట్ చేస్తాయి. ఈ మాలిక్యులర్ అలారం నిర్దిష్ట ప్రొటీన్-డీగ్రేడింగ్ మార్గాలను యాక్టివేట్ చేస్తుంది, వాటి పేర్లు అట్రోగిన్-1 (Atrogin-1) మరియు మజిల్ రింగ్ ఫింగర్ 1 (MuRF1). ఇవి కండరాల ప్రొటీన్ పోగులను వేగంగా విచ్ఛిన్నం చేస్తూ, కండరాల నష్టాన్ని వేగవంతం చేస్తాయి.</li><li><strong>మైటోకాండ్రియా ఆటోఫాగి మరియు ఏటీపీ వైఫల్యము:</strong> కండరాల లోపల లిపిడ్లు పేరుకుపోవడం వల్ల కండరాల పోగుల లోపల డయాసిల్‌గ్లిసరాల్స్ (DAGs) మరియు సిరామైడ్లు అధికంగా చేరుతాయి. ఈ టాక్సిక్ లిపిడ్ సమ్మేళనాలు నేరుగా మైటోకాండ్రియా ఎలక్ట్రాన్ ట్రాన్స్పోర్ట్ చైన్‌ను దెబ్బతీస్తాయి. సాధారణ కణ శ్వాసక్రియ లేకపోవడం వల్ల, మైటోకాండ్రియా తీవ్రమైన ఆక్సిడేటివ్ ఒత్తిడిని ఎదుర్కొంటుంది, దీనివల్ల ఏటీపీ (ATP) శక్తి సంక్షోభం ఏర్పడుతుంది, ఇది కండరాలు కొత్త ప్రొటీన్‌ను తయారు చేయకుండా నిరోధిస్తుంది, దీనితో కండరాల పోగులు చనిపోతాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>దీర్ఘకాలిక శారీరక నిష్క్రియాత్మకతతో పాటు, వ్యవస్థాగత ఇన్సులిన్‌ను నిరంతరం పెంచే అధిక-కార్బోహైడ్రేట్, తక్కువ-ప్రొటీన్ జీవనశైలిని కలిగి ఉండటమే సార్కోపెనిక్ ఊబకాయానికి మూల కారణం.</p>
+      <ul><li><strong>మెటబాలిక్ ఉచ్చు:</strong> మయోస్టీటోసిస్ ఆరోగ్యకరమైన కండరాల పోగులను నాశనం చేసి వాటి స్థానంలో కొవ్వును చేర్చడం వల్ల, శరీరం గ్లూకోజ్ క్లియరింగ్ కోసం తన అతిపెద్ద మెటబాలిక్ సింక్ (Metabolic Sink)ను కోల్పోతుంది. ఈ నష్టం వల్ల ప్యాంక్రియాస్ అదే కార్బోహైడ్రేట్ భారాన్ని క్లియర్ చేయడానికి మరింత ఎక్కువ ఇన్సులిన్‌ను పంప్ చేయాల్సి వస్తుంది, దీనివల్ల వ్యక్తి ఇన్సులిన్ రెసిస్టెన్స్ మరింత పెరగడం మరియు కండరాల క్షీణత వేగవంతం కావడం అనే ఒక ప్రమాదకరమైన చక్రంలో చిక్కుకుపోతాడు.</li><li><strong>దాగి ఉన్న సార్కోపెనియా:</strong> దట్టమైన కండరాల కణజాలం కంటే కొవ్వు ఎక్కువ భౌతిక పరిమాణాన్ని (Volume) ఆక్రమిస్తుంది కాబట్టి, ఒక వ్యక్తి ఒక దశాబ్ద కాలంలో తీవ్రమైన కండరాల నష్టాన్ని మరియు కొవ్వు చొరబాటును ఎదుర్కొన్నప్పటికీ వారి మొత్తం శరీర బరువు పూర్తిగా మారకుండా అలాగే ఉండవచ్చు, దీనివల్ల బరువు తూచే యంత్రం వెనుక ఒక తీవ్రమైన మెటబాలిక్ సంక్షోభం దాగి ఉంటుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ దీర్ఘాయువును రక్షించుకోవడానికి కండరాల సాంద్రత (Density)పై దృష్టి పెట్టడం ఎంత అవసరమో, కేవలం బరువు తగ్గడం ముఖ్యం కాదని ఈ పరిశోధన ఒక ఆళ్వారమైన శారీరక హెచ్చరికను ఇస్తోంది. కండరాలు కేవలం శారీరక కదలికల కోసం మాత్రమే కాదు; అవి మధుమేహం మరియు వ్యవస్థాగత క్షీణతకు వ్యతిరేకంగా మీ అంతిమ మెటబాలిక్ రక్షణ కవచం. మీరు నిశ్చల జీవనశైలిని గడుపుతూ, ఇన్సులిన్ పెంచే ఆహారాలను ఇంధనంగా ఇచ్చినప్పుడు, మీరు మీ అంతర్గత నిర్మాణాన్ని తీవ్రంగా దెబ్బతీస్తారు. ఈ శారీరక క్షీణతపై ఆక్రామకంగా పోరాడటం ఎంతో అవసరం. బరువులు ఎత్తడం ద్వారా, తగినంత అవసరమైన అమినో యాసిడ్లను తీసుకోవడం ద్వారా మరియు బేస్‌లైన్ ఇన్సులిన్‌ను తక్కువగా ఉంచడం ద్వారా మనం మన కండరాల పోగుల నిర్మాణ సాంద్రతను రక్షించుకోవచ్చు మరియు జీవితాంతం మన మెటబాలిక్ యువ శక్తిని కాపాడుకోవచ్చు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>సాధారణ కార్డియో కంటే రెసిస్టెన్స్ ట్రైనింగ్‌కు ప్రాధాన్యత ఇవ్వండి:</strong> వారానికి కనీసం 3 నుండి 4 సార్లు ప్రోగ్రెసివ్ రెసిస్టెన్స్ ట్రైనింగ్ (బరువులు ఎత్తడం, బాడీవెయిట్ కాలిస్థెనిక్స్ లేదా బ్యాండ్ వర్క్) చేయండి. కండరాలను నాశనం చేసే జన్యువులను (అట్రోగిన్-1) తగ్గించడానికి మరియు కండరాల ప్రొటీన్ సంశ్లేషణను బలవంతం చేయడానికి మెకానికల్ లోడింగ్ అత్యంత ప్రాథమిక ప్రేరణ.</li><li><strong>దైనందిన ఎసెన్షియల్ అమినో యాసిడ్ల పరిమాణాన్ని ఆప్టిమైజ్ చేయండి:</strong> మీ ఆదర్శ శరీర బరువుకు ప్రతి కిలోగ్రాముకు ప్రతిరోజూ కనీసం 1.6 గ్రాముల అధిక-నాణ్యత ప్రొటీన్‌ను తీసుకునేలా చూసుకోండి. కండరాల మరమ్మత్తు కోసం mTOR మార్గాన్ని సరిగ్గా ప్రేరేపించడానికి లూసిన్ సమృద్ధిగా ఉండే సంపూర్ణ ప్రొటీన్ వనరులపై (చేపలు, ఆర్గానిక్ గుడ్లు మరియు గడ్డి తినే జంతువుల మాంసం వంటివి) దృష్టి పెట్టండి.</li><li><strong>బరువు తూచే యంత్రాల కంటే బాడీ కంపోజిషన్ పరీక్షలను ఉపయోగించండి:</strong> కేవలం మొత్తం శరీర బరువుపై మాత్రమే ఆధారపడటం ఆపండి. మీ ఖచ్చితమైన అస్థిపంజర కండర ద్రవ్యరాశి సూచిక (Skeletal Muscle Mass Index) మరియు విసరల్ కొవ్వు నిష్పత్తులను ట్రాక్ చేయడానికి డ్యుయల్-ఎనర్జీ ఎక్స్-రే అబ్సార్ప్టియోమెట్రీ (DEXA) స్కాన్‌లు లేదా బయోఎలెక్ట్రికల్ ఇంపెడెన్స్ అనాలసిస్ (BIA) వంటి అధునాతన పర్యవేక్షణ సాధనాలను ఉపయోగించండి.</li><li><strong>కండరాలను రక్షించే ఇంటర్‌మిటెంట్ ఫాస్టింగ్ కిటికీలను అమలు చేయండి:</strong> క్రమబద్ధమైన రెసిస్టెన్స్ ట్రైనింగ్‌ను 14 నుండి 16 గంటల రోజువారీ ఉపవాస కిటికీలతో (Fasting Windows) కలపండి. ఈ హార్మోనల్ విండో వ్యవస్థాగత ఇన్సులిన్ స్థాయిలను ఎంతగానో తగ్గిస్తుంది, దీనివల్ల శరీరం లీన్ కండరాలను విచ్ఛిన్నం చేయకుండా టాక్సిక్ ఇంట్రామస్క్యులర్ కొవ్వు నిల్వలను (మయోస్టీటోసిస్) కరిగించడానికి అనుమతిస్తుంది.</li><li><strong>వాపును కలిగించే సైటోకిన్ ఆహారాలను తొలగించండి:</strong> రిఫైన్డ్ సీడ్ ఆయిల్స్, పారిశ్రామిక హై-ఫ్రక్టోజ్ కార్న్ సిరప్ మరియు అల్ట్రా-ప్రాసెస్డ్ పిండి పదార్థాలను మీ జీవితం నుండి పూర్తిగా తొలగించండి. ఇవి నేరుగా వ్యవస్థాగత వాపును ప్రేరేపిస్తాయి, ఇది కండరాలను క్షీణింపజేసే యుబిక్విటిన్ మార్గాలను ఆన్ చేస్తుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Sarcopenic obesity: time for a new consensus and diagnostic criteria</div>
+        <div class="evidence-meta">Donini LM, Busetto L, Bischoff SC, et al. / Baracos VE, et al · <em>The Journal of Cachexia, Sarcopenia and Muscle</em> · 2018 · PMID 30065268</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/30065268/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

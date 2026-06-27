@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 25 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 25 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 25: ఫ్రక్టోజ్ మరియు హెపాటిక్ డి నోవో లిపోజెనెసిస్ — ఫ్రూట్ షుగర్ ఫ్యాటీ లివర్ వ్యాధిని మరియు ఇన్సులిన్ రెసిస్టెన్స్‌ను ఎలా ప్రేరేపిస్తుంది</h1>
+    <p class="lesson-meta">Stanhope KL, Schwarz JM, Keim NL, et al · <em>The Journal of Clinical Investigation</em> · PMID 19381015</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాలుగా, సాంప్రదాయ పోషకాహార సిద్ధాంతాలు అన్ని సాధారణ చక్కెరలను (Simple Sugars) ఒకే గ్లైసిమిక్ దృష్టితో చూశాయి. కార్బోహైడ్రేట్ యొక్క ప్రతి కేలరీని దాని మాలిక్యులర్ నిర్మాణంతో సంబంధం లేకుండా మానవ శరీరం ఒకేలా ప్రాసెస్ చేస్తుందని నమ్మేవి. అయితే, పరిశోధకులు ఫ్రూట్ షుగర్ (ఫ్రక్టోజ్) యొక్క విలక్షణ బయోకెమికల్ మార్గాన్ని (Biochemical Pathway) వేరు చేసి అధ్యయనం చేసినప్పుడు ఒక పెద్ద మెటబాలిక్ మార్పు వచ్చింది. 2009లో <em>The Journal of Clinical Investigation</em> లో ప్రచురించబడిన ఒక కఠినమైన క్లినికల్ అధ్యయనం, ఫ్రక్టోజ్ మానవ మెటబాలిక్ ఆరోగ్యానికి విలక్షణంగా ప్రమాదకరమని నిరూపించింది. గ్లూకోజ్‌కు భిన్నంగా, ఫ్రక్టోజ్ సాధారణ కణ శక్తి నియంత్రణలను బైపాస్ చేసి నేరుగా కాలేయాన్ని ముంచెత్తుతుందని, అక్కడ అది డి నోవో లిపోజెనెసిస్ (De Novo Lipogenesis)ను వేగవంతం చేస్తూ, అంతర్గత విసరల్ కొవ్వును (Visceral Fat) పెంచుతుందని మరియు నేరుగా హెపాటిక్ ఇన్సులిన్ రెసిస్టెన్స్‌ను ప్రేరేపిస్తుందని పరిశోధకులు నిరూపించారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ఫ్రక్టోజ్ అనేది ప్రధానంగా పండ్లలో సహజంగా లభించే చక్కెర కాబట్టి, ఇది పూర్తిగా సురక్షితమైన మరియు ఆరోగ్యకరమైన కార్బోహైడ్రేట్ ఎంపిక అని ప్రజలకు సాంప్రదాయకంగా బోధించబడింది. ఆహార తయారీదారులు ప్రసారిత వస్తువులను హై-ఫ్రక్టోజ్ కార్న్ సిరప్ (HFCS) మరియు క్రిస్టలైన్ ఫ్రక్టోజ్‌తో తీపి చేయడం ప్రారంభించినప్పుడు, ఈ పదార్థాలను ఆదర్శవంతమైన చక్కెర ప్రత్యామ్నాయాలుగా మార్కెట్ చేశారు. ఎందుకంటే వాటి గ్లైసిమిక్ ఇండెక్స్ తక్కువగా ఉంటుంది మరియు అవి రక్తంలో గ్లూకోజ్ లేదా ఇన్సులిన్‌లో తక్షణ, తీవ్రమైన పెరుగుదలను కలిగించవు. ఫ్రక్టోజ్ స్వల్పకాలంలో రక్తంలో చక్కెరను వేగంగా పెంచదు కాబట్టి, అది మన రక్తనాళాలు, కాలేయం లేదా కొవ్వు నిల్వ వ్యవస్థలపై ఎటువంటి దీర్ఘకాలిక మెటబాలిక్ నష్టాన్ని కలిగించదనే తప్పుడు అంచనాలో ప్రజలను ఉంచారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2009లో, <em>The Journal of Clinical Investigation</em> లో ప్రచురించబడిన ఒక మైలురాయి లాంటి క్లినికల్ ట్రయల్ ఫ్రక్టోజ్ యొక్క సురక్షిత భ్రమను పూర్తిగా పటాపంచలు చేసింది. కఠినంగా పర్యవేక్షించబడిన పోషకాహార పరిస్థితులలో ఊబకాయం మరియు అధిక బరువు ఉన్న వ్యక్తులను ట్రాక్ చేస్తూ, ఈ అధ్యయనం 10 వారాల వ్యవధిలో గ్లూకోజ్-తీపి పానీయాలు వర్సెస్ ఫ్రక్టోజ్-తీపి పానీయాల వినియోగం యొక్క మెటబాలిక్ ప్రభావాలను పోల్చింది.</p>
+      <p>ఈ పరిశోధన డేటా మానవ బయోకెమిస్ట్రీలో ఒక స్పష్టమైన వ్యత్యాసాన్ని బహిర్గతం చేసింది. రెండు సమూహాలు సమానమైన బరువును పెంచుకున్నప్పటికీ, ఫ్రక్టోజ్ తీసుకున్న వ్యక్తులు ఆ కొవ్వు ఎక్కడ నిల్వ చేయబడింది అనేదానిలో ఒక ప్రమాదకరమైన మార్పును అనుభవించారు. ఫ్రక్టోజ్ వినియోగం <strong>విసరల్ అడిపోస్ కణజాలం</strong>—అంటే అంతర్గత అవయవాల చుట్టూ పేరుకుపోయే వాపుతో కూడిన కొవ్వు—తక్షణమే మరియు భారీగా పెరిగేలా చేసింది, కాగా గ్లూకోజ్ సమూహం ప్రధానంగా చర్మం కింద (Subcutaneous) కొవ్వును నిల్వ చేసుకుంది. అంతేకాకుండా, కేవలం ఫ్రక్టోజ్ తీసుకున్న సమూహం మాత్రమే హెపాటిక్ <em>De Novo</em> లిపోజెనెసిస్ (కాలేయం లోపల నేరుగా చక్కెరను కొవ్వుగా మార్చడం), ఫ్యాటీ యాసిడ్ ఆక్సిడేషన్‌లో తీవ్రమైన క్షీణత, రక్తనాళాలకు హాని చేసే స్మాల్ డెన్స్ ఎల్‌డీఎల్ కణాల పెరుగుదల మరియు ప్రత్యక్ష <strong>హెపాటిక్ ఇన్సులిన్ రెసిస్టెన్స్</strong> అభివృద్ధిని ప్రదర్శించింది. ఫ్రక్టోజ్ ఒక విలక్షణ మెటబాలిక్ టాక్సిన్ (Metabolic Toxin) అని, అది ప్రత్యేకంగా కాలేయాన్ని మాత్రమే లక్ష్యంగా చేసుకుంటుందని ఈ అధ్యయనం నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>మాలిక్యులర్ మార్గాల ద్వారా ఫ్రక్టోజ్ హెపాటిక్ లిపోటాక్సిసిటీని మరియు వ్యవస్థాగత ఇన్సులిన్ రెసిస్టెన్స్‌ను ప్రేరేపించే ప్రక్రియ కాలేయ కణాలలో దాని అనియంత్రిత ప్రవేశంపై ఆధారపడి ఉంటుంది:</p>
+      <ul><li><strong>గ్లూకోకైనేస్ బైపాస్ క్యాస్కేడ్:</strong> గ్లూకోజ్‌కు భిన్నంగా, కణాల మార్గాలలోకి ప్రవేశించడానికి గ్లూకోకైనేస్ ఎంజైమ్ మరియు ఇన్సులిన్ సిగ్నలింగ్ అవసరం ఉంటుంది, కానీ ఫ్రక్టోజ్ కాలేయం ద్వారా ఫ్రక్టోకైనేస్ (Ketohexokinase) ఎంజైమ్ ద్వారా వేగంగా గ్రహించబడుతుంది. ఫ్రక్టోకైనేస్‌లో ఎటువంటి అంతర్గత నెగటివ్-ఫీడ్‌బ్యాక్ విధానం ఉండదు; ఇది కణ శక్తి సెన్సర్ అయిన ఫాస్ఫోఫ్రక్టోకైనేస్‌ను పూర్తిగా బైపాస్ చేస్తుంది, దీనివల్ల కాలేయం తన్ను ముంచెత్తే ఫ్రక్టోజ్ యొక్క ప్రతి అణువును కొవ్వు తయారీకి ఉపయోగించడానికి బలవంతం చేయబడుతుంది.</li><li><strong>ఇంట్రాహెపాటిక్ ఏటీపీ కొరత & యూరిక్ యాసిడ్ పెరుగుదల:</strong> ఫ్రక్టోకైనేస్ అత్యంత వేగంగా ఫ్రక్టోజ్‌ను ఫాస్ఫోరిలేట్ చేయడం వల్ల, ఇది కాలేయంలో ఇంట్రాసెల్యులర్ అడెనోసిన్ ట్రైఫాస్ఫేట్ (ATP) యొక్క తక్షణ కొరతకు దారితీస్తుంది. ప్యూరిన్ల యొక్క ఈ వేగవంతమైన విచ్ఛిన్నం <strong>యూరిక్ యాసిడ్</strong> (Uric Acid) ఉత్పత్తిలో భారీ పెరుగుదలను ప్రేరేపిస్తుంది. అధిక ఇంట్రాసెల్యులర్ యూరిక్ యాసిడ్ తీవ్రమైన మైటోకాండ్రియా ఆక్సిడేటివ్ ఒత్తిడిని కలిగిస్తుంది, ఇది నేరుగా ఫ్యాటీ యాసిడ్ బర్నింగ్‌ను నిరోధిస్తుంది మరియు కాలేయాన్ని కొవ్వు నిల్వ స్థితిలో లాక్ చేస్తుంది.</li><li><strong>JNK-1 మరియు IRS-1 నిరోధకం:</strong> కాలేయం ఫ్రక్టోజ్ వరదను హ్యాండిల్ చేయడానికి నిరంతరం <em>De Novo</em> లిపోజెనెసిస్ నడపడం వల్ల, అది టాక్సిక్ లిపిడ్ ఇంటర్మీడియట్స్, ముఖ్యంగా డయాసిల్‌గ్లిసరాల్స్ (DAGs)తో నిండిపోతుంది. DAGs చేరడం వల్ల ప్రోటీన్ కైనేస్ సి ఎప్సిలాన్ ($\text{PKC}\epsilon$) అనే వాపును కలిగించే ఎంజైమ్ యాక్టివేట్ అవుతుంది, ఇది ఆ తర్వాత c-Jun N-టెర్మినల్ కైనేస్ 1 (JNK-1)ను ఆన్ చేస్తుంది. JNK-1 ఇన్సులిన్ రిసెప్టర్ సబ్‌స్ట్రేట్-1 (IRS-1) పై సెరిన్ ఫాస్ఫోరిలేషన్‌ను ప్రేరేపించడం ద్వారా ఇన్సులిన్ రిసెప్టర్ పనితీరులో నేరుగా జోక్యం చేసుకుంటుంది, దీనివల్ల కాలేయం ఇన్సులిన్ పట్ల పూర్తిగా గుడ్డిగా మారి దీర్ఘకాలిక వ్యవస్థాగత హైపర్ఇన్సులినిమియాకు దారితీస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఫ్రక్టోజ్ ఆధారిత మెటబాలిక్ వినాశనానికి మూల కారణం ఆధునిక ఆహార సరఫరాలో లిక్విడ్ ఫ్రక్టోజ్‌ను పారిశ్రామికంగా వేరుచేయడం, సాంద్రీకరించడం మరియు భారీగా కలపడమే.</p>
+      <ul><li><strong>ఆహార నిర్మాణం (Food Matrix) దెబ్బతినడం:</strong> ఒక సంపూర్ణమైన పండును తినడం వల్ల ఫైబర్, నీరు మరియు నిదానంగా జీర్ణమయ్యే సూక్ష్మపోషకాల నిర్మాణంలో బంధించబడిన తక్కువ మోతాదు ఫ్రక్టోజ్ లభిస్తుంది, కానీ లిక్విడ్ ఫ్రక్టోజ్ (పండ్ల రసాలు, అగావే, సోడాలు మరియు అల్ట్రా-ప్రాసెస్డ్ ఆహారాలలో) తాగడం వల్ల తక్షణ మెటబాలిక్ షాక్ వేవ్ వస్తుంది, ఇది కాలేయ క్లియరింగ్ సామర్థ్యాన్ని పూర్తిగా నాశనం చేస్తుంది.</li><li><strong>మెటబాలిక్ అసోసియేటెడ్ ఫ్యాటీ లివర్ డిసీజ్ (MAFLD):</strong> ఫ్రక్టోజ్‌ను ప్రాసెస్ చేయడానికి ఇన్సులిన్ అవసరం లేదు కాబట్టి, ఒక వ్యక్తి సంవత్సరాల తరబడి పూర్తిగా సాధారణ ఫాస్టింగ్ బ్లడ్ గ్లూకోజ్ లేదా HbA1c రీడింగ్‌ను కలిగి ఉండవచ్చు, కానీ వారి కాలేయం నిశ్శబ్దంగా ఫ్యాటీ లివర్‌గా (MAFLD/NAFLD) మారుతూ ఉంటుంది, ఇది క్రమంగా మెటబాలిక్ పతనానికి దారితీస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>ఏదైనా ఆహార పదార్థం యొక్క సురక్షితత్వాన్ని కేవలం దాని గ్లైసిమిక్ ఇండెక్స్ లేదా దాని సహజ మూలాల ఆధారంగా మాత్రమే నిర్ధారించలేమని ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ హెచ్చరికను ఇస్తోంది. ఫ్రక్టోజ్ కాలేయం ద్వారా ఆల్కహాల్ (Alcohol) జీవక్రియను పోలిన విధంగా ప్రాసెస్ చేయబడుతుంది, దీనిని సాంద్రీకృత, ద్రవ లేదా పారిశ్రామిక మోతాదులలో తీసుకున్నప్పుడు అది ఒక రసాయన విషంగా మారుతుంది. నిజమైన మెటబాలిక్ స్థితిస్థాపకత కోసం మన కాలేయాన్ని ఈ నిశ్శబ్ద లిపిడ్ ఓవర్‌లోడ్ నుండి చురుగ్గా రక్షించుకోవాలి. రిఫైన్డ్ స్వీటెనర్లను తొలగించడం, లిక్విడ్ ఫ్రూట్ కాన్సెంట్రేట్ల నుండి దూరంగా ఉండటం మరియు సంపూర్ణ ఆహారాలపై దృష్టి పెట్టడం ద్వారా, మనం విసరల్ కొవ్వు అంతర్గత ఉత్పత్తిని ఆపివేసి, జీవితాంతం ఆరోగ్యానికి అవసరమైన ఇన్సులిన్ సున్నితత్వాన్ని పునరుద్ధరించుకోవచ్చు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>పారిశ్రామిక ఫ్రక్టోజ్ సారాలను పూర్తిగా ఆపండి:</strong> పదార్థాల లేబుల్‌లను జాగ్రత్తగా చదవండి మరియు మీ రోజువారీ ఆహారం నుండి హై-ఫ్రక్టోజ్ కార్న్ సిరప్ (HFCS), క్రిస్టలైన్ ఫ్రక్టోజ్, అగావే అమృతం మరియు సాంద్రీకృత పండ్ల రసాలు కలిగిన ఆహారాలను పూర్తిగా తొలగించండి.</li><li><strong>ద్రవ పండ్ల చక్కెరలను (Liquid Fruit Sugars) తాగడం ఆపండి:</strong> పండ్ల రసాలు, స్మూతీలు మరియు సాఫ్ట్ డ్రింక్స్‌లను పూర్తిగా నివారించండి. సంపూర్ణ పండ్ల యొక్క సహజ నార నిర్మాణాన్ని తొలగించడం వల్ల నిదానంగా జీర్ణమయ్యే ఆహారం కాస్తా అధిక వేగంతో కాలేయ జీవక్రియను షాక్ చేసే ఫ్రక్టోజ్ పేలోడ్‌గా మారుతుంది.</li><li><strong>ఫాస్టింగ్ సీరమ్ యూరిక్ యాసిడ్‌ను పర్యవేక్షించండి:</strong> మీ సాధారణ బ్లడ్ రిపోర్టులలో యూరిక్ యాసిడ్ మార్కర్‌ను చేర్చండి. ఫాస్టింగ్ యూరిక్ యాసిడ్ స్థాయి 5.5 mg/dL కంటే ఎక్కువగా పెరగడం అనేది మీ కాలేయం ఫ్రక్టోజ్ ఓవర్‌లోడ్ మరియు మైటోకాండ్రియా ఒత్తిడిని అనుభవిస్తుందనడానికి బలమైన ప్రారంభ క్లినికల్ హెచ్చరిక సంకేతం.</li><li><strong>తక్కువ చక్కెర ఉండే సంపూర్ణ పండ్లకే ప్రాధాన్యత ఇవ్వండి:</strong> మీరు పండ్లు తినాలనుకుంటే, సహజంగానే మొత్తం చక్కెర తక్కువగా ఉండి, పాలిఫెనాల్స్ మరియు ఫైబర్ సమృద్ధిగా ఉండే తాజా ఆర్గానిక్ బెర్రీలు (Berries), అవకాడో లేదా నిమ్మకాయల వంటి సంపూర్ణ ఎంపికల చిన్న భాగాలను ఎంచుకోండి.</li><li><strong>హెపాటిక్ ఫ్యాటీ యాసిడ్ ఆక్సిడేషన్‌కు మద్దతు ఇవ్వండి:</strong> సాంద్రీకృత ఫ్రక్టోజ్ యొక్క సంపూర్ణ నియంత్రణను క్రమబద్ధమైన జోన్ 2 ఏరోబిక్ వ్యాయామం మరియు ఉపవాస కిటికీలతో (Fasting Windows) కలపండి. ఈ వ్యూహం కాలేయం తన అంతర్గత గ్లైకోజెన్ నిల్వలను ఖాళీ చేసి, నిల్వ ఉన్న ఇంట్రాహెపాటిక్ ట్రైగ్లించరైడ్లను చురుగ్గా కాల్చివేసేలా బలవంతం చేస్తుంది, తద్వారా ఫ్యాటీ లివర్ నిర్మాణం రివర్స్ అవుతుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Consuming fructose-sweetened beverages increases visceral adiposity and lipids and decreases insulin sensitivity in overweight/obese humans</div>
+        <div class="evidence-meta">Stanhope KL, Schwarz JM, Keim NL, et al · <em>The Journal of Clinical Investigation</em> · 2009 · PMID 19381015</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/19381015/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

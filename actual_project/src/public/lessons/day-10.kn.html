@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 10 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 10 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 10: ಕೊಲೆಸ್ಟ್ರಾಲ್ ಕಡಿಮೆ ಮಾಡುವ ವಿರೋಧಾಭಾಸ – ಕಡಿಮೆ ರಕ್ತದ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಮರಣ ಪ್ರಮಾಣವನ್ನು ಕಡಿಮೆ ಮಾಡಲಿಲ್ಲ</h1>
+    <p class="lesson-meta">Ramsden CE, Zamora D, Majchrzak-Hong S, et al · <em>BMJ (British Medical Journal)</em> · PMID 27292972</p>
+  </header>
+
+  <blockquote class="key-quote">ದಶಕಗಳ ಕಾಲ, ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ವೈದ್ಯಕೀಯದ ಮೂಲಾಧಾರವು ಒಂದು ಸರಳ ಸಮೀಕರಣವಾಗಿತ್ತು: ರಕ್ತದ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಹೃದಯ ಕಾಯಿಲೆಯನ್ನು ತಡೆಗಟ್ಟಲು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳನ್ನು ಪಾಲಿಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ತರಕಾರಿ ಎಣ್ಣೆಗಳಿಂದ ಬದಲಾಯಿಸುವುದು. ಆದಾಗ್ಯೂ, ಭಾರಿ ಪ್ರಮಾಣದಲ್ಲಿ ನಡೆದ ಮಿನಿಸೋಟ ಕೋರೊನರಿ ಎಕ್ಸ್‌ಪೆರಿಮೆಂಟ್ (MCE) ನ ಮೂಲ, ಅಪ್ರಕಟಿತ ಕಚ್ಚಾ ಡೇಟಾವನ್ನು ದಶಕಗಳ ನಂತರ ಮರಳಿ ಪಡೆದು ಮರು-ವಿಶ್ಲೇಷಿಸಿದಾಗ, ಅದು ಒಂದು ಆಘಾತಕಾರಿ ಮೆಟಬಾಲಿಕ್ ವಿರೋಧಾಭಾಸವನ್ನು (Paradox) ಬಹಿರಂಗಪಡಿಸಿತು: ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬುಗಳ ಬದಲಿಗೆ ಕೈಗಾರಿಕಾ ಬೀಜದ ಎಣ್ಣೆಗಳನ್ನು (Seed Oils) ಬಳಸುವುದರಿಂದ ಸೀರಮ್ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಯಶಸ್ವಿಯಾಗಿ ಕಡಿಮೆಯಾಗಿದ್ದರೂ, ಅದು ಹೃದಯ ಸಂಬಂಧಿ ಘಟನೆಗಳನ್ನು ಅಥವಾ ಒಟ್ಟಾರೆ ಮರಣ ಪ್ರಮಾಣವನ್ನು ಕಡಿಮೆ ಮಾಡಲಿಲ್ಲ. ವಾಸ್ತವವಾಗಿ, ವಯಸ್ಸಾದವರಲ್ಲಿ ಸೀರಮ್ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಪ್ರತಿ 30 mg/dL ಕಡಿಮೆಯಾದಾಗಲೂ, ಸಾವಿನ ಅಪಾಯವು ನಿಜವಾಗಿ 22% ರಷ್ಟು ಹೆಚ್ಚಾಯಿತು. ಕೈಗಾರಿಕಾ ಕೊಬ್ಬುಗಳ ಬದಲಾವಣೆಯ ಮೂಲಕ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಕಡಿಮೆ ಮಾಡುವುದು ಜೀವ ಉಳಿಸುವಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ವಿಫಲವಾಯಿತು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಹಸುವಿನ ತುಪ್ಪ, ಬೆಣ್ಣೆ ಮತ್ತು ಕೊಬ್ಬಿನಂತಹ ಸಾಂಪ್ರದಾಯಿಕ, ಸ್ಥಿರವಾದ ಕೊಬ್ಬುಗಳನ್ನು ತ್ಯಜಿಸಲು ಮತ್ತು ಅವುಗಳ ಬದಲಿಗೆ ಒಮೇಗಾ-6 ಪಾಲಿಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳಿಂದ ಸಮೃದ್ಧವಾಗಿರುವ ಹೆಚ್ಚು ಸಂಸ್ಕರಿಸಿದ, ಕೈಗಾರಿಕಾ ದ್ರವ ತರಕಾರಿ ಎಣ್ಣೆಗಳನ್ನು (ಉದಾಹರಣೆಗೆ ಜೋಳ, ಸೂರ್ಯಕಾಂತಿ ಮತ್ತು ಸೋಯಾಬೀನ್ ಎಣ್ಣೆಗಳು) ಬಳಸಲು ಸೂಚಿಸಲಾಗಿತ್ತು. ಇದರ ಹಿಂದಿನ ಮುಖ್ಯ ಭರವಸೆ ಸರಳವಾಗಿತ್ತು: ಈ ಬೀಜದ ಎಣ್ಣೆಗಳು ರಕ್ತದಲ್ಲಿ ಚಲಿಸುವ ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಕಡಿಮೆ ಮಾಡುತ್ತವೆ, ಇದು ಸಹಜವಾಗಿ ಧಮನಿಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಅಕಾಲಿಕ ಹೃದಯಾಘಾತದ ಅಪಾಯವನ್ನು ಇಲ್ಲದಾಗಿಸುತ್ತದೆ. ಯಶಸ್ಸನ್ನು ಕೇವಲ ಒಂದು ವಾಡಿಕೆಯ ಲಿಪಿಡ್ ಪ್ಯಾನೆಲ್‌ನಲ್ಲಿ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಸಂಖ್ಯೆಗಳ ಕಡಿತದ ಮೂಲಕ ಮಾತ್ರ ಅಳೆಯಲಾಗುತ್ತಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2016 ರಲ್ಲಿ, ನ್ಯಾಷನಲ್ ಇನ್‌ಸ್ಟಿಟ್ಯೂಟ್ ಆಫ್ ಹೆಲ್ತ್ (NIH) ನ ಡಾ. ಕ್ರಿಸ್ಟೋಫರ್ ರಾಮ್ಸ್‌ಡೆನ್ ನೇತೃತ್ವದ ಸಂಶೋಧನಾ ತಂಡವು ಪ್ರತಿಷ್ಠಿತ ಜರ್ನಲ್ <em>BMJ</em> ನಲ್ಲಿ ಒಂದು ಅದ್ಭುತ ಐತಿಹಾಸಿಕ ಮರು-ಮೌಲ್ಯಮಾಪನವನ್ನು ಪ್ರಕಟಿಸಿತು. ಅವರು ಮಿನಿಸೋಟ ಕೋರೊನರಿ ಎಕ್ಸ್‌ಪೆರಿಮೆಂಟ್ (MCE)—1968 ಮತ್ತು 1973 ರ ನಡುವೆ 9,423 ವಯಸ್ಕರನ್ನು ಒಳಗೊಂಡು ನಡೆಸಲಾದ ಒಂದು ಡಬಲ್-ಬ್ಲೈಂಡ್, ರ‍್ಯಾಂಡಮೈಸ್ಡ್ ಕಂಟ್ರೋಲ್ಡ್ ಟ್ರಯಲ್—ನ ಮೂಲ, ದೀರ್ಘಕಾಲದವರೆಗೆ ಹೂತುಹೋಗಿದ್ದ, ಅಪ್ರಕಟಿತ ಕಚ್ಚಾ ಡೇಟಾದ ಪೆಟ್ಟಿಗೆಗಳನ್ನು ಹುಡುಕಿ ಮರಳಿ ಪಡೆದರು. ಇದು ವೈದ್ಯಕೀಯ ಇತಿಹಾಸದಲ್ಲೇ ಅತ್ಯಂತ ಕಟ್ಟುನಿಟ್ಟಾಗಿ ನಿಯಂತ್ರಿಸಲ್ಪಟ್ಟ ಆಹಾರದ ಪ್ರಯೋಗಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ, ಎಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಊಟವನ್ನು ಸಂಶೋಧನಾ ಅಡುಗೆಮನೆಯಲ್ಲಿ ನಿಖರವಾಗಿ ತಯಾರಿಸಲಾಗುತ್ತಿತ್ತು ಮತ್ತು ಅಳೆಯಲಾಗುತ್ತಿತ್ತು.</p>
+      <p>ಪ್ರಯೋಗದ ಚಿಕಿತ್ಸಾ ಗುಂಪಿನಲ್ಲಿ (Treatment group) ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ಬದಲಿಗೆ ಜೋಳದ ಎಣ್ಣೆ (Corn oil) ಮತ್ತು ಜೋಳದ ಎಣ್ಣೆಯ ಪಾಲಿಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಮಾರ್ಗರಿನ್ ಅನ್ನು ಬಳಸಲಾಗಿತ್ತು, ಆದರೆ ನಿಯಂತ್ರಣ ಗುಂಪು (Control group) ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ಹೆಚ್ಚಿರುವ ಸಾಮಾನ್ಯ ಆಹಾರವನ್ನು ಸೇವಿಸಿತ್ತು. ದಶಕಗಳ ನಂತರ, ರಾಮ್ಸ್‌ಡೆನ್ ತಂಡವು 1989 ರ ಮೂಲ ಪ್ರಕಟಣೆಯಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ಹೊರಗಿಡಲಾಗಿದ್ದ ರೋಗಿಗಳ ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತು ಶವಪರೀಕ್ಷೆಯ (Autopsy) ವರದಿಗಳನ್ನು ಮರಳಿ ಪಡೆಯಿತು.</p>
+      <p>ಈ ಮರು-ವಿಶ್ಲೇಷಣೆಯು ಒಂದು ಆತಂಕಕಾರಿ ಸತ್ಯವನ್ನು ಬೆಳಕಿಗೆ ತಂದಿತು: ತರಕಾರಿ ಎಣ್ಣೆ ಬಳಸಿದ ಗುಂಪು ನಿಯಂತ್ರಣ ಗುಂಪಿಗೆ ಹೋಲಿಸಿದರೆ ಸೀರಮ್ ಕೊಲೆಸ್ಟ್ರಾಲ್‌ನಲ್ಲಿ 13.8% ನಷ್ಟು ಗಮನಾರ್ಹ ಕಡಿತವನ್ನು ಸಾಧಿಸಿದರೂ, ಅವರಿಗೆ ಯಾವುದೇ ಬದುಕುಳಿಯುವ ಪ್ರಯೋಜನ (Survival Benefit) ಸಿಗಲಿಲ್ಲ. ಇನ್ನೂ ಆಘಾತಕಾರಿ ವಿಷಯವೆಂದರೆ, ಸೀರಮ್ ಕೊಲೆಸ್ಟ್ರಾಲ್‌ನಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಕಡಿತವನ್ನು ಅನುಭವಿಸಿದ ಭಾಗವಹಿಸುವವರಲ್ಲಿ ಸಾವಿನ ಅಪಾಯವು ಗಣನೀಯವಾಗಿ ಹೆಚ್ಚಾಗಿತ್ತು. ಇದಲ್ಲದೆ, ಮರಳಿ ಪಡೆದ ಶವಪರೀಕ್ಷೆಯ ದಾಖಲೆಗಳ ವಿವರವಾದ ಪರಿಶೀಲನೆಯಲ್ಲಿ ರಕ್ತದ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ಅಥೆರೋಸ್ಕ್ಲೆರೋಟಿಕ್ ಪ್ಲೇಕ್ ಅಥವಾ ಧಮನಿಗಳ ಬ್ಲಾಕೇಜ್‌ಗಳ ಬೆಳವಣಿಗೆಯನ್ನು ತಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ ಎಂದು ತಿಳಿದುಬಂದಿತು; ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬನ್ನು ತಿನ್ನುವವರಿಗೆ ಹೋಲಿಸಿದರೆ ತರಕಾರಿ ಎಣ್ಣೆ ಬಳಸಿದ ಗುಂಪಿನಲ್ಲಿ ಧಮನಿ ಕಾಯಿಲೆಯ ಮಟ್ಟವು ಸಮಾನವಾಗಿ ಅಥವಾ ಅದಕ್ಕಿಂತಲೂ ಕೆಟ್ಟದಾಗಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಇದರ ಜೈವಿಕ ಪ್ರಕ್ರಿಯೆ (The Mechanism)</span>
+      <p>ಸಾಂಪ್ರದಾಯಿಕ ಆಹಾರ-ಹೃದಯದ ಸಿದ್ಧಾಂತದ (Diet-Heart Hypothesis) ವೈಫಲ್ಯವು ಲಿಪಿಡ್ ರಸಾಯನಶಾಸ್ತ್ರ ಮತ್ತು ಜೀವಕೋಶಗಳ ಸೂಕ್ಷ್ಮತೆಯ ಮೂಲಭೂತ ತಪ್ಪು ತಿಳುವಳಿಕೆಯಲ್ಲಿದೆ:</p>
+      <ul><li><strong>ಅಸಂತೃಪ್ತಿಯ ಸೂಕ್ಷ್ಮತೆ:</strong> ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳು ರಾಸಾಯನಿಕವಾಗಿ ಸ್ಥಿರವಾಗಿರುತ್ತವೆ ಏಕೆಂದರೆ ಅವುಗಳ ಎಲ್ಲಾ ಕಾರ್ಬನ್ ಬಾಂಡ್‌ಗಳು ಹೈಡ್ರೋಜನ್ ಪರಮಾಣುಗಳೊಂದಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಸ್ಯಾಚುರೇಟ್ ಆಗಿರುತ್ತವೆ, ಇದರಿಂದಾಗಿ ಅವು ಶಾಖ, ಬೆಳಕು ಮತ್ತು ಆಮ್ಲಜನಕದ ವಿರುದ್ಧ ಹೆಚ್ಚಿನ ನಿರೋಧಕತೆಯನ್ನು ಹೊಂದಿರುತ್ತವೆ. ಆದರೆ ಪಾಲಿಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳು (PUFAs) ಹಲವಾರು ಡಬಲ್ ಬಾಂಡ್‌ಗಳನ್ನು ಹೊಂದಿರುತ್ತವೆ. ಈ ಡಬಲ್ ಬಾಂಡ್‌ಗಳು ಆಣ್ವಿಕ ಸರಣಿಯಲ್ಲಿ ದುರ್ಬಲ ಬಿಂದುಗಳನ್ನು ಸೃಷ್ಟಿಸುತ್ತವೆ, ಇವು ಲಿಪಿಡ್ ಪೆರಾಕ್ಸಿಡೇಶನ್‌ಗೆ (Lipid Peroxidation) ತೀವ್ರವಾಗಿ ತುತ್ತಾಗುತ್ತವೆ.</li><li><strong>ಆಕ್ಸಿಡೇಟಿವ್ ಕ್ಯಾಸ್ಕೇಡ್:</strong> ಅಸ್ಥಿರವಾದ ಒಮೇಗಾ-6 ಬೀಜದ ಎಣ್ಣೆಗಳು ಭಾರಿ ಪ್ರಮಾಣದಲ್ಲಿ ಜೀವಕೋಶದ ರಚನೆಗಳಲ್ಲಿ ಮತ್ತು ರಕ್ತದಲ್ಲಿ ಚಲಿಸುವ ಲಿಪೊಪ್ರೋಟೀನ್‌ಗಳಲ್ಲಿ (LDL ನಂತಹವು) ಸೇರಿದಾಗ, ಅವು ಶಾರೀರಿಕ ಒತ್ತಡದಡಿಯಲ್ಲಿ ವೇಗವಾಗಿ ಆಕ್ಸಿಡೀಕರಣಕ್ಕೆ ಒಳಗಾಗುತ್ತವೆ. ಇದು ಸಾಮಾನ್ಯ LDL ಅನ್ನು ಹಾನಿಕಾರಕ ಆಕ್ಸಿಡೈಸ್ಡ್ LDL (oxLDL) ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ.</li><li><strong>ಪ್ಲೇಕ್‌ನ ನಿಜವಾದ ಕಾರಣ:</strong> ಧಮನಿಗಳ ಬ್ಲಾಕೇಜ್‌ಗಳಿಗೆ ಕಾರಣ ಕೊಲೆಸ್ಟ್ರಾಲ್‌ನ ಒಟ್ಟು ಪ್ರಮಾಣವಲ್ಲ; ಅದು ಆ ಕೊಲೆಸ್ಟ್ರಾಲ್‌ನ <em>ಆಕ್ಸಿಡೀಕರಣ</em> (Oxidation). ಆಕ್ಸಿಡೈಸ್ಡ್ LDL ಕಣಗಳು ಧಮನಿಗಳ ಒಳಗಿನ ಪದರವನ್ನು ಭೇದಿಸಿ, ಒಂದು ಉರಿಯೂತದ ಪ್ರತಿರಕ್ಷಣಾ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಪ್ರಚೋದಿಸುತ್ತವೆ, ಅಲ್ಲಿ ಮ್ಯಾಕ್ರೋಫೇಜ್‌ಗಳು ಹಾನಿಗೊಳಗಾದ ಲಿಪಿಡ್‌ಗಳನ್ನು ನುಂಗಿ ಫೋಮ್ ಜೀವಕೋಶಗಳಾಗಿ (Foam Cells) ಬದಲಾಗುತ್ತವೆ, ಇವು ಅಥೆರೋಸ್ಕ್ಲೆರೋಟಿಕ್ ಪ್ಲೇಕ್‌ನ ಮೂಲ ರಚನೆಯನ್ನು ರೂಪಿಸುತ್ತವೆ.</li><li><strong>ಸಂಖ್ಯೆ ಇಳಿಕೆ, ಅಪಾಯ ಏರಿಕೆ:</strong> ರಸಾಯನಿಕವಾಗಿ ಅಸ್ಥಿರವಾದ ತರಕಾರಿ ಎಣ್ಣೆಗಳನ್ನು ಬಳಸಿ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ಲಿವರ್ ಅನ್ನು ಒತ್ತಾಯಿಸುವುದರಿಂದ, ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಸಂಖ್ಯೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ, ಆದರೆ ವಿಷಕಾರಿ, ಆಕ್ಸಿಡೈಸ್ಡ್ ಲಿಪಿಡ್ ಉಪ-ಉತ್ಪನ್ನಗಳ ಪ್ರಮಾಣವು ದೇಹದಲ್ಲಿ ಹೆಚ್ಚಾಗುತ್ತದೆ, ಇದು ಅಂತಿಮವಾಗಿ ರಕ್ತನಾಳಗಳನ್ನು ದೆಬ್ಬಿಟ್ಟು ಮರಣ ಪ್ರಮಾಣವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>MCE ಡೇಟಾದ ಮರುಪಡೆಯುವಿಕೆಯು ಒಂದು ಲಿಪಿಡ್ ಪ್ಯಾನೆಲ್ ಅನ್ನು ಕೇವಲ ಸಂಖ್ಯೆಗಳ ಆಧಾರದ ಮೇಲೆ ಶೂನ್ಯದಲ್ಲಿ ಮೌಲ್ಯಮಾಪನ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ. ಸಾಂಪ್ರದಾಯಿಕ ಸ್ಥಿರ ಕೊಬ್ಬುಗಳನ್ನು ಹೆಚ್ಚು ಸಂಸ್ಕರಿಸಿದ, ಅಸ್ಥಿರ ಕೈಗಾರಿಕಾ ಬೀಜದ ಎಣ್ಣೆಗಳಿಂದ ಬದಲಾಯಿಸಿ ರಕ್ತದ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಸಂಖ್ಯೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು ಒಂದು ಎಂಡೋಕ್ರೈನ್ ಮತ್ತು ರಚನಾತ್ಮಕ ತಪ್ಪು ನಿರ್ಧಾರವಾಗಿದೆ. ದೀರ್ಘಕಾಲದ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಮತ್ತು ಮೆಟಬಾಲಿಕ್ ಆರೋಗ್ಯವನ್ನು ರಕ್ಷಿಸಲು ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಕೌಂಟ್‌ಗಳ ಮೇಲ್ಮೈ ಭ್ರಮೆಯಿಂದ ಮುಂದೆ ಹೋಗಿ, ಲಿಪಿಡ್ ಆಕ್ಸಿಡೀಕರಣವನ್ನು ತಡೆಯುವುದು, ಸಿಸ್ಟಮಿಕ್ ಉರಿಯೂತವನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು ಮತ್ತು ಸ್ಥಿರವಾದ, ಕಾಲದಿಂದ ಪರೀಕ್ಷಿಸಲ್ಪಟ್ಟ ಇಡೀ ಆಹಾರಗಳೊಂದಿಗೆ ಜೀವಕೋಶದ ಪೊರೆಗಳ ರಚನಾತ್ಮಕ ಸಮಗ್ರತೆಯನ್ನು ಕಾಯ್ದುಕೊಳ್ಳುವುದರ ಮೇಲೆ ಗಮನ ಹರಿಸಬೇಕು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಕೈಗಾರಿಕಾ ಬೀಜದ ಎಣ್ಣೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲಿಸಿ:</strong> ನಿಮ್ಮ ನಿಯಮಿತ ಮನೆ ಅಡುಗೆಯಿಂದ ಕೈಗಾರಿಕಾ ಬೀಜದ ಎಣ್ಣೆಗಳನ್ನು—ಅಂದರೆ ಜೋಳದ ಎಣ್ಣೆ (Corn oil), ಸೋಯಾಬೀನ್ ಎಣ್ಣೆ, ಕ್ಯಾನೋಲಾ ಎಣ್ಣೆ, ಹತ್ತಿಬೀಜದ ಎಣ್ಣೆ, ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ (Sunflower oil) ಮತ್ತು ಕುಸುಮೆ ಎಣ್ಣೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಿ.</li><li><strong>ರಾಸಾಯನಿಕವಾಗಿ ಸ್ಥಿರವಾದ ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬಿಗೆ ಮರಳಿ:</strong> ಶಾಖದ ಅಡಿಯಲ್ಲಿ ಆಕ್ಸಿಡೀಕರಣವನ್ನು ಸಹಜವಾಗಿ ನಿರೋಧಿಸುವ ಸ್ಥಿರವಾದ, ಸಾಂಪ್ರದಾಯಿಕ ಅಡುಗೆ ಕೊಬ್ಬುಗಳನ್ನು ಆಯ್ದುಕೊಳ್ಳಿ, ನಿಮ್ಮ ಪ್ರಾದೇಶಿಕ ಅಡುಗೆ ಸಂಪ್ರದಾಯಗಳ ಆಧಾರದ ಮೇಲೆ ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪ, ನೈಸರ್ಗಿಕ ಬೆಣ್ಣೆ, ಕೋಲ್ಡ್-ಪ್ರೆಸ್ಡ್ (ಗಾಣದ) ತೆಂಗಿನ ಎಣ್ಣೆ ಅಥವಾ ಸಾಸಿವೆ ಎಣ್ಣೆಯನ್ನು ಬಳಸಿ.</li><li><strong>ಅಡಗಿರುವ ಎಣ್ಣೆಗಳಿಗಾಗಿ ಪ್ಯಾಕ್ ಮಾಡಿದ ಆಹಾರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ:</strong> ಸಂಸ್ಕರಿಸಿದ ಆಹಾರಗಳು, ಕಮರ್ಷಿಯಲ್ ಸಲಾಡ್ ಡ್ರೆಸ್ಸಿಂಗ್‌ಗಳು ಮತ್ತು ರೆಡಿ-ಟು-ಈಟ್ ಸ್ನ್ಯಾಕ್ಸ್ ಲೇಬಲ್‌ಗಳನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ಪರೀಕ್ಷಿಸಿ, ಏಕೆಂದರೆ ಅವುಗಳನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಅಗ್ಗದ, ಸುಲಭವಾಗಿ ಆಕ್ಸಿಡೈಸ್ ಆಗುವ ಒಮೇಗಾ-6 ಬೀಜದ ಎಣ್ಣೆಗಳಿಂದ ತಯಾರಿಸಲಾಗುತ್ತದೆ.</li><li><strong>ಆಕ್ಸಿಡೇಟಿವ್ ಬಯೋಮಾರ್ಕರ್‌ಗಳ ಮೇಲೆ ಗಮನ ಹರಿಸಿ:</strong> ನಿಮ್ಮ ವೈದ್ಯರೊಂದಿಗೆ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಆರೋಗ್ಯವನ್ನು ನಿರ್ಣಯಿಸುವಾಗ, ಕೇವಲ ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಮತ್ತು LDL ಕೌಂಟ್‌ಗಳನ್ನು ಮಾತ್ರ ನೋಡಬೇಡಿ; ಮೆಟಬಾಲಿಕ್ ಒತ್ತಡ, ಸಿಸ್ಟಮಿಕ್ ಉರಿಯೂತ ಮತ್ತು ಲಿಪಿಡ್ ಗುಣಮಟ್ಟದ ಮಾರ್ಕರ್‌ಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಲು ಆದ್ಯತೆ ನೀಡಿ, ಉದಾಹರಣೆಗೆ ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್, ಹೈ-ಸೆನ್ಸಿಟಿವಿಟಿ ಸಿ-ರಿಯಾಕ್ಟಿವ್ ಪ್ರೊಟೀನ್ (hs-CRP), ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳು ಮತ್ತು ಟ್ರೈಗ್ಲಿಸರೈಡ್-ಟು-HDL ನಿಷ್ಪತ್ತಿ.</li><li><strong>ಕ್ಲಿನಿಕಲ್ ಲಿಪಿಡ್ ನಿರ್ವಹಣೆಯನ್ನು ಸಮನ್ವಯಗೊಳಿಸಿ:</strong> ನೀವು ತೀವ್ರವಾದ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಸ್ಥಿತಿ ಅಥವಾ ಸಂಕೀರ್ಣ ಲಿಪಿಡ್ ಅಸ್ವಸ್ಥತೆಯನ್ನು ಹೊಂದಿದ್ದರೆ, ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ವೈದ್ಯಕೀಯ ಬೇಸ್‌ಲೈನ್‌ಗೆ ಅನುಗುಣವಾಗಿ ನಿಮ್ಮ ಆಹಾರದ ನಿಯಮಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ರೂಪಿಸಲು ಯಾವಾಗಲೂ ಒಬ್ಬ ಅರ್ಹ ತಜ್ಞರೊಂದಿಗೆ ಒಟ್ಟಿಗೆ ಕೆಲಸ ಮಾಡಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Re-evaluation of the traditional diet-heart hypothesis: analysis of recovered data from Minnesota Coronary Experiment (1968-73)</div>
+        <div class="evidence-meta">Ramsden CE, Zamora D, Majchrzak-Hong S, et al · <em>BMJ (British Medical Journal)</em> · 2016 · PMID 27292972</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/27292972/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

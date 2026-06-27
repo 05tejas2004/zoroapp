@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 73 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 73 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 73: सेलेनियम सप्लीमेंटेशन और हाशिमोटो थायराइडिटिस — कैसे एक ट्रेस मिनरल ऑटोइम्यून बीमारी में थायराइड ऑटोएंटीबॉडीज को कम करता है</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">दशकों तक, ऑटोइम्यून थायराइड बीमारी (हाशिमोटो थायराइडिटिस) को इसके अंतर्निहित ऑटोइम्यून ड्राइवर को संबोधित किए बिना विशेष रूप से अंतिम चरण के सिंथेटिक हार्मोन रिप्लेसमेंट थेरेपी के माध्यम से प्रबंधित किया जाता था। हालांकि, आधुनिक एंडोक्राइन प्रतिमान में एक महत्वपूर्ण बदलाव तब आया जब नेग्रो एट अल. ने <em>Journal of Clinical Endocrinology & Metabolism</em> में पहला संभावित परीक्षण (<strong>Negro et al. 2007</strong>) प्रकाशित किया, जिसमें दिखाया गया कि थायराइड पेरोक्सीडेज ऑटोएंटीबॉडीज (TPO-Ab) से पीड़ित गर्भवती महिलाओं में दैनिक 200 माइक्रोग्राम सेलेनियम सप्लीमेंटेशन देने से प्रसवोत्तर थायराइडिटिस (Postpartum Thyroiditis) की घटनाओं और स्थायी हाइपोथायरायडिज्म की दर दोनों में भारी कमी आई — जिसने सेलेनियम को ऑटोइम्यून थायराइड रोग के लिए एक साक्ष्य-आधारित हस्तक्षेप और थायराइड ऊतक में ग्लूटाथियोन पेरोक्सीडेज एंटीऑक्सीडेंट कार्य के लिए एक प्रमुख सह-कारक के रूप में स्थापित किया।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया?</span>
+      <p>जनता को व्यवस्थित रूप से यह निर्देश दिया गया था कि हाशिमोटो थायराइडिटिस एक असाध्य, अपरिवर्तनीय ऑटोइम्यून खराबी थी जहां आनुवंशिक खराब किस्मत के कारण शरीर गलती से अपने ही थायराइड ग्रंथि को नष्ट करना चुन लेता है। मुख्यधारा के नैदानिक दिशानिर्देशों ने दावा किया कि पोषण संबंधी हस्तक्षेप पूरी तरह से बेकार थे, और मरीजों को आजीवन सिंथेटिक लेवोथायरोक्सिन रिप्लेसमेंट थेरेपी शुरू करने से पहले अपने थायराइड ऊतक के पूरी तरह नष्ट होने का इंतजार करना चाहिए। जब लाखों लोगों में अनियंत्रित थायराइड सूजन के शारीरिक लक्षण विकसित हुए—जैसे कि लगातार दिमागी कोहरा (Brain Fog), जिद्दी वजन बढ़ना, भंगुर बाल, त्वचा का सूखापन और गहरी प्रणालीगत थकान—तो उन्हें केवल अपने सिंथेटिक हार्मोन की खुराक को अनुकूलित करने के लिए कहा गया। जनता को इस गहरे जैविक वास्तविकता से पूरी तरह से अंधा छोड़ दिया गया था कि थायराइड ग्रंथि को आंतरिक ऑक्सीडेटिव आग से खुद को बचाने के लिए सटीक ट्रेस मिनरल्स की आवश्यकता होती है, और सेलेनियम की कमी इस अंग को त्वरित ऑटोइम्यून विनाश के खिलाफ पूरी तरह से असहाय छोड़ देती है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2007 में, <em>Journal of Clinical Endocrinology & Metabolism</em> में प्रकाशित एक ऐतिहासिक नैदानिक ​​परीक्षण ने लक्षित खनिज हस्तक्षेप के पीछे के सटीक जैव रासायनिक और प्रतिरक्षाविज्ञानी तंत्र को उजागर किया, जिसे नैदानिक रूप से <strong>सेलेनोप्रोटीन संश्लेषण और थायराइड पेरोक्सीडेज ऑटोएंटीबॉडी क्षीणन (Selenoprotein Synthesis and Thyroid Peroxidase Autoantibody Attenuation)</strong> के रूप में मान्यता प्राप्त है। इस शोध ने थायराइड प्रबंधन के निष्क्रिय मॉडल को पूरी तरह से ध्वस्त कर दिया, जिससे यह साबित हुआ कि एक प्राकृतिक रूप से पाया जाने वाला ट्रेस मिनरल सीधे प्रतिरक्षा प्रणाली के आत्म-विनाशकारी कैस्केड को दबा सकता है, ऑटोएंटीबॉडी स्कोर को कम कर सकता है और थायराइड ग्रंथि की संरचनात्मक अखंडता को सुरक्षित रख सकता है।</p>
+      <p>इस अध्ययन के क्लिनिकल डेटा ने एक अत्यधिक गतिशील मैक्रोमोलेक्यूलर परिदृश्य को उजागर किया जो आधुनिक एंडोक्रिनोलॉजी को पूरी तरह से फिर से लिखता है। मानव थायराइड ग्रंथि में शरीर के किसी भी अंग की तुलना में प्रति ग्राम ऊतक में सेलेनियम की उच्चतम सांद्रता होती है। यह केवल संरचना के लिए इस खनिज का उपयोग नहीं करता है; इसे एक स्थानीयकृत एंटीऑक्सीडेंट कवच बनाने के लिए इसकी आवश्यकता होती है। जब सेलेनियम का स्तर इष्टतम होता है, तो थायराइड ऊतक सामान्य थायराइड हार्मोन संश्लेषण के दौरान बनने वाले अत्यधिक अस्थिर हाइड्रोजन पेरोक्साइड उप-उत्पादों को आसानी से बेअसर कर सकता है। इस खनिज ढाल के बिना, थायराइड ग्रंथि क्रॉनिक ऑक्सीडेटिव तनाव के स्थल में बदल जाती है, जिससे रक्तप्रवाह में संरचनात्मक प्रोटीन का रिसाव होता है जो प्रतिरक्षा कोशिकाओं को सतर्क करते हैं और एक आक्रामक, स्थानीयकृत ऑटोइम्यून युद्ध को गति देते हैं।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ कार्यविधि</span>
+      <p>सेलेनियम जिसके माध्यम से थायराइड ऑटोएंटीबॉडीज को डाउन-रेगुलेट करता है और थायरोसाइट्स को प्रतिरक्षा-मध्यस्थता विनाश से बचाता है, वे आणविक, जैव रासायनिक और कोशिकीय मार्ग अत्यधिक विशिष्ट हैं:</p>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

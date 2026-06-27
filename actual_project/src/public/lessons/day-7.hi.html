@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 7 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 7 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 7: पहला पायलट ट्रायल – लो-कार्बोहाइड्रेट कीटोजेनिक डाइट ने 6 महीने में फैटी लिवर को ठीक किया</h1>
+    <p class="lesson-meta">Tendler D, Lin S, Yancy WS Jr, Mavropoulos J, Sylvestre P, Rockey DC, Westman EC · <em>Digestive Diseases and Sciences</em> · PMID 17219068</p>
+  </header>
+
+  <blockquote class="key-quote">2000 के दशक की शुरुआत तक, मैकेनिस्टिक अध्ययनों ने यह सुझाव दिया था कि फैटी लिवर की समस्या कार्बोहाइड्रेट से उत्पन्न होने वाले हेपेटिक लिपोजेनेसिस (लिवर में फैट बनने की प्रक्रिया) के कारण होती है। यदि यह तंत्र कार्बोहाइड्रेट से संचालित था, तो एक सीधा क्लीनिकल सवाल सामने आया: क्या भोजन में कार्बोहाइड्रेट को महत्वपूर्ण रूप से कम करने से वास्तविक मरीजों में फैटी लिवर की बीमारी ठीक हो सकती है? डॉ. टेंडलर और उनकी टीम ने ड्यूक यूनिवर्सिटी में इसका पता लगाने के लिए पहला क्लीनिकल ट्रायल तैयार किया। यह एक छोटा लेकिन ऐतिहासिक प्रदर्शन था: कार्बोहाइड्रेट-संचालित इस बीमारी को केवल डाइटरी कार्बोहाइड्रेट प्रतिबंध द्वारा ठीक किया जा सकता था, और इसके सुधार को लिवर के ऊतकों (Tissue) के स्तर पर सीधे देखा गया।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>दशकों तक, फैटी लिवर डिजीज से पीड़ित किसी भी मरीज के लिए डिफ़ॉल्ट क्लीनिकल सलाह एक समान होती थी: फैट का सेवन कम करें, कैलोरी गिनें और वजन घटाएं। जनता को बताया गया कि लिवर में फैट का जमा होना सीधे तौर पर बहुत अधिक वसा (Dietary Fat) खाने या शरीर में अत्यधिक कैलोरी के संचय का परिणाम था। पारंपरिक, प्राकृतिक कुकिंग फैट्स को बंद कर दिया गया, जबकि स्टार्च और अनाजों के सेवन पर कोई ध्यान नहीं दिया गया। बीमारी में सुधार को केवल वजन मापने वाली मशीन पर कम होते नंबरों के नजरिए से देखा जाता था।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2007 में, ड्यूक यूनिवर्सिटी मेडिकल सेंटर में डॉ. डेविड टेंडलर और उनकी टीम ने—जिसमें अनुभवी लो-कार्बोहाइड्रेट क्लीनिकल शोधकर्ता विलियम यैंसी और एरिक वेस्टमैन शामिल थे—जर्नल <em>Digestive Diseases and Sciences</em> में एक ऐतिहासिक पायलट ट्रायल प्रकाशित किया। उन्होंने बायोप्सी-पुष्टि (Biopsy-confirmed) नॉन-अल्कोहलिक फैटी लिवर डिजीज (NAFLD) वाले पांच वयस्कों के स्वास्थ्य पर नज़र रखी। सीधे लिवर की बायोप्सी करने से यह सुनिश्चित हुआ कि मरीजों का बेसलाइन डेटा माइक्रोस्कोपिक रूप से सत्यापित था, जिससे लिवर में फैट के जमाव, सक्रिय सूजन (Steatohepatitis) और शुरुआती फाइब्रोसिस की गंभीरता को सटीक रूप से मापा जा सका।</p>
+      <p>इस ट्रायल के तहत मरीजों को 6 महीने की अवधि के लिए प्रति दिन 20 ग्राम से कम कार्बोहाइड्रेट वाली सख्त लो-कार्बोहाइड्रेट, कीटोजेनिक डाइट का पालन करना था। प्रोटीन और फैट के सेवन पर कोई प्रतिबंध नहीं लगाया गया था। 6 महीने के अंत में, दोबारा की गई लिवर बायोप्सी ने सभी पांच मरीजों में हिस्टोलॉजिकल (ऊतक के स्तर पर) सुधार प्रकट किया। विशेष रूप से, पांच में से चार मरीजों के लिवर में फैट के संचय (Steatosis) में सीधी कमी देखी गई, और पांच में से तीन मरीजों में लिवर की सूजन कम हुई। इसके साथ ही, मरीजों के शरीर के कुल वजन में औसतन 12-13% की कमी आई और उनके सर्कुलेटिंग लिवर एंजाइम (ALT और AST) में महत्वपूर्ण सुधार हुआ।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ इसका जैविक तंत्र (The Mechanism)</span>
+      <p>टेंडलर ट्रायल ने मानव शरीर के भीतर एक सीधे बायोकेमिकल पाथवे का पहला पुख्ता क्लीनिकल प्रमाण प्रदान किया:</p>
+      <ul><li><strong>फैट की फैक्ट्री पर रोक:</strong> आहार में कार्बोहाइड्रेट को सीमित करने से हेपेटिक डी नोवो लिपोजेनेसिस (DNL) के लिए आवश्यक प्राथमिक तत्व पूरी तरह कट जाते हैं, जिससे लिवर के अंदर वसा-संश्लेषण का मार्ग नाटकीय रूप से बंद हो जाता है।</li><li><strong>स्टोरेज सिग्नल में कमी:</strong> स्टार्च और शुगर से दूरी बनाने से शरीर में इंसुलिन का स्तर कम हो जाता है, जिससे सीधे तौर पर लिवर की इंसुलिन संवेदनशीलता में सुधार होता है और वह हार्मोनल सिग्नल बंद हो जाता है जो लिवर को फैट स्टोर करने के लिए मजबूर करता है।</li><li><strong>सक्रिय फैट ऑक्सीकरण (Fat Oxidation):</strong> जब शरीर में ग्लूकोज की उपलब्धता कम होती है, तो मानव शरीर विज्ञान अपनी प्राथमिक ऊर्जा के रूप में फैटी एसिड ऑक्सीकरण की ओर शिफ्ट हो जाता है। इसके बाद लिवर बायोकेमिकल रूप से अपने अंदर पहले से जमा ट्राइग्लिसराइड्स को मोबिलाइज करने और उन्हें जलाने के लिए मजबूर हो जाता है।</li><li><strong>विसरल फैट में कमी:</strong> इसके परिणामस्वरूप पेट के अंदरूनी अंगों के पास जमा जिद्दी फैट (Visceral Fat) कम होता है, जो शरीर में इंसुलिन रेजिस्टेंस को बढ़ाने वाले गहरे सूजन संबंधी सिग्नलों को समाप्त करता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>इस पायलट डेटा के क्लीनिकल निहितार्थ आधुनिक हेपेटोलॉजी के लिए एक बहुत बड़ी उम्मीद हैं: फैटी लिवर डिजीज (जिसे अब आधिकारिक रूप से MASLD कहा जाता है) एक पूरी तरह से प्रतिवर्ती (Reversible) स्थिति है, और कार्बोहाइड्रेट प्रतिबंध इसके लिए सबसे सीधे शारीरिक लीवर (Physiological Levers) के रूप में कार्य करता है। हालांकि इस मूल ट्रायल ने क्लीनिकल प्रूफ-ऑफ-कांसेप्ट स्थापित करने के लिए एक सख्त 20 ग्राम/दिन के प्रोटोकॉल का उपयोग किया था, लेकिन आधुनिक अभ्यास पुष्टि करता है कि लचीले और मध्यम कार्बोहाइड्रेट बदलाव (जैसे, 50-100 ग्राम/दिन) भी लिवर को ठीक करने में अत्यधिक प्रभावी हो सकते हैं। लिवर के फैट को कम करना मूल रूप से कार्बोहाइड्रेट की गुणवत्ता और एंडोक्राइन सिग्नलिंग को ठीक करने का हस्तक्षेप है, न कि बुनियादी कैलोरी भुखमरी का।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>कार्बोहाइड्रेट की गुणवत्ता और कटौती को प्राथमिकता दें:</strong> अपने आहार में सबसे पहले एडेड शुगर, हाई-फ्रुक्टोज कॉर्न सिरप, मीठे कमर्शियल पेय पदार्थों, रिफाइंड अनाज से बने बेकरी आइटम और पैकेटबंद स्नैक्स को पूरी तरह से बंद करें। संपूर्ण सब्जियों से मिलने वाले पोषक तत्वों से भरपूर कार्बोहाइड्रेट को अपने आहार में शामिल रखें।</li><li><strong>लिवर और मेटाबॉलिक बायोमार्कर को ट्रैक करें:</strong> लिवर की रिकवरी को मापने के लिए केवल वजन तोलने वाली मशीन पर निर्भर न रहें। ऊतक के स्तर पर रिकवरी का सटीक अनुमान लगाने के लिए सीधे लिवर से जुड़े मार्कर्स—जैसे सीरम ALT, AST, GGT, फास्टिंग ग्लूकोज, HbA1c और फॉलो-अप फाइब्रोस्कैन (FibroScan) रीडिंग की निगरानी करें।</li><li><strong>एक मल्टीमॉडल ढांचा तैयार करें:</strong> लक्षित आहार परिवर्तनों को नियमित शारीरिक सक्रियता (एरोबिक और रेजिस्टेंस ट्रेनिंग दोनों) और बेहतर नींद या तनाव प्रबंधन के साथ जोड़ें। बहु-आयामी बदलाव हमेशा किसी एक कारक वाले दृष्टिकोण से बेहतर परिणाम देते हैं।</li><li><strong>दवाइयों के लिए सख्त क्लीनिकल निगरानी रखें:</strong> यदि आप टाइप 2 डायबिटीज या हाई ब्लड प्रेशर के लिए निर्धारित दवाएं लेते हैं, तो अपने आहार में बदलाव करने से पहले अपने डॉक्टर से करीब से परामर्श करें। कार्बोहाइड्रेट को महत्वपूर्ण रूप से कम करने से ब्लड ग्लूकोज का स्तर तेजी से गिर सकता है, जिसके कारण हाइपोग्लाइसीमिया से बचने के लिए आपकी मेडिकल खुराक में तुरंत और पेशेवर समायोजन की आवश्यकता होगी।</li><li><strong>उन्नत मामलों के लिए विशेषज्ञ की सलाह लें:</strong> जटिल, उन्नत या पहले से मौजूद गंभीर मेटाबॉलिक और हेपेटिक स्थितियों के लिए, हमेशा एक योग्य गैस्ट्रोएंटेरोलॉजिस्ट, हेपेटोलॉजिस्ट या एंडोक्राइनोलॉजिस्ट के साथ मिलकर एक व्यक्तिगत क्लीनिकल पाथवे तैयार करें।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">The effect of a low-carbohydrate, ketogenic diet on nonalcoholic fatty liver disease: a pilot study</div>
+        <div class="evidence-meta">Tendler D, Lin S, Yancy WS Jr, Mavropoulos J, Sylvestre P, Rockey DC, Westman EC · <em>Digestive Diseases and Sciences</em> · 2007 · PMID 17219068</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/17219068/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

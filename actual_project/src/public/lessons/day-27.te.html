@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 27 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 27 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 27: ఎండోథెలియల్ డిస్ఫంక్షన్ మరియు నైట్రిక్ ఆక్సైడ్ ఉత్పత్తి — హైపర్ఇన్సులినిమియా రక్తనాళాల విస్తరణను ఎలా నిరోధిస్తుంది మరియు రక్తపోటును ఎలా ప్రేరేపిస్తుంది</h1>
+    <p class="lesson-meta">Muniyappa R, Iantorno M, Quon MJ · <em>Cardiovascular Diabetology</em> · PMID 22189162</p>
+  </header>
+
+  <blockquote class="key-quote">తరతరాలుగా, యాంత్రిక రక్తపోటు నిర్వహణ మరియు సాధారణ క్లినికల్ దృక్పథాలు ఎసెన్షియల్ హైపర్టెన్షన్ (Essential Hypertension)ను కేవలం ఒక ప్లంబింగ్ సమస్యగా మాత్రమే చూశాయి—అంటే వయస్సు మరియు సోడియం అధికం కావడం వల్ల శారీరక పైపులు సహజంగానే గట్టిపడతాయని భావించేవి. అయితే, మాలిక్యులర్ కార్డియాలజిస్టులు మన రక్తనాళాల గోడలను రక్షించే రహస్య వాయు మార్గాలను మ్యాపింగ్ చేసినప్పుడు ఒక పెద్ద నాళ ఆధారిత మార్పు వచ్చింది. 2011లో <em>Cardiovascular Diabetology</em> లో ప్రచురించబడిన ఒక సమగ్ర మెటబాలిక్ అధ్యయనం మన అవగాహనను పూర్తిగా మార్చేసింది. రక్తపోటు అనేది ప్రధానంగా హార్మోన్ల వల్ల వచ్చే బయోకెమికల్ వైఫల్యం (Biochemical Failure) కారణంగా జరుగుతుందని వారు నిరూపించారు. దీర్ఘకాలిక హైపర్ఇన్సులినిమియా నేరుగా ఎండోథెలియల్ నైట్రిక్ ఆక్సైడ్ సింథేస్ ($e\text{NOS}$) సిగ్నలింగ్‌ను పంగుపరుస్తుందని, దీనివల్ల అధిక ఇన్సులిన్ రక్తనాళాలను శాశ్వతంగా కుంచించుకుపోయేలా చేస్తుందని పరిశోధకులు నిరూపించారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>అధిక రక్తపోటు అనేది ఒక ప్రత్యేక నిర్మాణ సమస్య అని, ఇది ప్రధానంగా చాలా ఎక్కువ ఉప్పు తినడం, అధిక శరీర బరువు లేదా మానసిక ఒత్తిడి వల్ల వస్తుందని ప్రజలకు సాంప్రదాయకంగా బోధించబడింది. మందులు ఇచ్చినప్పుడు, వాటిని కేవలం నాళాలను కృత్రిమంగా వెడల్పు చేసే లేదా ద్రవ పరిమాణాన్ని తగ్గించే సాధనాలుగా మాత్రమే చూసేవారు. ఎండోథెలియల్ కణాలు జన్యుపరమైన దురదృష్టం లేదా శారీరక అరుగుదల వల్ల కాలక్రమేణా సహజంగానే రక్త ప్రవాహాన్ని నియంత్రిస్తాయని అందరూ భావించేవారు. కానీ, మన రక్తనాళాలు చురుగ్గా కదిలే స్వభావాన్ని కలిగి ఉంటాయని, మరియు దీర్ఘకాలికంగా పెరిగిన ఇన్సులిన్ స్థాయిలు ఒక నిశ్శబ్ద బయోకెమికల్ క్లాంప్‌గా పనిచేస్తూ రక్తనాళాలను సహజంగా తెరచుకోకుండా మరియు సడలనివ్వకుండా అడ్డుకుంటాయనే మెటబాలిక్ సత్యం ప్రజలకు ఎప్పుడూ చెప్పబడలేదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2011లో, <em>Cardiovascular Diabetology</em> జర్నల్‌లో ప్రచురించబడిన ఒక మైలురాయి లాంటి క్లినికల్ అధ్యయనం, ఇన్సులిన్ రెసిస్టెన్స్‌కు మరియు ఎండోథెలియల్ డిస్ఫంక్షన్‌కు మధ్య ఉన్న ప్రత్యక్ష సంబంధాన్ని మ్యాపింగ్ చేయడం ద్వారా రక్తపోటు యొక్క అసలైన మెటబాలిక్ మూలాన్ని పూర్తిగా పునర్నిర్వచించింది. ఈ పరిశోధన ప్రత్యేకంగా <strong>ఎండోథెలియమ్</strong> పై దృష్టి సారించింది—ఇది మన రక్తనాళాల మొత్తం అంతర్గత ఉపరితలాన్ని కప్పి ఉంచే జీవకణాల యొక్క అత్యంత సన్నని, ఒకే ఒక పొర.</p>
+      <p>క్లినికల్ డేటా నిరూపించిన ప్రకారం, ఆరోగ్యకరమైన మరియు ఇన్సులిన్-సున్నితమైన స్థితిలో, ఇన్సులిన్ యొక్క సాధారణ పల్స్ వాస్తవానికి ఒక సహజ వాసోడిలేటర్ (Vasodilator)గా పనిచేస్తుంది; అది ఆరోగ్యకరమైన ఎండోథెలియల్ కణాలతో బంధించబడి కణాల లోపల ఒక సిగ్నలింగ్ ప్రక్రియను ప్రేరేపిస్తుంది, ఇది నైట్రిక్ ఆక్సైడ్ (NO)ను ఉత్పత్తి చేస్తుంది. నైట్రిక్ ఆక్సైడ్ అనేది ధమనుల చుట్టూ ఉండే మృదువైన కండరాలను తక్షణమే సడలించడానికి మరియు వెడల్పుగా మారడానికి సంకేతం ఇచ్చే అత్యంత ముఖ్యమైన వాయువు. అయితే, దీర్ఘకాలిక హైపర్ఇన్సులినిమియా మరియు ఇన్సులిన్ రెసిస్టెన్స్ పరిస్థితులలో ఈ ప్రాథమిక మార్గం పూర్తిగా విచ్ఛిన్నమవుతుందని అధ్యయనం నిరూపించింది. గ్లూకోజ్ గ్రహణశక్తి మార్గం నిరోధించబడినప్పటికీ, రక్తంలో తిరిగే అధిక ఇన్సులిన్ నాళాల గోడల లోపల వాపును కలిగించే మార్గాలను అతిగా ప్రేరేపిస్తూనే ఉంటుంది, దీనివల్ల నైట్రిక్ ఆక్సైడ్ ఉత్పత్తి నిలిచిపోయి ధమనుల వ్యవస్థ శాశ్వత కుంచించుకుపోయే స్థితిలో చిక్కుకుపోతుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>అధిక వ్యవస్థాగత ఇన్సులిన్ నాళాల సడలింపును నాశనం చేసే మరియు ఎసెన్షియల్ హైపర్టెన్షన్‌ను ప్రేరేపించే బయోకెమికల్ మార్గాలు అత్యంత నిర్దిష్టమైనవి మరియు ప్రమాదకరమైనవి:</p>
+      <ul><li><strong>$e\text{NOS}$ ఫాస్ఫోరిలేషన్ నిరోధకం:</strong> ఆరోగ్యకరమైన నైట్రిక్ ఆక్సైడ్ ఉత్పత్తి కోసం PI3K/Akt మార్గం యాక్టివేట్ అవ్వడం అవసరం, ఇది ఎండోథెలియల్ నైట్రిక్ ఆక్సైడ్ సింథేస్ ($e\text{NOS}$)ను ఫాస్ఫోరిలేట్ చేస్తుంది. ఇన్సులిన్-రెసిస్టెంట్ స్థితిలో, వాపును కలిగించే సైటోకిన్ల అధిక స్థాయిల వల్ల ఈ PI3K సిగ్నలింగ్ నేరుగా బ్లాక్ చేయబడుతుంది. ఫలితంగా, $e\text{NOS}$ పూర్తిగా నిష్క్రియాత్మకంగా ఉండిపోయి, నైట్రిక్ ఆక్సైడ్ వాయువు యొక్క ప్రాథమిక సరఫరాను నిలిపివేస్తుంది, దీనితో ఒత్తిడిలో నాళాలు విస్తరించే సామర్థ్యాన్ని కోల్పోతాయి.</li><li><strong>MAP-K మరియు ఎండోథెలిన్-1 అతి-యాక్టివేషన్:</strong> ఇన్సులిన్ రెసిస్టెన్స్ వల్ల ఆరోగ్యకరమైన PI3K మార్గం పూర్తిగా అడ్డుకోబడినప్పటికీ, ఎండోథెలియమ్ లోపల ఉండే సమాంతర <strong>MAPK/ERK</strong> సిగ్నలింగ్ మార్గం మాత్రం ఎటువంటి అడ్డంకులు లేకుండా అధిక ఇన్సులిన్ ద్వారా విపరీతంగా ప్రేరేపించబడుతుంది. ఈ మార్గం అతిగా యాక్టివేట్ అవ్వడం వల్ల ఎండోథెలియమ్ <strong>ఎండోథెలిన్-1</strong> (Endothelin-1)ను భారీగా ఉత్పత్తి చేస్తుంది. ఇది జీవశాస్త్రంలో తెలిసిన అత్యంత శక్తివంతమైన వాసోకాన్‌స్ట్రిక్టర్ (Vasoconstrictor - నాళాలను కుంచించుకుపోయేలా చేసేది) సమ్మేళనం. ఇది ధమనుల లోపలి భాగాన్ని శారీరకంగా ఇరుకుగా మారుస్తుంది.</li><li><strong>అసిమెట్రిక్ డైమిథైల్అర్జినైన్ (ADMA) పేరుకుపోవడం:</strong> హైపర్ఇన్సులినిమియా మరియు ఆక్సిడేటివ్ ఒత్తిడి కలిసి శరీరంలో <strong>ADMA</strong>ను క్లియర్ చేసే ఎంజైమ్‌ను తగ్గిస్తాయి. ADMA అనేది ఒక అంతర్గత అమినో యాసిడ్ ఉత్పన్నం, ఇది $e\text{NOS}$కు ప్రత్యక్ష నిరోధకంగా పనిచేస్తుంది. రక్తంలో పెరిగే ఈ ADMA, శరీరం ఎల్-అర్జినైన్‌ను నైట్రిక్ ఆక్సైడ్‌గా మార్చే స్థానాన్ని భౌతికంగా బ్లాక్ చేస్తుంది, దీనివల్ల నాళాలలో వాయు క్షామం మరింత పెరుగుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>అల్ట్రా-ప్రాసెస్డ్ ఆహార అలవాట్ల వల్ల వచ్చే దీర్ఘకాలిక ఇన్సులిన్ అతి-ఉత్పత్తికి మన శరీర కణజాలాలు నిరంతరం గురికావడమే ఎసెన్షియల్ హైపర్టెన్షన్‌కు మూల కారణం.</p>
+      <ul><li><strong>వాస్కులర్ షియర్ స్ట్రెస్ ఉచ్చు:</strong> ధమనులు నైట్రిక్ ఆక్సైడ్‌ను ఉత్పత్తి చేసే సామర్థ్యాన్ని కోల్పోయినప్పుడు, గుండె రక్తాన్ని పంపడానికి అత్యంత కుంచించుకుపోయిన, గట్టిపడిన నాళాల వ్యవస్థ గుండా మరింత బలంగా నెట్టాల్సి వస్తుంది. ఈ నిరంతర అధిక ఒత్తిడి ఎండోథెలియమ్‌పై యాంత్రిక రాపిడిని (Shear Stress) కలిగిస్తుంది, దీనివల్ల నాళాల లోపలి పొర దెబ్బతిని తక్షణమే అథెరోస్క్లెరోటిక్ పలకలు (Plaques) పేరుకుపోయే ప్రక్రియ ప్రారంభమవుతుంది.</li><li><strong>సాంప్రదాయిక స్క్రీనింగ్ లోపం:</strong> సాధారణ కార్డియోవాస్కులర్ పరీక్షలు ప్రారంభ దశ మెటబాలిక్ సూచికలైన గ్లైసిమిక్ హెచ్చుతగ్గులు లేదా ఫాస్టింగ్ ఇన్సులిన్‌ను వదిలేసి, కేవలం చివరి దశలో వచ్చే బీపీ కఫ్ రీడింగులకే ప్రాధాన్యత ఇస్తాయి. దీనివల్ల నాళాల లోపలి పొర క్షీణించడం అనేది క్లినికల్ రోగనిర్ధారణకు రాకముందే దశాబ్దాల తరబడి నిశ్శబ్దంగా కొనసాగుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>ఈ పరిశోధన మనకు ఇచ్చే స్పష్టమైన జీవసంబంధ హెచ్చరిక ఏమిటంటే—అధిక రక్తపోటు అనేది ఒక అనివార్యమైన నిర్మాణ క్షీణత కాదు, అది వ్యవస్థాగత మెటబాలిక్ సంక్షోభం యొక్క ప్రతిబింబం. కేవలం మందుల ద్వారా పైపైన యాంత్రిక ఒత్తిడిని తగ్గించడం వల్ల నాళాల వాయు క్షామాన్ని మనం శాశ్వతంగా నయం చేయలేము. నిజమైన దీర్ఘకాలిక హృదయనాళ రక్షణ కోసం మన ఎండోథెలియల్ పొరపై ఉన్న హైపర్ఇన్సులినిమియా బయోకెమికల్ క్లాంప్‌ను తొలగించాలి. ఫాస్టింగ్ ఇన్సులిన్‌ను ఆక్రామకంగా తగ్గించడం ద్వారా, రిఫైన్డ్ చక్కెరలను తొలగించడం ద్వారా మరియు మెటబాలిక్ సున్నితత్వాన్ని పునరుద్ధరించడం ద్వారా మన రక్తనాళాలు సహజంగా నైట్రిక్ ఆక్సైడ్‌ను తయారు చేసుకునేలా చేయవచ్చు, ఇది మన ధమనుల వ్యవస్థను జీవితాంతం తెరుచుకునేలా, మృదువుగా మరియు స్థితిస్థాపకంగా ఉంచుతుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>ఖచ్చితమైన ఫాస్టింగ్ ఇన్సులిన్ లక్ష్యాన్ని ఉంచండి:</strong> మీ ఫాస్టింగ్ ఇన్సులిన్ స్థాయిలను నిరంతరం పర్యవేక్షించండి, మీ నంబర్లను ఆప్టిమల్ స్థాయి అయిన 6 µIU/mL కంటే తక్కువగా ఉంచండి. ఇన్సులిన్‌ను ఖచ్చితమైన నియంత్రణలో ఉంచడం వల్ల, ఆ హార్మోన్ క్రోనిక్ ఎండోథెలిన్-1 నాళాల కుంచించుకుపోవడాన్ని ప్రేరేపించకుండా, నాళాల విస్తరణను సరిగ్గా ప్రేరేపించగలుగుతుంది.</li><li><strong>నైట్రిక్ ఆక్సైడ్ సబ్‌స్ట్రేట్ ఆహారాలకు ప్రాధాన్యత ఇవ్వండి:</strong> మీ దైనందిన పోషకాహారంలో డైటరీ నైట్రేట్లు మరియు ఎల్-అర్జినైన్ సమృద్ధిగా ఉండే సహజ సంపూర్ణ ఆహారాలను చేర్చండి. అరుగులా (రాకెట్ ఆకులు), పాలకూర, సెలరీ మరియు ఉడికించిన బీట్‌రూట్ వంటి ఆహారాలను తీసుకోవడం వల్ల ఎండోథెలియల్ కణాలు రక్షణ నిచ్చే నైట్రిక్ ఆక్సైడ్ వాయువును తయారు చేయడానికి అవసరమైన ముడి పదార్థాలు లభిస్తాయి.</li><li><strong>పారిశ్రామిక సీడ్ ఆయిల్ లిపోటాక్సిసిటీని నిరోధించండి:</strong> మీ ఆహారం నుండి పారిశ్రామిక సీడ్ ఆయిల్స్ (కానోలా, మొక్కజొన్న, సోయాబీన్, పత్తి గింజల నూనెలు) పూర్తిగా తొలగించండి. ఈ నూనెలలో ఆక్సిడైజ్డ్ ఒమేగా-6 ఫ్యాటీ యాసిడ్స్ ఎక్కువగా ఉంటాయి, ఇవి వేగవంతమైన కణ ఆక్సిడేటివ్ ఒత్తిడిని కలిగిస్తాయి, నేరుగా $e\text{NOS}$ ఎంజైమ్‌ను దెబ్బతీసి తక్షణ ఎండోథెలియల్ క్షీణతను వేగవంతం చేస్తాయి.</li><li><strong>జోన్ 2 ఎండోథెలియల్ వ్యాయామాలను అమలు చేయండి:</strong> వారంలో కొన్ని సార్లు 30 నుండి 45 నిమిషాల పాటు స్థిరమైన, నిరంతర జోన్ 2 ఏరోబిక్ శిక్షణ (వేగవంతమైన నడక, రోయింగ్ లేదా స్థిరమైన సైక్లింగ్ వంటివి) చేయండి. ఈ నిర్దిష్ట వ్యాయామ జోన్ నాళాలలో మృదువైన, లయబద్ధమైన రక్త ప్రవాహాన్ని సృష్టిస్తుంది, ఇది యాంత్రికంగా ఎండోథెలియల్ కణాలను ప్రేరేపించి బేస్‌లైన్ $e\text{NOS}$ ఉత్పత్తిని మరియు నైట్రిక్ ఆక్సైడ్ సామర్థ్యాన్ని పెంచుతుంది.</li><li><strong>మిథైలేషన్‌ను ఆప్టిమైజ్ చేయండి & ADMA/హోమోసిస్టీన్‌ను పర్యవేక్షించండి:</strong> మీ బ్లడ్ రిపోర్టులలో సీరమ్ హోమోసిస్టీన్ పరీక్షలను చేర్చండి, దీనిని 9 µmol/L కంటే తక్కువ ఆరోగ్యకరమైన బేస్‌లైన్‌లో ఉంచాలని లక్ష్యంగా పెట్టుకోండి. సరైన కణ మిథైలేషన్ ప్రక్రియ శరీరం ADMA వంటి నాళాల టాక్సిన్లను సమర్థవంతంగా క్లియర్ చేసేలా చూస్తుంది, తద్వారా నైట్రిక్ ఆక్సైడ్ తయారీ మార్గం బ్లాక్ అవ్వకుండా రక్షించబడుతుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Insulin signaling, insulin resistance, and endothelial dysfunction in cardiovascular disease</div>
+        <div class="evidence-meta">Muniyappa R, Iantorno M, Quon MJ · <em>Cardiovascular Diabetology</em> · 2011 · PMID 22189162</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/22189162/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 43 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 43 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 43: మేజర్ డిప్రెసివ్ డిజార్డర్ కొరకు ప్రత్యేక న్యూరోలాజికల్ వ్యూహాలు — కుంకుమపువ్వు న్యూరో-పోషణను దైహిక కార్యాచరణ ప్రోటోకాల్స్‌గా మార్చడం</h1>
+    <p class="lesson-meta">Hausenblas HA, Saha D, Dubyak PJ, Anton SD · <em>Journal of Integrative Medicine</em> · PMID 24299602</p>
+  </header>
+
+  <blockquote class="key-quote">పాఠం 74 లో మనం చూసినట్లుగా, స్వల్పం నుండి మోస్తరు మేజర్ డిప్రెసివ్ డిజార్డర్ (MDD) చికిత్సలో కుంకుమపువ్వు సారం (15–30 mg/day) అనేది సింథటిక్ SSRI మరియు ట్రైసైక్లిక్ యాంటీడిప్రెసెంట్స్ ప్రభావశీలతతో సంపూర్ణంగా సరిసమానంగా పనిచేసిందని క్లినికల్ మెటా-అనాలసిస్ ఆధారాలు నిరూపించాయి (Hausenblas et al. 2013), అయితే ఈ క్లినికల్ ఆస్తిని శాశ్వత నాడీ రక్షణగా మార్చడానికి, మెదడు లోపల నిరంతరం మండే న్యూరో-ఇన్‌ఫ్లమేటరీ (నాడీ వాపు) ఉత్ప్రేరకాన్ని సంపూర్ణంగా నిలిపివేయడం అవసరం. కేవలం డౌన్-స్ట్రీమ్ న్యూరోట్రాన్స్మిటర్ల ప్రవాహాన్ని తాత్కాలికంగా పెంచడం వల్ల నాడీ స్థితిస్థాపకత సిద్ధించదు; దానికి ఆంత్రీక ఎపిథీలియల్ మ్యాట్రిక్స్ (Intestinal Epithelial Matrix) యొక్క దైహిక ఆప్టిమైజేషన్, రక్తంలో ప్రసరించే లిపోపొలిశాకరైడ్ (LPS) ఎండోటాక్సిన్ల నిర్మూలన మరియు రాత్రి వేళల్లో గ్లైంఫాటిక్ వ్యర్థాల క్లియరెన్స్‌ను కఠినంగా అమలు చేయడం అత్యంత అనివార్యం.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>క్లినికల్ డిప్రెషన్ (మానసిక నైరాశ్యం) అనేది కేవలం మెదడు లోపల వివిక్తంగా జరిగే ఒక అకస్మాత్ "రసాయన షార్ట్-సర్క్యూట్" అని, ఇది కేవలం జన్యుపరమైన దురదృష్టం లేదా న్యూరోట్రాన్స్మిటర్ల ఉత్పత్తిలో ఆకస్మిక వైఫల్యం వల్ల సంభవిస్తుందని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. ప్రధాన స్రవంతి సైకియాట్రీ మార్గదర్శకాలు దీనికి సినాప్టిక్ కెమిస్ట్రీని బలవంతంగా మార్చే సింథటిక్ రీఅప్‌టేక్ ఇన్హిబిటర్ మాత్రలను జీవితకాలం వాడటమే ఏకైక మార్గమని పేర్కొన్నాయి. లక్షలాది మంది రోగులు ఈ మందుల వల్ల తీవ్రమైన దైహిక దుష్ప్రభావాలను — అంటే జీవక్రియ వేగం పూర్తిగా పడిపోవడం, మొండి పొత్తికడుపు కొవ్వు పేరుకుపోవడం, భావోద్వేగ మొద్దుబారడం మరియు నాడీ రిసెప్టర్ల సున్నితత్వం దెబ్బతినడం వంటి సమస్యలను ఎదుర్కొన్నప్పుడు, అవన్నీ మానసిక స్థిరత్వం కోసం చెల్లించాల్సిన తప్పనిసరి మూల్యాలని నమ్మబలికారు. కానీ శరీర జీవక్రియ కోర్ (Metabolic Core) లోపల నిరంతరం మండే ఇన్‌ఫ్లమేటరీ నిప్పుకు ప్రతిస్పందనగా మాత్రమే మెదడు తన సెరటోనిన్ మరియు డోపమైన్ ఉత్పత్తి వేగాన్ని తగ్గించుకుంటుందనే దైహిక సత్యాన్ని ఈ సాంప్రదాయ నమూనా పూర్తిగా విస్మరించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>నిజమైన శాస్త్రవిజ్ఞాన వాస్తవాల ప్రకారం, మేజర్ డిప్రెసివ్ డిజార్డర్ (MDD) అనేది కేవలం ఒక స్థానిక మానసిక సమస్య కాదు; అది ఒక లోతైన జీవక్రియ మరియు రోగనిరోధక సంక్షోభం, దీనిని క్లినికల్ గా మైక్రోగ్లియల్ హైపర్-యాక్టివేషన్ మరియు సైటోకైన్-ప్రేరిత న్యూరో-ఇన్‌ఫ్లమేషన్ (Microglial Hyper-Activation and Cytokine-Mediated Neuro-Inflammation) అని గుర్తిస్తున్నారు. మన నాడీ వ్యవస్థ వాగస్ నరము మరియు దైహిక రక్తప్రసరణ ద్వారా ప్రేగుల మైక్రోబయోమ్‌తో నిరంతరం ద్విదిశాత్మక (Bi-directional) సంభాషణలో ఉంటుంది. ఆధునిక పారిశ్రామిక ఆహారాల లోని టాక్సిన్లు నిరంతరం శరీరంలోకి ప్రవేశించినప్పుడు, ప్రేగుల రక్షణ పొర యొక్క నిర్మాణ సమగ్రత పూర్తిగా కూలిపోతుంది.</p>
+      <p>ఈ దైహిక వైఫల్యం వల్ల కడుపులోని సూక్ష్మజీవుల ఎండోటాక్సిన్లు పోర్టల్ సిర ద్వారా ప్రయాణించి, రక్త-మెదడు అవరోధాన్ని (Blood-Brain Barrier) దాటి కేంద్ర నాడీ వ్యవస్థలోకి ప్రవేశిస్తాయి. దీనితో మెదడులోని రక్షణ కణాలైన 'మైక్రోగ్లియా', తమ శాంత స్థితిని వదిలి అత్యంత వినాశకరమైన ఇన్‌ఫ్లమేటరీ రూపంలోకి మారిపోతాయి. ఈ హైపర్-యాక్టివేటెడ్ మైక్రోగ్లియా కణాలు నాడీ సినాప్టిక్ జంక్షన్ల వద్ద ఇన్‌ఫ్లమేటరీ సైటోకైన్లను కుమ్మరిస్తాయి, ఇవి నేరుగా BDNF (Brain-Derived Neurotrophic Factor) వ్యక్తీకరణను పక్షవాతానికి గురిచేస్తాయి, న్యూరాన్ల మైటోకాండ్రియల్ శక్తి గొలుసులను దెబ్బతీస్తాయి మరియు మూడ్-రెగ్యులేటింగ్ అణువుల అకాల పతనానికి కారణమవుతాయి — అంతర్గత దైహిక అగ్నిని పూర్తిగా చల్లార్చే వరకు స్థిరమైన మానసిక సమతుల్యత సాధ్యం కాదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>పారిశ్రామిక పర్యావరణ ఇన్‌పుట్లు నాడీ క్షీణతకు ఎలా కారణమవుతాయో, మరియు కుంకుమపువ్వు లోని ఫైటోకెమికల్స్ సినాప్టిక్ సమతుల్యతను ఎలా పునరుద్ధరిస్తాయో చెప్పే ఖచ్చితమైన మాలిక్యులర్ మార్గాలు ఇవి:</p>
+      <ul><li><strong>ఆంత్రీక ఎండోటాక్సిమియా మరియు వాగల్ ఇన్‌ఫ్లమేటరీ వెక్టర్:</strong> పారిశ్రామికంగా శుద్ధి చేసిన కార్బోహైడ్రేట్లు, గింజల నూనెలు (Seed Oils) మరియు రసాయన ఆహార ఎమల్సిఫైయర్లు ప్రేగుల లోపలి మ్యూకస్ పొరను కరిగించి టైట్ జంక్షన్లను దెబ్బతీస్తాయి. ఈ నిర్మాణ ఉల్లంఘన వల్ల గ్రామ్-నెగటివ్ బ్యాక్టీరియా యొక్క విషపూరిత బాహ్య త్వచ భాగమైన లిపోపొలిశాకరైడ్ (LPS) రక్తప్రవాహంలోకి లీక్ అవుతుంది. దైహిక LPS అణువులు వాగల్ నరాల చివరలపై ఉండే టోల్-లైక్ రిసెప్టర్ 4 (TLR4) తో బంధించబడి, మెదడులోని న్యూక్లియస్ ట్రాక్టస్ సాలిటేరియస్ కు అధిక వేగంతో ఇన్‌ఫ్లమేటరీ సంకేతాలను పంపుతాయి, ఇది కేంద్ర మైక్రోగ్లియల్ హైపర్-యాక్టివేషన్‌ను తక్షణమే ప్రేరేపిస్తుంది.</li><li><strong>IDO ఎంజైమ్ యాక్టివేషన్ మరియు సెరటోనిన్ షంట్:</strong> రక్తంలోని సైటోకైన్లు (IL-6 మరియు TNF-alpha వంటివి) మైక్రోగ్లియా కణాలను ఇన్‌ఫ్లమేటరీ మోడ్‌లోకి లాక్ చేసినప్పుడు, మెదడు కణజాలంలో ఇండోలమైన్ 2,3-డైఆక్సిజనేస్ (IDO) ఎంజైమ్ ఉత్పత్తి పెరుగుతుంది. IDO ఎంజైమ్ అమైనో ఆసిడ్ అయిన ట్రిప్టోఫాన్‌ను బలవంతంగా అడ్డుకుని, దానిని సెరటోనిన్ సంశ్లేషణ మార్గం నుండి పక్కకు మళ్లిస్తుంది (Shunt). దీనివల్ల ట్రిప్టోఫాన్ కాస్తా కైన్యురెనిన్ మరియు తదనంతరం క్వినోలినిక్ యాసిడ్ అనే భీకర న్యూరోటాక్సిన్‌గా మారుతుంది, ఇది NMDA రిసెప్టర్లను హైపర్-యాక్టివేట్ చేసి, స్థానిక ఎక్సైటోటాక్సిసిటీని (Excitotoxicity) సృష్టిస్తూ నాడీ కణాల ఉత్పత్తిని నిలిపివేస్తుంది.</li><li><strong>కెరోటినాయిడ్ షీల్డ్ మరియు మోనోఅమైన్ ట్రాన్స్‌పోర్ట్ బ్లాక్:</strong> కుంకుమపువ్వు లోని ప్రధాన సక్రియ బయోయాక్టివ్ అయిన క్రోసిన్ (Crocin) మరియు దాని అస్థిర రూపాంతరం సఫ్రానల్ (Safranal), కఠినమైన బ్లడ్-బ్రెయిన్ బారియర్‌ను దాటి సినాప్టిక్ క్లెఫ్ట్ లోకి ప్రవేశిస్తాయి. అక్కడ, ఈ విశిష్ట అణువులు సెరటోనిన్ ట్రాన్స్‌పోర్టర్ (SERT) మరియు డోపమైన్ ట్రాన్స్‌పోర్టర్ (DAT) ఛానెళ్లపై పోటీ నిరోధకాలుగా (Competitive Inhibitors) పనిచేస్తాయి. ఈ లెక్కింపబడిన బ్లాక్ సినాప్టిక్ స్పేస్ లోపల సహజ రసాయన సాంద్రతను పెంచుతుంది, సింథటిక్ ఔషధాల లాగా రిసెప్టర్ల బర్నౌట్ లేదా డౌన్-రెగ్యులేషన్‌ను కలిగించకుండా మానసిక ఉల్లాసాన్ని స్థిరపరుస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• బయోమార్కర్ కవచం</span>
+      <p>నాడీ వాపు యొక్క దైహిక డ్రైవర్లను ఖచ్చితంగా మ్యాప్ చేయడానికి, కేవలం పైపై ఊహల ఆధారంగా కాకుండా, ఈ అధునాతన ఫంక్షనల్ బయోమార్కర్ మ్యాట్రిక్స్ ద్వారా సంపూర్ణ బేస్‌లైన్‌ను స్థాపించండి:</p>
+      <ul><li><strong>High-Sensitivity C-Reactive Protein (hs-CRP):</strong> దైహిక వాపును కొలిచే కీలక రక్త మార్కర్. దీని స్థాయి ఖచ్చితంగా 0.5 mg/L కంటే తక్కువగా ఉండాలి; లేనిచో ఇది మైక్రోగ్లియల్ యాక్టివేషన్‌ను నిరంతరం ప్రేరేపిస్తుంది.</li><li><strong>Fasting Insulin మరియు HOMA-IR:</strong> గ్లూకోజ్ జీవక్రియ యొక్క వేగాన్ని చూపే మార్కర్లు. ఫాస్టింగ్ ఇన్సులిన్ 5 μIU/mL లోపు ఉండాలి. ఇన్సులిన్ రద్దీ నేరుగా ఎండోథీలియల్ ఘర్షణను కలిగించి బ్లడ్-బ్రెయిన్ బారియర్‌ను దెబ్బతీస్తుంది.</li><li><strong>Systemic Homocysteine:</strong> కణాల మిథైలేషన్ సామర్థ్యాన్ని మరియు నాడీ-సంగ్రహణ ఆరోగ్యాన్ని కొలిచే మార్కర్. దీని స్థాయి 9 μmol/L లోపు ఉండాలి. పెరిగిన హోమోసిస్టీన్ ముఖ్యమైన న్యూరోట్రాన్స్మిటర్ల సంశ్లేషణను అడ్డుకుంటుంది.</li><li><strong>GlycA:</strong> ఒక అధునాతన న్యూక్లియర్ మాగ్నెటిక్ రెసొనెన్స్ (NMR) మార్కర్. ఇది రక్తనాళాలు మరియు కణజాలాల లోపల జరుగుతున్న నిజ-సమయ ఇన్‌ఫ్లమేటరీ మార్పులను కొలిచి నాడీ క్షీణతను ముందే హెచ్చరిస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• పూర్వీకుల ప్రోటోకాల్ (The Ancestral Protocol)</span>
+      <p>``` [న్యూరో-మెటబాలిక్ బ్రెయిన్ ప్రోటోకాల్] | +-------------------------------+-------------------------------+ |                               |                               | [సైనాప్టిక్ కాలిబ్రేషన్]               [అవరోధ పునరుద్ధరణ]               [గ్లైంఫాటిక్ ఫ్లష్] |                               |                               | ప్రమాణీకృత కుంకుమపువ్వు              పచ్చిక మేసిన ఆవుల                రాత్రి 10:00 గంటలకు (15mg L-క్రోసిన్, రోజుకు 2 సార్లు)      శుద్ధ A2 పెరుగు/నెయ్యి              డిజిటల్ లాక్‌డౌన్ |                               |                               | జతచేయండి: ఉన్నత ఒమేగా-3 (EPA/DHA)     నిషేధించండి: పారిశ్రామిక ఎమల్సిఫైయర్లు   యాక్టివేట్ చేయండి: మెదడు (1000mg సక్రియ పేలోడ్)              (LPS ఎండోటాక్సిమియా అడ్డుకట్ట)       వ్యర్థాల రాత్రి ప్రక్షాళన ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ప్రాయోగిక చర్యలు</span>
+      <ul><li><strong>ఖచ్చితమైన సైనాప్టిక్ కాలిబ్రేషన్ ప్రోటోకాల్ ను అమలు చేయండి:</strong> క్లినికల్ ట్రయల్స్‌లో నిరూపితమైన ఖచ్చితమైన యాంటీడిప్రెసెంట్ వేగాన్ని అందుకోవడానికి ప్రతిరోజూ 15 నుండి 30 mg ఉన్నత శుద్ధత కలిగిన కుంకుమపువ్వు సారాన్ని (కనీసం 3.5% క్రోసిన్ ఉండేలా ప్రమాణీకరించిన సారం) మీ దినచర్యలో చేర్చండి. దీనిని రెండు సమాన మోతాదులుగా విభజించి — ఒక భాగం ఉదయం పరగడుపున సేవించి పగటిపూట రసాయన లభ్యతను సురక్షితం చేయండి, మరియు రెండవ భాగం రాత్రి పడుకోవడానికి 30 నుండి 60 నిమిషాల ముందు తీసుకొని నాడీ రక్షణను సక్రియం చేయండి.</li><li><strong>ఉన్నత వేగ ఒమేగా-3 లిపోసోమల్ డెలివరీ వెక్టర్‌ను మోహరించండి:</strong> మీ కుంకుమపువ్వు ప్రోటోకాల్‌ను ఎల్లప్పుడూ ఉన్నత శుద్ధత కలిగిన ఒమేగా-3 ఫ్యాటీ ఆసిడ్స్ (కనీసం 1000 mg స్వచ్ఛమైన EPA మరియు DHA payloads) తో నేరుగా జత చేయండి. ఈ పూర్వీకుల లిపిడ్ క్యారియర్ నాడీ కణ త్వచాల నమ్యతను పెంచి, క్రోసిన్ అణువుల శోషణ వేగాన్ని నాటకీయంగా పెంచుతుంది మరియు మెదడు లోపలి ఇన్‌ఫ్లమేటరీ అరాకిడోనిక్ యాసిడ్ క్యాస్కేడ్‌ను డౌన్-రెగ్యులేట్ చేస్తుంది.</li><li><strong>ఆంత్రీక టైట్ జంక్షన్ల సంపూర్ణ పునరుద్ధరణను అమలు చేయండి:</strong> నాడీ వాపుకు మూల కారణమైన అన్ని రకాల పారిశ్రామిక శుద్ధి చేసిన గింజల నూనెలు, మైదా, ప్యాకేజ్డ్ ఫాస్ట్ ఫుడ్స్ మరియు రసాయన ఎమల్సిఫైయర్లు (పాలిసోర్బేట్-80, కార్బాక్సీమిథైల్ సెల్యులోజ్ వంటివి) మీ ఆహార మ్యాట్రిక్స్ నుండి కఠినంగా వెడలగొట్టండి. వాటి స్థానంలో సాంప్రదాయకంగా ఇంట్లో తయారుచేసిన A2 పెరుగు, మజ్జిగ, లేదా ఉన్నత రకాల ప్రోబయోటిక్స్‌ను జోడించండి. ఈ పూర్వీకుల అవరోధ రక్షణ రక్తంలోకి టాక్సిక్ LPS ఎండోటాక్సిన్లు లీక్ అవ్వకుండా నిరోధించి వాగల్ ఇన్‌ఫ్లమేటరీ క్యాస్కేడ్‌ను శాంతపరుస్తుంది.</li><li><strong>రాత్రి 10:00 గంటలకు సంపూర్ణ డిజిటల్ బ్లూ-లైట్ బ్లాకౌట్ విధించండి:</strong> మీ మెదడులోని రసాయన నిల్వలను కాపాడటానికి మరియు నాడీ రికవరీని పెంచడానికి రాత్రి 10:00 గంటల కల్లా కఠినమైన బ్లూ-లైట్ లాక్‌డౌన్ అమలు చేయండి. అన్ని రకాల డిజిటల్ స్క్రీన్ల (స్మార్ట్‌ఫోన్లు, ల్యాప్‌టాప్‌లు) వాడకాన్ని పూర్తిగా నిలిపివేయండి లేదా బ్లూ-బ్లాకింగ్ కళ్లద్దాలను ధరించండి. మీ నిద్ర సమయాన్ని సంపూర్ణ చీకటిగా మార్చడం వల్ల మెలటోనిన్ స్రావం గరిష్ట స్థాయికి చేరుకుంటుంది మరియు రాత్రి వేళల్లో మెదడు లోని విషపూరిత నాడీ వ్యర్థాలను శుభ్రపరిచే గ్లైంఫాటిక్ వ్యవస్థ (Glymphatic System) యొక్క స్వయం చాలిత యాక్టివేషన్ సక్రియం అవుతుంది.</li></ul>
+    </section>
+
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Saffron (Crocus sativus L.) and major depressive disorder: a meta-analysis of randomized clinical trials</div>
+        <div class="evidence-meta">Hausenblas HA, Saha D, Dubyak PJ, Anton SD · <em>Journal of Integrative Medicine</em> · 2013 · PMID 24299602</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/24299602/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

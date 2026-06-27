@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 8 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 8 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 8: ದಿನಕ್ಕೆ ಒಂದು ಮೊಟ್ಟೆಯವರೆಗಿನ ಬಳಕೆ – ಕೋರೊನರಿ ಅಥವಾ ಸ್ಟ್ರೋಕ್ ಅಪಾಯದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ</h1>
+    <p class="lesson-meta">Rong Y, Chen L, Zhu T, et al · <em>BMJ (British Medical Journal)</em> · PMID 23295181</p>
+  </header>
+
+  <blockquote class="key-quote">ದಶಕಗಳ ಕಾಲ, ಮೊಟ್ಟೆಯ ಹಳದಿ ಲೋಳೆಯನ್ನು (Egg Yolk) ಅದರ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಪ್ರಮಾಣದ ಕಾರಣದಿಂದಾಗಿ ಹೃದಯಕ್ಕೆ ಅಪಾಯಕಾರಿ ಎಂದು ವ್ಯಾಪಕವಾಗಿ ಪರಿಗಣಿಸಲಾಗಿತ್ತು. ಅನೇಕ ಜನರು ಹಳದಿ ಲೋಳೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಿದರು ಅಥವಾ ವಾರಕ್ಕೆ ಕೇವಲ ಕೆಲವು ಮೊಟ್ಟೆಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಿಕೊಂಡರು. 2010 ರ ದಶಕದ ಹೊತ್ತಿಗೆ, ವಾಸ್ತವಿಕ ಹೃದಯ ಸಂಬಂಧಿ ಘಟನೆಗಳ ವಿರುದ್ಧ ಮೊಟ್ಟೆಯ ಸೇವನೆಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿದ ದೊಡ್ಡ ಪ್ರೊಸ್ಪೆಕ್ಟಿವ್ ಕೋಹೋರ್ಟ್‌ಗಳು ಸಂಗ್ರಹವಾಗಿದ್ದವು. 31 ಲಕ್ಷ ಪರ್ಸನ್-ಇಯರ್ಸ್ (Person-years) ಫಾಲೋ-ಅಪ್ ಅನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡಿದ ಒಂದು ಐತಿಹಾಸಿಕ ಮೆಟಾ-ಅನಾಲಿಸಿಸ್, ದಿನಕ್ಕೆ ಒಂದು ಮೊಟ್ಟೆಯವರೆಗಿನ ಸೇವನೆಯು ಸಾಮಾನ್ಯ ಜನಸಂಖ್ಯೆಯಲ್ಲಿ ಯಾವುದೇ ಮಹತ್ವದ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಅಪಾಯವನ್ನು ಉಂಟುಮಾಡುವುದಿಲ್ಲ ಎಂದು ತೋರಿಸಿಕೊಟ್ಟಿತು. ಹಳದಿ ಲೋಳೆಯ ಬಗೆಗಿನ ಭಯವು 1970 ರ ದಶಕದ ಒಂದು ಪ್ರಕ್ರಿಯೆಯ ಊಹೆಯ (Mechanistic guess) ಮೇಲೆ ಆಧಾರಿತವಾಗಿತ್ತೇ ಹೊರತು, ಜನಸಂಖ್ಯೆಯ ವಾಸ್ತವ ಡೇಟಾದ ಮುಂದೆ ಅದು ನಿಲ್ಲಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ದಶಕಗಳ ಕಾಲ, ಮೊಟ್ಟೆಯ ಹಳದಿ ಲೋಳೆಯನ್ನು ಅದರ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅಂಶದಿಂದಾಗಿ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಅಪಾಯವೆಂದು ವ್ಯಾಪಕವಾಗಿ ಪರಿಗಣಿಸಲಾಗಿತ್ತು. ಅನೇಕ ಜನರು ತಮ್ಮ ಹೃದಯದ ರಕ್ಷಣೆಗಾಗಿ ಹಳದಿ ಲೋಳೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಿದರು ಅಥವಾ ವಾರಕ್ಕೆ ಕೇವಲ ಕೆಲವು ಮೊಟ್ಟೆಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಿಕೊಂಡರು. ಇಡೀ ಪೀಳಿಗೆಯೊಂದು ಕಟ್ಟುನಿಟ್ಟಾದ "ಕೇವಲ ಬಿಳಿ ಭಾಗ ಮಾತ್ರ" (Egg-white-only) ತಿನ್ನುವ ಯುಗದಲ್ಲಿ ಬೆಳೆಯಿತು, ಇದು ಅಂತಿಮವಾಗಿ ಪೌಷ್ಟಿಕಾಂಶದ ದೃಷ್ಟಿಯಿಂದ ಸಾಕಷ್ಟು ನಷ್ಟವನ್ನು ಉಂಟುಮಾಡಿತು. ಈ ವ್ಯಾಪಕವಾದ ಮುನ್ನೆಚ್ಚರಿಕೆಯು 1970 ರ ದಶಕದ ಒಂದು ಊಹೆಯಿಂದ ಪ್ರೇರೇಪಿಸಲ್ಪಟ್ಟಿತ್ತೇ ಹೊರತು, ದೀರ್ಘಕಾಲದ ಕ್ಲಿನಿಕಲ್ ಅಥವಾ ಜನಸಂಖ್ಯೆಯ ಡೇಟಾವನ್ನು ಆಧರಿಸಿರಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2013 ರಲ್ಲಿ, ಯಿಂಗ್ ರೊಂಗ್ ಮತ್ತು ಹುವಾಝಾಂಗ್ ಯೂನಿವರ್ಸಿಟಿ ಆಫ್ ಸೈನ್ಸ್ ಅಂಡ್ ಟೆಕ್ನಾಲಜಿಯ ನೇತೃತ್ವದ ಬಹು-ಸಂಸ್ಥೆಗಳ ಚೀನೀ ಸಂಶೋಧನಾ ತಂಡವು ಪ್ರತಿಷ್ಠಿತ ಜರ್ನಲ್ <em>BMJ (British Medical Journal)</em> ನಲ್ಲಿ ಒಂದು ಸಿಸ್ಟಮಾಟಿಕ್ ರಿವ್ಯೂ ಮತ್ತು ಡೋಸ್-ರೆಸ್ಪಾನ್ಸ್ ಮೆಟಾ-ಅನಾಲಿಸಿಸ್ ಅನ್ನು ಪ್ರಕಟಿಸಿತು೤ ತಂಡವು 17 ಪ್ರೊಸ್ಪೆಕ್ಟಿವ್ ಕೋಹೋರ್ಟ್ ಅಧ್ಯಯನಗಳನ್ನು (Prospective Cohort Studies) ವಿಶ್ಲೇಷಿಸಿತು, ಇದರಲ್ಲಿ ವಯಸ್ಕರ ನಿಯಮಿತ ಮೊಟ್ಟೆಯ ಸೇವನೆಯನ್ನು ದಾಖಲಿಸಲಾಗಿತ್ತು ಮತ್ತು ನಿಜವಾದ ಕೋರೊನರಿ ಹಾರ್ಟ್ ಡಿಸೀಸ್ (CHD) ಹಾಗೂ ಸ್ಟ್ರೋಕ್ ಘಟನೆಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಲು ವರ್ಷಗಳ ಕಾಲ ಭಾಗವಹಿಸಿದವರನ್ನು ಫಾಲೋ-ಅಪ್ ಮಾಡಲಾಗಿತ್ತು. ಒಟ್ಟಾರೆಯಾಗಿ, ಈ ಡೇಟಾವು 31 ಲಕ್ಷ ಪರ್ಸನ್-ಇಯರ್ಸ್ ಫಾಲೋ-ಅಪ್ ಅನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತದೆ, ಇದು 5,800 ಕ್ಕೂ ಹೆಚ್ಚು CHD ಘಟನೆಗಳನ್ನು ಮತ್ತು 4,800 ಕ್ಕೂ ಹೆಚ್ಚು ಸ್ಟ್ರೋಕ್ ಘಟನೆಗಳನ್ನು ದಾಖಲಿಸಿದೆ.</p>
+      <p>ಮೊಟ್ಟೆ ತಿನ್ನುವವರನ್ನು ತಿನ್ನದವರೊಂದಿಗೆ ಸರಳವಾಗಿ ಹೋಲಿಸುವ ಬದಲು, ತಂಡವು ನಿಖರವಾದ ಡೋಸ್-ರೆಸ್ಪಾನ್ಸ್ ವಿಶ್ಲೇಷಣೆಯನ್ನು ನಡೆಸಿತು, ವಿವಿಧ ಮಟ್ಟದ ಸೇವನೆಯಲ್ಲಿ ಅಪಾಯದ ಪ್ರೊಫೈಲ್ ಹೇಗೆ ಬದಲಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಮಾಡೆಲ್ ಮಾಡಿತು. ನಿರ್ದಿಷ್ಟ ಆಹಾರದ ಮಿತಿಗಳು ಮತ್ತು ಸಂಬಂಧಗಳನ್ನು ಬಹಿರಂಗಪಡಿಸಲು ಈ ವಿಧಾನವು ಅತ್ಯಂತ ಪರಿಣಾಮಕಾರಿಯಾಗಿದೆ. ಅವರ ಸಂಶೋಧನೆಗಳು ಸಾಮಾನ್ಯ ಜನಸಂಖ್ಯೆಯಲ್ಲಿ ದಿನಕ್ಕೆ ಒಂದು ಮೊಟ್ಟೆಯವರೆಗಿನ ಸೇವನೆಯು ಕೋರೊನರಿ ಹಾರ್ಟ್ ಡಿಸೀಸ್ ಅಥವಾ ಸ್ಟ್ರೋಕ್‌ನ ಹೆಚ್ಚಿದ ಅಪಾಯದ ಯಾವುದೇ ಸಂಬಂಧದಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ಮುಕ್ತವಾಗಿದೆ ಎಂಬುದನ್ನು ಸಾಬೀತುಪಡಿಸಿದವು. ಎರಡೂ ಕ್ಲಿನಿಕಲ್ ಎಂಡ್‌ಪಾಯಿಂಟ್‌ಗಳಿಗೆ ಒಟ್ಟುಗೂಡಿಸಲಾದ ಸಾಪೇಕ್ಷ ಅಪಾಯಗಳು (Relative risks) ಸಂಪೂರ್ಣವಾಗಿ ತಟಸ್ಥವಾಗಿದ್ದವು (Neutral).</p>
+      <p>ಸಂಶೋಧಕರು ಒಂದು ನಿರ್ದಿಷ್ಟ ಉಪಸಮೂಹದ (Subgroup) ಸಂಬಂಧವನ್ನು ಗಮನಿಸಿದರು: ಮಧುಮೇಹ (Diabetes) ಹೊಂದಿರುವ ಜನರ ಕೋಹೋರ್ಟ್‌ಗಳಲ್ಲಿ, ಹೆಚ್ಚಿನ ಮೊಟ್ಟೆಯ ಸೇವನೆಯು CHD ಸಿಗ್ನಲ್‌ನಲ್ಲಿ ಸ್ವಲ್ಪ ಹೆಚ್ಚಳದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿತ್ತು. ಆದಾಗ್ಯೂ, ಇದು ಸಣ್ಣ ಮತ್ತು ಕಡಿಮೆ ದೃಢವಾದ ಉಪಸಮೂಹದ ಸಂಶೋಧನೆಯಾಗಿದ್ದು, ಇದಕ್ಕೆ ಹೆಚ್ಚಿನ ವೈಜ್ಞಾನಿಕ ಅಧ್ಯಯನದ ಅಗತ್ಯವಿದೆ. ಸಾಮಾನ್ಯ, ಮಧುಮೇಹ ರಹಿತ ಜನಸಂಖ್ಯೆಗೆ, ಜನಸಂಖ್ಯೆಯ ಮಟ್ಟದ ಡೇಟಾವು ಇಡೀ ಮೊಟ್ಟೆಗಳನ್ನು ತಿನ್ನುವುದರ ವಿರುದ್ಧದ ಹಳೆಯ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಬೆಂಬಲಿಸಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಇದರ ಜೈವಿಕ ಪ್ರಕ್ರಿಯೆ (The Mechanism)</span>
+      <p>ಕೊಲೆಸ್ಟ್ರಾಲ್-ವಿರೋಧಿ ಸಾಂಪ್ರದಾಯಿಕ ಕಥನವು ಒಂದು ಸರಳ ಆದರೆ ದೋಷಪೂರಿತ ತರ್ಕವನ್ನು ಅವಲಂಬಿಸಿತ್ತು: ಆಹಾರದಲ್ಲಿನ ಕೊಲೆಸ್ಟ್ರಾಲ್ ನೇರವಾಗಿ ರಕ್ತದಲ್ಲಿನ ಕೊಲೆಸ್ಟ್ರಾಲ್, ಧಮನಿಗಳಲ್ಲಿನ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಮತ್ತು ಅಂತಿಮವಾಗಿ ಹೃದಯಾಘಾತವಾಗಿ ಬದಲಾಗುತ್ತದೆ ಎಂದು ಭಾವಿಸಲಾಗಿತ್ತು. ಈ ಸೂತ್ರವು ಮಾನವ ದೇಹಧರ್ಮ ಶಾಸ್ತ್ರದ ಒಂದು ಮೂಲಭೂತ ಅಂಶವನ್ನು ಮರೆತಿತ್ತು: ದೇಹವು ತನ್ನದೇ ಆದ ಚಲಿಸುವ ಕೊಲೆಸ್ಟ್ರಾಲ್‌ನ ಸುಮಾರು 80% ಭಾಗವನ್ನು ಸ್ವತಃ ಉತ್ಪಾದಿಸುತ್ತದೆ, ಮತ್ತು ಸ್ಥಿರವಾದ ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಕಾಯ್ದುಕೊಳ್ಳಲು ಯಕೃತ್ತಿನ (Liver) ಆಂತರಿಕ ಉತ್ಪಾದನೆಯನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ನಿಯಂತ್ರಿಸಲಾಗುತ್ತದೆ. ಆಹಾರದ ಮೂಲಕ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಸೇವನೆ ಹೆಚ್ಚಾದಾಗ, ಲಿವರ್ ತನ್ನ ಆಂತರಿಕ ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ; ಆಹಾರದಲ್ಲಿ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಕಡಿಮೆಯಾದಾಗ, ಲಿವರ್ ಉತ್ಪಾದನೆಯನ್ನು ಹೆಚ್ಚಿಸುವ ಮೂಲಕ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತದೆ. ಹೆಚ್ಚಿನ ಆರೋಗ್ಯವಂತ ವಯಸ್ಕರಿಗೆ, ಈ ವ್ಯವಸ್ಥೆಯು ಆಂತರಿಕ ಸಮತೋಲನವನ್ನು (Homeostasis) ಯಶಸ್ವಿಯಾಗಿ ಕಾಯ್ದುಕೊಳ್ಳುತ್ತದೆ.</p>
+      <p>ಇದಲ್ಲದೆ, ಹಳದಿ充 ಲೋಳೆಯನ್ನು ತ್ಯಜಿಸುವುದರಿಂದ ಭಾರಿ ಪೌಷ್ಟಿಕಾಂಶದ ನಷ್ಟವಾಗುತ್ತದೆ. ಒಂದು ಇಡೀ ಮೊಟ್ಟೆಯು ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಪ್ರೊಟೀನ್ (ಸುಮಾರು 6 ಗ್ರಾಂ), ಕೋಲಿನ್ (ಮೆದುಳು ಮತ್ತು ಲಿವರ್ ಕಾರ್ಯಕ್ಕೆ ಅತ್ಯಗತ್ಯ), ಬಿ-ವಿಟಮಿನ್‌ಗಳು, ಸಣ್ಣ ಪ್ರಮಾಣದ ವಿಟಮಿನ್ ಡಿ, ಸೆಲೆನಿಯಮ್, ಲುಟೀನ್ ಮತ್ತು ಝೀಕ್ಸಾಂಥಿನ್ ಅನ್ನು ಒದಗಿಸುತ್ತದೆ. ಈ ಪ್ರಮುಖ ಸೂಕ್ಷ್ಮ ಪೌಷ್ಟಿಕಾಂಶಗಳು (Micronutrients) ಬಹುತೇಕ ಸಂಪೂರ್ಣವಾಗಿ ಹಳದಿ ಲೋಳೆಯಲ್ಲೇ ಕೇಂದ್ರೀಕೃತವಾಗಿರುವುದರಿಂದ, ಅದನ್ನು ಹೊರಹಾಕುವುದರಿಂದ ಆಹಾರದ ಅತ್ಯಂತ ಪೌಷ್ಟಿಕಾಂಶ ಭರಿತ ಭಾಗವನ್ನು ಕಳೆದುಕೊಂಡಂತಾಗುತ್ತದೆ. ಫ್ಯಾಮಿಲಿಯಲ್ ಹೈಪರ್ ಕೊಲೆಸ್ಟ್ರಾಲೆಮಿಯಾ (Familial hypercholesterolaemia) ಅಥವಾ ಆಹಾರಕ್ಕೆ ತೀವ್ರವಾಗಿ ಸ್ಪಂದಿಸುವ ನಿರ್ದಿಷ್ಟ ಕ್ಲಿನಿಕಲ್ ವಿನಾಯಿತಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ, ಆಧುನಿಕ ಪುರಾವೆಗಳು ಇಡೀ ಮೊಟ್ಟೆಗಳನ್ನು ದೈನಂದಿನ ಆಹಾರ ಪದ್ಧತಿಯಲ್ಲಿ ಮರಳಿ ಸೇರಿಸಿಕೊಳ್ಳುವುದನ್ನು ದೃಢವಾಗಿ ಬೆಂಬಲಿಸುತ್ತವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಇಡೀ ಮೊಟ್ಟೆಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸೇರಿಸಿ:</strong> ಸಾಮಾನ್ಯ ವಯಸ್ಕ ಜನಸಂಖ್ಯೆಗೆ ದಿನಕ್ಕೆ ಒಂದು ಇಡೀ ಮೊಟ್ಟೆಯವರೆಗಿನ ಸೇವನೆಯನ್ನು ಜನಸಂಖ್ಯೆಯ ಮಟ್ಟದ ಪುರಾವೆಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಬೆಂಬಲಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ.</li><li><strong>ಪೌಷ್ಟಿಕಾಂಶಕ್ಕಾಗಿ ಹಳದಿ ಲೋಳೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ:</strong> ಮೊಟ್ಟೆ ತಯಾರಿಸುವಾಗ ಹಳದಿ ಲೋಳೆಯನ್ನು ಹಾಗೇ ಉಳಿಸಿಕೊಳ್ಳಿ, ಏಕೆಂದರೆ ಇದರಲ್ಲಿ ಮೊಟ್ಟೆಯ ಪ್ರಮುಖ ಸೂಕ್ಷ್ಮ ಪೌಷ್ಟಿಕಾಂಶಗಳಾದ ಕೋಲಿನ್, ವಿಟಮಿನ್ ಡಿ ಮತ್ತು ರಕ್ಷಣಾತ್ಮಕ ಕ್ಯಾರೊಟಿನಾಯ್ಡ್‌ಗಳು ಸೇರಿವೆ.</li><li><strong>ಸ್ಥಿರವಾದ ಅಡುಗೆ ವಿಧಾನಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡಿ:</strong> ಮೊಟ್ಟೆಯನ್ನು ಬೇಯಿಸುವುದು, ಪೋಚ್ ಮಾಡುವುದು, ಸ್ಕ್ರಾಂಬಲ್ ಮಾಡುವುದು ಅಥವಾ ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ಶೈಲಿಯ ಅಡುಗೆಗಳನ್ನು (ತರಕಾರಿ ಆಮ್ಲೆಟ್, ಎಗ್ ಕರಿ ಅಥವಾ ಅಂಡಾ ಬುರ್ಜಿ) ಕಡಿಮೆ ಪ್ರಮಾಣದ ಬೆಣ್ಣೆ ಅಥವಾ ತುಪ್ಪವನ್ನು ಬಳಸಿ ಸುರಕ್ಷಿತ ವಿಧಾನಗಳಲ್ಲಿ ತಯಾರಿಸಿ.</li><li><strong>ಕೈಗಾರಿಕಾ ರಿಫೈನ್ಡ್ ಎಣ್ಣೆಗಳಲ್ಲಿ ಡೀಪ್-ಫ್ರೈ ಮಾಡುವುದನ್ನು ತಪ್ಪಿಸಿ:</strong> ವಿಪರೀತವಾಗಿ ಸಂಸ್ಕರಿಸಿದ ಪಾರಿಶ್ರಾಮಿಕ ಬೀಜದ ಎಣ್ಣೆಗಳಲ್ಲಿ (Industrial Seed Oils) ಮೊಟ್ಟೆಯನ್ನು ಡೀಪ್-ಫ್ರೈ ಮಾಡುವುದನ್ನು ಕಡಿಮೆ ಮಾಡಿ, ಏಕೆಂದರೆ ಇದು ರಕ್ತನಾಳಗಳಿಗೆ ಹಾನಿ ಮಾಡುವ ಟ್ರಾನ್ಸ್-ಫ್ಯಾಟ್ ಮತ್ತು ಲಿپیಡ್ ಆಕ್ಸಿಡೀಕರಣದ ಸಮಸ್ಯೆಗಳನ್ನು ತಂದೊಡ್ಡುತ್ತದೆ.</li><li><strong>ಮಧುಮೇಹ ಮತ್ತು ಹೆಚ್ಚಿನ ಅಪಾಯವಿರುವ ಉಪಸಮೂಹಗಳು ಜಾಗ್ರತೆ ವಹಿಸಿ:</strong> ನಿಮಗೆ ಮಧುಮೇಹ ಇದ್ದರೆ, ಮೊದಲೇ ಲಿಪಿಡ್ ಅಸ್ವಸ್ಥತೆ ಇದ್ದರೆ ಅಥವಾ ಕಡಿಮೆ ವಯಸ್ಸಿನಲ್ಲೇ ಹೃದಯ ಸಂಬಂಧಿ ಕಾಯಿಲೆ ಬಂದ ಕೌಟುಂಬಿಕ ಇತಿಹಾಸವಿದ್ದರೆ, ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮೊಟ್ಟೆಯ ಸೇವನೆಯನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡಲು ನೇರವಾಗಿ ನಿಮ್ಮ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.</li><li><strong>ಸಸ್ಯಾಹಾರಿ ಪದ್ಧತಿ ಅನುಸರಿಸುವವರು ಪರ್ಯಾಯಗಳನ್ನು ಹುಡುಕಿ:</strong> ನೀವು ಸಾಂಸ್ಕೃತಿಕ, ಧಾರ್ಮಿಕ ಅಥವಾ ವೈಯಕ್ತಿಕ ಕಾರಣಗಳಿಂದಾಗಿ ಮೊಟ್ಟೆಯನ್ನು ತಪ್ಪಿಸುತ್ತಿದ್ದರೆ, ನಿಮ್ಮ ಪೌಷ್ಟಿಕಾಂಶದಲ್ಲಿ ಲೋಪವಾಗುವ ಸಂಪೂರ್ಣ ಪ್ರೊಟೀನ್, ಕೋಲಿನ್, ಬಿ12 ಮತ್ತು ವಿಟಮಿನ್ ಡಿ ಅನ್ನು ಇತರ ಮಾನ್ಯ ಮೂಲಗಳಿಂದ ಡಯಟೀಶಿಯನ್ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ವ್ಯವಸ್ಥಿತವಾಗಿ ಪಡೆಯುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Egg consumption and risk of coronary heart disease and stroke: dose-response meta-analysis of prospective cohort studies</div>
+        <div class="evidence-meta">Rong Y, Chen L, Zhu T, et al · <em>BMJ (British Medical Journal)</em> · 2013 · PMID 23295181</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/23295181/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 57 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 57 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 57: సౌనా బాతింగ్, హీట్ షాక్ ప్రొటీన్లు మరియు కార్డియోవాస్కులర్ మోర్టాలిటీ — థర్మల్ స్ట్రెస్ సెల్యులార్ మరమ్మత్తును ఎలా యాక్టివేట్ చేస్తుంది</h1>
+    <p class="lesson-meta">Laukkanen T, Khan H, Zaccardi F, Laukkanen JA · <em>JAMA Internal Medicine</em> · PMID 25705824</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాలుగా, సౌనా బాతింగ్ (Sauna Bathing - నియంత్రిత వేడి గది స్నానం) ను కేవలం ఒక వినోదభరితమైన విలాసంగా లేదా విశ్రాంతి ప్రక్రియగా చూశారే తప్ప, క్లినికల్ మెడిసిన్‌గా ఎప్పుడూ గుర్తించలేదు. అయితే, లౌక్కానెన్ ఎట్ అల్. ద్వారా <em>JAMA Internal Medicine</em> లో ప్రచురించబడిన ఒక మైలురాయి లాంటి లాంగిట్యూడినల్ అధ్యయనం (<strong>Laukkanen et al. 2015</strong>), 20 సంవత్సరాల పాటు 2,315 మంది ఫిన్నిష్ పురుషులను ట్రాక్ చేసి, ఒక అద్భుతమైన డోస్-రెస్పాన్స్ సంబంధాన్ని నిరూపించింది: వారానికి 4-7 సార్లు సౌనా ఉపయోగించే పురుషులలో, వారానికి ఒకే ఒక్కసారి ఉపయోగించే వారితో పోలిస్తే కార్డియోవాస్కులర్ మరణాలు 50% మరియు ఆల్-కాజ్ (మొత్తం అన్ని రకాల) మరణాలు 40% తగ్గాయి. దీని వెనుక ఉన్న శారీరక యంత్రాంగం: నియంత్రిత థర్మల్ స్ట్రెస్ శరీరంలో <strong>హీట్ షాక్ ప్రొటీన్ (HSP70)</strong> వ్యక్తమవడాన్ని, మైటోకాండ్రియల్ బయోజెనెసిస్‌ను మరియు ఎండోథీలియల్ పనితీరును నాటకీయంగా ప్రేరేపిస్తుంది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• ప్రజాలకు ఏమి చెప్పారు?</span>
+      <p>గుండె ఆరోగ్యాన్ని రక్షించుకోవడానికి కేవలం ట్రెడ్‌మిల్స్‌పై పరుగెత్తడం లేదా సాంప్రదాయ కార్డియో వ్యాయామాలు చేయడం మాత్రమే ఏకైక మార్గమని ప్రజలకు పదే పదే బోధించబడింది. తీవ్రమైన వేడి వాతావరణానికి గురికావడం గుండెపై ఒత్తిడిని పెంచుతుందని, రక్తపోటు ఉన్నవారు లేదా వయసు పైబడిన వారు ఇటువంటి థర్మల్ ఒత్తిళ్లకు దూరంగా ఉండాలని ప్రధాన స్రవంతి సలహాలు భయపెట్టాయి. కానీ, నియంత్రిత పద్ధతిలో శరీరానికి ఇచ్చే వేడి ఒత్తిడి (Thermal Stress), రన్నింగ్ చేసేటప్పుడు గుండె ఎంత వేగంగా కొట్టుకుంటుందో ఖచ్చితంగా అదే స్థాయి కార్డియోవాస్కులర్ ఓవర్‌డ్రైవ్‌ను మరియు రక్తప్రసరణ వేగాన్ని కలిగిస్తుందనే శారీరక సత్యం ప్రజలకు ఎప్పుడూ చెప్పబడలేదు. నిశ్చల స్థితిలోనే శరీర కణాలను వేడి చేయడం వల్ల అవి తమ లోపల పేరుకుపోయిన పాత, కుళ్ళిపోయిన ప్రొటీన్ ముక్కలను శుభ్రం చేసుకునే అద్భుతమైన అంతర్గత రక్షణ వ్యవస్థను యాక్టివేట్ చేసుకుంటాయనే బయోకెమికల్ వాస్తవాన్ని ప్రజల నుండి పూర్తిగా దాచిపెట్టారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>2015లో, <em>JAMA Internal Medicine</em> జర్నల్‌లో ప్రచురించబడిన ఒక చారిత్రాత్మక క్లినికల్ పరిశోధన మరియు సుదీర్ఘ ఫాలో-అప్ అధ్యయనం, థర్మల్ లోడింగ్ మరియు దీర్ఘకాలిక హృదయనాళ రక్షణ వెనుక ఉన్న ఖచ్చితమైన కణాంతర యంత్రాంగాన్ని బయటపెట్టింది. దీనినే క్లినికల్ గా <strong>హీట్ షాక్ ప్రొటీన్ యాక్టివేషన్ మరియు థర్మల్-ప్రేరిత వాస్కులర్ స్థితిస్థాపకత (Heat Shock Protein Activation and Thermally-Induced Vascular Resilience)</strong> అని పికుస్తున్నారు. ఈ అధ్యయనం, బాహ్య నియంత్రిత వేడి ఒత్తిడి కణాల లోపలి మాలిక్యులర్ చట్రాన్ని ఎలా పునర్నిర్మిస్తుందో మరియు అకాల సెల్యులార్ మరణాన్ని ఎలా నిరోధిస్తుందో నిరూపించడానికి 20 ఏళ్ల క్లినికల్ డేటాను విశ్లేషించింది.</p>
+      <p>ఈ పరిశోధన డేటా సాంప్రదాయ ఫిట్‌నెస్ నమూనాలను పూర్తిగా తిప్పికొట్టే ఒక శక్తివంతమైన దీర్ఘాయువు వాతావరణాన్ని వెల్లడించింది. అధిక వేడికి శరీరాన్ని గురిచేసినప్పుడు, గుండె కొట్టుకునే వేగం నిమిషానికి 120-150 బీట్లకు పెరుగుతుంది, ఇది మధ్యస్థ తీవ్రత గల శారీరక వ్యాయామం (Physical Exercise) చేసినప్పుడు వచ్చే హృదయనాళ సిగ్నలింగ్‌ను హూబహూ అనుకరిస్తుంది. కానీ వ్యాయామంలా కండరాల కణజాలం విచ్ఛిన్నం కాకుండానే, ఈ వేడి ఒత్తిడి ధమనుల గోడలను విస్తరింపజేసి రక్తనాళాల లైనింగ్‌ను రాతి మచ్చల నుండి రక్షిస్తుందని, మరియు శరీరం యొక్క మొత్తం ఆక్సిడేటివ్ తుప్పు రేటును నాటకీయంగా తగ్గిస్తుందని అధ్యయనం నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>నియంత్రిత సౌనా థర్మల్ స్ట్రెస్ హృదయనాళ రక్షణను మరియు సెల్యులార్ మరమ్మత్తును బలవంతం చేసే ఖచ్చితమైన మాలిక్యులర్, బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు అత్యంత నిర్దిష్టమైనవి:</p>
+      <ul><li><strong>హీట్ షాక్ ప్రొటీన్ (HSP70) ఉప్పెన మరియు ప్రొటీన్ హోమియోస్టాసిస్ యాక్టివేషన్:</strong> శరీరం అధిక ఉష్ణోగ్రతకు గురైనప్పుడు, కణాల లోపల <strong>HSF1 (Heat Shock Factor 1)</strong> అనే మాస్టర్ జెనెటిక్ కంట్రోలర్ యాక్టివేట్ అవుతుంది. ఇది డిఎన్‌ఎ లోపలికి వెళ్లి <strong>HSP70 (Heat Shock Protein 70)</strong> అనే ప్రత్యేక రక్షణ ప్రొటీన్లను భారీగా తయారు చేస్తుంది. ఈ హీట్ షాక్ ప్రొటీన్లు కణాల లోపల దెబ్బతిన్న, ముడతలు పడిన టాక్సిక్ ప్రొటీన్ ముక్కలను (Mis-folded Proteins) గుర్తించి, వాటిని తిరిగి సరైన నిర్మాణంలోకి మారుస్తాయి లేదా అటోఫాగి (Autophagy) ద్వారా పూర్తిగా కరిగించి శుభ్రం చేస్తాయి, తద్వారా సెల్యులార్ పతనాన్ని అడ్డుకుంటాయి.</li><li><strong>eNOS అప్-రెగ్యులేషన్ మరియు ధమనుల నైట్రిక్ ఆక్సైడ్ విడుదల:</strong> థర్మల్ ఒత్తిడి వల్ల చర్మం మరియు అంతర్గత అవయవాలలో రక్తప్రసరణ వేగం నాటకీయంగా పెరుగుతుంది. ఈ వేగవంతమైన ప్రవాహం రక్తనాళాల లోపలి అస్తరం (Endothelium) పై అనుకూలమైన షీర్ స్ట్రెస్ ను కలిగిస్తుంది, ఇది <strong>eNOS (endothelial Nitric Oxide Synthase)</strong> ఎంజైమ్‌ను నేరుగా ప్రేరేపిస్తుంది. దీనివల్ల రక్తనాళాల నుండి <strong>నైట్రిక్ ఆక్సైడ్</strong> భారీగా విడుదలై, ధమనుల గట్టిదనాన్ని (Arterial Stiffness) తక్షణమే తొలగించి, రక్తపోటును (Blood Pressure) శాశ్వతంగా అణిచివేస్తుంది.</li><li><strong>PGC-1$\alpha$ మైటోకాండ్రియల్ బయోజెనెసిస్ మరియు కార్డియోప్రొటెక్షన్:</strong> నియంత్రిత వేడి ఒత్తిడి కణాల లోపలి మాస్టర్ కో-యాక్టివేటర్ అయిన <strong>PGC-1$\alpha$</strong> ను ప్రేరేపిస్తుంది. ఇది గుండె కండరాలు మరియు నాడీ వ్యవస్థలో కొత్త, అసలైన మైటోకాండ్రియా భారీ నిర్మాణాన్ని ఆదేశిస్తుంది (<strong>Mitochondrial Biogenesis</strong>). ఈ కొత్త సెల్యులార్ పవర్ ప్లాంట్లు గుండె కణాలకు అపరిమితమైన శక్తిని (ATP) అందిస్తాయి, ఇది భవిష్యత్తులో వచ్చే ఇస్కీమిక్ గుండెపోటు (Ischemic Heart Stroke)ల నుండి గుండెను పూర్తిగా రక్షించే అంతర్గత కవచంగా మారుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఆధునిక అల్ట్రా-కండిషన్డ్, నిరంతర నియంత్రిత ఉష్ణోగ్రతలలో (AC రూములలో) గడిపే నిశ్చల జీవనశైలే హృదయనాళ గట్టిదనం, మైటోకాండ్రియల్ క్షీణత మరియు అకాల మరణాలకు సంపూర్ణ మూల కారణం, ఇది శరీరం యొక్క సహజ థర్మల్ రక్షణ ఇంజిన్లను నిష్క్రియం చేస్తుంది.</p>
+      <ul><li><strong>థర్మల్ పక్షవాతం మరియు సెల్యులార్ రస్ట్:</strong> ఒక వ్యక్తి తన జీవితంలో ఎప్పుడూ తీవ్రమైన చలికి లేదా నియంత్రిత వేడి ఒత్తిడికి గురికాకుండా శాశ్వతంగా సుఖవంతమైన ఉష్ణోగ్రతలలోనే జీవిస్తున్నప్పుడు, వారి శరీరంలోని హీట్ షాక్ ప్రొటీన్లు నిద్రపోతాయి. ఈ అంతర్గత రక్షణ లేకపోవడం వల్ల, కణాల లోపల టాక్సిక్ ప్రొటీన్ వ్యర్థాలు మరియు పాత మైటోకాండ్రియాలు దశాబ్దాల తరబడి పేరుకుపోయి, కణజాలాలను లోపలి నుండి కుళ్ళిపోయేలా చేస్తాయి, ఇది అకస్మాత్తుగా హృదయనాళ వ్యవస్థ కుప్పకూలడానికి దారితీస్తుంది.</li><li><strong>సాధారణ కార్డియో స్క్రీనింగ్ గుడ్డితనం:</strong> సాంప్రదాయ వైద్యం గుండె ఆరోగ్యాన్ని అంచనా వేయడానికి కేవలం ప్రాథమిక ఇసిజి (ECG) లేదా స్టాటిక్ బ్లడ్ ప్రెజర్ పరీక్షల పైనే ఆధారపడటం వల్ల, కణాంతర మైటోకాండ్రియల్ పతనం మరియు ఎండోథీలియల్ మొద్దుబారడం దశాబ్దాల తరబడి పూర్తిగా గుర్తించబడకుండా ఉండిపోతుంది. ఒక రోగికి నార్మల్ బిపి ఉండవచ్చు, కానీ <strong>వారి ధమనుల లోపలి అస్తరం నైట్రిక్ ఆక్సైడ్ ఉత్పత్తి చేసే సామర్థ్యాన్ని పూర్తిగా కోల్పోయి, కణాలు HSP70 రక్షణ లేక కుళ్ళిపోతూ ఉండవచ్చు</strong>, ఇది ముంచుకొచ్చే అకస్మాత్తు గుండె దివాలాకు వారిని సంపూర్ణంగా గురిచేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీరు మీ శరీర చట్రాన్ని నియంత్రిత పద్ధతిలో థర్మల్ ఒత్తిడికి గురిచేయనంత కాలం మీరు నిజమైన హృదయనాళ గట్టిదనాన్ని, లోతైన కణాంతర మరమ్మత్తును లేదా సంపూర్ణ దీర్ఘాయువు రక్షణను సాధించలేరనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ కణాలు కేవలం సుఖవంతమైన ఏసి రూములలో కాలం గడపడానికి నిర్మించబడలేదు; అవి తమ లోపలి ఆటోఫాగి మరియు క్లీనింగ్ స్క్రిప్ట్‌లను రన్ చేయడానికి నియంత్రిత వేడి ఒత్తిడి అనే మాలిక్యులర్ ట్రిగర్ పైనే ఆధారపడతాయి. మన గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, పారిశ్రామిక ప్లాస్టిసైజర్లను దూరం పెట్టడం ద్వారా, మరియు వారానికి కనీసం 3 నుండి 4 సార్లు నియంత్రిత థర్మల్ లోడింగ్ ఇవ్వడం ద్వారా, మనం హీట్ షాక్ ప్రొటీన్లను నిద్రలేపుతాము, రక్తనాళాల లైనింగ్‌ను గ్లైకేషన్ తుప్పు నుండి రక్షిస్తాము, మరియు జీవితాంతం లయబద్ధమైన, అత్యంత స్థితిస్థాపకత గల హృదయనాళ ప్రవాహాన్ని కాపాడుకుంటాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>వారానికి 4 నుండి 7 సార్లు నియంత్రిత థర్మల్ సౌనా సెషన్లను తప్పనిసరి చేయండి:</strong> మీ గుండె మరియు రక్తనాళాల రక్షణను గరిష్టం చేయడానికి వారానికి కనీసం 4 నుండి 7 సార్లు, 15 నుండి 20 నిమిషాల పాటు <strong>75°C నుండి 85°C (167°F నుండి 185°F)</strong> ఉష్ణోగ్రత గల సాంప్రదాయ డ్రై సౌనా (Dry Sauna) లేదా ఇన్‌ఫ్రారెడ్ సౌనాను ఉపయోగించండి. ఇది నేరుగా కణాంతర <strong>HSP70 కాస్కేడ్‌ను</strong> యాక్టివేట్ చేసి, దెబ్బతిన్న ప్రొటీన్లను వేగంగా శుభ్రం చేస్తుంది.</li><li><strong>వెంటనే ఇంటెన్స్ కోల్డ్ షావర్ తో థర్మల్ కాంట్రాస్ట్ ను సృష్టించండి:</strong> ప్రతి సౌనా సెషన్ ముగిసిన తక్షణమే 2 నుండి 3 నిమిషాల పాటు అత్యంత చల్లటి నీటి స్నానాన్ని (Cold Shower) లేదా ఐస్ బాత్‌ను తీసుకోండి. ఈ తీవ్రమైన ఉష్ణోగ్రత మార్పు (Thermal Contrast) రక్తనాళాలను ఒక్కసారిగా కుదించి, ఆపై విస్తరింపజేస్తుంది; ఈ హైడ్రాలిక్ పంపింగ్ చర్య ధమనుల లోపలి టాక్సిక్ వ్యర్థాలను వేగంగా బయటకు పంపి, వాస్కులర్ స్థితిస్థాపకతను రెట్టింపు చేస్తుంది.</li><li><strong>సౌనా సమయంలో హైడ్రేషన్ మరియు ఎలక్ట్రోలైట్ బ్యాలెన్స్ ను రక్షించండి:</strong> థర్మల్ లోడింగ్ సమయంలో శరీరం నుండి భారీగా చెమట రూపంలో నీరు మరియు లవణాలు బయటకు పోతాయి కాబట్టి, సౌనాకు వెళ్లే ముందే ఒక గ్లాసు నీటిలో కచ్చితంగా <strong>500 mg పొటాషియం క్లోరైడ్</strong>, <strong>1000 mg సోడియం క్లోరైడ్</strong> మరియు <strong>200 mg మెగ్నీషియం మాలెట్</strong> కలిపిన ఎలక్ట్రోలైట్ ద్రావణాన్ని తీసుకోండి. ఇది గుండె లయ (Heart Rhythm) దెబ్బతినకుండా అంతర్గత హోమియోస్టాసిస్‌ను రక్షిస్తుంది.</li><li><strong>సౌనా సెషన్లను రెసిస్టెన్స్ ట్రైనింగ్ తర్వాత మాత్రమే సింక్రొనైజ్ చేయండి:</strong> మీ థర్మల్ లోడింగ్ ప్రోటోకాల్‌ను ఎల్లప్పుడూ మీ వెయిట్ ట్రైనింగ్ (పాఠం 51 లో చూసినట్లు) ముగిసిన వెంటనే చేయండి. వ్యాయామం ద్వారా ఇప్పటికే పెరిగిన <strong>PGC-1$\alpha$</strong> మరియు గ్రోత్ హార్మొన్ (Growth Hormone) స్థాయిలు, సౌనా వేడితో తోడైనప్పుడు కండరాల మరమ్మత్తు రేటును మరియు మైటోకాండ్రియల్ బయోజెనెసిస్‌ను <strong>రెండు పట్లు ఎక్కువ</strong> వేగవంతం చేస్తాయి.</li><li><strong>eNOS సామర్థ్యాన్ని పెంచడానికి ప్రీ-సౌనా నైట్రేట్ బూస్టర్లను వాడండి:</strong> మీ సౌనా సెషన్‌కు 30 నిమిషాల ముందే 100 ml తాజా బీట్రూట్ జ్యూస్ (సేంద్రీయ నైట్రేట్లు కలిగినది) లేదా <strong>5 గ్రాముల ఎల్-అర్జినైన్/ఎల్-సిట్రులిన్</strong> తీసుకోండి. ఇది థర్మల్ స్ట్రెస్ వల్ల రక్తనాళాలలో విడుదలయ్యే <strong>నైట్రిక్ ఆక్సైడ్</strong> శాతాన్ని గరిష్ట స్థాయికి చేర్చుతుంది, ఇది ధమనుల లైనింగ్‌ను గ్లైకేషన్ తుప్పు నుండి సంపూర్ణంగా రక్షిస్తుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Association Between Sauna Bathing and Fatal Cardiovascular and All-Cause Mortality Events</div>
+        <div class="evidence-meta">Laukkanen T, Khan H, Zaccardi F, Laukkanen JA · <em>JAMA Internal Medicine</em> · 2015 · PMID 25705824</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/25705824/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

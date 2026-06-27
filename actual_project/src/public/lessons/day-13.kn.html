@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 13 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 13 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 13: ಆಂಕೊಲಾಜಿಯಲ್ಲಿ ಪೂರಕ ಸಂಶೋಧನಾ ಪ್ರಶ್ನೆಯಾಗಿ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್-ನಿರ್ಬಂಧಿತ ಆಹಾರಗಳ ಮೌಲ್ಯಮಾಪನ</h1>
+    <p class="lesson-meta">Klement RJ, Kämmerer U · <em>Nutrition & Metabolism</em> · PMID 22029671</p>
+  </header>
+
+  <blockquote class="key-quote">ಪಾಠ 10-12 ಮೂರು ಅಡಿಪಾಯಗಳನ್ನು ದಾಖಲಿಸಿವೆ: ಕ್ಯಾನ್ಸರ್ ಜೀವಕೋಶಗಳು ಪ್ರಮುಖವಾಗಿ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಬಳಸಿಕೊಳ್ಳುತ್ತವೆ (ವಾರ್ಬರ್ಗ್ 1956), ಮರು-ಪ್ರೋಗ್ರಾಮ್ ಮಾಡಲಾದ ಚಯಾಪಚಯವು ಕ್ಯಾನ್ಸರ್‌ನ ಪ್ರಮುಖ ಲಕ್ಷಣವಾಗಿದೆ (ಹನಹನ್ ಮತ್ತು ವೈನ್‌ಬರ್ಗ್ 2011), ಮತ್ತು ದೀರ್ಘಕಾಲದ ಉರಿಯೂತವು ಕ್ಯಾನ್ಸರ್ ಬೆಳವಣಿಗೆಗೆ ಕಾರಣವಾಗುತ್ತದೆ (ಕಸಿನ್ಸ್ ಮತ್ತು ವೆರ್ಬ್ 2002). ಇದರ ನಂತರ ಒಂದು ಸ್ವಾಭಾವಿಕ ಸಂಶೋಧನಾ ಪ್ರಶ್ನೆ ಹೊರಹೊಮ್ಮಿತು: ಪ್ರಮಾಣಿತ ಆಂಕೊಲಾಜಿ ಚಿಕಿತ್ಸೆಯ ಜೊತೆಗೆ ಪೂರಕ ಸಂಶೋಧನಾ ಕ್ಷೇತ್ರವಾಗಿ—ಆಹಾರದಲ್ಲಿ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಅನ್ನು ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ಕ್ಯಾನ್ಸರ್ ಕೋಶಗಳು ಬಳಸಿಕೊಳ್ಳುವ ಚಯಾಪಚಯ (Metabolic) ಪರಿಸರವನ್ನು ಬದಲಾಯಿಸಬಹುದೇ? ಕ್ಲೆಮೆಂಟ್ ಮತ್ತು ಕೆಮರರ್ 2011 ರಲ್ಲಿ ಈ ಪುರಾವೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿದರು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಪ್ರತಿಕಲ್ಪ ಆರೋಗ್ಯ ಕಥನಗಳು ಮತ್ತು ಜನಪ್ರಿಯ ಮಾಧ್ಯಮಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಮೆಟಬಾಲಿಕ್ ಆಂಕೊಲಾಜಿಯನ್ನು ಅತಿಯಾಗಿ ಸರಳೀಕರಿಸಿದವು. "ಸಕ್ಕರೆ ಕ್ಯಾನ್ಸರ್‌ಗೆ ಆಹಾರ ನೀಡುತ್ತದೆ" ಎಂಬ ಕಾರಣಕ್ಕಾಗಿ, ರೋಗಿಗಳು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತಪ್ಪಿಸುವ ಮೂಲಕ ಅಥವಾ ಕಟ್ಟುನಿಟ್ಟಾದ ಕೀಟೋಜೆನಿಕ್ ಆಹಾರವನ್ನು ಸ್ವಯಂ-ಅಳವಡಿಸಿಕೊಳ್ಳುವ ಮೂಲಕ ಗೆಡ್ಡೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಹಸಿವಿನಿಂದ ಕೊಲ್ಲಬಹುದು ಅಥವಾ ಗುಣಪಡಿಸಬಹುದು ಎಂಬ ವೈರಲ್ ಹಕ್ಕುಗಳನ್ನು ಹರಡಿದರು. ಈ ಹಕ್ಕುಗಳು ಸಾಮಾನ್ಯವಾಗಿ ರೋಗಿಗಳನ್ನು ಸಾಂಪ್ರದಾಯಿಕ, ಪುರಾವೆ ಆಧಾರಿತ ಆಂಕೊಲಾಜಿಕಲ್ ಚಿಕಿತ್ಸೆಗಳ ಬದಲಿಗೆ ಅಥವಾ ಅವುಗಳ ವಿರುದ್ಧವಾಗಿ ಪರ್ಯಾಯ ಆಹಾರ ಮಾರ್ಗಗಳನ್ನು ಹುಡುಕಲು ಪ್ರೋತ್ಸಾಹಿಸಿದವು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2011 ರಲ್ಲಿ, ರೈನರ್ ಜೆ. ಕ್ಲೆಮೆಂಟ್ (ರೇಡಿಯೇಶನ್ ಆಂಕೊಲಾಜಿ, ಜರ್ಮನಿ) ಮತ್ತು ಉಲ್ರಿಕೆ ಕೆಮರರ್ (ಬಯೋಕೆಮಿಸ್ಟ್ರಿ ಮತ್ತು ಕ್ಲಿನಿಕಲ್ ರಿಸರ್ಚ್, ಯುನಿವರ್ಸಿಟಿ ಹಾಸ್ಪಿಟಲ್ ಆಫ್ ವುರ್ಜ್‌ಬರ್ಗ್, ಜರ್ಮನಿ) <em>Nutrition & Metabolism</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಒಂದು ಸಮಗ್ರ ಸಂಶೋಧನಾ ವಿಮರ್ಶೆಯನ್ನು ಪ್ರಕಟಿಸಿದರು, ಅದಕ್ಕೆ <em>"Is there a role for carbohydrate restriction in the treatment and prevention of cancer?"</em> (ಕ್ಯಾನ್ಸರ್ ಚಿಕಿತ್ಸೆ ಮತ್ತು ತಡೆಗಟ್ಟುವಿಕೆಯಲ್ಲಿ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ನಿರ್ಬಂಧದ ಪಾತ್ರವಿದೆಯೇ?) ಎಂದು ಹೆಸರಿಡಲಾಯಿತು.</p>
+      <p>ಈ ಪತ್ರವು ಸ್ಪಷ್ಟವಾಗಿ ವೈಜ್ಞಾನಿಕ ಸಾಹಿತ್ಯ ವಿಮರ್ಶೆ (Literature Review) ಆಗಿತ್ತೇ ಹೊರತು, ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗದ ಶಿಫಾರಸಾಗಿರಲಿಲ್ಲ. ಇದು ಕ್ಯಾನ್ಸರ್ ಕೋಶಗಳಲ್ಲಿ ಬದಲಾದ ಗ್ಲೂಕೋಸ್ ಬಳಕೆಯ ಜೈವಿಕ ರಸಾಯನಶಾಸ್ತ್ರ, ಪ್ರಾಣಿ-ಮಾದರಿಯ ಸಂಶೋಧನೆಗಳು ಮತ್ತು ಸಣ್ಣ ಮಾನವ ಪೈಲಟ್ ಅಧ್ಯಯನಗಳಿಂದ ಆರಂಭಿಕ ಕಾರ್ಯಸಾಧ್ಯತೆಯ ಡೇಟಾವನ್ನು ಸಂಶ್ಲೇಷಿಸಿತು. ಪ್ರಮುಖವಾಗಿ, ಕೀಟೋಜೆನಿಕ್ ಆಹಾರವು ಕ್ಯಾನ್ಸರ್ ಅನ್ನು ಗುಣಪಡಿಸುತ್ತದೆ ಎಂದು ಲೇಖಕರು ಎಲ್ಲಿಯೂ ಹೇಳಲಿಲ್ಲ. ಬದಲಾಗಿ, ಸ್ಥಾಪಿತ ಮೆಟಬಾಲಿಕ್ ಲಕ್ಷಣಗಳ ಆಧಾರದ ಮೇಲೆ, ಕಟ್ಟುನಿಟ್ಟಾದ ಕ್ಲಿನಿಕಲ್ ಮೇಲ್ವಿಚಾರಣೆಯಲ್ಲಿ ಪ್ರಮಾಣಿತ ಚಿಕಿತ್ಸೆಯ ಜೊತೆಗೆ <em>ಪೂರಕ</em> (Adjunctive) ಸಂಶೋಧನಾ ಕ್ಷೇತ್ರವಾಗಿ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ನಿರ್ಬಂಧವನ್ನು ಅನ್ವೇಷಿಸುವುದು ಮುಂದಿನ ಕ್ಲಿನಿಕಲ್ ಸಂಶೋಧನೆಗೆ ವೈಜ್ಞಾನಿಕವಾಗಿ ಸಮಂಜಸವಾದ ನಿರ್ದೇಶನವಾಗಿದೆ ಎಂದು ಅವರು ಎಚ್ಚರಿಕೆಯಿಂದ ವಾದಿಸಿದರು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಇದರ ಜೈವಿಕ್ ಪ್ರಕ್ರಿಯೆ (The Mechanism)</span>
+      <p>ಈ ಸಂಶೋಧನಾ ಪ್ರಶ್ನೆಯ ಜೈವಿಕ ಆಧಾರವು ಆರೋಗ್ಯಕರ ಮತ್ತು ಮಾರಕ (Malignant) ಜೀವಕೋಶಗಳ ನಡುವಿನ ಚಯಾಪಚಯ ಅಸಮทรงತೆಯ (Metabolic Asymmetry) ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ:</p>
+      <ul><li><strong>ಚಯಾಪಚಯ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವದ ಕೊರತೆ (Metabolic Inflexibility):</strong> ಅನೇಕ ಕ್ಯಾನ್ಸರ್ ಜೀವಕೋಶಗಳು ಬಯೋಮಾಸ್ ಮತ್ತು ಶಕ್ತಿಗಾಗಿ ಗ್ಲೂಕೋಸ್ ಆಧಾರಿತ ವೇಗವರ್ಧಿತ ಗ್ಲೈಕೋಲಿಸಿಸ್ (ವಾರ್ಬರ್ಗ್ ಪರಿಣಾಮ) ಮೇಲೆ ಹೆಚ್ಚು ಅವಲಂಬಿತವಾಗಿವೆ, ಇದು ಹೆಚ್ಚಾಗಿ ಬದಲಾದ ಸಂಕೇತಗಳು ಅಥವಾ ಮೈಟೊಕಾಂಡ್ರಿಯದ ರಚನಾತ್ಮಕ ದೋಷಗಳಿಂದಾಗಿರುತ್ತದೆ. ಇದು ಅವುಗಳನ್ನು ಚಯಾಪಚಯವಾಗಿ ಕಠಿಣಗೊಳಿಸುತ್ತದೆ (Rigid).</li><li><strong>ಕೋಶಗಳ ಇಂಧನ ಹೊಂದಾಣಿಕೆ:</strong> ಇದಕ್ಕೆ ವಿರುದ್ಧವಾಗಿ, ಹೆಚ್ಚಿನ ಆರೋಗ್ಯಕರ ಮಾನವ ಅಂಗಾಂಶಗಳು ಚಯಾಪಚಯ ನಮ್ಯತೆಯನ್ನು (Metabolic Flexibility) ಹೊಂದಿರುತ್ತವೆ, ಇದು ರಕ್ತದಲ್ಲಿನ ಗ್ಲೂಕೋಸ್ ಕಡಿಮೆಯಾದಾಗ ಶಕ್ತಿಗಾಗಿ ಕೊಬ್ಬಿನಾಮ್ಲಗಳನ್ನು ಮತ್ತು ಕೀಟೋನ್ ಕಾಯಗಳನ್ನು ಸುಲಭವಾಗಿ ಬಳಸಿಕೊಳ್ಳಲು ಅನುವು ಮಾಡಿಕೊಡುತ್ತದೆ.</li><li><strong>ಊಹಿಸಲಾದ ಒತ್ತಡದ ಪರಿಸರ:</strong> ಸದ್ಧಾಂತಿಕವಾಗಿ, ದೈಹಿಕ ಕೀಟೋಸಿಸ್ ಅನ್ನು ಪ್ರೇರೇಪಿಸಲು ಆಹಾರದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಸಾಕಷ್ಟು ಸೀಮಿತಗೊಳಿಸಿದಾಗ, ರಕ್ತದಲ್ಲಿನ ಗ್ಲೂಕೋಸ್ ಮತ್ತು ಇನ್ಸುಲಿನ್ ತರಹದ ಬೆಳವಣಿಗೆಯ ಅಂಶಗಳು (IGF) ಕಡಿಮೆಯಾಗುತ್ತವೆ. ಇದು ಆರೋಗ್ಯಕರ ಕೋಶಗಳು ಸುಲಭವಾಗಿ ಹೊಂದಿಕೊಳ್ಳುವಂತೆ ಮಾಡುವುದರೊಂದಿಗೆ, ನಮ್ಯತೆ ಇಲ್ಲದ ಗೆಡ್ಡೆಯ ಕೋಶಗಳ ಮೇಲೆ ಚಯಾಪಚಯ ಒತ್ತಡವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ ಎಂದು ಊಹಿಸಲಾಗಿದೆ.</li><li><strong>ಕ್ಯಾಶೆಕ್ಸಿಯಾದ ಅಪಾಯದ ಗಡಿ:</strong> ಕ್ಲೆಮೆಂಟ್ ಮತ್ತು ಕೆಮರರ್ ಈ ಜೈವಿಕ ಅಂಶವನ್ನು ತೀವ್ರ ಕ್ಲಿನಿಕಲ್ ವಾಸ್ತವಗಳೊಂದಿಗೆ ಸಮತೋಲನಗೊಳಿಸಿದರು. ಕ್ಯಾನ್ಸರ್-ಸಂಬಂಧಿತ ಕ್ಯಾಶೆಕ್ಸಿಯಾ (ಸ್ನಾಯು ಮತ್ತು ತೂಕದ ನಿರಂತರ ನಷ್ಟ) ಮುಂದುವರಿದ ಕ್ಯಾನ್ಸರ್‌ಗಳಲ್ಲಿ ಸಾವಿಗೆ ಪ್ರಾಥಮಿಕ ಕಾರಣವಾಗಿದೆ. ಮೇಲ್ವಿಚಾರಣೆಯಿಲ್ಲದ ಕಟ್ಟುನಿಟ್ಟಾದ ಆಹಾರ ನಿರ್ಬಂಧಗಳು ಕ್ಯಾಶೆಕ್ಸಿಯಾವನ್ನು ಅಪಾಯಕಾರಿಯಾಗಿ ವೇಗಗೊಳಿಸುತ್ತವೆ, ಪೌಷ್ಟಿಕಾಂಶದ ಕೊರತೆಯನ್ನು ಉಂಟುಮಾಡುತ್ತವೆ, ಚಿಕಿತ್ಸೆಯನ್ನು ತಡೆಯುವ ಶಕ್ತಿಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ ಮತ್ತು ಕೀಮೋಥೆರಪಿಯ ಸಮಯದಲ್ಲಿ ಪ್ರತಿಕೂಲ ಔಷಧ-ಪೋಷಕಾಂಶಗಳ ಪರಸ್ಪರ ಕ್ರಿಯೆಗಳನ್ನು ಪ್ರಚೋದಿಸುತ್ತವೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ಕ್ಲೆಮೆಂಟ್ ಮತ್ತು ಕೆಮರರ್ ಅವರ ವಿಮರ್ಶೆಯು ನಿಖರ ವೈಜ್ಞಾನಿಕ ಚೌಕಟ್ಟಿಗೆ ಒಂದು ಮಾದರಿಯಾಗಿದೆ. ಕ್ಯಾನ್ಸರ್ ಕೋಶಗಳ ಚಯಾಪಚಯ ವ್ಯತ್ಯಾಸಗಳು ನಡೆಯುತ್ತಿರುವ ಕ್ಲಿನಿಕಲ್ ಪ್ರಯೋಗಗಳಿಗೆ ಬಲವಾದ ಮಾರ್ಗವನ್ನು ಒದಗಿಸುತ್ತದೆಯಾದರೂ, ಆಹಾರದ ಬದಲಾವಣೆಯು ಎಂದಿಗೂ ಸ್ವತಂತ್ರ ಪರಿಹಾರವಲ್ಲ. ನಿಜವಾದ ಕ್ಲಿನಿಕಲ್ ಸುರಕ್ಷತೆ ಮತ್ತು ಸುಧಾರಣೆಗಾಗಿ ಯಾವುದೇ ಪೌಷ್ಟಿಕಾಂಶದ ಹೊಂದಾಣಿಕೆಯು ದ್ವಿತೀಯಕವಾಗಿರಬೇಕು, ಇದು ಪ್ರಮಾಣಿತ ಆಂಕೊಲಾಜಿಕಲ್ ಚಿಕಿತ್ಸೆಯ ಜೊತೆಗೆ ನಿಕಟವಾಗಿ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಲ್ಪಡುವ ಪೂರಕ ತಂತ್ರವಾಗಿ ಮಾತ್ರ ಕಾರ್ಯನಿರ್ವಹಿಸಬೇಕು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ನಿರ್ಬಂಧಿತ ಆಹಾರಗಳನ್ನು ಸ್ವಯಂ-ನಿರ್ದೇಶಿಸಬೇಡಿ:</strong> ಆನ್‌ಲೈನ್ ಲೇಖನಗಳು ಅಥವಾ ಸರಳೀಕೃತ "ಕ್ಯಾನ್ಸರ್ ಅನ್ನು ಹಸಿವಿನಿಂದ ಕೊಲ್ಲಿ" ಎಂಬ ಹಕ್ಕುಗಳ ಆಧಾರದ ಮೇಲೆ ಸ್ವತಂತ್ರವಾಗಿ ಕಟ್ಟುನಿಟ್ಟಾದ ಕಡಿಮೆ-ಕಾರ್ಬ್ ಅಥವಾ ಕೀಟೋಜೆನಿಕ್ ಪ್ರೋಟೋಕಾಲ್ಗಳನ್ನು ಎಂದಿಗೂ ಜಾರಿಗೊಳಿಸಬೇಡಿ.</li><li><strong>ಪ್ರಮಾಣಿತ ಚಿಕಿತ್ಸೆಯನ್ನು ಎಂದಿಗೂ ನಿಲ್ಲಿಸಬೇಡಿ:</strong> ಸರ್ಜರಿ, ಕೀಮೋಥೆರಪಿ, ವಿಕಿರಣ (Radiation), ಇಮ್ಯುನೊಥೆರಪಿ ಅಥವಾ ಟಾರ್ಗೆಟಡ್ ಥೆರಪಿ ಸೇರಿದಂತೆ ನಿಮ್ಮ ವೈದ್ಯಕೀಯ ತಂಡವು ಸೂಚಿಸಿದ ಪ್ರಮಾಣಿತ ಆಂಕೊಲಾಜಿ ಚಿಕಿತ್ಸೆಯ ಪ್ರತಿಯೊಂದು ಭಾಗವನ್ನು ನಿಖರವಾಗಿ ಮುಂದುವರಿಸಿ.</li><li><strong>ನಿಮ್ಮ ಆಂಕೊಲಾಜಿ ತಂಡವನ್ನು ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸಿ:</strong> ನಿಮ್ಮ ನಿರ್ದಿಷ್ಟ ಕ್ಯಾನ್ಸರ್ ಪ್ರಕಾರದ ಮಾಲಿಕ್ಯೂಲರ್ ನಿಯತಾಂಕಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ನಿಮ್ಮ ಆಂಕೊಲಾಜಿಸ್ಟ್ ಮತ್ತು ಪ್ರಮಾಣೀಕೃತ ಕ್ಲಿನಿಕಲ್ ಡಯಟೀಶಿಯನ್ ಅವರೊಂದಿಗೆ ಮಾತ್ರ ಉದ್ದೇಶಿತ ಪೌಷ್ಟಿಕಾಂಶದ ಬದಲಾವಣೆಗಳ ಬಗ್ಗೆ ಯಾವಾಗಲೂ ಚರ್ಚಿಸಿ.</li><li><strong>ಕ್ಯಾಲೋರಿ ಮತ್ತು ಪ್ರೊಟೀನ್ ಸಮೃದ್ಧತೆಗೆ ಆದ್ಯತೆ ನೀಡಿ:</strong> ನಿಮ್ಮ ಆಹಾರವು ಕ್ಯಾಶೆಕ್ಸಿಯಾ, ಸ್ನಾಯುಗಳ ಕ್ಷೀಣತೆ ಮತ್ತು ಚಿಕಿತ್ಸೆಯಿಂದ ಉಂಟಾಗುವ ರೋಗನಿರೋಧಕ ದಮನದಿಂದ ರಕ್ಷಿಸಲು ಸಾಕಷ್ಟು ಪ್ರೊಟೀನ್ ಮತ್ತು ಒಟ್ಟಾರೆ ಶಕ್ತಿಯನ್ನು ಒದಗಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</li><li><strong>ಮೆಟಬಾಲಿಕ್ ಆರೋಗ್ಯವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ:</strong> ಸಾಮಾನ್ಯ ದೀರ್ಘಕಾಲದ ಕಾಯಿಲೆಗಳ ತಡೆಗಟ್ಟುವಿಕೆಗಾಗಿ, ಇನ್ಸುಲಿನ್ ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಸ್ಥಿರಗೊಳಿಸಲು ಮತ್ತು ಸಾಮಾನ್ಯ ಚಯಾಪಚಯ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವವನ್ನು ಕಾಯ್ದುಕೊಳ್ಳಲು ಹೆಚ್ಚು ಸಂಸ್ಕರಿಸಿದ ಪಿಷ್ಟಗಳು ಮತ್ತು ಹೆಚ್ಚಿನ ಸಕ್ಕರೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು ಬಲವಾದ ತಂತ್ರವಾಗಿ ಮುಂದುವರಿಯುತ್ತದೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Is there a role for carbohydrate restriction in the treatment and prevention of cancer?</div>
+        <div class="evidence-meta">Klement RJ, Kämmerer U · <em>Nutrition & Metabolism</em> · 2011 · PMID 22029671</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/22029671/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

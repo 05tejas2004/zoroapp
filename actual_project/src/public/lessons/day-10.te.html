@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 10 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 10 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 10: కొలెస్ట్రాల్ తగ్గించే పారడాక్స్ (వైరుధ్యం) – రక్తంలో కొలెస్ట్రాల్ తగ్గడం వల్ల మరణాల రేటు తగ్గలేదు</h1>
+    <p class="lesson-meta">PMID 27292972</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాల పాటు, కార్ディオవాస్కులర్ మెడిసిన్ యొక్క పునాది ఒక సరళమైన సూత్రంపై ఆధారపడి ఉండేది: రక్తంలో కొలెస్ట్రాల్‌ను తగ్గించడానికి మరియు గుండె జబ్బులను నివారించడానికి సంతృప్త కొవ్వుల (Saturated fats) స్థానంలో పాలీఅన్‌శాచురేటెడ్ వెజిటబుల్ నూనెలను వాడటం. అయితే, భారీ ఎత్తున జరిగిన మిన్నెసోటా కోరోనరీ ఎక్స్‌పెరిమెంట్ (MCE) యొక్క అసలైన, ప్రచురించని ముడి డేటాను దశాబ్దాల తర్వాత ఎట్టకేలకు సేకరించి మళ్లీ విశ్లేషించినప్పుడు, అది ఒక షాకింగ్ మెటబాలిక్ వైరుధ్యాన్ని వెల్లడించింది: సాంప్రదాయ కొవ్వుల స్థానంలో పారిశ్రామిక సీడ్ ఆయిల్స్ (గింజల నూనెలు) వాడటం వల్ల సీరమ్ కొలెస్ట్రాల్ విజయవంతంగా తగ్గినప్పటికీ, అది గుండె జబ్బుల సంఘటనలను లేదా మొత్తం మరణాల రేటును తగ్గించలేదు. నిజానికి, వృద్ధులలో సీరమ్ కొలెస్ట్రాల్ ప్రతి 30 mg/dL తగ్గడానికి, మరణించే ప్రమాదం వాస్తవానికి 22% పెరిగింది. పారిశ్రామిక కొవ్వుల మార్పిడి ద్వారా కొలెస్ట్రాల్ తగ్గించడం ప్రాణాలను రక్షించడంలో పూర్తిగా విఫలమైంది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ప్రజలు తమ సాంప్రదాయ, స్థిరమైన కొవ్వులైన ఆవు నెయ్యి, వెన్న మరియు లార్డ్ వంటి వాటిని పారవేసి, వాటి స్థానంలో ఒమేగా-6 పాలీఅన్‌శాచురేటెడ్ ఫ్యాటీ యాసిడ్లు సమృద్ధిగా ఉండే విపరీతంగా ప్రాసెస్ చేసిన పారిశ్రామిక ద్రవ వృక్షసంబంధిత నూనెలను (మొక్కజొన్న, సూర్యకాంతి మరియు సోయాబీన్ నూనెలు వంటివి) వాడాలని క్రమబద్ధంగా సూచించబడ్డారు. దీని వెనుక ఉన్న ముఖ్య వాగ్దానం చాలా సరళమైనది: ఈ సీడ్ ఆయిల్స్ రక్తంలో తిరిగే మొత్తం కొలెస్ట్రాల్‌ను సమర్థవంతంగా తగ్గిస్తాయి, ఇది సహజంగా ధమనులను శుభ్రపరుస్తుంది మరియు చిన్న వయస్సులోనే గుండెపోటు వచ్చే ప్రమాదాన్ని తొలగిస్తుంది. విజయం అనేది కేవలం సాధారణ లిపిడ్ ప్యానెల్‌పై కొలెస్ట్రాల్ సంఖ్యల తగ్గింపు ద్వారా మాత్రమే కొలవబడింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2016లో, నేషనల్ ఇన్స్టిట్యూట్స్ ఆఫ్ హెల్త్ (NIH) లో డాక్టర్ క్రిస్టోఫర్ రామ్స్‌డెన్ నాయకత్వంలోని పరిశోధనా బృందం ప్రతిష్టాత్మక జర్నల్ <em>BMJ</em> లో ఒక అద్భుతమైన చారిత్రక పునర్మూల్యాంకనాన్ని ప్రచురించింది. వారు మిన్నెసోటా కోరోనరీ ఎక్స్‌పెరిమెంట్ (MCE)—1968 మరియు 1973 మధ్య 9,423 మంది పెద్దలపై నిర్వహించబడిన ఒక డబుల్-బ్లైండ్, రాండమైజ్డ్ కంట్రోల్డ్ ట్రయల్—యొక్క అసలైన, దీర్ఘకาลంగా దాచబడిన ముడి డేటా పెట్టెలను వెలికితీశారు. వైద్య చరిత్రలోనే అత్యంత కఠినంగా నియంత్రించబడిన ఆహార ట్రయల్స్‌లో ఇది ఒకటి, ఇక్కడ ప్రతి ఒక్క భోజనం రీసెర్చ్ కిచెన్‌లో కచ్చితంగా తయారు చేయబడింది మరియు కొలవబడింది.</p>
+      <p>ట్రయల్ యొక్క ట్రీట్మెంట్ గ్రూప్‌లో సంతృప్త కొవ్వుల స్థానంలో కార్న్ ఆయిల్ (మొక్కజొన్న నూనె) మరియు కార్న్ ఆయిల్ పాలీఅన్‌శాచురేటెడ్ మార్గరిన్‌ను చేర్చారు, కాగా కంట్రోల్ గ్రూప్ సంతృప్త కొవ్వులు ఎక్కువగా ఉండే ఆహారాన్ని తీసుకుంది. దశాబ్దాల తర్వాత, రామ్స్‌డెన్ బృందం 1989 నాటి అసలు ప్రచురణ నుండి పూర్తిగా మినహాయించబడిన రోగుల ఫైళ్లను మరియు శవపరీక్ష (Autopsy) నివేదికలను స్వాధీనం చేసుకుంది.</p>
+      <p>ఈ పునః-విశ్లేషణ ఒక ఆందోళనకరమైన నిజాన్ని వెలుగులోకి తెచ్చింది: వెజిటబుల్ ఆయిల్ గ్రూప్ కంట్రోల్ గ్రూప్‌తో పోలిస్తే సీరమ్ కొలెస్ట్రాల్‌లో 13.8% గణనీయమైన తగ్గింపును సాధించినప్పటికీ, వారికి ఎలాంటి మనుగడ ప్రయోజనం (Survival Benefit) లభించలేదు. మరింత ఆందోళనకరమైన విషయం ఏమిటంటే, సీరమ్ కొలెస్ట్రాల్‌లో అత్యధిక తగ్గింపును అనుభవించిన రోగులలో మరణించే ప్రమాదం గణనీయంగా ఎక్కువగా ఉందని డోస్-రెస్పాన్స్ విశ్లేషణ చూపించింది. అంతేకాకుండా, స్వాధీనం చేసుకున్న శవపరీక్ష రికార్డుల వివరణాత్మక సమీక్షలో రక్త కొలెస్ట్రాల్ తగ్గడం వల్ల అథెరోస్క్లెరోటిక్ ప్లాక్ లేదా ధమనుల బ్లాకేజీల అభివృద్ధిని నిరోధించలేకపోయిందని తేలింది; సాంప్రదాయ కొవ్వులను తినే వారితో పోలిస్తే వెజిటబుల్ ఆయిల్ గ్రూప్‌లో ధమనుల వ్యాధి strain సమానంగా లేదా అంతకంటే అధ్వాన్నంగా ఉంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>సాంప్రదాయ ఆహార-హృదయ పరికల్పన (Diet-Heart Hypothesis) యొక్క వైఫల్యం లిపిడ్ కెమిస్ట్రీ మరియు కణాల సున్నితత్వం యొక్క ప్రాథమిక తప్పుడు అవగాహనలో ఉంది:</p>
+      <ul><li><strong>అసంతృప్త కొవ్వుల సున్నితత్వం:</strong> సంతృప్త కొవ్వులు రసాయనికంగా స్థిరంగా ఉంటాయి ఎందుకంటే వాటి కార్బన్ బంధాలన్నీ హైడ్రోజన్ పరమాణువులతో పూర్తిగా సంతృప్తమై ఉంటాయి, దీనివల్ల అవి వేడి, కాంతి మరియు ఆక్సిజన్‌కు తీవ్ర నిరోధకతను కలిగి ఉంటాయి. అయితే పాలీఅన్‌శాచురేటెడ్ ఫ్యాటీ యాసిడ్లు (PUFAs) బహుళ డబుల్ బంధాలను కలిగి ఉంటాయి. ఈ డబుల్ బంధాలు పరమాణు శృంఖలంలో బలహీనమైన బిందువులను సвойства, ఇవి లిపిడ్ పెరాక్సిడేషన్ (Lipid Peroxidation) కు గురయ్యేలా చేస్తాయి.</li><li><strong>ఆక్సిడేటివ్ క్యాస్కేడ్:</strong> అస్థిరమైన ఒమేగా-6 సీడ్ ఆయిల్స్ భారీ పరిమాణంలో కణ నిర్మాణాలలో మరియు ప్రసరించే లిపోప్రోటీన్లలో (LDL వంటివి) చేరినప్పుడు, అవి శారీరక ఒత్తిడిలో వేగంగా ఆక్సిడేషన్‌కు గురవుతాయి. ఇది సాధారణ LDLను హానికరమైన ఆక్సిడైజ్డ్ LDL (oxLDL) గా మారుస్తుంది.</li><li><strong>ప్లాక్ యొక్క అసలు కారణం:</strong> ధమనుల బ్లాకేజీలకు కారణం కొలెస్ట్రాల్ యొక్క మొత్తం పరిమాణం కాదు; అది ఆ కొలెస్ట్రాల్ యొక్క <em>ఆక్సిడేషన్</em>. ఆక్సిడైజ్డ్ LDL కణాలు ధమనుల లోపలి పొరను దెబ్బతీసి, ఒక వాపు సంబంధిత రోగనిరోధక ప్రతిస్పందనను ప్రేరేపిస్తాయి, ఇక్కడ మాక్రోఫేజ్‌లు దెబ్బతిన్న లిపిడ్‌లను మింగి ఫోమ్ కణాలుగా (Foam Cells) మారుతాయి, ఇవి అథెరోస్క్లెరోటిక్ ప్లాక్ యొక్క ప్రాథమిక నిర్మాణాన్ని సృష్టిస్తాయి.</li><li><strong>సంఖ్య తగ్గడం, ప్రమాదం పెరగడం:</strong> రసాయనికంగా అస్థిరమైన వెజిటబుల్ నూనెలను ఉపయోగించి కొలెస్ట్రాల్‌ను క్లియర్ చేయమని కాలేయాన్ని బలవంతం చేయడం ద్వారా, మొత్తం కొలెస్ట్రాల్ సంఖ్య తగ్గుతుంది, కానీ విషపూరితమైన, ఆక్సిడైజ్డ్ లిపిడ్ బైప్రొడక్ట్స్ యొక్క సిస్టమిక్ పరిమాణం పెరుగుతుంది, ఇది చివరికి రక్తనాళాలను దెబ్బతీస్తుంది మరియు మరణాల రేటును పెంచుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>MCE డేటా వెలికితీత లిపిడ్ ప్యానెల్‌ను కేవలం సంఖ్యల ఆధారంగా శూన్యంలో అంచనా వేయలేమని చూపిస్తుంది. సాంప్రదాయ స్థిరమైన కొవ్వుల స్థానంలో విపరీతంగా రిఫైన్ చేయబడిన, అస్థిరమైన పారిశ్రామిక సీడ్ ఆయిల్స్‌ను ఉపయోగించి రక్త కొలెస్ట్రాల్ సంఖ్యలను తగ్గించడం ఒక ఎండోక్రైన్ మరియు నిర్మాణపరమైన తప్పు. దీర్ఘకాలిక కార్ディオవాస్కులర్ మరియు మెటబాలిక్ ఆరోగ్యాన్ని رక్షించడానికి మొత్తం కొలెస్ట్రాల్ కౌంట్లపై ఉన్న ఉపరితల భ్రమను దాటి, లిపిడ్ ఆక్సిడేషన్‌ను నిరోధించడం, సిస్టమిక్ ఇన్‌ఫ్లమేషన్‌ను తగ్గించడం మరియు స్థిరమైన, కాలం నిరూపించిన పూర్తి ఆహారాలతో కణ త్వచాల నిర్మాణ సమగ్రతను కాపాడుకోవడంపై దృష్టి పెట్టాలి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>పారిశ్రామిక సీడ్ ఆయిల్స్‌ను పూర్తిగా నిలిపివేయండి:</strong> మీ రోజువారీ వంటల నుండి పారిశ్రామిక గింజల నూనెలను—అంటే మొక్కజొన్న నూనె (Corn oil), సోయాబీన్ నూనె, కానోలా నూనె, పత్తిగింజల నూనె, సూర్యకాంతి నూనె (Sunflower oil) మరియు కుసుమ నూనెలను పూర్తిగా తొలగించండి.</li><li><strong>రసాయనికంగా స్థిరమైన సాంప్రదాయ కొవ్వులకు మళ్లండి:</strong> వేడిలో ఆక్సిడేషన్‌ను సహజంగా నిరోధించే స్థిరమైన, సాంప్రదాయ వంట కొవ్వులను ఎంచుకోండి, మీ ప్రాంతీయ వంట సంప్రదాయాల ఆధారంగా స్వచ్ఛమైన ఆవు నెయ్యి, సహజ వెన్న, కోల్డ్-ప్రెస్డ్ కొబ్బరి నూనె లేదా ఆవ నూనె వంటి వాటిని వాడండి.</li><li><strong>దాగి ఉన్న నూనెల కోసం ప్యాక్ చేసిన ఆహారాలను తనిఖీ చేయండి:</strong> ప్రాసెస్ చేసిన ఆహారాలు, కమర్షియల్ సలాడ్ డ్రెస్సింగ్‌లు మరియు రెడీ-టు-ఈట్ స్నాక్స్ లేబుళ్లను జాగ్రత్తగా పరిశీలించండి, ఎందుకంటే అవి సాధారణంగా చౌకైన, సులభంగా ఆక్సిడైజ్ అయ్యే ఒమేగా-6 సీడ్ ఆయిల్స్‌తో తయారు చేయబడతాయి.</li><li><strong>ఆక్సిడేటివ్ బయోమార్కర్లపై దృష్టి పెట్టండి:</strong> మీ వైద్యునితో కార్ディオవాస్కులర్ ఆరోగ్యాన్ని అంచనా వేసేటప్పుడు, కేవలం మొత్తం కొలెస్ట్రాల్ మరియు LDL కౌంట్లను మాత్రమే కాకుండా; మెటబాలిక్ ఒత్తిడి, సిస్టమిక్ వాపు మరియు లిపిడ్ నాణ్యత మార్కర్లను ట్రాక్ చేయడానికి ప్రాధాన్యత ఇవ్వండి, ఉదాహరణకు ఫాస్టింగ్ ఇన్సులిన్, హై-సెన్సిటివిటీ సి-రియాక్టివ్ ప్రోటీన్ (hs-CRP), ట్రైగ్లిజరైడ్స్ మరియు ట్రైగ్లిజరైడ్-టు-HDL నిష్పత్తి.</li><li><strong>క్లినికల్ లిపిడ్ మేనేజ్‌మెంట్‌ను సమన్వయం చేసుకోండి:</strong> మీకు తీవ్రమైన కార్ディオవాస్కులర్ సమస్య లేదా సంక్లిష్టమైన లిపిడ్ రుగ్మత ఉంటే, మీ వ్యక్తిగత మెడికల్ బేస్‌లైన్‌కు అనుగుణంగా మీ ఆహార నియమాలను సురక్షితంగా రూపొందించడానికి ఎల్లప్పుడూ ఒక అర్హత గల నిపుణుడితో కలిసి పని చేయండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Re-evaluation of the traditional diet-heart hypothesis: analysis of recovered data from Minnesota Coronary Experiment (1968-73)</div>
+        <div class="evidence-meta">PMID 27292972</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/27292972/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

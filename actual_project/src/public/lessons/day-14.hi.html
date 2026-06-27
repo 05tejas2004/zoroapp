@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 14 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 14 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 14: आणविक घड़ी (The Molecular Clock) – हर कोशिका के भीतर 24 घंटे का ऑसिलेटर कैसे पाया गया</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">इतिहास के अधिकांश समय में, मानव जीवविज्ञान की दैनिक लय—सुबह की सतर्कता, रात में नींद आना, परिचित समय पर भूख लगना—को सूर्य के प्रकाश या सामाजिक दिनचर्या जैसे बाहरी संकेतों के प्रति केवल एक निष्क्रिय प्रतिक्रिया माना जाता था. हालांकि, जेफरी सी. हॉल, माइकल रोशबैश और माइकल डब्ल्यू. यंग की अभूतपूर्व खोजों ने इस समझ को पूरी तरह से बदल दिया. साल 2017 में फिजियोलॉजी या मेडिसिन में नोबेल पुरस्कार से सम्मानित, उनके दशकों के शोध ने हमारी आंतरिक घड़ी के पीछे की आनुवंशिक मशीनरी को अलग किया. उन्होंने साबित किया कि एक आत्मनिर्भर, 24 घंटे का आणविक ऑसिलेटर हमारे जीवविज्ञान के लिए आंतरिक है, जो मानव शरीर की लगभग हर कोशिका के भीतर चुपचाप काम करता है.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>पीढ़ियों से यह आम धारणा चली आ रही थी कि हमारे दैनिक सोने-जागने के चक्र और जैविक व्यवहार केवल बाहरी दुनिया के जवाब में बनी आदतें हैं. लोगों को बताया गया था कि यदि वे विशिष्ट समय पर थका हुआ या भूखा महसूस करते हैं, तो यह केवल इसलिए था क्योंकि उनका शरीर सूर्य के उगने और डूबने या निश्चित सामाजिक समय-सारणी के अनुसार व्यवहारिक रूप से ढल गया था. इन प्रक्रियाओं को चलाने वाली गहरी, जीन-स्तर की संरचनात्मक टाइमिंग (Architectural Timing) सार्वजनिक चेतना से पूरी तरह गायब थी.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>अक्टूबर 2017 में, जेफरी सी. हॉल, माइकल रोशबैश और माइकल डब्ल्यू. यंग को संयुक्त रूप से सर्केडियन रिदम (Circadian Rhythm) को नियंत्रित करने वाले आणविक तंत्र की मैपिंग के लिए नोबेल पुरस्कार दिया गया. उनकी यात्रा 1984 में शुरू हुई जब उन्होंने फ्रूट फ्लाइज (फल मक्खियों) में <em>पीरियड</em> (period) जीन को सफलतापूर्वक अलग और क्लोन किया, जो दैनिक जैविक टाइमिंग को नियंत्रित करने के लिए जाना जाता था.</p>
+      <p>अगले कुछ दशकों में, उन्होंने कोशिका के भीतर एक खूबसूरती से व्यवस्थित नेगेटिव-फीडबैक लूप (Negative-feedback loop) की खोज की. उन्होंने पाया कि पीईआर (PER) प्रोटीन (जो <em>period</em> जीन द्वारा कूटबद्ध होता है) रात के दौरान कोशिका के साइटोप्लाज्म में लगातार बनता है, कोशिका के केंद्रक (Nucleus) में प्रवेश करता है, और अपने स्वयं के जीन के उत्पादन को पूरी तरह से बंद कर देता है. दिन के समय, यह प्रोटीन धीरे-धीरे नष्ट हो जाता है. एक बार जब इसका स्तर एक निश्चित सीमा से नीचे गिर जाता है, तो आणविक ब्रेक हट जाता है, और चक्र फिर से शुरू हो जाता. एक एकल, आत्मनिर्भर लूप को पूरा करने में इस पूरी प्रक्रिया को लगभग 24 घंटे लगते हैं. यह इंटरलॉकिंग प्रोटीन नेटवर्क बाद में मनुष्यों सहित सभी स्तनधारियों में मैप किया गया, जिससे यह साबित हुआ कि मानव शरीर की वस्तुतः प्रत्येक कोशिका में एक काम करने वाली 24 घंटे की आणविक घड़ी होती है.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ इसका जैविक तंत्र (The Mechanism)</span>
+      <p>यह आनुवंशिक घड़ी एक अत्यधिक सिंक्रोनाइज्ड, स्वायत्त जैव रासायनिक लूप के रूप में व्यवहार करती है:</p>
+      <ul><li><strong>स्वायत्त लय (Autonomous Rhythm):</strong> घड़ी को चलते रहने के लिए किसी बाहरी सिग्नल की आवश्यकता नहीं होती है. प्रयोगशाला की स्थितियों में पूर्ण अंधकार में भी, यह सेलुलर ऑसिलेटर कई दिनों तक पूरी तरह से चलता रहता है. यह लय कोशिका के लिए आंतरिक है.</li><li><strong>मास्टर सिंक्रोनाइज़र:</strong> जबकि यह घड़ी व्यक्तिगत कोशिकाओं के लिए आंतरिक है, बाहरी संकेत (जैसे सूर्य का प्रकाश, भोजन का समय और शारीरिक गतिविधि) इन सेलुलर घड़ियों को एक-दूसरे के साथ और बाहरी दुनिया के साथ सिंक्रोनाइज्ड रखने के लिए एंकर के रूप में काम करते हैं.</li><li><strong>रेटिना का प्रसारण:</strong> मस्तिष्क की मास्टर घड़ी—सुप्राकियास्मैटिक न्यूक्लियस (SCN)—में स्थित विशेष न्यूरॉन्स रेटिना से सीधे प्रकाश इनपुट प्राप्त करते हैं और शरीर के सभी प्रमुख अंगों की पेरिफेरल (परिधीय) घड़ियों को संरेखित करने के लिए लगातार टाइमिंग सिग्नल प्रसारित करते हैं.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 मूल कारण और दुष्परिणाम</span>
+      <p>आंतरिक जैविक असंतुलन आधुनिक जीवन में चयापचय गिरावट का मूल कारण है.</p>
+      <ul><li><strong>हार्मोनल असंतुलन:</strong> जब आंतरिक घड़ियाँ गलत संरेखित (Misaligned) होती हैं, तो कोर्टिसोल, इंसुलिन और मेलाटोनिन के स्राव के पैटर्न क्रम से बाहर हो जाते हैं, जिससे रिकवरी बाधित होती है.</li><li><strong>मेटाबॉलिक रेजिस्टेंस:</strong> गलत संरेखित घड़ियाँ कोशिकाओं को उस समय ऊर्जा का प्रबंधन करने के लिए मजबूर करती हैं जब वे जैविक रूप से मरम्मत या विश्राम की स्थिति में होने के लिए प्रोग्राम की गई होती हैं, जिससे इंसुलिन रेजिस्टेंस होता है.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>2017 के नोबेल पुरस्कार ने औपचारिक रूप से यह स्थापित किया कि जैविक टाइमिंग कोई लचीली जीवनशैली प्राथमिकता नहीं है; यह एक कड़ा, जीन-स्तर का आणविक सच है. हार्मोन स्राव और मेटाबॉलिक तैयारी से लेकर सेलुलर मरम्मत तक—वस्तुतः हर शारीरिक प्रणाली कड़ाई से घड़ी-नियंत्रित (Clock-regulated) होती है. स्वास्थ्य को बेहतर बनाने के लिए हमारे दैनिक प्रकाश के संपर्क, सोने के पैटर्न और भोजन के समय को अपने प्राकृतिक जैविक चक्र के साथ संरेखित करके इस आंतरिक संरचना का सम्मान करना आवश्यक है.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>सुबह धूप के संपर्क में रहें:</strong> जागने के तुरंत बाद अपनी आँखों को 20-30 मिनट प्राकृतिक, बाहरी दिन के उजाले के संपर्क में लाएँ. यह आपके मस्तिष्क की मास्टर आणविक घड़ी को रीसेट और स्थिर करने के लिए सबसे मजबूत संकेत के रूप में कार्य करता है.</li><li><strong>मेलाटोनिन विंडो की रक्षा करें:</strong> देर शाम के दौरान तेज कृत्रिम प्रकाश और डिजिटल स्क्रीन के संपर्क को कम करें. ब्लू-स्पेक्ट्रम लाइट दिन के संकेतों की नकल करती है, जिससे सुप्राकियास्मैटिक न्यूक्लियस भ्रमित हो जाता है और आपकी आंतरिक जैविक रात शिफ्ट हो जाती है.</li><li><strong>सोने का समय सुसंगत रखें:</strong> सप्ताहांत सहित हर दिन लगभग एक ही समय पर जागें और सोएं. सप्ताहांत में सोने के समय में बड़े बदलाव से आंतरिक असंतुलन की स्थिति पैदा होती है जिसे "सोशल जेट लैग" कहा जाता है.</li></ol>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

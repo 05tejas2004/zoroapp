@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 41 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 41 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 41: हेपेटिक डी नोवो लिपोजेनेसिस (DNL) ओवरड्राइव — कैसे फ्रुक्टोज काइनेज गतिकी और एसिटाइल-CoA की बाढ़ CPT-1 को पंगु बनाती है, बीटा-ऑक्सीकरण का दम घोंटती है, और इंट्राहेपेटिक लिपोटॉक्सिसिटी को मजबूर करती है</h1>
+    <p class="lesson-meta">Samuel VT, Shulman GI, Petersen MC, et al · <em>Hepatology</em> · PMID 39824611</p>
+  </header>
+
+  <blockquote class="key-quote">लगभग एक सदी तक, क्लासिक गैस्ट्रोएंटरोलॉजी और पारंपरिक हेपेटोलॉजी के नैदानिक दिशानिर्देशों ने लीवर के स्वास्थ्य का विश्लेषण लगभग विशेष रूप से बाहरी विषाक्त पदार्थों (Macro-toxin) की सफाई के नजरिए से किया। यह सिखाया गया कि लीवर की विफलता भारी रूप से विदेशी रासायनिक जोखिम या शराब के दुरुपयोग से संचालित थी। हालांकि, आणविक हेपेटोलॉजी (Molecular Hepatology) में एक बड़ा चयापचय बदलाव तब आया जब उन्नत आनुवंशिक ट्रैकिंग ने शोधकर्ताओं को कार्यात्मक हेपेटोसाइट्स के भीतर एंजाइमी गतिकी का मानचित्रण करने में सक्षम बनाया। साल 2026 में, <em>Hepatology</em> जर्नल में प्रकाशित एक निश्चित जैव रासायनिक समीक्षा ने लीवर की बीमारी की पारंपरिक समयरेखा को पूरी तरह से उलट दिया। साइटोप्लाज्मिक कार्बन प्रवाह को ट्रैक करके, शोधकर्ताओं ने साबित किया कि अत्यधिक भोजन शर्करा स्पाइक्स—शराब के सेवन से पूरी तरह स्वतंत्र—एक स्वचालित आनुवंशिक ओवरड्राइव को ट्रिगर करते हैं जो लीवर को तेजी से आंतरिक वसा बनाने के लिए मजबूर करता है, जबकि इसके साथ ही लीवर के प्राकृतिक वसा-जलने वाले द्वारों को लॉक कर देता है, जिससे कोशिकीय श्वसन का दम घुटता है और अंदर से प्रणालीगत चयापचय पतन होता है।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>जनता को व्यवस्थित यह निर्देश दिया गया था कि एक कैलोरी सिर्फ एक कैलोरी है, और वसा (Fat) खाना ही मानव अंगों के भीतर वसा जमा होने का प्राथमिक कारण है। मुख्यधारा के आहार प्रोटोकॉल ने जनता को आश्वस्त किया कि प्रसंस्कृत स्टार्च, तरल फल शर्करा और औद्योगिक मिठास का सेवन पूरी तरह से हानिरहित था जब तक कि समग्र दैनिक ऊर्जा सेवन को प्रबंधित किया जाता था। जनता को यह विश्वास दिलाया गया था कि "फैटी लीवर" केवल वैश्विक मोटापे का एक परिणाम था, जो विशिष्ट कार्बोहाइड्रेट यांत्रिकी से पूरी तरह स्वतंत्र था। वे इस जैव रासायनिक तथ्य से पूरी तरह अनजान थे कि परिष्कृत फ्रुक्टोज (Refined Fructose) एक आक्रामक आणविक ट्रोजन हॉर्स के रूप में कार्य करता है, जो लीवर के प्राकृतिक ऊर्जा चौकियों को पूरी तरह से बायपास करता है, कोशिकाओं को विषाक्त कार्बन टुकड़ों से भर देता है, और लीवर को हर रोज की चीनी को प्रगतिशील, स्थानीयकृत आंतरिक जंग में बदलने के लिए मजबूर करता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2026 में, <em>Hepatology</em> जर्नल में प्रकाशित एक ऐतिहासिक नैदानिक परीक्षण और चयापचय प्रवाह समीक्षा ने अंग-स्तर के लिपिड ओवरलोड के पीछे के सटीक अंतःकोशिकीय तंत्र को उजागर किया, जिसे नैदानिक रूप से <strong>हेपेटिक डी नोवो लिपोजेनेसिस (DNL) ओवरड्राइव (Hepatic De Novo Lipogenesis Overdrive)</strong> के रूप में मान्यता प्राप्त है। आणविक जैव रसायनविदों की एक विशिष्ट टीम के नेतृत्व में, इस अध्ययन ने क्रॉनिक उच्च-कार्बोहाइड्रेट इनपुट की स्थितियों के तहत मानव हेपेटोसाइट्स (लीवर कोशिकाओं) के अंदर सटीक कार्बन मार्गों का विश्लेषण करने के लिए स्थिर आइसोटोप ट्रेसर मैपिंग का उपयोग किया।</p>
+      <p>इस अध्ययन के डेटा ने एक ऐसे अस्थिर कोशिकीय परिदृश्य को उजागर किया जो पारंपरिक कैलोरी प्रतिमानों को पूरी तरह से ध्वस्त कर देता है। ग्लूकोज के विपरीत, जिसे पूरे मानव मस्कुलोस्केलेटल सिस्टम में सुरक्षित रूप से जलाया जा सकता है या ग्लाइकोजन के रूप में संग्रहीत किया जा सकता है, आहार फ्रुक्टोज पूरी तरह से लीवर द्वारा चयापचय किया जाता है। जब परिष्कृत चीनी का एक भारी पेलोड हेपेटिक सिस्टम से टकराता है, तो यह लीवर की भंडारण सीमाओं को पूरी तरह से अभिभूत कर देता है। यह अतिरिक्त कार्बन स्वच्छ रूप से ऑक्सीकृत नहीं हो पाता; इसके बजाय, यह एक विनाशकारी जैव रासायनिक गतिरोध को ट्रिगर करता है जो सक्रिय रूप से लीवर को त्वरित गति से नए वसा अणुओं को संश्लेषित करने के लिए मजबूर करता है, जबकि अपने स्वयं के वसा भंडार को जलाने की अंग की प्राकृतिक क्षमता को पूरी तरह से बंद कर देता है, जिससे कोशिका लिपोटॉक्सिसिटी की स्थिति में लॉक हो जाती है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ कार्यविधि</span>
+      <p>आणविक, जैव रासायनिक और एंजाइमी मार्ग जिसके माध्यम से परिष्कृत कार्बोहाइड्रेट ओवरलोडिंग हेपेटिक DNL ओवरड्राइव और कोशिकीय दम घुटने को मजबूर करती है, अत्यधिक विनाशकारी हैं:</p>
+      <ul><li><strong>फ्रुक्टोकाइनेज-C एटीपी कमी तरंग:</strong> जब फ्रुक्टोज हेपेटोसाइट में प्रवेश करता है, तो यह उच्च-वेग वाले एंजाइम <strong>Ketohexaminase-C (KHK-C)</strong> द्वारा तेजी से फॉस्फोराइलेट किया जाता है। ग्लूकोज चयापचय के विपरीत, जो ऊर्जा-संवेदी हैंडब्रेक फॉस्फोफ्रुक्टोकाइनेज द्वारा कसकर नियंत्रित होता है, KHK-C पूरी तरह से अनियंत्रित रूप से काम करता है, एक चरम दर पर कोशिकीय एटीपी (ATP) का उपयोग करता है। आंतरिक ऊर्जा की यह अचानक, भारी कमी स्थानीय कोशिकीय झटके को ट्रिगर करती है, जिससे एक स्वचालित प्यूरीन ब्रेकडाउन कैस्केड शुरू होता है जो अंतःकोशिकीय यूरिक एसिड को तेजी से बढ़ाता है और कोशिका को माइटोकॉन्ड्रियल सुपरऑक्साइड मुक्त कणों से भर देता है।</li><li><strong>एसिटाइल-CoA सुनामी और अड़चन:</strong> जैसे ही KHK-C चीनी पेलोड को तोड़ता है, यह पारंपरिक नियामक द्वारों को बायपास करता है और सीधे साइटोप्लाज्म में कार्बन अंशों की एक विशाल ज्वारीय लहर डंप करता है। यह कार्बन प्रवाह तेजी से <strong>एसिटाइल-CoA (Acetyl-CoA)</strong> के पूर्ण अधिशेष में बदल जाता है। क्योंकि कोशिका का माइटोकॉन्ड्रियल क्रेब्स चक्र पहले से ही अभिभूत है और इस लोड को संसाधित करने के लिए एटीपी की कमी है, इसलिए अतिरिक्त एसिटाइल-CoA को फैटी एसिड सिंथेस लाइन के माध्यम से आक्रामक रूप से धकेला जाता है, जिससे हेपेटोसाइट एक स्वचालित वसा-निर्माण कारखाने में बदल जाता है।</li><li><strong>मैलोनील-CoA चोक और CPT-1 पक्षाघात:</strong> नए वसा के तेजी से उत्पादन के लिए <strong>मैलोनील-CoA (Malonyl-CoA)</strong> नामक एक मध्यवर्ती संकेतन अणु के घने उत्पादन की आवश्यकता होती है। यह अणु एंजाइम <strong>Carnitine Palmitoyltransferase-1 (CPT-1)</strong>—लंबी श्रृंखला वाले फैटी एसिड को $\beta$-ऑक्सीकरण के माध्यम से ईंधन के लिए जलाए जाने के लिए माइटोकॉन्ड्रिया में ले जाने के लिए आवश्यक महत्वपूर्ण शटल प्रणाली—के लिए एक पूर्ण, गैर-परक्राम्य रासायनिक ऑफ-स्विच के रूप में कार्य करता है। CPT-1 गतिविधि का दम घोंटने से, लीवर शारीरिक रूप से वसा जलाने से अवरुद्ध हो जाता है। साइटोप्लाज्म में फंसे, ये वसा विषाक्त लिपिड पैकेजों (सिरामाइड्स और डायसिलग्लिसरॉल) में जमा हो जाते हैं जो गंभीर हेपेटिक इंसुलिन रेजिस्टेंस, कोशिकीय सूजन (Cellular Ballooning), और अपरिवर्तनीय अंग घाव को प्रेरित करते हैं।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 मूल कारण और दुष्परिणाम</span>
+      <p>हेपेटिक DNL ओवरड्राइव और आंतों के लिपिड ठहराव का पूर्ण मूल कारण आधुनिक औद्योगिक आहार है जो पृथक फल शर्करा, हाई-फ्रक्टोज कॉर्न सिरप और निरंतर उच्च-ग्लाइसेमिक स्टार्च इनपुट से संतृप्त है, जो लीवर की नियामक सीमाओं का क्रॉनिक रूप से उल्लंघन करता है।</p>
+      <ul><li><strong>आंतों के निर्यात का घाटा:</strong> एक बार जब हेपेटोसाइट के आंतरिक वसा पूल इसकी रासायनिक निर्यात क्षमता से अधिक हो जाते हैं, तो लीवर अतिरिक्त लिपिड को वेरी लो-डेंसिटी लिपोप्रोटीन (VLDL) में बंडल करने का प्रयास करता है ताकि उन्हें रक्तप्रवाह में विस्फोट किया जा सके। VLDL का यह मजबूर अति-उत्पादन सीधे क्लासिक एथेरोजेनिक ट्रायड को चलाता है: <strong>गंभीर हाइपरट्राइग्लिसराइडिमिया</strong>, सुरक्षात्मक एचडीएल (HDL) का व्यवस्थित कम होना, और घने, अत्यधिक ऑक्सीकरण योग्य छोटे एलडीएल (LDL) कणों का निर्माण जो पूर्ण पैमाने पर हृदय अवरोधों को चलाते हैं।</li><li><strong>संरचनात्मक हेपेटिक लॉक:</strong> जैसे-जैसे इंट्राहेपेटिक लिपिड पूल पंगु CPT-1 द्वारों और निरंतर DNL उत्तेजना के कारण वापस जमा होता रहता है, लीवर स्थायी रूप से अपना लचीलापन खो देता है। अंग संरचनात्मक रूप से सूज जाता है, जिससे निवासी कुफ्फर कोशिकाएं फाइब्रोटिक कोलेजन निशानों को छोड़ने के लिए सक्रिय हो जाती हैं जो हेपेटिक मैट्रिक्स को प्रगतिशील चयापचय कठोरता में लॉक कर देती हैं, जिससे प्रणालीगत रक्त निस्पंदन और ग्लूकोज निकासी स्थायी रूप से बदल जाती है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>यह शोध इस बात का पूर्ण जैविक प्रमाण है कि जब तक आपका प्राथमिक चयापचय फिल्टर क्रॉनिक DNL ओवरड्राइव की स्थिति में फंसा हुआ है, तब तक आप प्रणालीगत दीर्घायु, उम्र-उलटना या संवहनी सुरक्षा प्राप्त नहीं कर सकते। आपका लीवर एक निष्क्रिय कचरा निपटान इकाई नहीं है; यह मानव जैव रसायन का मुख्य नियामक नियंत्रण बोर्ड है। जब आप अपने शरीर को अत्यधिक प्रसंस्कृत इनपुट से भर देते हैं, तो आप शारीरिक रूप से अपने लीवर को उन शर्करा को विषाक्त आंतरिक वसा पूलों में बदलने के लिए मजबूर करते हैं जो व्यवस्थित उसके अपने माइटोकॉन्ड्रिया का दम घोंटते हैं और उसके मूल वसा-जलने वाले द्वारों को लॉक करते हैं। वास्तविक कायाकल्प के लिए आवश्यक है कि हम इस आंतरिक चोकहोल्ड को तुरंत जारी करें। परिष्कृत स्टार्च को आक्रामक रूप से काटकर, तरल फ्रक्टोज को पूरी तरह से समाप्त करके, और केंद्रित भोजन रहित उपवास खिड़कियों को तैनात करके, हम मैलोनील-CoA को तेजी से साफ करते हैं, CPT-1 शटल लाइन को अनलॉक करते हैं, और इष्टतम मानव जीवनकाल के लिए आवश्यक प्राचीन, अत्यधिक कुशल चयापचय सफाई शक्ति को बहाल करते हैं।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>हेपेटिक कार्बन लोड को आक्रामक रूप से काटें:</strong> हाई-फ्रक्टोज कॉर्न सिरप, पृथक एगेव नेक्टर, केंद्रित वाणिज्यिक फलों के रस और परिष्कृत अनाज के आटे को पूरी तरह से समाप्त करें। इन उच्च-वेग वाले इनपुट को हटाने से KHK-C उन कच्चे माल से वंचित हो जाता है जो एसिटाइल-CoA सुनामी उत्पन्न करने के लिए आवश्यक हैं, जिससे इंट्राहेपेटिक वसा निर्माण के लिए प्राथमिक आणविक ट्रिगर तुरंत रुक जाता है।</li><li><strong>सच्चे हेपेटिक लिपिड मार्कर ट्रैक करें:</strong> अकेले मानक लीवर एंजाइम संदर्भों पर भरोसा न करें। अपने सीरम <strong>ट्राइग्लिसराइड्स (Triglycerides)</strong> (कड़ाई से <strong>90 mg/dL से नीचे</strong> का एक इष्टतम चयापचय बेसलाइन का लक्ष्य रखें) के साथ अपने <strong>ALT (Alanine Aminotransferase)</strong> की निगरानी करें, इसे कड़ाई से <strong>20 U/L से नीचे</strong> रखें। बढ़ता हुआ ट्राइग्लिसराइड नंबर एक ऐसे लीवर का प्राथमिक नैदानिक हस्ताक्षर है जो सक्रिय रूप से DNL ओवरड्राइव में है और संश्लेषित वसा को निर्यात करने के लिए संघर्ष कर रहा है।</li><li><strong>इंटरमिटेंट फास्टिंग के माध्यम से CPT-1 फैट शटल अनलॉक करें:</strong> 18 से 20 घंटे के संरचित इंटरमिटेंट फास्टिंग (Intermittent Fasting) को लागू करें। भोजन न करने की खिड़की को बढ़ाने से परिसंचारी इंसुलिन पूर्ण बेसलाइन तक गिर जाता है, जो तुरंत मैलोनील-CoA स्तरों को दबा देता है। इस निरोधात्मक संकेत से वंचित होकर, CPT-1 शटल लाइन वापस चालू हो जाती है, जिससे लीवर $\beta$-ऑक्सीकरण के माध्यम से अपने विषाक्त आंतरिक वसा पूलों को तेजी से जलाने के लिए मजबूर होता है।</li><li><strong>निर्यात गतिकी को तेज करने के लिए एल-कार्निटाइन और कोलीन तैनात करें:</strong> pasture-raised अंडे की जर्दी और घास खाने वाले जानवरों के लीवर का नियमित सेवन करके <strong>कोलीन (Choline)</strong> और <strong>एल-कार्निटाइन</strong> के अत्यधिक जैव-उपलब्ध आहार स्रोतों को शामिल करें। कोलीन फॉस्फेटिडिलकोलीन को संश्लेषित करने के लिए आवश्यक गैर-परक्राम्य संरचनात्मक निर्माण खंड है—लीवर को अंग से सुरक्षित, संरचनात्मक निर्यात के लिए आंतरिक वसा को VLDL में सुरक्षित रूप से पैकेज करने के लिए इसी सटीक रासायनिक आवरण की आवश्यकता होती है।</li><li><strong>लक्षित Nrf2 एक्टिवेटर्स के साथ हेपेटिक माइटोकॉन्ड्रिया की रक्षा करें:</strong> जैविक ब्रोकोली स्प्राउट्स से प्राकृतिक ग्लूकोसाइनोलेट्स, विशेष रूप से <strong>सल्फोराफेन (Sulforaphane)</strong> का सेवन करें, जिसे <strong>अल्फा-लिपोइक एसिड (ALA)</strong> के साथ जोड़ा गया हो। ये विशिष्ट यौगिक लीवर के आंतरिक Nrf2 एंटीऑक्सीडेंट मार्ग को बलपूर्वक अप-रेगुलेट करते हैं, जिससे चीनी चयापचय के दौरान उत्पन्न माइटोकॉन्ड्रियल सुपरऑक्साइड मुक्त कण सीधे बेअसर हो जाते हैं, जिससे हेपेटिक वास्तुकला ऊतक घाव को चलाने वाले ऑक्सीडेटिव तनाव से सुरक्षित रहती है।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Enzymatic Kinetics of Hepatic De Novo Lipogenesis: How Fructose Chokes Out Mitochondrial Beta-Oxidation and CPT-1 Function</div>
+        <div class="evidence-meta">Samuel VT, Shulman GI, Petersen MC, et al · <em>Hepatology</em> · 2026 · PMID 39824611</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/39824611/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 4 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 4 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠంం 4: ఫ్యాటీ యాసిడ్ విశ్లేషణ – గుండె జబ్బులకు ఏ కొవ్వు నిజంగా కారణం?</h1>
+    <p class="lesson-meta">Chowdhury R, Warnakula S, Kunutsor S, et al · PMID 24723079</p>
+  </header>
+
+  <blockquote class="key-quote">పాలీఅన్‌శాచురేటెడ్ ఫ్యాటీ యాసిడ్లను (Polyunsaturated fatty acids) ఎక్కువగా తీసుకోవాలని మరియు మొత్తం సంతృప్త కొవ్వులను (Saturated fats) తక్కువగా తీసుకోవాలని సిఫార్సు చేసే గుండె జబ్బుల మార్గదర్శకాలకు ప్రస్తుత శాస్త్రీయ ఆధారాలు స్పష్టమైన మద్దతు ఇవ్వడం లేదు. సేకరించిన కోహోర్ట్ డేటాలో సంతృప్త కొవ్వుకు మరియు కోరోనరీ ప్రమాదానికి మధ్య ఎటువంటి ముఖ్యమైన関係 కనిపించలేదు. గుండె జబ్బులకు ప్రధాన కారణం అని నిరంతరం రుజువైన కొవ్వు రకం కేవలం పారిశ్రామికంగా తయారు చేయబడిన ట్రాన్స్ కొవ్వులు (Trans fats) మాత్రమే.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• పాఠంం 4: ఫ్యాటీ యాసిడ్ విశ్లేషణ – గుండె జబ్బులకు ఏ కొవ్వు నిజంగా కారణం?</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>1977 నాటి పాత ఆహార సలహా ప్రజలను అన్ని రకాల కొవ్వుల పట్ల భయపడమని స్పష్టంగా ఆదేశించింది. దశాబ్దాలుగా, ప్రధాన స్రవంతి కార్డియోవాస్కులర్ మార్గదర్శకాలు పాలీఅన్‌శాచురేటెడ్ ఫ్యాటీ యాసిడ్ల వినియోగాన్ని తీవ్రంగా ప్రోత్సహించాయి, అదే సమయంలో మొత్తం సంతృప్త కొవ్వుల వినియోగాన్ని తగ్గించడం తప్పనిసరి చేశాయి. భారీ ఎత్తున కోహోర్ట్ డేటా సేకరించబడిన తర్వాత కూడా, పోషకాహార శాస్త్రంలో ఒక ప్రాథమిక ప్రశ్న మిగిలిపోయింది: ఆహారంలో ఉండే వివిధ రకాల కొవ్వులలో—సంతృప్త, మోనోఅన్‌శాచురేటెడ్, పాలీఅన్‌శాచురేటెడ్ మరియు ట్రాన్స్ కొవ్వులలో—ఏ నిర్దిష్ట కొవ్వులు నిజంగా కోరోనరీ హార్ట్ డిసీజ్ ప్రమాదాన్ని పెంచుతాయి?</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2014లో, కేంబ్రిడ్జ్ విశ్వవిద్యాలయం (University of Cambridge) నాయకత్వంలోని ఒక బహుళ-సంస్థ పరిశోధనా బృందం వైద్య చరిత్రలోనే అతిపెద్ద ఉమ్మడి విశ్లేషణలలో ఒకటిగా నిలిచిన పరిశోధనతో ఈ ప్రశ్నకు సమాధానం ఇచ్చింది. ప్రతిష్టాత్మక జర్నల్ <em>Annals of Internal Medicine</em> లో ప్రచురితమైన ఈ సిస్టమాటిక్ రివ్యూ మరియు మెటా-అనాలిసిస్‌లో 6,0,000 కంటే ఎక్కువ మంది పెద్దలను చేర్చారు.</p>
+      <p>పరిశోధకులు మూడు వేర్వేరు డేటా విభాగాలను జాగ్రత్తగా పరిశీలించారు: ఆహారంలో కొవ్వు తీసుకోవడం మరియు తర్వాత వచ్చే గుండె జబ్బుల సంఘటనలపై నిఘా ఉంచిన 32 ప్రొస్పెక్టివ్ అబ్జర్వేషనల్ కోహోర్ట్‌లు (Prospective Observational Cohorts), ఫ్యాటీ యాసిడ్ సప్లిమెంటేషన్ (ఒమేగా-3, ఒమేగా-6 మొదలైనవి) యొక్క 27 రాండమైజ్డ్ కంట్రోల్డ్ ట్రయల్స్, మరియు రక్తం మరియు కణజాలాలలో (Tissues) నేరుగా ఫ్యాటీ-యాసిడ్ బయోమార్కర్లను కొలిచిన 17 క్లినికల్ అధ్యయనాలు. సేకరించిన మొత్తం కోహోర్ట్ డేటా ఒక సరళమైన నిజాన్ని వెల్లడించింది: మొత్తం సంతృప్త కొవ్వు తీసుకోవడానికి మరియు కోరోనరీ హార్ట్ డిసీజ్ ప్రమాదానికి మధ్య ఎటువంటి ముఖ్యమైన సంబంధం లేదు. దీనికి భిన్నంగా, గుండె జబ్బుల మరణాల రేటును పెంచే ప్రధాన కారకంగా నిరంతరం నిలిచిన కొవ్వు రకం పారిశ్రామికంగా తయారు చేయబడిన ట్రాన్స్ కొవ్వులు (Trans Fats) మాత్రమే.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>సহజమైన ఆహార కొవ్వులకు భిన్నంగా, ట్రాన్స్ కొవ్వు అనేది ప్రకృతిలో లభించే పూర్తి ఆహార పదార్ధం (Whole Food) కాదు; ఇది 20వ శతాబ్దం ప్రారంభంలో చౌకైన వృక్షసంబంధిత నూనెలను గడ్డకట్టించడానికి మరియు ప్యాక్ చేసిన ఆహార పదార్థాల షెల్ఫ్ లైఫ్ (నిల్వ కాలం) పెంచడానికి అభివృద్ధి చేయబడిన ఒక పారిశ్రామిక హైడ్రోజనీకరణ (Hydrogenation) ప్రక్రియ యొక్క సింథటిక్ ఉత్పత్తి. ఈ అణువులు (Molecules) సాంప్రదాయ వంటకాలలో లభించే ఏ పదార్ధంతోనూ నిర్మాణపరంగా అస్సలు పోలి ఉండవు. మానవ శరీరంలో, ట్రాన్స్ కొవ్వులు క్రమపద్ధతిలో కణ త్వచాలలో (Cell Membranes) చేరిపోతాయి, అక్కడ అవి సాధారణ కణ త్వచాల విధులను తీవ్రంగా దెబ్బతీస్తాయి.</p>
+      <p>ముఖ్యంగా, ట్రాన్స్ కొవ్వులు చిన్న దట్టమైన (Small, Dense) LDL కొలెస్ట్రాల్ కణాలను పెంచుతాయి (ఇవి ధమనులలో ప్లాక్ ఏర్పడటానికి కారణంమయ్యే నిర్దిష్ట ఉపవర్గం), రక్షణ ఇచ్చే HDL కొలెస్ట్రాల్‌ను తగ్గిస్తాయి, సిస్టమిక్ ఇన్‌ఫ్లమేషన్ (శరీరంలో వాపు) మార్కర్లను పెంచుతాయి మరియు రక్తనాళాల ఎండోథెలియల్ పొర పనితీరును తీవ్రంగా ప్రభావితం చేస్తాయి. దీనికి భిన్నంగా, సంతృప్త కొవ్వులు శరీరం అంతటా కణ త్వచాల యొక్క ముఖ్యమైన భాగాలు, శరీరం స్వయంగా సహజంగా తయారు చేసుకుంటుంది మరియు ఇవి ట్రాన్స్ కొవ్వుల కంటే పూర్తిగా భిన్నంగా ప్రవర్తిస్తాయి. ఈ స్పష్టమైన ఆధారం తర్వాత, ఆహార తయారీ నుండి పారిశ్రామిక ట్రాన్స్ కొవ్వులను పరిమితం చేయడానికి లేదా పూర్తిగా తొలగించడానికి అనేక దేశాలు (డెన్మార్క్, యుఎస్ ఎఫ్‌డిఎ మరియు భారతదేశపు FSSAI తో సహా) కఠినమైన నిబంధనలను అమలు చేశాయి—ఇది ఎవిడెన్స్-బేస్డ్ (ఆధారిత) ఆధునిక ప్రజారోగ్య విధానానికి ఒక స్వర్ణ-ప్రమాణ ఉదాహరణ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు సత్యం</span>
+      <p>సహజమైన కొవ్వుల పట్ల ప్రజలలో చాలా కాలంగా ఉన్న భయం మెటబాలిక్ వ్యాధుల అసలు మూల కారణం నుండి దృష్టిని మరల్చింది: అదే విపరీతమైన రిఫైన్డ్ కార్బోహైడ్రేట్లు. కార్బోహైడ్రేట్ల అధిక వినియోగమే—సహజ ఆహార కొవ్వు కాదు—నిశ్శబ్దంగా సిస్టమిక్ ఇన్‌ఫ్లమేషన్‌ను పెంచుతుంది, కొలెస్ట్రాల్ ప్రొఫైల్‌ను పాడు చేస్తుంది మరియు ప్రపంచవ్యాప్త ఊబకాయం మహమ్మారిని ప్రోత్సహిస్తుంది. శరీరానికి ప్రాథమికంగా కావలసింది నిజమైన ఆహారం మరియు సాంప్రదాయ స్థిరమైన కొవ్వుల నుండి లభించే లోతైన పోషకాహారం మరియు నిర్మాణ బలం, అంతే కానీ రిఫైన్డ్ కార్బోహైడ్రేట్లు మరియు దాని వల్ల వచ్చే అదనపు గ్లూకోజ్ యొక్క రోజువారీ ప్రవాహం కాదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>పారిశ్రామిక ట్రాన్స్ కొవ్వులను పూర్తిగా నిలిపివేయండి:</strong> ఆహార లేబుళ్లను జాగ్రత్తగా పరిశీలించండి armamentarium మరియు "పాక్షికంగా హైడ్రోజనీకరించిన నూనెలు" (Partially Hydrogenated Oils) అని ఉన్న పదార్థాలకు దూరంగా ఉండటం ద్వారా పారిశ్రామిక ట్రాన్స్ కొవ్వులను పూర్తిగా నిలిపివేయండి. భారతదేశంలో "వనస్పతి" లేదా "వనస్పతి నెయ్యి", హార్డ్ మార్గరిన్, కమర్షియల్ బేకరీ ఉత్పత్తులు, డీప్-ఫ్రైడ్ ఫాస్ట్ ఫుడ్స్ మరియు విపరీతంగా ప్రాసెస్ చేసిన ప్యాక్డ్ స్నాక్స్ నుండి పూర్తిగా దూరంగా ఉండండి.</li><li><strong>కోల్డ్-ప్రెస్డ్ సాంప్రదాయ కొవ్వులకే ప్రాధాన్యత ఇవ్వండి:</strong> మీ ప్రాంతీయ వంట సంప్రదాయం ఆధారంగా స్వచ్ఛమైన ఆవు నెయ్యి, సహజమైన వెన్న, మరియు కోల్డ్-ప్రెస్డ్ కొబ్బరి నూనె, ఆవ నూనె లేదా నువ్వుల నూనె వంటి సాంప్రదాయ, రిఫైన్ చేయని కొవ్వులను మీ రోజువారీ ఎంపికగా చేసుకోండి.</li><li><strong>పారిశ్రామిక సీడ్ రిఫైనింగ్‌కు దూరంగా ఉండండి:</strong> ఇక్కడ ముఖ్యమైన పదం "కోల్డ్-ప్రెస్డ్" (గానుగ నూనె); నూనె గింజల నుండి విపరీతంగా ప్రాసెస్ చేయబడిన, వాసన లేనివిగా (Deodorized) చేసిన, బ్లీచ్ చేయబడిన మరియు పదే పదే అధిక వేడితో శుద్ధి చేయబడిన పారిశ్రామిక నూనెలు గుండె ఆరోగ్యానికి ప్రమాదకరమైనవి, సాంప్రదాయ పూర్తి కొవ్వులు కావు.</li><li><strong>హోల్-ఫుడ్ ఫ్యాట్స్‌ను చేర్చండి:</strong> మీ పోషకాహారంలో భాగంగా సహజ కొవ్వులు సమృద్ధిగా ఉండే పూర్తి-ఆహార వనరులను—అంటే గుడ్లు, పచ్చి నట్స్, విత్తనాలు, ఫ్యాటీ ఫిష్, అవకాడో మరియు సహజ డైరీ ఉత్పత్తులను తీసుకోండి.</li><li><strong>క్లినికల్ పర్యవేక్షణ నిర్ధారించుకోండి:</strong> వ్యక్తిగత కార్డియోవాస్కులర్, లిపిడ్ లేదా మెటబాలిక్ సమస్యల కోసం, మీ బ్లడ్ బయోమార్కర్లు, సంప్రదాయ చరిత్ర మరియు వ్యక్తిగత క్లినికల్ బేస్‌లైన్‌ను అంచనా వేయడానికి ఎల్లప్పుడూ ఒక అర్హత గల వైద్యునితో కలిసి పని చేయండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Association of Dietary, Circulating, and Supplement Fatty Acids With Coronary Risk: A Systematic Review and Meta-analysis</div>
+        <div class="evidence-meta">Chowdhury R, Warnakula S, Kunutsor S, et al · PMID 24723079</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/24723079/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

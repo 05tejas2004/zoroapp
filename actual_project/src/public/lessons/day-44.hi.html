@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 44 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 44 · Heal From The Root</div>
+    <h1 class="lesson-title">दीर्घकालिक हृदय-विफलता में CoQ10 की पूरक खुराक ने प्रमुख प्रतिकूल हृदय-रक्तवाहिनी घटनाओं को घटाया (Mortensen 2014 Q-SYMBIO)</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">Coenzyme Q10 (CoQ10, ubiquinone) — mitochondrial ऊर्जा उत्पादन के लिए अत्यावश्यक। हृदय — किसी भी अंग की सबसे अधिक ऊर्जा मांग के साथ — शरीर में सबसे अधिक CoQ10 सघनता रखता है। हृदय वैफल्य मरीज़ों में अक्सर CoQ10 कम होता है। क्या supplementation सच में कठोर नैदानिक परिणामों — अस्पताल प्रवेश, मृत्यु — को कम कर सकती है? बहु-राष्ट्रीय Q-SYMBIO trial ने उत्तर दिया।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• दीर्घकालिक हृदय-विफलता में CoQ10 की पूरक खुराक ने प्रमुख प्रतिकूल हृदय-रक्तवाहिनी घटनाओं को घटाया (Mortensen 2014 Q-SYMBIO)</span>
+      
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• Mortensen ने Q-SYMBIO trial में क्या दिखाया</span>
+      <p>अनेक हृदय-रक्तवाहिनी और चयापचय पूरकों को बिना समर्थक प्रमाण के बढ़ा-चढ़ाकर प्रचारित किया गया है। पर कुछ के पीछे कठोर यादृच्छिक-नियंत्रित-परीक्षण के प्रमाण हैं — ख़ासकर तब, जब उन्हें अच्छी तरह समझी गई क्रियाविधियों वाली विशिष्ट नैदानिक स्थितियों पर लक्षित किया जाए।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• CoQ10 हृदय मांसपेशी ऊर्जा उत्पादन में कैसे मदद करता है</span>
+      <p>Q-SYMBIO ने 420 दीर्घकालिक हृदय-विफलता (NYHA class III-IV) के रोगियों को — जो पहले से ही सर्वोत्तम चिकित्सकीय उपचार (ACE inhibitors, beta-blockers, diuretics) पर थे — CoQ10 300 mg/दिन या placebo पर 2 साल के लिए यादृच्छिक रूप से बाँटा। CoQ10 समूह में प्रमुख प्रतिकूल हृदय-रक्तवाहिनी घटनाएँ काफ़ी कम रहीं, सर्व-कारण मृत्यु-दर कम रही, हृदय-रक्तवाहिनी मृत्यु-दर कम रही, और NYHA क्रियात्मक श्रेणी बेहतर हुई। क्रियाविधि — electron transport chain के ज़रिए mitochondrial ATP बनाने के लिए CoQ10 अनिवार्य है; किसी भी अंग की तुलना में हृदय में सबसे अधिक mitochondrial घनत्व होता है; हृदय-विफलता के रोगियों में CoQ10 की कमी होती है; statins उसी जैव-संश्लेषण मार्ग को रोककर CoQ10 को और घटा देती हैं जिससे cholesterol बनता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• हृदय वैफल्य, statin लेने वाले — CoQ10 क्यों विचार करें</span>
+      <p>हृदय-विफलता के लिए जिन पूरकों के बेहतर प्रमाण हैं, CoQ10 उनमें से एक है — पर यह एक सहायक है, निर्धारित हृदय-विफलता देखभाल का विकल्प नहीं। ACE inhibitors, beta-blockers, MRAs, SGLT-2 inhibitors, diuretics बुनियादी ही बने रहते हैं। warfarin पर चल रहे रोगियों में CoQ10 अंतःक्रिया कर सकता है (vitamin K से संरचनात्मक समानता के कारण)। statins पर मांसपेशियों की शिकायत वाले रोगियों के लिए कभी-कभी CoQ10 की पूरक खुराक सुझाई जाती है — दवा लिखने वाले चिकित्सक से चर्चा कीजिए।</p>
+      <ul><li>निदान हो चुकी हृदय-विफलता के लिए, अपने हृदय-रोग विशेषज्ञ (cardiologist) के साथ काम कीजिए। CoQ10 पर सहायक के रूप में चर्चा की जा सकती है — निर्धारित दवाओं के विकल्प के रूप में कभी नहीं।</li><li>warfarin या अन्य anticoagulants पर चल रहे रोगी, दवा लिखने वाले चिकित्सक से चर्चा किए बिना CoQ10 शुरू न कीजिए। खुराक में फेरबदल की ज़रूरत पड़ सकती है। दवा अपने-आप कभी बंद न कीजिए।</li><li>गुणवत्ता मायने रखती है — CoQ10 वसा में घुलनशील है; इसे वसा-युक्त भोजन के साथ लीजिए। सामान्य अनुसंधान-खुराकें ubiquinone की दिन में तीन बार 100 mg, या ubiquinol की 100-200 mg/दिन हैं। रुचि हो तो Mortensen 2014 Q-SYMBIO परीक्षण को JACC: Heart Failure में पढ़िए।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• यह शोध-पत्र पढ़ें</span>
+      <ul><li><strong>Open in PubMed:</strong> https://pubmed.ncbi.nlm.nih.gov/25282031/</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

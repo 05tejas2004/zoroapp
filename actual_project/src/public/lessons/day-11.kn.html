@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 11 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 11 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 11: ಪ್ಯೂರ್ (PURE) ಅಧ್ಯಯನ – ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಸೇವನೆ ಹೆಚ್ಚಿನ ಮರಣ ಪ್ರಮಾಣಕ್ಕೆ ಕಾರಣ, ಕೊಬ್ಬುಗಳು ಕಡಿಮೆ ಮರಣ ಪ್ರಮಾಣಕ್ಕೆ ಕಾರಣ</h1>
+    <p class="lesson-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · PMID 28864332</p>
+  </header>
+
+  <blockquote class="key-quote">ಅರ್ಧ ಶತಮಾನದವರೆಗೆ, ಜಾಗತಿಕ ಆಹಾರ ಮಾರ್ಗಸೂಚಿಗಳು ದೀರ್ಘಕಾಲದ ಕಾಯಿಲೆಗಳನ್ನು ತಡೆಗಟ್ಟಲು ಕೊಬ್ಬನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಹೆಚ್ಚಿಸಲು ಶಿಫಾರಸು ಮಾಡಿದ್ದವು. ಐದು ಖಂಡಗಳಲ್ಲಿ 1,35,000 ಕ್ಕೂ ಹೆಚ್ಚು ವ್ಯಕ್ತಿಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿದ ಮ್ಯಾಸಿವ್ ಪ್ರೊಸ್ಪೆಕ್ಟಿವ್ ಕೋಹೋರ್ಟ್ ಆದ ಪ್ಯೂರ್ (PURE) ಅಧ್ಯಯನವು ಈ ಹಳೆಯ ನಂಬಿಕೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತಲೆಕೆಳಗಾಗಿಸಿತು. 2017 ರಲ್ಲಿ <em>The Lancet</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಈ ಅಧ್ಯಯನವು, ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಸೇವನೆಯು (ಒಟ್ಟು ಶಕ್ತಿಯ 60% ಕ್ಕಿಂತ ಹೆಚ್ಚು) ಒಟ್ಟು ಮರಣದ ಹೆಚ್ಚಿದ ಅಪಾಯದೊಂದಿಗೆ ಗಮನಾರ್ಹವಾಗಿ ಸಂಬಂಧಿಸಿದೆ ಎಂದು ಬಹಿರಂಗಪಡಿಸಿತು. ಇದಕ್ಕೆ ವಿರುದ್ಧವಾಗಿ, ಒಟ್ಟು ಕೊಬ್ಬು ಮತ್ತು ವೈಯಕ್ತಿಕ ಪ್ರಕಾರದ ಕೊಬ್ಬಿನ ಹೆಚ್ಚಿನ ಸೇವನೆಯು ಕಡಿಮೆ ಒಟ್ಟು ಮರಣದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿತ್ತು. ಆಹಾರದ ಕೊಬ್ಬಿನ ವಿರುದ್ಧದ ಜಾಗತಿಕ ಅಭಿಯಾನವು ಯಾವುದೇ ಪ್ರಾಯೋಗಿಕ ಆಧಾರವನ್ನು ಹೊಂದಿರಲಿಲ್ಲ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ದೀರ್ಘಕಾಲದ ಕಾಯಿಲೆಗಳಿಲ್ಲದ ಸುದೀರ್ಘ ಜೀವನವನ್ನು ನಡೆಸಲು, ಸಾರ್ವಜನಿಕರು ಕಡಿಮೆ ಕೊಬ್ಬು ಮತ್ತು ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಇರುವ ಆಹಾರ ಪದ್ಧತಿಯನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಬೇಕು ಎಂದು ವ್ಯವಸ್ಥಿತವಾಗಿ ಹೇಳಲಾಗಿತ್ತು. ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬನ್ನು ಮರಣ ಮತ್ತು ಹೃದಯ ಸಂಬಂಧಿ ಕಾಯಿಲೆಗಳಿಗೆ ಪ್ರಾಥಮಿಕ ಕಾರಣವೆಂದು ಬಿಂಬಿಸಲಾಯಿತು. ಇದರ ಪರಿಣಾಮವಾಗಿ ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬುಗಳ ಬದಲಿಗೆ ರಿಫೈನ್ಡ್ ಧಾನ್ಯಗಳು, ಕೈಗಾರಿಕಾ ಪಿಷ್ಟಗಳು ಮತ್ತು ಅತಿಯಾಗಿ ಸಂಸ್ಕರಿಸಿದ "ಲೋ-ಫ್ಯಾಟ್" (Low-fat) ಉತ್ಪನ್ನಗಳು ಮಾರುಕಟ್ಟೆಗೆ ಲಗ್ಗೆ ಇಟ್ಟವು. ಒಟ್ಟು ಕೊಬ್ಬಿನ ಬಳಕೆಯನ್ನು ಸೀಮಿತಗೊಳಿಸಲಾಯಿತು, ಆದರೆ ವಿಪರೀತ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಸೇವನೆಯಿಂದ ದೇಹಕ್ಕೆ ಆಗುವ ವ್ಯವಸ್ಥಿತ ಹಾನಿಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿರ್ಲಕ್ಷಿಸಲಾಯಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2017 ರಲ್ಲಿ, ಡಾ. ಮಹಶೀದ್ ದೇಹಘನ್, ಡಾ. ಆಂಡ್ರೂ ಮೆಂಟೆ, ಡಾ. ಸಲೀಂ ಯೂಸುಫ್ ಮತ್ತು ಪ್ಯೂರ್ (Prospective Urban Rural Epidemiology) ಅಧ್ಯಯನದ ಸಂಶೋಧಕರು <em>The Lancet</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಒಂದು ಐತಿಹಾಸಿಕ ಪ್ರೊಸ್ಪೆಕ್ಟಿವ್ ಕೋಹೋರ್ಟ್ ಅಧ್ಯಯನವನ್ನು ಪ್ರಕಟಿಸಿದರು. ಕೇವಲ ಶ್ರೀಮಂತ ಪಾಶ್ಚಿಮಾತ್ಯ ದೇಶಗಳಿಗೆ ಸೀಮಿತವಾಗಿದ್ದ ಹಿಂದಿನ ಅಧ್ಯಯನಗಳಿಗಿಂತ ಭಿನ್ನವಾಗಿ, ಪ್ಯೂರ್ ಅಧ್ಯಯನವು ಐದು ಖಂಡಗಳ 18 ದೇಶಗಳಿಗೆ ಸೇರಿದ 35-70 ವರ್ಷ ವಯಸ್ಸಿನ 1,35,335 ವ್ಯಕ್ತಿಗಳ ಮೇಲೆ ಸರಾಸರಿ 7.4 ವರ್ಷಗಳ ಕಾಲ ನಿಗಾ ಇಟ್ಟಿತ್ತು (ಇದರಲ್ಲಿ ಗರಿಷ್ಠ, ಮಧ್ಯಮ ಮತ್ತು ಕನಿಷ್ಠ ಆದಾಯದ ಪ್ರದೇಶಗಳು ಸೇರಿದ್ದವು).</p>
+      <p>ಈ ಎಪಿಡೆಮಿಯೋಲಾಜಿಕಲ್ ಡೇಟಾವು ದಶಕಗಳ ಹಳೆಯ ಪೌಷ್ಟಿಕಾಂಶದ ಸಿದ್ಧಾಂತಗಳನ್ನು ಧ್ವಂಸಗೊಳಿಸಿತು. ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಅತ್ಯಧಿಕವಾಗಿ ಸೇವಿಸುವ ಮೊದಲ 20% (Highest quintile) ವ್ಯಕ್ತಿಗಳಲ್ಲಿ, ಕನಿಷ್ಠ ಸೇವಿಸುವವರಿಗಿಂತ <strong>ಒಟ್ಟು ಮರಣದ ಅಪಾಯವು 28% ಹೆಚ್ಚಾಗಿತ್ತು</strong>. ಇದಕ್ಕೆ ಸಂಪೂರ್ಣವಾಗಿ ಭಿನ್ನವಾಗಿ, ಅತ್ಯಧಿಕ ಪ್ರಮಾಣದಲ್ಲಿ ಕೊಬ್ಬಿನ ಪದಾರ್ಥಗಳನ್ನು ಸೇವಿಸುವವರಲ್ಲಿ <strong>ಒಟ್ಟು ಮರಣದ ಅಪಾಯವು 23% ಕಡಿಮೆ</strong> ಇರುವುದು ಕಂಡುಬಂದಿತು.</p>
+      <p>ಅದಲ್ಲದೆ, ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು (Saturated fat), ಮೋನೊಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ಮತ್ತು ಪಾಲಿಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ಸೇರಿದಂತೆ ಎಲ್ಲಾ ರೀತಿಯ ಕೊಬ್ಬುಗಳನ್ನು ಹೆಚ್ಚಾಗಿ ಸೇವಿಸುವುದು ಕಡಿಮೆ ಮರಣದ ಅಪಾಯದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿತ್ತು. ಪ್ರಮುಖವಾಗಿ, ಹೆಚ್ಚಿನ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ಸೇವನೆಯು ಹೃದಯ ಸಂಬಂಧಿ ಕಾಯಿಲೆಗಳ ಅಪಾಯವನ್ನು ಹೆಚ್ಚಿಸದಿರTarget, ಅದು <strong>ಸ್ಟ್ರೋಕ್ (ಪಕ್ಷವಾತ) ಅಪಾಯವನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ</strong> ಎಂದು ಸಾಬೀತಾಯಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಇದರ ಜೈವಿಕ ಪ್ರಕ್ರಿಯೆ (The Mechanism)</span>
+      <p>PURE ಅಧ್ಯಯನದ ಸಂಶೋಧನೆಗಳ ಹಿಂದಿನ ಶಾರೀರಿಕ ವಿವರಣೆಯು ದೀರ್ಘಕಾಲದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ಅತಿಯಾದ ಬಳಕೆ ವರ್ಸಸ್ ಕೊಬ್ಬಿನ ಚಯಾಪಚಯದ (Fat metabolism) ವ್ಯವಸ್ಥಿತ ಪರಿಣಾಮಗಳ ಮೇಲೆ ಆಧಾರಿತವಾಗಿದೆ:</p>
+      <ul><li><strong>ಗ್ಲೂಕೋಸ್-ಇನ್ಸುಲಿನ್ ವಿಪರೀತ ಹರಿವು:</strong> ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಆಹಾರಗಳು, ಪ್ರಮುಖವಾಗಿ ರಿಫೈನ್ಡ್ ಧಾನ್ಯಗಳು, ಮೈದಾ ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ಸಕ್ಕರೆಗಳು, ರಕ್ತದ ಗ್ಲೂಕೋಸ್ ಮತ್ತು ಇನ್ಸುಲಿನ್ ಮಟ್ಟವನ್ನು ನಿರಂತರವಾಗಿ ಹೆಚ್ಚಿಸುತ್ತವೆ. ಈ ದೀರ್ಘಕಾಲದ ಹೈಪರ್ಇನ್ಸುಲಿನೆಮಿಯಾ (Insulin excess) ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್, ವಿಸರಲ್ ಕೊಬ್ಬು (ಪೊಟ್ಟೆಯ ಕೊಬ್ಬು) ಸಂಗ್ರಹವಾಗುವುದು ಮತ್ತು ಮೆಟಬಾಲಿಕ್ ಸಿಂಡ್ರೋಮ್‌ಗೆ ಮೂಲಕಾರಣವಾಗಿದೆ.</li><li><strong>ಹೆಪಾಟಿಕ್ ಲಿಪೊಜೆನೆಸಿಸ್ ಓವರ್‌ಡ್ರೈವ್:</strong> ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ಸೇವನೆಯು ತಕ್ಷಣದ ಶಕ್ತಿ ಮತ್ತು ಗ್ಲೈಕೋಜನ್ ಸಂಗ್ರಹಣಾ ಸಾಮರ್ಥ್ಯವನ್ನು ಮೀರಿದಾಗ, ಯಕೃತ್ತು ಆ ಹೆಚ್ಚುವರಿ ಗ್ಲೂಕೋಸ್ ಅನ್ನು <em>ಡಿ ನೋವೊ ಲಿಪೊಜೆನೆಸಿಸ್</em> (DNL) ಮೂಲಕ ಪಾಲ್ಮಿಟಿಕ್ ಆಸಿಡ್ (ಒಂದು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು) ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ. ವಿಚಿತ್ರವೆಂದರೆ, ಕಡಿಮೆ ಕೊಬ್ಬು ಮತ್ತು ಹೆಚ್ಚಿನ ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಇರುವ ಆಹಾರವನ್ನು ಸೇವಿಸುವುದರಿಂದ ದೇಹವು ತನ್ನದೇ ಆದ ಆಂತರಿಕ ಕೊಬ್ಬನ್ನು ತಯಾರಿಸಲು ಬಲವಂತಪಡಿಸಲ್ಪಡುತ್ತದೆ, ಇದರಿಂದಾಗಿ ರಕ್ತದಲ್ಲಿ ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳು ಹೆಚ್ಚುತ್ತವೆ ಮತ್ತು ರಕ್ಷಣಾತ್ಮಕ HDL ಕಡಿಮೆಯಾಗುತ್ತದೆ.</li><li><strong>ಪೌಷ್ಟಿಕಾಂಶದ ಸಾಂದ್ರತೆ ಮತ್ತು ಜೀವಕೋಶಗಳ ಸಮಗ್ರತೆ:</strong> ನೈಸರ್ಗಿಕ ಆಹಾರದ ಕೊಬ್ಬುಗಳು ಕೊಬ್ಬಿನಲ್ಲಿ ಕರಗುವ ವಿಟಮಿನ್‌ಗಳ (A, D, E, K) ಹೀರಿಕೊಳ್ಳುವಿಕೆಗೆ ಅತ್ಯಗತ್ಯ ಮತ್ತು ಅವು ಎಲ್ಲಾ ಜೀವಕೋಶದ ಪೊರೆಗಳ (Cell Membranes) ರಚನೆಗೆ ಪ್ರಮುಖ ಘಟಕಗಳಾಗಿವೆ. ಪೌಷ್ಟಿಕಾಂಶರಹಿತ ರಿಫೈನ್ಡ್ ಪಿಷ್ಟ ಪದಾರ್ಥಗಳಿಗಾಗಿ ಕೊಬ್ಬನ್ನು ದೂರವಿಡುವುದರಿಂದ ಜೀವಕೋಶಗಳು ಅಗತ್ಯ ರಚನಾತ್ಮಕ ಸಾಮಗ್ರಿಗಳನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತವೆ, ಇದು ದೇಹದಾದ್ಯಂತ ಉರಿಯೂತವನ್ನು (Inflammation) ಮತ್ತು ಜೀವಕೋಶಗಳ ಕ್ಷೀಣತೆಯನ್ನು ಉತ್ತೇಜಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ成 ಸಂದೇಶ</span>
+      <p>PURE ಅಧ್ಯಯನವು ಆಧುನಿಕ ವೈದ್ಯಕೀಯ ಕ್ಷೇತ್ರಕ್ಕೆ ಒಂದು ಅಭೂತಪೂರ್ವ ಜಾಗತಿಕ ಕನುವಿಪ್ಪನ್ನು ನೀಡಿತು. ಸಾಂಪ್ರದಾಯಿಕ ಲೋ-ಫ್ಯಾಟ್, ಹೈ-کارಬೋಹೈಡ್ರೇಟ್ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಜನಸಂಖ್ಯೆಯ ಮಟ್ಟದಲ್ಲಿ ಮೆಟಬಾಲಿಕ್ ಆಗಿ ಎಷ್ಟು ಅಪಾಯಕಾರಿ ಎಂಬುದನ್ನು ಇದು ನಿರೂಪಿಸಿತು. ನಿಜವಾದ ಆರೋಗ್ಯ ಸುಧಾರಣೆಗಾಗಿ "ಕೊಬ್ಬುಗಳು ಕೆಟ್ಟದ್ದು" ಎಂಬ ಅತಿಯಾದ ಸರಳೀಕೃತ ಪ್ರಚಾರದಿಂದ ಮುಂದೆ ಹೋಗಬೇಕು, ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಮಿತಿಗೊಳಿಸಬೇಕು ಮತ್ತು ಪೌಷ್ಟಿಕಾಂಶ ಸಮೃದ್ಧವಾಗಿರುವ ಸಾಂಪ್ರದಾಯಿಕ ಇಡೀ-ಆಹಾರದ ಕೊಬ್ಬುಗಳನ್ನು ದೈನಂದಿನ ಆಹಾರ ಪದ್ಧತಿಯಲ್ಲಿ ಮರಳಿ ಸ್ವಾಗತಿಸಬೇಕು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ಬಳಕೆಯನ್ನು ಮಿತಿಗೊಳಿಸಿ:</strong> ನಿಮ್ಮ ಆಹಾರವನ್ನು ರಿಫೈನ್ಡ್ ಪಿಷ್ಟಗಳು, ಬಿಳಿ ಅನ್ನ, ಮೈದಾ ಮತ್ತು ಸಕ್ಕರೆಯ ಮೇಲಿನ ಅತಿಯಾದ ಅವಲಂಬನೆಯಿಂದ ದೂರವಿಡಿ, ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ನಿಮ್ಮ ದೈನಂದಿನ ಒಟ್ಟು ಶಕ್ತಿಯ ಮೇಲೆ ಆಧಿಪತ್ಯ ಸ್ಥಾಪಿಸದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.</li><li><strong>ನೈಸರ್ಗಿಕ ಇಡೀ-ಆಹಾರದ ಕೊಬ್ಬುಗಳನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಿ:</strong> ಶಕ್ತಿ ಮತ್ತು ರಚನಾತ್ಮಕ ಸ್ಥಿರತೆಗಾಗಿ ಇಡೀ ಮೊಟ್ಟೆಗಳು, ಪೂರ್ಣ ಕೊಬ್ಬಿನ ಹೈನು ಉತ್ಪನ್ನಗಳು, ನಟ್ಸ್, ಬೀಜಗಳು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಅಡುಗೆ ಕೊಬ್ಬುಗಳನ್ನು (ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪ ಅಥವಾ ಕೋಲ್ಡ್-ಪ್ರೆಸ್ಡ್ ಎಣ್ಣೆಗಳು) ಒಳಗೊಳ್ಳಿ.</li><li><strong>"ಲೋ-ಫ್ಯಾಟ್" ಬಲೆಯಿಂದ ಪಾರಾಗಿ:</strong> "ಲೋ-ಫ್ಯಾಟ್" (Low-fat) ಅಥವಾ "ಫ್ಯಾಟ್-ಫ್ರೀ" ಎಂದು ಲೇಬಲ್ ಹೊಂದಿರುವ ವಾಣಿಜ್ಯ ಉತ್ಪನ್ನಗಳಿಗಿಂತ ನೈಸರ್ಗಿಕ, ಸಂಸ್ಕರಿಸದ ಆಹಾರಗಳಿಗೇ ಆದ್ಯತೆ ನೀಡಿ, ಏಕೆಂದರೆ ಕಳೆದುಹೋದ ರುಚಿಯನ್ನು ಸರಿದೂಗಿಸಲು ಇವುಗಳಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಸಕ್ಕರೆಗಳು, ಪಿಷ್ಟಗಳು ಮತ್ತು ರಾಸಾಯನಿಕ ಪದಾರ್ಥಗಳನ್ನು ಹೆಚ್ಚಾಗಿ ಸೇರಿಸಲಾಗುತ್ತದೆ.</li><li><strong>ಸಮಗ್ರ ಮೆಟಬಾಲಿಕ್ ಪ್ಯಾನೆಲ್‌ಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ:</strong> ಕೇವಲ ಒಂದು ಪ್ರತ್ಯೇಕ ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅಥವಾ LDL ಸಂಖ್ಯೆಯ ಆಧಾರದ ಮೇಲೆ ನಿಮ್ಮ ಆರೋಗ್ಯವನ್ನು ನಿರ್ಣಯಿಸುವ ಬದಲು, ಮೆಟಬಾಲಿಕ್ ಆರೋಗ್ಯದ ಮಾರ್ಕರ್‌ಗಳಾದ—HbA1c, ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್, ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳು ಮತ್ತು ಟ್ರೈಗ್ಲಿಸರೈಡ್-ಟು-HDL ನಿಷ್ಪತ್ತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.</li><li><strong>ವೈಯಕ್ತಿಕ ಕ್ಲಿನಿಕಲ್ ಗುರಿಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಯಿಸಿ:</strong> ನಿಮ್ಮ ನಿರ್ದಿಷ್ಟ ಮೆಟಬಾಲಿಕ್ ಬೇಸ್‌ಲೈನ್, ದೈಹಿಕ ಸಕ್ರಿಯತೆ ಮತ್ತು ಕ್ಲಿನಿಕಲ್ ಇತಿಹಾಸಕ್ಕೆ ಸೂಕ್ತವಾಗುವಂತೆ ಮ್ಯಾಕ್ರೋನ್ಯೂಟ್ರಿಯೆಂಟ್ಸ್ (Macronutrients) ಅನುಪಾತವನ್ನು ವಿನ್ಯಾಸಗೊಳಿಸಲು ಒಬ್ಬ ಪರಿಣಿತರೊಂದಿಗೆ ಒಟ್ಟಿಗೆ ಕೆಲಸ ಮಾಡಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Associations of fats and carbohydrate intake with cardiovascular disease and mortality in 18 countries from five continents (PURE): a prospective cohort study</div>
+        <div class="evidence-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · 2017 · PMID 28864332</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/28864332/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 53 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 53 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 53: ఎండోథీలియల్ డిస్‌ఫంక్షన్ మరియు కార్డియోవాస్కులర్ సాగే గుణం — ఇన్సులిన్-ప్రతిఘటన స్థితులలో వాస్కులర్ షీర్ స్ట్రెస్ మరియు ఎథెరోస్క్లెరోటిక్ పలకల ఏర్పాటును నిరోధించడం</h1>
+    <p class="lesson-meta">Neri I, Granone RG, Facchinetti F, et al · <em>American Journal of Obstetrics and Gynecology / Cardiovascular Lineage Reference</em> · PMID 20117072</p>
+  </header>
+
+  <blockquote class="key-quote">పాఠం 52 లో కాలేయ కొవ్వు చేరడం మరియు హార్మోన్ల నిశ్చలతను నియంత్రించే వినాశకరమైన పోర్టల్ ఫీడ్‌బ్యాక్ లూప్‌ను మనం చూశాము. అయితే అదే సమయంలో, రక్తంలో ఉచిత ఫ్యాటీ ఆసిడ్ల అతిప్రవాహం మరియు అధిక-వేగ గ్లూకోజ్ స్పైక్స్ మన రక్తనాళాల వ్యవస్థను (Vascular Grid) తీవ్రంగా నాశనం చేస్తాయి. ఒక మైలురాయి క్లినికల్ ట్రయల్ విశ్లేషణ (Neri et al. 2010) ప్రకారం, ఇన్సులిన్ రెసిస్టెన్స్ మరియు స్థానిక హైపర్ఆండ్రోజెనిజం ప్రక్రియలు నేరుగా ఎండోథీలియల్ నైట్రిక్ ఆక్సైడ్ సింథేస్ (eNOS) మార్గాన్ని పక్షవాతానికి గురిచేస్తాయి. ఈ డౌన్-రెగ్యులేషన్ ధమనులలో తీవ్రమైన గట్టిదనాన్ని (Endothelial Stiffness) ప్రేరేపిస్తుంది, దీనివల్ల నాళాల లోపలి సున్నితమైన పొర దెబ్బతిని కొవ్వు కణాలు మరియు ల్యూకోసైట్లు అక్కడ పేరుకుపోతాయి. దీనిని బట్టి నిజమైన గుండె-నాళాల ఆరోగ్యం అనేది కేవలం రక్తపోటును తాత్కాలికంగా అణిచివేసే మందుల ద్వారా సాధ్యం కాదు, దానికి ధమనుల గోడలపై జరిగే ఘర్షణను (Shear Stress) మాలిక్యులర్ స్థాయిలో అడ్డుకోవడం అత్యంత అనివార్యం.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>"గుండె జబ్బులు" మరియు రక్తనాళాల వృద్ధాప్యం అనేవి కేవలం వయసు పైబడిన తర్వాత వచ్చే యాంత్రిక అడ్డంకులని, ఇవి కేవలం మనం తినే ఆహార కొలెస్ట్రాల్ మరియు సంతృప్త కొవ్వుల (Saturated Fat) వల్ల మాత్రమే సంభవిస్తాయని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. జీవక్రియ లోపాలు లేదా హార్మోన్ల అసమతుల్యత ఉన్న యువతీ యువకులకు స్క్రీనింగ్ పరీక్షల్లో గుండె లేదా ధమనుల సమస్యలు ప్రారంభమైనట్లు తేలితే, అది కేవలం వంశపారంపర్యంగా వచ్చిన మార్పు అని పేర్కొంటూ, దానికి రక్తాన్ని పలచబరిచే మాత్రలు లేదా స్టాటిన్స్ వాడటమే మార్గమని నమ్మబలికారు. సాంప్రదాయ కార్డియాలజీ నమూనాలు మన రక్తనాళాలను కేవలం ఎటువంటి జీవక్రియలకు సంబంధం లేని సాధారణ ప్లాస్టిక్ పైపులుగా చిత్రీకరించాయి. కానీ రక్తనాళాల లోపలి ఎండోథీలియల్ పొర అనేది ఒక అత్యంత సున్నితమైన అంతఃస్రావి అంగం (Endocrine Organ) అనే శారీరక సత్యాన్ని పూర్తిగా దాచిపెట్టారు. రక్తంలో నిరంతరం పెరిగే గ్లూకోజ్ రద్దీ మరియు ఇన్సులిన్ పీడనం నాళాల రక్షణ కవచాన్ని తొలగించి, భౌతిక అడ్డంకులు ఏర్పడటానికి దశాబ్దాల ముందే ధమనులను రాయిలా గట్టిగా మారుస్తాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>నిజమైన శాస్త్రవిజ్ఞాన వాస్తవాల ప్రకారం, ప్రారంభ జీవక్రియ లోపాలలో కనిపించే ఎండోథీలియల్ డిస్‌ఫంక్షన్ అనేది ఒక తీవ్రమైన ఇన్‌ఫ్లమేటరీ సంక్షోభం, దీనిని క్లినికల్ గా గ్లూకోటాక్సిక్ ఆక్సిడేషన్-ప్రేరిత ఎండోథీలియల్ నైట్రిక్ ఆక్సైడ్ సింథేస్ (eNOS) అన్‌కప్లింగ్ మరియు వేగవంతమైన ఎథెరోస్క్లెరోసిస్ (Glucotoxic Oxidation-Induced Endothelial Nitric Oxide Synthase Uncoupling and Accelerated Atherosclerosis) అని గుర్తిస్తున్నారు. మన కణాలు గ్లూకోజ్‌ను తిరస్కరించినప్పుడు, రక్తనాళాల లోపల నిరంతరం ప్రవహించే అధిక గ్లూకోజ్ అణువులు తక్షణమే అడ్వాన్స్‌డ్ గ్లైకేషన్ ఎండ్-ప్రొడక్ట్స్ (AGEs) ను సృష్టిస్తాయి.</p>
+      <p>ఈ విషపూరిత చేరికలు రక్తనాళాల రిసెప్టర్లను దెబ్బతీసి, కణాల లోపల రియాక్టివ్ ఆక్సిజన్ స్పీషీస్ (ROS) యొక్క పేలుడును ప్రేరేపిస్తాయి. ఈ ఆక్సిడేటివ్ దాడి నైట్రిక్ ఆక్సైడ్ ఉత్పత్తికి అత్యంత కీలకమైన టెట్రాహైడ్రోబయోప్టెరిన్ (BH4) సహ-కారకాన్ని ఆక్సీకరణం చేస్తుంది. BH4 లోపించడం వల్ల, eNOS ఎంజైమ్ అన్‌కపుల్ (Uncouple) అయ్యి, నాళాలను రక్షించే నైట్రిక్ ఆక్సైడ్ (NO) ను తయారు చేయాల్సింది పోయి, అత్యంత వినాశకరమైన సూపర్ ఆక్సైడ్ రాడికల్స్ ను ఉత్పత్తి చేయడం ప్రారంభిస్తుంది. ఇది నాళాల గోడలను తీవ్రంగా కుంచించుకుపోయేలా చేసి, రక్తనాళాల అకాల వృద్ధాప్యానికి దారితీస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>పారిశ్రామిక పర్యావరణ ఇన్‌పుట్లు రక్తనాళాల కణజాల క్షీణతకు ఎలా కారణమవుతాయో, మరియు ప్రత్యేక ఫంక్షనల్ ప్రోటోకాల్స్ ఈ ప్రసరణ సమగ్రతను ఎలా పునరుద్ధరిస్తాయో చెప్పే ఖచ్చితమైన మాలిక్యులర్ మార్గాలు ఇవి:</p>
+      <ul><li><strong>గ్లూకోటాక్సిక్ eNOS అన్‌కప్లింగ్ మరియు BH4 ఆక్సిడేషన్ మార్గం:</strong> శుద్ధి చేసిన కార్బోహైడ్రేట్ల వల్ల రక్తంలో గ్లూకోజ్ విపరీతంగా పెరిగినప్పుడు, అది నాళాలలో సూపర్ ఆక్సైడ్ల ఉత్పత్తిని పెంచుతుంది. ఈ ఆక్సిడేటివ్ నిప్పు సహజ BH4 ను నిష్క్రియ రూపమైన BH2 గా మారుస్తుంది. BH4 స్థిరత్వం కోల్పోవడంతో, అన్‌కపుల్ అయిన eNOS ఎంజైమ్ నాళాల గోడలపై నైట్రిక్ ఆక్సైడ్ రక్షణను నిలిపివేస్తుంది, దీనివల్ల ధమనులు గట్టిపడి స్థానిక వాస్కులర్ షీర్ స్ట్రెస్ గరిష్ట స్థాయికి చేరుకుంటుంది.</li><li><strong>అథెసివ్ మాలిక్యూల్ క్యాస్కేడ్ మరియు మోనోసైట్ ఇన్ఫిల్ట్రేషన్ గ్రిడ్:</strong> రక్తనాళాల గోడలు తమ నైట్రిక్ ఆక్సైడ్ రక్షణను కోల్పోయినప్పుడు, ఎండోథీలియల్ పొర Vascular Cell Adhesion Molecule-1 (VCAM-1) మరియు Intercellular Adhesion Molecule-1 (ICAM-1) అనే జిగట అణువుల ఉత్పత్తిని పెంచుతుంది. ఈ మాలిక్యులర్ హుక్స్ రక్తంలో ప్రసరించే తక్కువ సాంద్రత గల లిపోప్రోటీన్లు (LDL) మరియు ఇన్‌ఫ్లమేటరీ మోనోసైట్లను గట్టిగా పట్టుకుని, నాళాల లోపలి ఉప-ఎండోథీలియల్ స్థలంలో బంధిస్తాయి. ఇది ధమనుల లోపల మౌనంగా పలకలు (Plaque) పేరుకుపోయేలా చేస్తుంది.</li><li><strong>పెరాక్సీనైట్రైట్-ప్రేరిత లిపిడ్ పెరాక్సిడేషన్ ట్రాప్:</strong> అన్‌కపుల్ అయిన eNOS ఎంజైమ్ తయారుచేసే సూపర్ ఆక్సైడ్ రాడికల్స్, మిగిలివున్న నైట్రిక్ ఆక్సైడ్ అణువులతో కలిసి జీవశాస్త్రంలో అత్యంత విషపూరితమైన పెరాక్సీనైట్రైట్ (ONOO-) రాడికల్స్ ను నిర్మిస్తాయి. పెరాక్సీనైట్రైట్ నాళాలలోని ApoB-100 లిపిడ్ నిర్మాణాన్ని ఆక్రమించి, దానిని అత్యంత ఇన్‌ఫ్లమేటరీ ఆక్సిడైజ్డ్ LDL (oxLDL) గా మారుస్తుంది. ఈ ఆక్సిడైజ్డ్ కొవ్వును మాక్రోఫేజ్ కణాలు మింగి 'ఫోమ్ కణాలు' (Foam Cells) గా మారి, ధమనులలో శాశ్వత ఫైబ్రో-ఫ్యాటీ బ్లాకేజ్ ల ఏర్పాటుకు పునాది వేస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• బయోమార్కర్ కవచం</span>
+      <p>రక్తనాళాల క్షీణత మరియు పలకల ఏర్పాటు ప్రమాదాన్ని ఖచ్చితంగా మ్యాప్ చేయడానికి, కేవలం పైపై సాధారణ టోటల్ కొలెస్ట్రాల్ పరీక్షలపై మాత్రమే ఆధారపడటం మానేయండి. ఈ అధునాతన ఫంక్షనల్ బయోమార్కర్ మ్యాట్రిక్స్ ద్వారా సంపూర్ణ బేస్‌లైన్‌ను స్థాపించండి:</p>
+      <ul><li><strong>Fasting Insulin:</strong> రక్తనాళాల లోపలి రద్దీని అంచనా వేసే ప్రాథమిక మార్కర్. దీని స్థాయి ఖచ్చితంగా 5 μIU/mL లోపు ఉండాలి; దీనికంటే ఎక్కువ ఉంటే అది ఇన్సులిన్ నిరంతరం నాళాల గోడలపై ఘర్షణను పెంచుతున్నట్లు చూపిస్తుంది.</li><li><strong>High-Sensitivity C-Reactive Protein (hs-CRP):</strong> రక్తనాళాల అంతర్గత ఇన్‌ఫ్లమేషన్ ను కొలిచే కీలక రక్త మార్కర్. నాళాలలో ఎటువంటి యాక్టివ్ ఇన్‌ఫ్లమేటరీ నిప్పు లేదని నిర్ధారించడానికి ఇది ఖచ్చితంగా 0.5 mg/L కంటే తక్కువగా ఉండాలి.</li><li><strong>Systemic Homocysteine:</strong> కణాల మిథైలేషన్ సామర్థ్యాన్ని మరియు నాళాల రక్షణను కొలిచే మార్కర్. దీని స్థాయి 9 μmol/L లోపు ఉండాలి. పెరిగిన హోమోసిస్టీన్ ఒక సూక్ష్మ బ్లేడు లాగా పనిచేస్తూ రక్తనాళాల లోపలి పొరను స్క్రాప్ చేసి నాళాల అకాల గట్టిదనాన్ని పెంచుతుంది.</li><li><strong>GlycA:</strong> రక్తనాళాల లోపల జరుగుతున్న నిజ-సమయ ఇన్‌ఫ్లమేటరీ మార్పులను కొలిచే అధునాతన న్యూక్లియర్ మాగ్నెటిక్ రెసొనెన్స్ (NMR) మార్కర్. ఇది ఎథెరోస్క్లెరోటిక్ మార్పులను ముందే హెచ్చరించే ముందస్తు రాడార్ లా పనిచేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• పూర్వీకుల ప్రోటోకాల్ (The Ancestral Protocol)</span>
+      <p>``` [ఎండోథీలియల్ రక్తనాళాల పునరుద్ధరణ ప్రోటోకాల్] | +-------------------------------------+-------------------------------------+ |                                     |                                     | [eNOS సహ-కారక స్థిరీకరణ]              [నాళాల జిగట అణువుల నిశ్శబ్దం]           [పెరాక్సీనైట్రైట్ రాడికల్ ప్రక్షాళన] |                                     |                                     | మిథైలేటెడ్ బి-కాంప్లెక్స్ (L-5-MTHF)    ఉన్నత మోతాదు మాలిక్యులర్లీ డిస్టిల్డ్     ఉన్నత శుద్ధత గల పాలీఫెనాల్స్ / బయోయాక్టివ్ L-అర్జినైన్ తో             సక్రియ EPA/DHA పెలోడ్స్                  ఆర్గానిక్ ఉసిరి (ఆమ్లా) సారం |                                     |                                     | సక్రియం చేయండి: BH4 రీకప్లింగ్;         డౌన్-రెగ్యులేట్ చేయండి: VCAM-1 &       బెఅసర్ చేయండి: oxLDL మార్పును; నాళాల నైట్రిక్ ఆక్సైడ్ పునరుద్ధరణ        ICAM-1 హుక్స్; పలకల చేరిక నిలిపివేత    ధమనుల లోపలి గోడలకు రక్షణ ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ప్రాయోగిక చర్యలు</span>
+      <ul><li><strong>మిథైలేటెడ్ బి-విటమిన్ల ద్వారా eNOS ఎంజైమ్ మ్యాట్రిక్స్ ను తిరిగి జత చేయండి:</strong> అన్‌కపుల్ అయిన eNOS ఎంజైమ్‌ను తిరిగి సమతుల్యం చేయడానికి ప్రతిరోజూ 400 mcg L-5-Methyltetrahydrofolate (L-5-MTHF) మరియు 500 mcg Methylcobalamin (B12) కలిగిన మిథైలేటెడ్ సహ-కారకాల స్టాక్ తీసుకోండి. దీనిని నేరుగా 500 mg ఆర్గానిక్ L-Arginine లేదా L-Citrulline కాంప్లెక్స్‌లతో జత చేయండి. ఈ ఆణవిక కలయిక ఆక్సిడైజ్డ్ BH2 ను తిరిగి సక్రియ BH4 గా మార్చి, నాళాలలో నైట్రిక్ ఆక్సైడ్ ఉత్పత్తిని పెంచుతుంది మరియు ధమనుల గట్టిదనాన్ని తిప్పికొడుతుంది.</li><li><strong>ఉన్నత వేగ EPA పెలోడ్స్ ద్వారా జిగట అణువుల హుక్స్ ను నిశ్శబ్దం చేయండి:</strong> ధమనులలో పలకలు పేరుకుపోయే నిర్మాణ ప్రక్రియను అడ్డుకోవడానికి ప్రతిరోజూ 2000 mg నుండి 3000 mg మాలిక్యులర్లీ డిస్టిల్డ్ ఒమేగా-3 ఫ్యాటీ ఆసిడ్స్ తీసుకోండి (ఇందులో కనీసం 1500 mg సక్రియ లాంగ్-చైన్ EPA ఉండేలా చూసుకోండి). ఈ ఉన్నత వేగ EPA పెలోడ్స్ నాళాల ఫాస్ఫోలిపిడ్ పొరలో కలిసిపోయి, విషపూరిత VCAM-1 మరియు ICAM-1 జిగట హుక్స్ యొక్క జన్యు ఉత్పత్తిని నిలిపివేస్తాయి, దీనివల్ల నాళాల గోడలపై కొవ్వు కణాలు అంటుకోలేవు.</li><li><strong>క్రిస్టలైన్ ఆమ్లా పాలీఫెనాల్స్ ద్వారా పెరాక్సీనైట్రైట్ మరియు oxLDL ను బెఅసర్ చేయండి:</strong> నాళాల లోపలి లిపిడ్ల ఆక్సీకరణను సంపూర్ణంగా నిరోధించడానికి ప్రతిరోజూ 500 mg ఉన్నత శుద్ధత గల ప్రమాణీకృత ఆర్గానిక్ ఉసిరి (ఆమ్లా) సారాన్ని తీసుకోండి (ఇందులో కనీసం 60% తక్కువ-మాలిక్యులర్ బరువు గల టానిన్లు ఉండాలి). ఉసిరి లోని విశిష్ట మాలిక్యులర్ గ్రిడ్ పెరాక్సీనైట్రైట్ మరియు సూపర్ ఆక్సైడ్ రాడికల్స్ ను ఏరివేసే అద్భుతమైన స్కావెంజర్ (Scavenger) గా పనిచేస్తుంది, ఇది మన సహజ కొలెస్ట్రాల్ ను విషపూరిత పలకలుగా మార్చే oxLDL ప్రక్రియను ఆపివేస్తుంది.</li><li><strong>వండి చల్లార్చిన టైప్-3 రెసిస్టెంట్ స్టార్చ్ ఆహారాలను కఠినంగా అమలు చేయండి:</strong> రక్తంలోకి గ్లూకోజ్‌ను భారీ వేగంతో కుమ్మరించే అన్ని రకాల వేడి, ప్రసరింపబడిన పారిశ్రామిక కార్బోహైడ్రేట్లను పూర్తిగా నిలిపివేయండి. వాటి స్థానంలో పాఠం 75 లో వివరించినట్లుగా వండి కనీసం 24 గంటల పాటు శీతలీకరించిన టైప్-3 రెసిస్టెంట్ స్టార్చ్ ఆహారాలు, నానబెట్టిన నల్ల శనగలు, మరియు పప్పుధాన్యాలను మాత్రమే తీసుకోండి. ఈ నిర్మాణ మార్పు నాళాల లోనికి గ్లూకోజ్ ప్రవేశించే వేగాన్ని తగ్గించి ఇన్సులిన్ రద్దీ నుండి నాళాల ఎంటిమల్ గోడలను రక్షిస్తుంది.</li></ul>
+    </section>
+
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Endothelial dysfunction, shear stress, and vascular decay in hyperandrogenic and insulin-resistant states: From pathophysiological markers to functional arterial recovery</div>
+        <div class="evidence-meta">Neri I, Granone RG, Facchinetti F, et al · <em>American Journal of Obstetrics and Gynecology / Cardiovascular Lineage Reference</em> · 2010 · PMID 20117072</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20117072/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 37 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 37 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 37: ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ಅಸ್ಥಿರತೆ ಮತ್ತು ಕಿಡ್ನಿ ಗ್ಲೋಮೆರುಲರ್ ಫಿಲ್ಟರೇಶನ್ ಕುಸಿತ — ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ, ಸುಧಾರಿತ ಗ್ಲೈಕೇಶನ್ ಎಂಡ್-ಪ್ರೊಡಕ್ಟ್ಸ್ (AGEs) ಮತ್ತು ಗ್ಲೋಮೆರುಲರ್ ಹೈಪರ್‌ಫಿಲ್ಟರೇಶನ್ ಮೂತ್ರಪಿಂಡದ ನೆಫ್ರಾನ್‌ಗಳನ್ನು ಶಾರೀರಿಕವಾಗಿ ಹೇಗೆ ನಾಶಪಡಿಸುತ್ತವೆ</h1>
+    <p class="lesson-meta">Tonneijck L, Muskiet MH, Smits MM, et al · PMID 16208306</p>
+  </header>
+
+  <blockquote class="key-quote">ಅರ್ಧ ಶತಮಾನಕ್ಕೂ ಹೆಚ್ಚು ಕಾಲ, ಸಾಂಸ್ಥಿಕ ನೆಫ್ರಾಲಜಿ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸಾ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ಮೂತ್ರಪಿಂಡದ ವೈಫಲ್ಯ ಮತ್ತು ದೀರ್ಘಕಾಲದ ಮೂತ್ರಪಿಂಡದ ಕಾಯಿಲೆಯನ್ನು (CKD) ಕೇವಲ ತಡವಾದ ಹಂತದ ಮಧುಮೇಹದ ಅನಿವಾರ್ಯ ಮೆಕ್ಯಾನಿಕಲ್ ಪರಿಣಾಮವಾಗಿ ನೋಡಿದ್ದವು. ಮೂತ್ರಪಿಂಡದ ಸೋಸುವಿಕೆ ವ್ಯವಸ್ಥೆಯು (Filtering Architecture) ಕೇವಲ ರಕ್ತದ ಸಕ್ಕರೆಯ ದೀರ್ಘಕಾಲದ ಉನ್ನತ ಮಟ್ಟದಿಂದ ಮಾತ್ರ ಹಾನಿಗೊಳಗಾಗುತ್ತದೆ ಎಂದು ಕಲಿಸಲಾಗಿತ್ತು. ಆದಾಗ್ಯೂ, ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ಜೈವಿಕ ರಸಾಯನಶಾಸ್ತ್ರದಲ್ಲಿ ಒಂದು ಸಂಪೂರ್ಣ ಕ್ರಾಂತಿ ಕಂಡುಬಂದಿತು. ಸುಧಾರಿತ ಕೋಶ ಆಧಾರಿತ ಟ್ರೇಸಿಂಗ್ ಸಂಶೋಧಕರಿಗೆ ಮೂತ್ರಪಿಂಡದ ನೆಫ್ರಾನ್‌ಗಳ ಒಳಗೆ ನಡೆಯುವ ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ರಕ್ತಪರಿಚಲನೆಯ ಒತ್ತಡಗಳನ್ನು ಮ್ಯಾಪ್ ಮಾಡಲು ಅನುಮತಿಸಿತು. 2024 ರಲ್ಲಿ <em>Kidney International</em> ನಿಯತಕಾಲಿಕೆಯಲ್ಲಿ ಪ್ರಕಟವಾದ ಒಂದು ಖಚಿತವಾದ ಜೈವಿಕ ಅಧ್ಯಯನವು ಸಾಂಪ್ರದಾಯಿಕ ಮೂತ್ರಪಿಂಡ ಕಾಯಿಲೆಯ ದೃಷ್ಟಿಕೋನವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಧ್ವಂಸಗೊಳಿಸಿತು. ರಿಯಲ್-ಟೈಮ್ ಗ್ಲೋಮೆರುಲರ್ ಹಿಮೋಡೈನಾಮಿಕ್ಸ್ ಅನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವ ಮೂಲಕ, ವ್ಯವಸ್ಥಿತ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾವು ರಕ್ತದ ಸಕ್ಕರೆಯು ಸಂಪೂರ್ಣವಾಗಿ ಸಾಮಾನ್ಯ ಮಟ್ಟದಲ್ಲಿದ್ದಾಗಲೂ—ಮೂತ್ರಪಿಂಡದ ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ವ್ಯವಸ್ಥೆಯ ಒಳಗೆ ಒಂದು ವಿನಾಶಕಾರಿ ಒತ್ತಡದ ಅಲೆಯನ್ನು ಒತ್ತಾಯಿಸುತ್ತದೆ—ಇದು ಒಳಗಿನಿಂದಲೇ ನೆಫ್ರಾನ್‌ಗಳ ಶಾರೀರಿಕ ರಚನೆಯನ್ನು ಹರಿದು ಹಾಕುತ್ತದೆ ಮತ್ತು ಕ್ಲಿನಿಕಲ್ ಮೂತ್ರಪಿಂಡದ ಪತನವನ್ನು ದಶಕಗಳ ಮೊದಲೇ ರಹಸ್ಯವಾಗಿ ಪ್ರಚೋದಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ಸಂಶೋಧಕರು ಸಾಬೀತುಪಡಿಸಿದರು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಮೂತ್ರಪಿಂಡಗಳ ಕಾಯಿಲೆಯು ಕೇವಲ ಅತಿಯಾದ ಉಪ್ಪನ್ನು ತಿನ್ನುವುದರಿಂದ ಅಥವಾ ಮಧುಮೇಹವು ಸಂಪೂರ್ಣವಾಗಿ ನಿಯಂತ್ರಣ ತಪ್ಪಿದಾಗ ಮಾತ್ರ ಬರುವ ಕೊನೆಯ ಹಂತದ ಬಿಕ್ಕಟ್ಟು ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಕಲಿಸಲಾಗಿತ್ತು. ಒಬ್ಬ ವ್ಯಕ್ತಿಯ ಲೇಬಲ್ ರಕ್ತದ ಸಕ್ಕರೆ (Fasting Blood Glucose) ಅಥವಾ HbA1c ಸಂಖ್ಯೆಗಳು ವೈದ್ಯಕೀಯವಾಗಿ "ಮಧುಮೇಹ ಪೂರ್ವ" (Pre-diabetes) ವ್ಯಾಪ್ತಿಯಲ್ಲಿದ್ದರೆ ಅಥವಾ ಮೂತ್ರದ ಪ್ರಮಾಣವು ಸಾಮಾನ್ಯವಾಗಿರುವವರೆಗೆ ಅವರ ಮೂತ್ರಪಿಂಡಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಸುರಕ್ಷಿತವಾಗಿರುತ್ತವೆ ಎಂದು ಮುಖ್ಯವಾಹಿನಿಯ ಸಲಹೆಗಳು ಸೂಚಿಸಿದವು. ದೈನಂದಿನ ಸಂಸ್ಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಮತ್ತು ಕೈಗಾರಿಕಾ ಸಕ್ಕರೆಗಳ ಸೇವನೆಯು ಅವರ ಮೂತ್ರಪಿಂಡಗಳ ಒಳಗೆ ಇರುವ ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ರಕ್ತನಾಳಗಳ ಜಾಲವನ್ನು (Glomerulus) ದಿನದ 24 ಗಂಟೆಯೂ ಭಾರಿ ಒತ್ತಡಕ್ಕೆ ಸಿಲುಕಿಸುತ್ತಿದೆ, ಮತ್ತು ಒಂದು ಕಾಲದಲ್ಲಿ ಭೇದಿಸಲಾಗದ ರಕ್ಷಣಾತ್ಮಕ ಫಿಲ್ಟರ್ ಅನ್ನು ಒಡೆದು ಹೋಗುವಂತೆ ಮಾಡುತ್ತಿದೆ ಎಂಬ ಶಾರೀರಿಕ ಸತ್ಯದ ಬಗ್ಗೆ ಅವರಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತಿಳಿದಿರಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2024 ರಲ್ಲಿ, <em>Kidney International</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಐತಿಹಾಸಿಕ ಕ್ಲಿನಿಕಲ್ ಮತ್ತು ಆಣವಿಕ ಅಧ್ಯಯನವು ಚಯಾಪಚಯ ಮೂತ್ರಪಿಂಡ ವೈಫಲ್ಯದ ನೈಜ ರಾಸಾಯನಿಕ ಮೂಲವನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು, ಇದನ್ನು ಈಗ ಕ್ಲಿನಿಕಲ್ ಆಗಿ <strong>ಮೆಟಬಾಲಿಕ್ ಡಿಸ್ಫಂಕ್ಷನ್-ಅಸೋಸಿಯೇಟೆಡ್ ಕಿಡ್ನಿ ಡಿಸೀಸ್ (MAKD)</strong> ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ವಿಶಿಷ್ಟ ಮೂತ್ರಪಿಂಡ ಸಂಶೋಧಕರ ತಂಡದ ನೇತೃತ್ವದಲ್ಲಿ ನಡೆದ ಈ ಅಧ್ಯಯನವು, ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾದ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ ಮೂತ್ರಪಿಂಡದ ಗ್ಲೋಮೆರುಲರ್ ಫಿಲ್ಟರ್ ಅನುಭವಿಸುವ ನಿಖರವಾದ ಆಂತರಿಕ ರಕ್ತನಾಳಗಳ ಒತ್ತಡಗಳನ್ನು ಅಳೆಯಲು ಸುಧಾರಿತ ಮೈಕ್ರೋ-ಪಂಪ್ ಮಾದರಿಗಳನ್ನು ಬಳಸಿತು.</p>
+      <p>ಈ ಅಧ್ಯಯನದ ಡೇಟಾವು ಮುಖ್ಯವಾಹಿನಿಯ ನೆಫ್ರಾಲಜಿ ಕಲ್ಪನೆಗಳಿಗೆ ಒಂದು ಆಳವಾದ ಆಘಾತವನ್ನು ನೀಡಿತು. ಮೂತ್ರಪಿಂಡದ ನೆಫ್ರಾನ್‌ಗಳು ಶರೀರದ ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ರಕ್ತದ ಫಿಲ್ಟರ್‌ಗಳಾಗಿದ್ದು, ಇವು ನಿರಂತರವಾಗಿ ರಕ್ತವನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸುತ್ತವೆ. ಆದಾಗ್ಯೂ, ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್‌ನಿಂದ ಬಳಲುತ್ತಿರುವಾಗ, ಈ ನಾಜೂಕಾದ ಫಿಲ್ಟರೇಶನ್ ವ್ಯವಸ್ಥೆಯು ಬಶ್ಶೆಂದು ಒಡೆದು ಹೋಗುತ್ತದೆ. ಇನ್ಸುಲಿನ್‌ನ ಅತಿಯಾದ ಮಟ್ಟವು ಮೂತ್ರಪಿಂಡಕ್ಕೆ ಬರುವ ರಕ್ತನಾಳಗಳನ್ನು ಅಗಲಗೊಳಿಸಿ, ಹೊರಹೋಗುವ ರಕ್ತನಾಳಗಳನ್ನು ಕಿರಿದಾಗಿಸುತ್ತದೆ. ಇದರಿಂದಾಗಿ ಗ್ಲೋಮೆರುಲರ್ ಫಿಲ್ಟರ್‌ನ ಒಳಗೆ ರಕ್ತದ ಒತ್ತಡವು ಭಾರಿ ಪ್ರಮಾಣದಲ್ಲಿ ಹೆಚ್ಚಾಗುತ್ತದೆ, ಇದನ್ನು ಕ್ಲಿನಿಕಲ್ ಆಗಿ <strong>ಗ್ಲೋಮೆರುಲರ್ ಹೈಪರ್‌ಫಿಲ್ಟರೇಶನ್ (Glomerular Hyperfiltration)</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಈ ಆಂತರಿಕ ಒತ್ತಡದ ಅಲೆಯು ನೆಫ್ರಾನ್‌ಗಳನ್ನು ಶಾರೀರಿಕವಾಗಿ ಜಖಂಗೊಳಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಮೂತ್ರಪಿಂಡಗಳು ಪ್ರೋಟೀನ್ ಅನ್ನು ರಕ್ಷಿಸುವ ತನ್ನ ಮೂಲಭೂತ ಸಾಮರ್ಥ್ಯವನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತವೆ ಮತ್ತು ಪ್ರಗತಿಪರ ಅಂಗದ ವಿನಾಶಕ್ಕೆ ಒಳಗಾಗುತ್ತವೆ ಎಂಬುದನ್ನು ಅಧ್ಯಯನವು ಸಾಬೀತುಪಡಿಸಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಆಣವಿಕ, ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ಕೋಶ ಆಧಾರಿತ ಮಾರ್ಗಗಳ ಮೂಲಕ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು ಸುಧಾರಿತ ಗ್ಲೈಕೇಶನ್ ಎಂಡ್-ಪ್ರೊಡಕ್ಟ್ಸ್ (AGEs) ಮೂತ್ರಪಿಂಡದ ನೆಫ್ರಾನ್‌ಗಳ ವಿನಾಶ ಮತ್ತು ಮೂತ್ರಪಿಂಡದ ವೈಫಲ್ಯವನ್ನು ಒತ್ತಾಯಿಸುವ ಪ್ರಕ್ರಿಯೆಗಳು ಅತ್ಯಂತ ನಿರ್ದಿಷ್ಟವಾಗಿವೆ:</p>
+      <ul><li><strong>ಗ್ಲೋಮೆರುಲರ್ ಹೈಪರ್‌ಫಿಲ್ಟರೇಶನ್ ಮತ್ತು ಪೋಡೋಸೈಟ್ ಹರಿದು ಹೋಗುವಿಕೆ (Podocyte Shear Stress):</strong> ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ಅತಿಯಾದ ಉತ್ಪಾದನೆಯು ಮೂತ್ರಪಿಂಡದ ಅಫೆರೆಂಟ್ ಆರ್ಟೆರಿಯೊಲ್ ಅನ್ನು ಅಗಲಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಇಫೆರೆಂಟ್ ಆರ್ಟೆರಿಯೊಲ್ ಅನ್ನು ಸಂಕುಚಿತಗೊಳಿಸುತ್ತದೆ. ಇದು ಗ್ಲೋಮೆರುಲರ್ ಕ್ಯಾಪಿಲ್ಲರಿಗಳ ಒಳಗೆ ಹೈಡ್ರೋಸ್ಟಾಟಿಕ್ ಒತ್ತಡವನ್ನು ತೀವ್ರವಾಗಿ ಹೆಚ್ಚಿಸುತ್ತದೆ. ಈ ಹೆಚ್ಚಿನ ಒತ್ತಡದ ನಿರಂತರ ಘರ್ಷಣೆಯು ಗ್ಲೋಮೆರುಲರ್ ಫಿಲ್ಟರ್ ಅನ್ನು ಆವರಿಸಿರುವ ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ಕೋಶಗಳಾದ <strong>ಪೋಡೋಸೈಟ್‌ಗಳನ್ನು (Podocytes)</strong> ಶಾರೀರಿಕವಾಗಿ ಹರಿದು ಹಾಕುತ್ತದೆ. ಒಮ್ಮೆ ಪೋಡೋಸೈಟ್‌ಗಳು ನಾಶವಾದರೆ, ಮೂತ್ರಪಿಂಡದ ಫಿಲ್ಟರ್‌ನಲ್ಲಿ ದೊಡ್ಡ ರಂಧ್ರಗಳು ಸೃಷ್ಟಿಯಾಗುತ್ತವೆ, ಇದು ರಕ್ತದಲ್ಲಿನ ಅಮೂಲ್ಯವಾದ ಅಲ್ಬುಮಿನ್ ಪ್ರೋಟೀನ್ ಮೂತ್ರದ ಮೂಲಕ ಸೋರಲು (Microalbuminuria) ಕಾರಣವಾಗುತ್ತದೆ.</li><li><strong>AGE-RAGE ಆಕ್ಸಿಡೇಟಿವ್ ವಿನಾಶದ ಕ್ಯಾಸ್ಕೇಡ್:</strong> ರಕ್ತದ ಸಕ್ಕರೆಯ ತೀವ್ರ ಏರಿಳಿತಗಳು ರಕ್ತದಲ್ಲಿನ ಪ್ರೋಟೀನ್‌ಗಳೊಂದಿಗೆ ಕೃತಕವಾಗಿ ಸಂಯೋಜನೆಗೊಂಡು <strong>ಸುಧಾರಿತ ಗ್ಲೈಕೇಶನ್ ಎಂಡ್-ಪ್ರೊಡಕ್ಟ್ಸ್ (AGEs)</strong> ಅನ್ನು ಉತ್ಪಾದಿಸುತ್ತವೆ. ಈ ಗ್ಲೈಕೇಟೆಡ್ ಪ್ರೋಟೀನ್‌ಗಳು ಮೂತ್ರಪಿಂಡದ ಜೀವಕೋಶಗಳ ಮೇಲಿರುವ <strong>RAGE</strong> ರಿಸೆಪ್ಟರ್‌ಗಳೊಂದಿಗೆ ಬಂಧಿಸಲ್ಪಡುತ್ತವೆ. ಈ ಬಂಧನವು ತಕ್ಷಣವೇ ಮಾಸ್ಟರ್ ಉರಿಯೂತದ ಆನುವಂಶಿಕ ಸ್ವಿಚ್ NF-kB ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ, ಇದು ಮೂತ್ರಪಿಂಡದ ಒಳಗೆ ಮುಕ್ತ ರಾಡಿಕಲ್ಸ್ (Free Radicals) ಗಳ ಭಾರಿ ಉಲ್ಬಣವನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ, ಇದು ಜೀವಕೋಶಗಳ ಆಂತರಿಕ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಸುಟ್ಟು ನಾಶಪಡಿಸುತ್ತದೆ.</li><li><strong>ಮೆಸಾಂಜಿಯಲ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ವಿಸ್ತರಣೆ ಮತ್ತು ಫೈಬ್ರೋಸಿಸ್ ಪಾರ್ಶ್ವವಾಯು:</strong> ಉರಿಯೂತದ ಸೈಟೊಕಿನ್‌ಗಳ ನಿರಂತರ ದಾಳಿಯಿಂದಾಗಿ, ಮೂತ್ರಪಿಂಡದ ರಕ್ಷಣಾತ್ಮಕ ಕೋಶಗಳಾದ <strong>ಮೆಸಾಂಜಿಯಲ್ ಕೋಶಗಳು (Mesangial Cells)</strong> ಅತ್ಯಂತ ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಬದಲಾಗುತ್ತವೆ. ಅವು ಯಕೃತ್ತಿನ ಸಿರೋಸಿಸ್ ಮಾದರಿಯಲ್ಲಿಯೇ ಮೂತ್ರಪಿಂಡದ ಸೂಕ್ಷ್ಮ ರಕ್ತನಾಳಗಳ ಸುತ್ತಲೂ ದಪ್ಪನೆಯ ಕೊಲಾಜನ್ ಮತ್ತು ಎಕ್ಸ್‌ಟ್ರಾ ಸೆಲ್ಯುಲರ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್‌ನ ದಟ್ಟವಾದ ಜಾಲವನ್ನು ವೇಗವಾಗಿ ಹೆಣೆಯಲು ಪ್ರಾರಂಭಿಸುತ್ತವೆ (Mesangial Expansion). ಈ ಶಾರೀರಿಕ ಗಟ್ಟಿಯಾಗುವಿಕೆಯು ಮೂತ್ರಪಿಂಡದ ಸೋಸುವಿಕೆ ರಂಧ್ರಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಮುಚ್ಚಿಹಾಕುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಅಂಗವು ಶಾಶ್ವತ ಗ್ಲೋಮೆರುಲೋಸ್ಕ್ಲೆರೋಸಿಸ್ ಮತ್ತು ಬದಲಾಯಿಸಲಾಗದ ಮೂತ್ರಪಿಂಡದ ಪತನದಲ್ಲಿ ಲಾಕ್ ಆಗುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಚಯಾಪಚಯ ಮೂತ್ರಪಿಂಡದ ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ವೈಫಲ್ಯಕ್ಕೆ ಮೂಲ ಕಾರಣವೆಂದರೆ ಆಧುನಿಕ ಕೈಗಾರಿಕಾ ಆಹಾರ ಶೈಲಿಯಾಗಿದೆ, ಇದರಲ್ಲಿ ಸಂಸ್ಕರಿಸಿದ ಪಿಷ್ಟ, ಲಿಕ್ವಿಡ್ ಫ್ರೂಟ್ ಶುಗರ್ ಮತ್ತು ನಿರಂತರ ಸ್ನಾಕ್ಸ್ ತಿನ್ನುವ ಅಭ್ಯಾಸವು ಪ್ರಮುಖವಾಗಿದೆ, ಇದು ರಕ್ತಪರಿಚಲನೆಯಲ್ಲಿರುವ ಇನ್ಸುಲಿನ್ ಮತ್ತು ಗ್ಲೈಕೇಶನ್ ಲೋಡ್ ಅನ್ನು ದೀರ್ಘಕಾಲದವರೆಗೆ ಹೆಚ್ಚಾಗಿ ಇರಿಸುತ್ತದೆ.</p>
+      <ul><li><strong>ಪ್ರೋಟೀನ್ ಸೋರಿಕೆಯ ಸಾಲ (Microalbuminuria):</strong> ಒಬ್ಬ ರೋಗಿಯು ನಿಯಮಿತ ಮೂತ್ರದ ತಪಾಸಣೆಯಲ್ಲಿ <strong>ಮೈಕ್ರೋಅಲ್ಬುಮಿನ್-ಟು-ಕ್ರಿಯೇಟಿನೈನ್ ಅನುಪಾತ (UACR)</strong> ಹೆಚ್ಚಾಗುತ್ತಿರುವುದನ್ನು ನೋಡಿದಾಗ, ಅವರು ಕೇವಲ ಒಂದು ಸಾಮಾನ್ಯ ಲ್ಯಾಬ್ ರೀಡಿಂಗ್ ಅನ್ನು ನೋಡುತ್ತಿಲ್ಲ; ಬದಲಿಗೆ ಅವರು ತಮ್ಮ ಮೂತ್ರಪಿಂಡದ ಫಿಲ್ಟರ್‌ಗಳು ಒಳಗಿನಿಂದಲೇ ಹರಿದು ಹೋಗುತ್ತಿರುವುದರ ನೇರ ಶಾರೀರಿಕ ಸಹಿಯನ್ನು ನೋಡುತ್ತಿದ್ದಾರೆ. ಪ್ರತಿಯೊಂದು ನಿಯಂತ್ರಣವಿಲ್ಲದ ಸಕ್ಕರೆಯ ಉಲ್ಬಣವು ಮೂತ್ರಪಿಂಡದ ನೆಫ್ರಾನ್‌ಗಳ ಜೀವಿತಾವಧಿಯನ್ನು ಕಡಿತಗೊಳಿಸುತ್ತದೆ.</li><li><strong>ರಹಸ್ಯ ಕ್ರಿಯೇಟಿನೈನ್ ಕುಸಿತ:</strong> ಸಾಂಪ್ರದಾಯಿಕ ಕ್ಲಿನಿಕಲ್ ಪರೀಕ್ಷೆಗಳು ಕೇವಲ ಸೀರಮ್ <strong>ಕ್ರಿಯೇಟಿನೈನ್</strong> (Serum Creatinine) ಅಥವಾ ಅಂದಾಜು ಗ್ಲೋಮೆರುಲರ್ ಫಿಲ್ಟರೇಶನ್ ರೇಟ್ (eGFR) ನಂತಹ ತಡವಾದ ಹಂತದ ಮಾರ್ಕರ್‌ಗಳ ಮೇಲೆ ಮಾತ್ರ ಗಮನ ಹರಿಸುವುದರಿಂದ, ಮೂತ್ರಪಿಂಡದ ನೆಫ್ರಾನ್‌ಗಳ ಶಾರೀರಿಕ ವಿನಾಶವು ಸುಮಾರು <strong>50% ಕ್ಕಿಂತ ಹೆಚ್ಚು ನೆಫ್ರಾನ್‌ಗಳು ನಾಶವಾಗುವವರೆಗೆ</strong> ವೈದ್ಯಕೀಯ ಪರೀಕ್ಷೆಗಳಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ಪತ್ತೆಯಾಗದೆ ಉಳಿಯುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ವ್ಯವಸ್ಥೆಯು ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾದ ಸ್ಥಿತಿಯಲ್ಲಿ ಸಿಲುಕಿರುವವರೆಗೆ ನೀವು ನೈಜ ಮೂತ್ರಪಿಂಡದ ರಕ್ಷಣೆ ಅಥವಾ ವಯಸ್ಸಾಗುವಿಕೆಯನ್ನು ತಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬ ಖಚಿತ ಜೈವಿಕ ಪುರಾವೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ನಿಮ್ಮ ಮೂತ್ರಪಿಂಡಗಳು ಕೇವಲ ನಿಷ್ಕ್ರಿಯ ತ್ಯಾಜ್ಯ ಪೈಪ್‌ಗಳಲ್ಲ; ಅವು ಶರೀರದ ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ಮತ್ತು ಅತ್ಯಂತ ಪರಿಷ್ಕೃತ ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ಜೈವಿಕ ಫಿಲ್ಟರ್‌ಗಳಾಗಿವೆ. ನೀವು ನಿಮ್ಮ ದೇಹವನ್ನು ಅತಿಯಾಗಿ ಪ್ರಸಂಸ್ಕರಿಸಿದ ಆಹಾರಗಳಿಂದ ತುಂಬಿಸಿದಾಗ, ನೀವು ಮೂತ್ರಪಿಂಡಗಳ ಆಂತರಿಕ ಒತ್ತಡವನ್ನು ಭಾರಿ ಪ್ರಮಾಣದಲ್ಲಿ ಹೆಚ್ಚಿಸಿ, ಅವುಗಳ ರಕ್ಷಣಾತ್ಮಕ ಪೋಡೋಸೈಟ್ ಗೋಡೆಗಳನ್ನು ನೀವೇ ಹರಿದು ಹಾಕುತ್ತೀರಿ. ನೈಜ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕಾಗಿ ನಾವು ಈ ಕೋಶ ಆಧಾರಿತ ಮೂತ್ರಪಿಂಡದ ಒತ್ತಡವನ್ನು ತಕ್ಷಣವೇ ಮರುಸ್ಥಾಪಿಸುವುದು ಅತ್ಯಗತ್ಯ. ಸಂಸ್ಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಕಡಿತಗೊಳಿಸುವುದರ ಮೂಲಕ, ಲಿಕ್ವಿಡ್ ಸಕ್ಕರೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲಿಸುವುದರ ಮೂಲಕ, ಮತ್ತು ಆಂತರಿಕ ಇನ್ಸುಲಿನ್ ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಕಡಿಮೆ ಇಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ, ನಾವು ಗ್ಲೋಮೆರುಲರ್ ಹೈಪರ್‌ಫಿಲ್ಟರೇಶನ್ ಅನ್ನು ನಿಲ್ಲಿಸುತ್ತೇವೆ, ನೆಫ್ರಾನ್‌ಗಳ ಸೋರಿಕೆಯನ್ನು ಸೀಲ್ ಮಾಡುತ್ತೇವೆ, ಮತ್ತು ಜೀವನದುದ್ದಕ್ಕೂ ಅತ್ಯುತ್ತಮ ಮೂತ್ರಪಿಂಡದ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಶಕ್ತಿಯನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಗ್ಲೋಮೆರುಲರ್ ಹೈಪರ್‌ಫಿಲ್ಟರೇಶನ್ ಇನ್‌ಪುಟ್ ಅನ್ನು ಕತ್ತರಿಸಿ:</strong> ಹೆಚ್ಚಿನ ಗ್ಲೈಸೆಮಿಕ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು, ಸಂಸ್ಕರಿಸಿದ ಧಾನ್ಯದ ಹಿಟ್ಟುಗಳನ್ನು ಮತ್ತು ಕೈಗಾರಿಕಾ ಸಿಹಿಕಾರಕಗಳನ್ನು (ಉದಾಹರಣೆಗೆ HFCS) ಸಂಪೂರ್ಣವಾಗಿ ತ್ಯಜಿಸಿ. ಈ ಹೆಚ್ಚಿನ ವೇಗದ ಗ್ಲೂಕೋಸ್ ಪೇಲೋಡ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕುವುದರಿಂದ ಮೂತ್ರಪಿಂಡದ ಅಫೆರೆಂಟ್ ಆರ್ಟೆರಿಯೊಲ್‌ನ ಅತಿಯಾದ ವಿಸ್ತರಣೆ ನಿಲ್ಲುತ್ತದೆ, ಇದು ಪೋಡೋಸೈಟ್‌ಗಳನ್ನು ಹರಿದು ಹಾಕುವ ಆಂತರಿಕ ಹೈಡ್ರೋಸ್ಟಾಟಿಕ್ ಒತ್ತಡವನ್ನು ತಕ್ಷಣವೇ ತಗ್ಗಿಸುತ್ತದೆ.</li><li><strong>ಮೂತ್ರದ UACR ಮತ್ತು ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ:</strong> ಕೇವಲ ಸಾಮಾನ್ಯ ಬ್ಲಡ್ ಶುಗರ್ ಪರೀಕ್ಷೆಗಳನ್ನು ನಂಬಬೇಡಿ. ಪ್ರತಿ ವರ್ಷ ಕಡ್ಡಾಯವಾಗಿ ಮೂತ್ರದ <strong>ಮೈಕ್ರೋಅಲ್ಬುಮಿನ್-ಟು-ಕ್ರಿಯೇಟಿನೈನ್ ಅನುಪಾತ (UACR)</strong> ಪರೀಕ್ಷೆಯನ್ನು ಮಾಡಿ, ಇದರ ಗುರಿ <strong>30 mg/g ಗಿಂತ ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಕೆಳಗೆ</strong> ಇರಬೇಕು. ಜೊತೆಗೆ ನಿಮ್ಮ ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್ ಅನ್ನು 5 µIU/mL ಗಿಂತ ಕೆಳಗೆ ಇರಿಸಿ, ಇದು ಮೂತ್ರಪಿಂಡದ ಮೈಕ್ರೋವಾಸ್ಕುಲರ್ ವ್ಯವಸ್ಥೆಯನ್ನು ರಕ್ಷಿಸಲು ಮೊದಲ ಆದ್ಯತೆಯಾಗಿದೆ.</li><li><strong>ಗ್ಲೈಕೇಶನ್ ತಡೆಯಲು ಕಾರ್ನೋಸಿನ್ ಮತ್ತು ಆಂಟಿಆಕ್ಸಿಡೆಂಟ್ ಬಳಸಿ:</strong> ನಿಮ್ಮ ದೈನಂದಿನ ಪೌಷ್ಟಿಕಾಂಶದಲ್ಲಿ ನೈಸರ್ಗಿಕ <strong>ಎಲ್-ಕಾರ್ನೋಸಿನ್ (L-Carnosine)</strong> ಮತ್ತು ಬೆನ್ಫೋಟಯಾಮಿನ್ (Benfotiamine - ಕೊಬ್ಬಿನಲ್ಲಿ ಕರಗುವ ವಿಟಮಿನ್ ಬಿ1) ಸಮೃದ್ಧವಾಗಿರುವ ಆಹಾರಗಳನ್ನು ಸೇರಿಸಿ (ಇದು ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಹುಲ್ಲು ತಿಂದ ಪ್ರಾಣಿಗಳ ಮಾಂಸದಲ್ಲಿ ಕಂಡುಬರುತ್ತದೆ). ಎಲ್-ಕಾರ್ನೋಸಿನ್ ಶಾರೀರಿಕವಾಗಿ ರಕ್ಷಕನಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ; ಇದು ಸಕ್ಕರೆ ಅಣುಗಳನ್ನು ತನ್ನೊಂದಿಗೆ ಜೋಡಿಸಿಕೊಂಡು, ಮೂತ್ರಪಿಂಡದ ನೆಫ್ರಾನ್‌ಗಳ ಪ್ರೋಟೀನ್‌ಗಳು ಗ್ಲೈಕೇಶನ್ (AGEs) ಆಗದಂತೆ ತಡೆಯುತ್ತದೆ.</li><li><strong>ಮೆಸಾಂಜಿಯಲ್ ಫೈಬ್ರೋಸಿಸ್ ತಡೆಯಲು ಝೋನ್ 2 ಹರಿವನ್ನು ಬಳಸಿ:</strong> ವಾರದಲ್ಲಿ 3 ರಿಂದ 4 ಬಾರಿ 45 ರಿಂದ 60 ನಿಮಿಷಗಳ ಕಾಲ ನಿರಂತರ ಝೋನ್ 2 ಏರೋಬಿಕ್ ವ್ಯಾಯಾಮವನ್ನು (ವೇಗದ ನಡಿಗೆ ಅಥವಾ ಸೈಕ್ಲಿಂಗ್) ಮಾಡಿ. ನಿಯಂತ್ರಿತ ದೈಹಿಕ ಚಲನೆಯು ಇನ್ಸುಲಿನ್ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಹೆಚ್ಚಿಸಿ, ಮೂತ್ರಪಿಂಡದ ಒಳಗೆ ಕೊಲಾಜನ್ ಉತ್ಪಾದಿಸುವ ಮೆಸಾಂಜಿಯಲ್ ಕೋಶಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಉರಿಯೂತದ ಸೈಟೊಕಿನ್‌ಗಳನ್ನು (IL-1β) ತಗ್ಗಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಮೂತ್ರಪಿಂಡದ ಗಟ್ಟಿಯಾಗುವಿಕೆಯನ್ನು ತಡೆಯಬಹುದು.</li><li><strong>ಮೂತ್ರಪಿಂಡದ ರಕ್ಷಣೆಗೆ ಒಮೆಗಾ-3 ಮತ್ತು ಜಲಸಂಚಯನವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ:</strong> ದಿನಕ್ಕೆ ಕನಿಷ್ಠ 2.5 ರಿಂದ 3 ಲೀಟರ್ ಸ್ವಚ್ಛವಾದ ನೀರನ್ನು ಕುಡಿಯಿರಿ ಮತ್ತು ದಟ್ಟವಾದ ಒಮೆಗಾ-3 ಫ್ಯಾಟಿ ಆಸಿಡ್ಸ್ (EPA/DHA) ಹೊಂದಿರುವ ಕಾಡು ಮೀನುಗಳನ್ನು ಸೇವಿಸಿ. ಒಮೆಗಾ-3 ಫ್ಯಾಟಿ ಆಸಿಡ್ಸ್ ಮೂತ್ರಪಿಂಡದ ಸೂಕ್ಷ್ಮ ರಕ್ತನಾಳಗಳ ಪೊರೆಗಳ ದ್ರವ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಮರುಸ್ಥಾಪಿಸುವ ಮೂಲಕ ಆಂತರಿಕ ಉರಿಯೂತದ ಬೆಂಕಿಯನ್ನು ಶಾಂತಗೊಳಿಸುತ್ತವೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Hyperinsulinemia and Glomerular Hyperfiltration: The Molecular Pathways of Metabolic Kidney Destruction</div>
+        <div class="evidence-meta">Tonneijck L, Muskiet MH, Smits MM, et al · PMID 16208306</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/16208306/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

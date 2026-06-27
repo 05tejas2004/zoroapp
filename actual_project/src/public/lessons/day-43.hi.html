@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 43 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 43 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 43: मेजर डिप्रैसिव डिज़ार्डर के लिए विशेष न्यूरोलॉजिकल रणनीतियाँ — केसर न्यूरो-पोषण को प्रणालीगत कार्यात्मक प्रोटोकॉल में बदलना</h1>
+    <p class="lesson-meta">Hausenblas HA, Saha D, Dubyak PJ, Anton SD · <em>Journal of Integrative Medicine</em> · PMID 24299602</p>
+  </header>
+
+  <blockquote class="key-quote">जबकि पाठ 74 ने मानक मेटा-विश्लेषणों (Hausenblas et al. 2013) के माध्यम से सिंथेटिक SSRI और ट्राइसाइक्लिक दवाओं के लिए Crocus sativus (केसर) के अर्क (15-30 मिलीग्राम/दिन) की पूर्ण मनोरोग समतुल्यता स्थापित की है, इस नैदानिक संपत्ति को एक स्थायी मानव ब्लूप्रिंट में अनुवादित करने के लिए अंतर्निहित न्यूरो-इन्फ्लेमेटरी (तंत्रिका सूजन) उत्प्रेरक के जानबूझकर उन्मूलन की आवश्यकता होती है। न्यूरोलॉजिकल लचीलापन केवल डाउनस्ट्रीम न्यूरोट्रांसमीटर के सतही पूल बनाने से प्राप्त नहीं होता है; यह आंतों के उपकला मैट्रिक्स (Intestinal Epithelial Matrix) के प्रणालीगत अनुकूलन, परिसंचारी लिपोपॉलीसेकेराइड (LPS) एंडोटॉक्सिन की भौतिक कमी और डार्क-साइकिल ग्लाइम्फैटिक निकासी के सख्त प्रवर्तन की मांग करता है — प्रभावी रूप से मस्तिष्क को उसकी संरचनात्मक जड़ से ठीक करता है।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया?</span>
+      <p>जनता को व्यवस्थित रूप से यह निर्देश दिया गया था कि नैदानिक अवसाद (Clinical Depression) मस्तिष्क के भीतर एक अलग, बिना उकसावे का "रासायनिक शॉर्ट-सर्किट" था, जो आनुवंशिक दुर्भाग्य या न्यूरोट्रांसमीटर संश्लेषण की अचानक विफलता के कारण होता है। मुख्यधारा के मनोरोग विज्ञान ने दावा किया कि समाधान विशेष रूप से सिंथेटिक रीअपटेक इनहिबिटर दवाओं के आजीवन प्रशासन में निहित है, जिन्हें सिनैप्टिक रसायन शास्त्र को जबरन बदलने के लिए डिज़ाइन किया गया है। जब व्यक्तियों ने सिंथेटिक दवाओं से गंभीर, प्रणालीगत दुष्प्रभावों का अनुभव किया — जैसे गहरा चयापचय धीमा होना, जिद्दी पेट की चर्बी का जमा होना, भावनात्मक शून्यता और प्रगतिशील न्यूरो-रिसेप्टर संवेदीकरण — तो उन्हें बताया गया कि ये मानसिक स्थिरता के लिए अनिवार्य समझौते थे। संस्थागत मॉडल इस प्रणालीगत सच्चाई से पूरी तरह अंधा रहा कि मस्तिष्क बिना किसी कारण के अपनी सिग्नलिंग गति को कम नहीं करता है; यह चयापचय कोर के भीतर चल रही एक अंतर्निहित सूजन की आग के स्वचालित उत्तर के रूप में सेरोटोनिन और डोपामाइन उत्पादन को डाउन-रेगुलेट करता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>वास्तविक वैज्ञानिक सच्चाई यह स्थापित करती है कि मेजर डिप्रैसिव डिज़ार्डर (MDD) मुख्य रूप से एक चयापचय और प्रतिरक्षाविज्ञानी संकट है, जिसे नैदानिक रूप से माइक्रोग्लियल हाइपर-एक्टिवेशन और साइटोकाइन-मध्यस्थता न्यूरो-इन्फ्लेमेशन (Microglial Hyper-Activation and Cytokine-Mediated Neuro-Inflammation) के रूप में मान्यता प्राप्त है। तंत्रिका मैट्रिक्स वेगस तंत्रिका (Vagus Nerve) और प्रणालीगत परिसंचरण के माध्यम से आंत माइक्रोबायोम के साथ निरंतर द्विदिश (Bi-directional) बातचीत में मौजूद है। जब शरीर को औद्योगिक आहार विषाक्त पदार्थों के निरंतर प्रवाह के अधीन किया जाता है, तो आंतों की सीमा की संरचनात्मक अखंडता पूरी तरह ढह जाती है।</p>
+      <p>यह प्रणालीगत विफलता सूक्ष्मजीवी एंडोटॉक्सिन को पोर्टल शिरा में प्रवेश करने और रक्त-मस्तिष्क अवरोध (Blood-Brain Barrier) को बायपास करने की अनुमति देती है, जिससे केंद्रीय तंत्रिका तंत्र के भीतर एक आक्रामक प्रतिरक्षा प्रतिक्रिया शुरू हो जाती है। मस्तिष्क की निवासी प्रतिरक्षा कोशिकाएं, जिन्हें माइक्रोग्लिया कहा जाता है, एक सुरक्षात्मक, विश्राम की स्थिति से एक अत्यधिक विनाशकारी, सूजन संबंधी फेनोटाइप में बदल जाती हैं। ये हाइपर-सक्रिय माइक्रोग्लिया न्यूरोनल सिनैप्टिक गैप में सूजन संबंधी साइटोकिन्स की बाढ़ ला देती हैं, जो सीधे मस्तिष्क-व्युत्पन्न न्यूरोट्रॉफिक कारक (BDNF) की अभिव्यक्ति को बाधित करती हैं, न्यूरॉन्स के भीतर माइटोकॉन्ड्रियल ऊर्जा श्रृंखलाओं को नुकसान पहुंचाती हैं, और आवश्यक मूड-बैलेंसिंग अणुओं के स्वचालित टूटने को मजबूर करती हैं — जिससे वास्तविक भावनात्मक स्थिरता तब तक असंभव हो जाती है जब तक कि अंतर्निहित प्रणालीगत आग को बुझाया नहीं जाता।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ कार्यविधि</span>
+      <p>औद्योगिक पर्यावरणीय इनपुट जिसके माध्यम से तंत्रिका क्षय को चलाते हैं, और जिसके माध्यम से Crocus sativus फाइटोकेमिकल्स सिनैप्टिक संतुलन को बहाल करते हैं, वे अत्यधिक विशिष्ट कोशिकीय स्विचों के माध्यम से काम करते हैं:</p>
+      <ul><li><strong>आंतों का एंडोटॉक्सिमिया और वेगल इन्फ्लेमेटरी वेक्टर:</strong> अत्यधिक प्रसंस्कृत कार्बोहाइड्रेट, औद्योगिक बीज तेलों और रासायनिक खाद्य पायसीकारकों का निरंतर सेवन आंतों की बलगम परत को भंग करता है और एंटरोसाइट तंग जंक्शनों को नुकसान पहुंचाता है। यह संरचनात्मक उल्लंघन लिपोपॉलीसेकेराइड (LPS) — ग्राम-नेगेटिव बैक्टीरिया के विषाक्त बाहरी झिल्ली घटक — को रक्तप्रवाह में लीक होने की अनुमति देता है। प्रणालीगत LPS परिधीय प्रतिरक्षा कोशिकाओं और वेगल तंत्रिका सिरों पर टोल-लाइक रिसेप्टर 4 (TLR4) से आक्रामक रूप से बंध जाता है, जिससे मस्तिष्क के न्यूक्लियस ट्रैक्टस सॉलिटेरियस में उच्च-वेग सूजन के संकेत जाते हैं, जिससे केंद्रीय माइक्रोग्लियल हाइपर-एक्टिवेशन तुरंत ट्रिगर होता है।</li><li><strong>IDO एंजाइम सक्रियण और सेरोटोनिन शंट:</strong> एक बार जब माइक्रोग्लिया परिसंचारी साइटोकिन्स (जैसे IL-6 और TNF-alpha) द्वारा एक भड़काऊ फेनोटाइप में बंद हो जाते हैं, तो वे मस्तिष्क के ऊतकों के भीतर इंडोलेमाइन 2,3-डाइऑक्सीजिनेज (IDO) एंजाइम की अभिव्यक्ति को अप-रेगुलेट करते हैं। IDO एंजाइम अमीनो एसिड ट्रिप्टोफैन को जबरन रोकता है, जिससे यह सेरोटोनिन संश्लेषण के मूल मार्ग से हट जाता है। इसके बजाय, ट्रिप्टोफैन को काइन्यूरेनिन और बाद में क्विनोलिनिक एसिड में चयापचय किया जाता है — जो एक शक्तिशाली न्यूरोटॉक्सिन है जो NMDA रिसेप्टर्स को हाइपर-एक्टिवेट करता है, स्थानीयकृत उत्तेजना (Excitotoxicity) चलाता है, और डेंड्रिटिक ब्रांचिंग को नष्ट करता है।</li><li><strong>कैरोटीनोइड कवच और मोनोअमाइन ट्रांसपोर्ट ब्लॉक:</strong> केसर का प्राथमिक सक्रिय बायोएक्टिव, क्रोसिन (Crocin), और इसका अत्यधिक अस्थिर मेटाबोलाइट, सफ्रानल (Safranal), विशिष्ट ट्रांस-एंडोथेलियल ट्रांसपोर्ट तंत्र के माध्यम से कड़ाई से संरक्षित रक्त-मस्तिष्क अवरोध को पार करते हैं। सिनैप्टिक गैप के भीतर, ये विशिष्ट अणु सेरोटोनिन ट्रांसपोर्टर (SERT) और डोपामाइन ट्रांसपोर्टर (DAT) चैनलों पर सुरुचिपूर्ण प्रतिस्पर्धी अवरोधकों (Competitive Inhibitors) के रूप में कार्य करते हैं। यह लक्षित ब्लॉक सिनैप्टिक स्पेस के भीतर प्राचीन न्यूरोट्रांसमीटर घनत्व को बनाए रखते हुए मोनोअमाइन के स्वचालित पुन: अवशोषण को धीमा कर देता है, बिना रिसेप्टर डाउन-रेगुलेशन या संरचनात्मक बर्नआउट के जो सिंथेटिक दवाओं की विशेषता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• बायोमार्कर कवच</span>
+      <p>तंत्रिका सूजन के प्रणालीगत ड्राइवरों को सटीक रूप से मैप और मॉनिटर करने के लिए, अकेले व्यक्तिपरक व्यवहार आकलन पर भरोसा करना बंद करें। इस उन्नत कार्यात्मक बायोमार्कर मैट्रिक्स का उपयोग करके एक वस्तुनिष्ठ बेसलाइन स्थापित करें:</p>
+      <ul><li><strong>हाई-सेंसिटिविटी सी-रिएक्टिव प्रोटीन (hs-CRP):</strong> वैश्विक प्रणालीगत सूजन को मापने वाला एक महत्वपूर्ण रक्त मार्कर। स्तर को कड़ाई से 0.5 mg/L से नीचे बनाए रखा जाना चाहिए; कोई भी वृद्धि पुष्टि करती है कि एक सक्रिय संवहनी सूजन की आग डाउनस्ट्रीम माइक्रोग्लियल सक्रियण को चला रही है।</li><li><strong>फास्टिंग इंसुलिन और HOMA-IR:</strong> वैश्विक चयापचय स्वास्थ्य का मूल्यांकन करने वाले आवश्यक मेट्रिक्स। फास्टिंग इंसुलिन 5 μIU/mL के नीचे रहना चाहिए। उच्च-वेग इंसुलिन स्पाइक्स सीधे एंडोथेलियल घर्षण का कारण बनते हैं, सुरक्षात्मक रक्त-मस्तिष्क अवरोध को नुकसान पहुंचाते हैं और न्यूरो-संवहनी ऑक्सीकरण को तेज करते हैं।</li><li><strong>प्रणालीगत होमोसिस्टीन:</strong> कोशिकीय मिथाइलेशन क्षमता और न्यूरो-संवहनी स्वास्थ्य का मूल्यांकन करने वाला एक महत्वपूर्ण रीडआउट। स्तर 9 μmol/L के नीचे रखा जाना चाहिए। बढ़ा हुआ होमोसिस्टीन एक गंभीर मिथाइलेशन अड़चन को चिह्नित करता है, जो आवश्यक मोनोअमाइन न्यूरोट्रांसमीटर के संश्लेषण को सीधे प्रतिबंधित करता है।</li><li><strong>GlycA:</strong> एक उन्नत, अत्यधिक संवेदनशील परमाणु चुंबकीय अनुनाद (NMR) मार्कर जो ग्लाइकोसिलेटेड तीव्र-चरण प्रोटीन के प्रणालीगत संचय को मापता है। यह मीट्रिक अंतर्निहित संवहनी और ऊतक सूजन का एक वास्तविक समय का रीडआउट प्रदान करता है, जो तंत्रिका-अपक्षयी पारियों के लिए एक प्रारंभिक चेतावनी प्रणाली के रूप में कार्य करता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• पूर्वज प्रोटोकॉल (The Ancestral Protocol)</span>
+      <p>``` [न्यूरो-मेटाबॉलिक मस्तिष्क प्रोटोकॉल] | +-------------------------------+-------------------------------+ |                               |                               | [सिनैप्टिक अंशांकन]                [अवरोध बहाली]                   [ग्लाइम्फैटिक फ्लश] |                               |                               | मानकीकृत केसर अर्क              घास-पात खाने वाली गाय            रात 10:00 बजे पूर्ण (15mg L-क्रोसिन, दिन में 2 बार)      का शुद्ध A2 दही/घी             डिजिटल लॉकडाउन |                               |                               | जोड़ें: उच्च खुराक EPA/DHA         रोकें: परिष्कृत पायसीकारक          सक्रिय करें: सेरेब्रल कचरे (1000mg सक्रिय पेलोड)              (LPS एंडोटॉक्सिमिया का शमन)       की रात्रिकालीन सफाई ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>एक सटीक सिनैप्टिक अंशांकन प्रोटोकॉल निष्पादित करें:</strong> अपने दैनिक जीवन में ठीक 15 से 30 मिलीग्राम उच्च-क्षमता वाले केसर के अर्क को शामिल करें, यह सुनिश्चित करते हुए कि स्रोत न्यूनतम 3.5% बायोएक्टिव क्रोसिन परिसरों (जैसे कि क्लिनिकली वैलिडेटेड Affron मैट्रिक्स) को रखने के लिए मानकीकृत हो। इसे दो समान खुराकों में विभाजित करें: दिन के समय न्यूरोट्रांसमीटर उपलब्धता को सुरक्षित करने के लिए अपनी सुबह की दिनचर्या के दौरान पानी के साथ पहली 15 मिलीग्राम कैप्सूल लें, और रात्रिकालीन न्यूरो-प्रोटेक्शन को सक्रिय करने के लिए सोने से 30 से 60 मिनट पहले दूसरी 15 मिलीग्राम कैप्सूल लें।</li><li><strong>एक उच्च-वेग ओमेगा-3 लिपोसोमल डिलीवरी वेक्टर तैनात करें:</strong> अपने दैनिक केसर सप्लीमेंटेशन को सीधे 1000 से 2000 मिलीग्राम शुद्ध, आणविक रूप से डिस्टिल्ड ओमेगा-3 फैटी एसिड के साथ जोड़ें, जो स्पष्ट रूप से न्यूनतम 1000 mg सक्रिय EPA और DHA पेलोड देने के लिए सत्यापित हो। यह पूर्वज लिपिड वाहक पोस्ट-सिनैप्टिक तंत्रिका झिल्ली की तरलता को नाटकीय रूप से बदल देता है, जिससे क्रोसिन अणुओं के भौतिक अवशोषण में तेजी आती है और साथ ही मस्तिष्क के भीतर भड़काऊ एराकिडोनिक एसिड कैस्केड डाउन-रेगुलेट होता है।</li><li><strong>पूर्ण आंतों के तंग जंक्शन की बहाली लागू करें:</strong> अपने आहार मैट्रिक्स से सभी औद्योगिक बीज तेलों, परिष्कृत कार्बोहाइड्रेट और छिपे हुए रासायनिक खाद्य पायसीकारकों (जैसे पॉलीसोर्बेट-80 और कार्बोक्सीमिथाइलसेलुलोज) को पूरी तरह से हटाकर तंत्रिका सूजन के मूल कारण को नष्ट करें। इन मदों को पारंपरिक, घर में किण्वित पूर्ण-वसा वाले घास-पात खाने वाली गाय के A2 दही, कच्चे जैविक छाछ, या एक उच्च-शुद्धता कार्यात्मक प्रोबायोटिक उपभेद मैट्रिक्स के साथ बदलें। यह पूर्वज संतृप्ति आंतों की परत की शारीरिक सीमाओं को बहाल करती है, रक्तप्रवाह में विषाक्त LPS एंडोटॉक्सिन के रिसाव को रोकती है और वेगल भड़काऊ कैस्केड को शांत करती है।</li><li><strong>एक पूर्ण रात 10:00 बजे डिजिटल ब्लू-लाइट ब्लैकआउट अनिवार्य करें:</strong> अपने मूल न्यूरोट्रांसमीटर भंडार की रक्षा करें और रात 10:00 बजे तक एक गैर-परक्राम्य ब्लू-लाइट लॉकडाउन लागू करके सेरेब्रल रिकवरी को अनुकूलित करें। उच्च-वेग वाली डिजिटल स्क्रीन (स्मार्टफोन, टैबलेट, वाणिज्यिक लैपटॉप) को पूरी तरह से बंद कर दें या शाम के घंटों के दौरान सत्यापित एम्बर-टिंटेड ब्लू-ब्लॉकिंग चश्मे पहनें। अपनी नींद की खिड़की को गहरी, प्राकृतिक अंधेरे के समय में बदलना मेलाटोनिन के स्राव को अधिकतम करता है, सहानुभूति तंत्रिका तंत्र को शांत करता है, और ग्लाइम्फैटिक सिस्टम (Glymphatic System) के स्वचालित सक्रियण को ट्रिगर करता है — जो रात भर मस्तिष्क मैट्रिक्स से न्यूरोटॉक्सिक चयापचय कचरे को साफ करता है।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Saffron (Crocus sativus L.) and major depressive disorder: a meta-analysis of randomized clinical trials</div>
+        <div class="evidence-meta">Hausenblas HA, Saha D, Dubyak PJ, Anton SD · <em>Journal of Integrative Medicine</em> · 2013 · PMID 24299602</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/24299602/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 35 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 35 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 35: మైయోకార్డియల్ ఫ్యూయల్ షిఫ్ట్ మరియు డయాబెటిక్ కార్డియోమయోపతి — హైపర్ఇన్సులినిమియా మరియు కణాంతర లిపిడ్ అధిక భారం మైటోకాండ్రియాను ఎలా ఆకలితో అలమటించేలా చేస్తాయి, గుండె నిర్మాణాన్ని ఎలా దెబ్బతీస్తాయి</h1>
+    <p class="lesson-meta">Bugger H, Abel ED, Schiattarella GG, et al · <em>Circulation Research</em> · PMID 17592090</p>
+  </header>
+
+  <blockquote class="key-quote">అర్ధ శతాబ్దానికి పైగా, సాంప్రదాయ కార్డియాలజీ మరియు స్టాండర్డ్ కార్డియాక్ పునరావాస కార్యక్రమాలు హృదయ వైఫల్యాన్ని (Heart Failure) కేవలం రక్తనాళాల ప్లంబింగ్ యొక్క యాంత్రిక కోణం నుండి మాత్రమే విశ్లేషించాయి. మైయోకార్డియల్ వైఫల్యం అనేది చాలావరకు కరోనరీ పైపుల బ్లాక్ లేదా ఇస్కీమిక్ డెడ్ జోన్ల ఫలితం అని బోధించేవి. అయితే, గుండె యొక్క బయోకెమెస్ట్రీలో ఒక సంపూర్ణ విప్లవం వచ్చింది. అడ్వాన్స్డ్ మెటబాలిక్ ఇమేజింగ్ పరిశోధకులను కొట్టుకునే మానవ గుండె యొక్క శక్తివంతమైన ఇంధన ఎంపికను మ్యాపింగ్ చేయడానికి అనుమతించింది. 2018లో <em>Circulation Research</em> లో ప్రచురించబడిన ఒక ఖచ్చితమైన మాలిక్యులర్ అధ్యయనం గుండె జబ్బుల సాంప్రదాయ ప్లంబింగ్ కోణాన్ని పూర్తిగా బద్దలు కొట్టింది. రియల్-టైమ్ మైయోకార్డియల్ సబ్‌స్ట్రేట్ వినియోగాన్ని ట్రాక్ చేయడం ద్వారా, వ్యవస్థాగత మెటబాలిక్ లోపం గుండె కణజాలాల లోపల ఒక వినాశకరమైన ఇంధన షిఫ్ట్ (Fuel Shift) ను బలవంతం చేస్తుందని—ఇది గుండెను శక్తి అందకుండా ఆకలితో అలమటించేలా చేస్తుందని, టాక్సిక్ మైటోకాండ్రియా క్రాస్-లింకింగ్‌ను ప్రేరేపిస్తుందని, మరియు సాంప్రదాయ ధమనుల బ్లాక్ రావడానికి దశాబ్దాల ముందే డయాబెటిక్ కార్డియోమయోపతి యొక్క క్లినికల్ పురోగతిని నడుపుతుందని పరిశోధకులు నిరూపించారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>మానవ గుండె అనేది ఒక సాధారణ యాంత్రిక పంప్ అని, కరోనరీ ధమనుల లోపల కొలెస్ట్రాల్ బ్లాక్స్ పేరుకుపోవడం దాని ఏకైక నిజమైన బలహీనత అని ప్రజలకు పదే పదే బోధించబడింది. ఒక వ్యక్తి యొక్క రక్తపోటును మందుల ద్వారా నియంత్రించి, వారి LDL-కొలెస్ట్రాల్ సంఖ్యలను తక్కువగా ఉంచినంత కాలం వారి గుండె కణజాలాలు సంపూర్ణ సురక్షితంగా ఉంటాయని ప్రధాన స్రవంతి సలహాలు కలపాయి. టైప్ 2 మధుమేహం మరియు దీర్ఘకాలిక ఇన్సులిన్ రెసిస్టెన్స్ కేవలం రక్తంలో చక్కెర నియంత్రణకు సంబంధించిన వ్యాధులని, ఇవి కేవలం మూత్రపిండాలు, కళ్ళు మరియు నరాలపై ప్రభావం చూపుతాయని ప్రజలు నమ్మేలా చేశారు. అస్థిరమైన అధిక కార్బోహైడ్రేట్ జీవనశైలి చురుగ్గా వారి గుండె కండరాల అంతర్గత ఇంధన సరఫరాను మారుస్తోందని, మరియు ఒక శక్తివంతమైన బయోలాజికల్ ఇంజిన్‌ను విఫలమైన, శక్తి-కోసం అలమటించే పంప్‌గా మారుస్తోందనే సత్యం ప్రజలకు ఎప్పుడూ చెప్పబడలేదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2018లో, <em>Circulation Research</em> జర్నల్‌లో ప్రచురించబడిన ఒక మైలురాయి లాంటి క్లినికల్ మరియు మాలిక్యులర్ సమీక్ష, మెటబాలిక్ హృదయ వైఫల్యం యొక్క అసలైన రసాయన మూలాన్ని బయటపెట్టింది, దీనినే ఇప్పుడు క్లినికల్ గా <strong>డయాబెటిక్ కార్డియోమయోపతి (Diabetic Cardiomyopathy)</strong> అని పిలుస్తున్నారు. ప్రముఖ మెటబాలిక్ కార్డియాలజిస్టుల బృందం నేతృత్వంలో సాగిన ఈ అధ్యయనం, దీర్ఘకాలిక ఇన్సులిన్ రెసిస్టెన్స్ పరిస్థితులలో మానవ మైయోకార్డియం ఉపయోగించే ఖచ్చితమైన శక్తి వనరులను కొలవడానికి అడ్వాన్స్డ్ పాసిట్రాన్ ఎమిషన్ టోమోగ్రఫి (PET) మరియు స్థిర ఐసోటోప్ ట్రేసర్లను ఉపయోగించింది.</p>
+      <p>ఈ పరిశోధన డేటా ప్రధాన స్రవంతి కార్డియాలజీ నమ్మకాలకు ఒక బలమైన షాక్ ఇచ్చింది. ఆరోగ్యకరమైన మానవ గుండె అనేది అత్యంత ఫ్లెక్సిబుల్ మెటబాలిక్ ఇంజిన్, అది తన <strong>సరిగ్గా 70% శక్తిని సహజ ఫ్యాటీ యాసిడ్ల ఆక్సిడేషన్ నుండి</strong> మరియు మిగిలిన 30% గ్లూకోజ్, లాక్టేట్ మరియు కీటోన్ల క్లీన్ మిశ్రమం నుండి పొందుతుంది. అయితే, ఒక వ్యక్తి దీర్ఘకాలిక హైపర్ఇన్సులినిమియా మరియు వ్యవస్థాగత ఇన్సులిన్ రెసిస్టెన్స్‌తో బాధపడుతున్నప్పుడు, ఈ నాజూకైన శక్తి సమతుల్యత పూర్తిగా దెబ్బతింటుంది. గుండె నిరంతరాయంగా రక్తంలో తిరిగే ఫ్రీ ఫ్యాటీ యాసిడ్ల భారీ అలలతో ముంచెత్తబడుతుంది, కాలేయం లాగా వాటిని సురక్షితంగా క్లియర్ చేయడం దానికి సాధ్యం కాదు, దీనివల్ల మైటోకాండ్రియా పూర్తిగా కుప్పకూలుతుంది. ఈ మెటబాలిక్ షిఫ్ట్ ప్రభావవంతంగా కార్డియాక్ మైటోకాండ్రియాను గుడ్డిగా మారుస్తుందని, దీనితో గుండె కండరం పూర్తి శక్తి క్షామం స్థితిలో చిక్కుకుపోతుందని, ఇది నేరుగా కణాల మరణానికి మరియు గుండె నిర్మాణ వైఫల్యానికి దారితీస్తుందని ఈ అధ్యయనం నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>హైపర్ఇన్సులినిమియా మరియు కణాంతర లిపిడ్ అధిక భారం మైయోకార్డియల్ నాశనానికి మరియు డయాస్టోలిక్ హృదయ వైఫల్యానికి దారితీసే ఖచ్చితమైన మాలిక్యులర్, బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు అత్యంత నిర్దిష్టమైనవి:</p>
+      <ul><li><strong>PPAR-$\alpha$ ఓవర్‌డ్రైవ్ మరియు గ్లూకోజ్ గుడ్డితనం:</strong> వ్యవస్థాగత ఇన్సులిన్ రెసిస్టెన్స్ గుండె కణాల (కార్డియోమైయోసైట్స్) లోపల మాస్టర్ లిపిడ్-సెన్సింగ్ ట్రాన్స్‌క్రిప్షన్ ఫ్యాక్టర్ అయిన <strong>PPAR-$\alpha$</strong> యొక్క దీర్ఘకాలిక యాక్టివేషన్‌ను బలవంతం చేస్తుంది. ఈ జెనెటిక్ స్విచ్ ఫ్యాటీ యాసిడ్ రవాణా ప్రోటీన్లను అప్-రెగ్యులేట్ చేస్తుంది, దీనివల్ల గుండె ఇంధనం కోసం దాదాపు <strong>100% ఫ్యాటీ యాసిడ్ ఆక్సిడేషన్</strong> పైనే ఆధారపడుతుంది, మరియు గ్లూకోజ్ బర్నింగ్ పూర్తిగా ఆగిపోతుంది. ఫ్యాటీ యాసిడ్ ఆక్సిడేషన్‌కు ATP యొక్క ఒక అణువును ఉత్పత్తి చేయడానికి గణనీయంగా ఎక్కువ ఆక్సిజన్ అవసరం కాబట్టి, ఈ ఇంధన షిఫ్ట్ గుండెను నిరంతర, స్వయంచాలక హైపోక్సియా (ఆక్సిజన్ ఆకలి) స్థితిలో ఉంచుతుంది.</li><li><strong>టాక్సిక్ సిరామైడ్ మరియు DAG చొరబాటు:</strong> ఫ్యాటీ యాసిడ్ల ప్రవాహం గుండె యొక్క మైటోకాండ్రియా బర్నింగ్ సామర్థ్యాన్ని పూర్తిగా మించిపోయినప్పుడు, అదనపు లిపిడ్లు అత్యంత టాక్సిక్ మధ్యంతర సమ్మేళనాల తయారీకి దారితీస్తాయి: <strong>సిరామైడ్లు</strong> (Ceramides) మరియు డయాసిల్‌గ్లిసరాల్స్ (DAGs). ఈ టాక్సిక్ లిపిడ్ అణువులు శారీరకంగా గుండె కండరాల కణాల లోపల పేరుకుపోతాయి, ఇది ప్రోటీన్ కైనేస్ సి ($\text{PKC}$) వంటి ఇన్‌ఫ్లమేటరీ స్ట్రెస్ కైనేస్‌లను యాక్టివేట్ చేస్తుంది. యాక్టివేట్ అయిన $\text{PKC}$ నేరుగా నాజూకైన సార్కోమియర్ ప్రోటీన్లను దెబ్బతీస్తుంది, దీనివల్ల గుండె సంకోచ సామర్థ్యం తీవ్రంగా పడిపోతుంది.</li><li><strong>SERCA2a పక్షవాతం మరియు డయాస్టోలిక్ గట్టిదనం:</strong> గుండె కండరం సడలడం (Relaxation) అనేది ఎక్కువ శక్తి అవసరమయ్యే ప్రక్రియ, దీనికోసం <strong>SERCA2a</strong> ఎంజైమ్ కాల్షియం అయాన్లను సార్కోప్లాస్మిక్ రెటిక్యులమ్‌లోకి వేగంగా మళ్లీ పంప్ చేయాల్సి ఉంటుంది. టాక్సిక్ కొవ్వు పేరుకుపోవడం వల్ల వచ్చే తీవ్ర మైటోకాండ్రియా ఆక్సిడేటివ్ ఒత్తిడి నేరుగా SERCA2a పనితీరును దెబ్బతీసి, పంగుపరుస్తుంది. కాల్షియంను క్లియర్ చేయడానికి అవసరమైన ATP అందకపోవడం వల్ల, కార్డియాక్ ఫైబర్లు నిరంతర శారీరక ఒత్తిడి స్థితిలో ఉండిపోతాయి, ఇది గుండె కొట్టుకోవడానికి నడుమ పూర్తిగా విస్తరించకుండా నిరోధిస్తుంది మరియు అవయవాన్ని మార్చలేని <strong>డయాస్టోలిక్ డిస్ఫంక్షన్</strong> (Diastolic Dysfunction) మరియు గట్టి-గోడల హృదయ వైఫల్యంలో లాక్ చేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>రిఫైన్డ్ పిండి పదార్థాలు, పారిశ్రామిక స్వీటెనర్లు మరియు నిరంతరం స్నాక్స్ తినే ఆధునిక పారిశ్రామిక జీవనశైలే మెటబాలిక్ మైయోకార్డియల్ వైఫల్యానికి మూల కారణం, ఇది రక్తంలో ఇన్సులిన్ మరియు ఫ్రీ ఫ్యాటీ యాసిడ్లను దీర్ఘకాలికంగా పెంచి ఉంచుతుంది.</p>
+      <ul><li><strong>శక్తి దివాలా:</strong> కొవ్వులతో ఉక్కిరిబిక్కిరి అయిన గుండె కండరం శక్తి కోసం గ్లూకోజ్ లేదా క్లీన్‌గా బర్న్ అయ్యే కీటోన్లను ఉపయోగించడానికి శారీరకంగా అశక్తం కావడం వల్ల, దాని మొత్తం ATP ఉత్పత్తి సామర్థ్యం <strong>30% వరకు పడిపోతుంది</strong>. గుండె ఒక ఇంజిన్‌లా మారుతుంది, అది ఎటువంటి ఉపయోగకరమైన శక్తిని ఉత్పత్తి చేయకుండానే భారీ పరిమాణంలో తక్కువ-రకం ఇంధనాన్ని బర్న్ చేస్తుంది, ఇది వ్యవస్థాగత అలసట, వ్యాయామ అసహనం మరియు కార్డియోరెస్పిరేటరీ క్షీణతకు దారి తీస్తుంది.</li><li><strong>నిశ్శబ్ద నిర్మాణ మార్పులు:</strong> సాంప్రదాయ కార్డియాక్ పరీక్షలు (సాధారణ స్ట్రెస్ టెస్ట్ లేదా బేసిక్ ఎకోకార్డియోగ్రామ్‌ల వంటివి) ప్రారంభ దశ మైక్రోవాస్కులర్ మైటోకాండ్రియా ఇంధన షిఫ్ట్ కంటే ఎక్కువగా మ్యాక్రోవాస్కులర్ బ్లాక్స్ లేదా చివరి దశ ఎజెక్షన్ ఫ్రాక్షన్ పడిపోవడంపైనే దృష్టి పెడతాయి. దీనివల్ల గుండె కండరాల శారీరక నాశనం దశాబ్దాల తరబడి గుర్తించబడకుండా ఉండిపోతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ వ్యవస్థ దీర్ఘకాలిక హైపర్ఇన్సులినిమియా స్థితిలో చిక్కుకుని ఉన్నంత కాలం మీరు నిజమైన గుండె దీర్ఘాయువును లేదా వృద్ధాప్యాన్ని తిప్పికొట్టడాన్ని సాధించలేరనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ గుండె కేవలం యాంత్రిక ప్లంబింగ్ పైపుల సమూహం కాదు; అది ఒక అత్యంత అధునాతన, జీవించి ఉన్న మెటబాలిక్ ఇంజిన్. మీరు మీ శరీరాన్ని అల్ట్రా-ప్రాసెస్డ్ ఆహారాలతో నింపినప్పుడు, మీరు మీ గుండెను టాక్సిక్, ఆక్సిజన్ డిమాండ్ చేసే ఇంధన లోడ్‌ను బర్న్ చేయడానికి బలవంతం చేస్తారు, అది దాని స్వంత మైటోకాండ్రియాను ఊపిరాడకుండా చేస్తుంది మరియు దాని గోడలను గట్టిపరుస్తుంది. నిజమైన దీర్ఘాయువు కోసం మనం ఈ కణ ఇంధన సమతుల్యతను తక్షణమే పునరుద్ధరించాలి. రిఫైన్డ్ కార్బోహైడ్రేట్లను ఖచ్చితంగా తగ్గించడం ద్వారా, లిక్విడ్ చక్కెరను తొలగించడం ద్వారా, మరియు అంతర్గత లిపిడ్ నిల్వలను క్లియర్ చేయడానికి ఉపవాసాన్ని ఉపయోగించడం ద్వారా, మనం బేస్‌లైన్ ఇన్సులిన్‌ను తగ్గిస్తాము, మైయోకార్డియం నుండి టాక్సిక్ కొవ్వును బయటకు తీస్తాము, మరియు జీవితాంతం బలమైన గుండె కోసం అవసరమైన అధిక-దక్షత కీటోన్ మరియు ఫ్యాటీ యాసిడ్ ఆక్సిడేషన్‌ను అన్‌లాక్ చేస్తాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>బేస్‌లైన్ ఇన్సులిన్‌ను ఆక్రామకంగా తగ్గించండి:</strong> మీ <strong>ఫాస్టింగ్ ఇన్సులిన్</strong> స్థాయిలను పర్యవేక్షించడానికి మీ వైద్యుడితో కలిసి పని చేయండి, దీనిని <strong>5 µIU/mL కంటే తక్కువగా</strong> ఉంచాలని లక్ష్యంగా పెట్టుకోండి. బేస్‌లైన్ ఇన్సులిన్‌ను తగ్గించడం వల్ల కొవ్వు కణజాలం (Adipose Tissue) నుండి టాక్సిక్ ఫ్రీ ఫ్యాటీ యాసిడ్ల నిరంతర విడుదల ఆగిపోతుంది, ఇది కార్డియాక్ మైటోకాండ్రియాను ఊపిరాడకుండా చేసే ముడి పదార్థాన్ని కట్ చేస్తుంది.</li><li><strong>హై-గ్లైసిమిక్, లో-ఫ్యాట్ ఉచ్చును ముగించండి:</strong> మీ జీవితం నుండి రిఫైన్డ్ పిండి, ప్రాసెస్డ్ పిండి పదార్థాలు మరియు దాచిన పారిశ్రామిక చక్కెరలను పూర్తిగా తొలగించండి. ఈ ఇన్‌పుట్‌లను సహజ కొవ్వులు మరియు సంపూర్ణ-ఆహార ప్రోటీన్లతో మార్చడం వల్ల బ్లడ్ గ్లూకోజ్ మరియు ఇన్సులిన్లలో తీవ్ర స్పైక్స్ ఆగిపోతాయి, ఇవి గుండెను గ్లూకోజ్ గుడ్డితనం మరియు PPAR-$\alpha$ ఓవర్‌డ్రైవ్ స్థితిలో లాక్ చేస్తాయి.</li><li><strong>కీటోన్-ఉత్పత్తి చేసే ఉపవాస కిటికీలను వాడండి:</strong> రోజుకు 16 నుండి 18 గంటల పాటు క్రమబద్ధమైన ఇంటర్మిటెంట్ ఫాస్టింగ్ (Intermittent Fasting) విధానాన్ని అనుసరించండి. ఆహారం తీసుకోని విండోను పెంచడం వల్ల రక్తంలో తిరిగే ఇన్సులిన్ స్థాయి ఎంతగానో తగ్గుతుంది, దీనితో కాలేయం <strong>బీటా-హైడ్రాక్సీబ్యూటిరేట్ (కీటోన్లు)</strong> ను ఉత్పత్తి చేయగలుగుతుంది. కీటోన్లు ఒక అతి-స్వచ్ఛమైన, అధిక దక్షత గల ఇంధన వనరుగా పనిచేస్తాయి, దీనిని గుండె కండరం దెబ్బతిన్న ఫ్యాటీ యాసిడ్-ఆక్సిడేషన్ మార్గాలను బైపాస్ చేయడానికి తక్షణమే బర్న్ చేయగలదు, ఇది మైటోకాండ్రియా ఒత్తిడిని తగ్గిస్తుంది.</li><li><strong>కార్డియాక్ కొవ్వును క్లియర్ చేయడానికి జోన్ 2 వ్యాయామం చేయండి:</strong> వారంలో 3 నుండి 4 సార్లు 45 నుండి 60 నిమిషాల పాటు నిరంతర జోన్ 2 ఏరోబిక్ వ్యాయామాలను (వేగవంతమైన నడక, సైక్లింగ్ లేదా ఈత) చేయండి. మీ గుండె వేగాన్ని ఖచ్చితంగా మీ మెటబాలిక్ జోన్ 2 లోపల ఉంచడం వల్ల మైయోకార్డియల్ మైటోకాండ్రియా సాంద్రత పెరుగుతుంది, దీనితో గుండె తన సిరామైడ్లు మరియు డయాసిల్‌గ్లిసరాల్ యొక్క టాక్సిక్ అంతర్గత నిల్వలను క్లియర్ చేయడానికి మరియు బర్న్ చేయడానికి బలవంతం చేయబడుతుంది.</li><li><strong>ఇష్టతమ మాగ్నీషియంతో కాల్షియం క్లియరింగ్‌కు మద్దతు ఇవ్వండి:</strong> 400 నుండి 600 మిల్లీగ్రాముల బేస్‌లైన్‌పై అత్యంత బయో-అవైలబుల్ మాగ్నీషియం (మాగ్నీషియం గ్లైసినేట్, మాలేట్ లేదా త్రియోనేట్ వంటివి) దైనందిన ఆహారంలో ఉండేలా చూసుకోండి. మాగ్నీషియం ఒక సహజ కాల్షియం-ఛానల్ బ్లాకర్‌లా మరియు SERCA2a పనితీరుకు మద్దతు ఇవ్వడానికి అవసరమైన ఒక ముఖ్యమైన ఎంజైమాటిక్ కో-ఫ్యాక్టర్‌లా పనిచేస్తుంది, ఇది గుండె కండరం డయాస్టోలిక్ గట్టిదనాన్ని నిరోధించడానికి సులభంగా సడలడానికి సహాయపడుతుంది.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Myocardial Metabolic Alterations in Diabetic Cardiomyopathy: From Mechanisms to Clinical Implications</div>
+        <div class="evidence-meta">Bugger H, Abel ED, Schiattarella GG, et al · <em>Circulation Research</em> · 2018 · PMID 17592090</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/17592090/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

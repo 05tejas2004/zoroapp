@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 33 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 33 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 33: ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ ಮತ್ತು ಕ್ಯಾನ್ಸರ್ ಕೈನೆಟಿಕ್ಸ್ — ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ಅತಿಯಾದ ಉತ್ಪಾದನೆಯು ಕ್ರೋಮೋಸೋಮಲ್ ಮೈಟೊಜೆನೆಸಿಸ್ ಅನ್ನು ಹೇಗೆ ವೇಗಗೊಳಿಸುತ್ತದೆ, ಅಪೊಪ್ಟೋಸಿಸ್ ಅನ್ನು ಕುರುಡುಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಟ್ಯೂಮರ್ ಬೆಳವಣಿಗೆಯನ್ನು ಹೇಗೆ ಪ್ರಚೋದಿಸುತ್ತದೆ</h1>
+    <p class="lesson-meta">Arcidiacono B, I区域, et al. / Gallagher EJ, LeRoith D · <em>Endocrine-Related Cancer</em> · PMID 23207292</p>
+  </header>
+
+  <blockquote class="key-quote">ತಲೆಮಾರುಗಳಿಂದ, ಮುಖ್ಯವಾಹಿನಿಯ ಆಂಕಾಲಜಿ ಮತ್ತು ಸಾಂಸ್ಥಿಕ ತಪಾಸಣಾ ಕಾರ್ಯಕ್ರಮಗಳು ಆಂಕೊಜೆನೆಸಿಸ್ (Oncogenesis) ಅನ್ನು ಕೇವಲ ಯಾದೃಚ್ಛಿಕ ಆನುವಂಶಿಕ ದುರಾದೃಷ್ಟ ಅಥವಾ ನೇರ ಮ್ಯುಟಾಜೆನಿಕ್ ಒಡ್ಡಿಕೊಳ್ಳುವಿಕೆಯ ನಿಯತಿವಾದಿ ದೃಷ್ಟಿಕೋನದಿಂದ ವಿಶ್ಲೇಷಿಸಿದ್ದವು. ಟ್ಯೂಮರ್ ಬೆಳವಣಿಗೆಯನ್ನು ಒಂದು ಪ್ರತ್ಯೇಕ ಕೋಶ ಆಧಾರಿತ ವೈಪರೀತ್ಯ ಎಂದು ಟ್ರ್ಯಾಕ್ ಮಾಡಲಾಗುತ್ತಿತ್ತು. ಆದಾಗ್ಯೂ, ಸಂಶೋಧಕರು ಕ್ಯಾನ್ಸರ್ ಬದುಕುಳಿಯಲು ಅಗತ್ಯವಿರುವ ವ್ಯವಸ್ಥಿತ ಶಕ್ತಿಯುತ ಪರಿಸರವನ್ನು ನಕ್ಷೆ ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿದಾಗ ಕೋಶ ಚಯಾಪಚಯ ಕ್ರಿಯೆಯಲ್ಲಿ ಆಳವಾದ ಶಾರೀರಿಕ ಕ್ರಾಂತಿ ಕಂಡುಬಂದಿತು. 2012 ರಲ್ಲಿ <em>Endocrine-Related Cancer</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಒಂದು ಖಚಿತವಾದ ವೈದ್ಯಕೀಯ ವಿಮರ್ಶೆಯು ಚಿಕಿತ್ಸಕ ಲੈਂಡ್‌ಸ್ಕೇಪ್ ಅನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಬದಲಾಯಿಸಿತು. ಚಯಾಪಚಯ ಸಂಕೇತಗಳು (Metabolic Signaling) ಮತ್ತು ಕ್ರೋಮೋಸೋಮಲ್ ವಿಭಜನೆಯ ನಡುವಿನ ಆಣವಿಕ ಕ್ರಾಸ್-ಟಾಕ್ ಅನ್ನು ವಿವರವಾಗಿ ಒದಗಿಸುವ ಮೂಲಕ, ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾವು ಕ್ಯಾನ್ಸರ್‌ಗೆ ಒಂದು ಉನ್ನತ-ವೇಗದ ಚಯಾಪಚಯ ವೇಗವರ್ಧಕವಾಗಿ (Metabolic Accelerator) ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ—ಇದು ನೇರವಾಗಿ ಟ್ಯೂಮರ್ ಕೋಶಗಳ ಪ್ರಸರಣವನ್ನು ನಡೆಸುತ್ತದೆ, ಸ್ವಯಂಚಾಲಿತ ಕೋಶಗಳ ಆತ್ಮಹತ್ಯೆಯನ್ನು ತಡೆಯುತ್ತದೆ ಮತ್ತು ಕ್ಲಿನಿಕಲ್ ಪತ್ತೆಹಚ್ಚುವಿಕೆಗೆ ದಶಕಗಳ ಮೊದಲೇ ಕ್ಯಾನ್ಸರ್ ಬೆಳವಣಿಗೆಗೆ ಇಂಧನ ನೀಡುತ್ತದೆ ಎಂಬುದನ್ನು ಸಂಶೋಧಕರು ಸಾಬೀತುಪಡಿಸಿದರು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಕ್ಯಾನ್ಸರ್ ಎಂಬುದು ಸಂಪೂರ್ಣವಾಗಿ ತಡೆಗಟ್ಟಲಾಗದ ಆನುವಂಶಿಕ ಲಾಟರಿಯಾಗಿದ್ದು, ಇದು ರಕ್ತದ ಸಕ್ಕರೆ ಅಥವಾ ಇನ್ಸುಲಿನ್ ಮಟ್ಟಗಳಂತಹ ವ್ಯವಸ್ಥಿತ ಚಯಾಪಚಯ ಬದಲಾವಣೆಗಳಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ಕಡಿತಗೊಂಡಿದೆ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಕಲಿಸಲಾಗಿತ್ತು. ಮುಖ್ಯವಾಹಿನಿಯ ವೈದ್ಯಕೀಯ ಸಲಹೆಗಳು ಕೇವಲ ಆರಂಭಿಕ ಪತ್ತೆಹಚ್ಚುವಿಕೆ ಅಥವಾ ಟ್ಯೂಮರ್ ಬಂದ ನಂತರ ಆಕ್ರಮಣಕಾರಿ ಚಿಕಿತ್ಸೆಗಳ ಮೂಲಕ ಅವುಗಳನ್ನು ನಾಶಪಡಿಸುವುದರ ಮೇಲೆ ಹೆಚ್ಚು ಗಮನ ಹರಿಸಿದವು, ಆದರೆ ಈ ಕಾಯಿಲೆಯು ಬೆಳೆಯುವ ಆಂತರಿಕ ಮಣ್ಣನ್ನು (Internal Soil) ಸಂಪೂರ್ಣವಾಗಿ ನಿರ್ಲಕ್ಷಿಸಿದವು. ಟೈಪ್ 2 ಮಧುಮೇಹ ಅಥವಾ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್‌ನ ರೋಗನಿರ್ಣಯವು ಕೇವಲ ರಕ್ತನಾಳ ಅಥವಾ ಮೂತ್ರಪಿಂಡದ ಅಪಾಯಗಳನ್ನು ಮಾತ್ರ ಹೊಂದಿರುತ್ತದೆ ಎಂದು ಸಾರ್ವಜನಿಕರನ್ನು ನಂಬಿಸಲಾಗಿತ್ತು. ಇನ್ಸುಲಿನ್‌ನ ನಿರಂತರ, ಅತಿಯಾದ ಉತ್ಪಾದನೆಯನ್ನು ಒತ್ತಾಯಿಸುವ ಜೀವನಶೈಲಿಯು ಸಕ್ರಿಯವಾಗಿ ಅವರ ಕಣಜಾಲಗಳನ್ನು ಒಂದು ಶಕ್ತಿಶಾಲಿ ಬೆಳವಣಿಗೆಯ ಹಾರ್ಮೋನ್‌ನಲ್ಲಿ (Growth Hormone) ಮುಳುಗಿಸುತ್ತಿದೆ ಮತ್ತು ಇದು ಕ್ಯಾನ್ಸರ್ ಕೋಶಗಳ ಪ್ರಸರಣಕ್ಕೆ ಪ್ರೀಮಿಯಂ ಇಂಧನವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂಬ ಸತ್ಯದ ಬಗ್ಗೆ ಅವರಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತಿಳಿದಿರಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2012 ರಲ್ಲಿ, <em>Endocrine-Related Cancer</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಐತಿಹಾಸಿಕ ಜೈವಿಕ ಅಧ್ಯಯನವು ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾ, ದೀರ್ಘಕಾಲದ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಮತ್ತು ಕ್ಯಾನ್ಸರ್ ಟ್ಯೂಮರ್‌ಗಳ ತ್ವರಿತ ಬೆಳವಣಿಗೆಯ ನಡುವಿನ ಆಳವಾದ ಜೈವಿಕ ರಾಸಾಯನಿಕ ಸಂಬಂಧವನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು. ಪ್ರಮುಖ ಚಯಾಪಚಯ ಆಂಕೊಲಾಜಿಸ್ಟ್‌ಗಳ ನೇತೃತ್ವದಲ್ಲಿ ನಡೆದ ಈ ಅಧ್ಯಯನವು, ಹೆಚ್ಚಿದ ಬೇಸ್‌ಲೈನ್ ಇನ್ಸುಲಿನ್ ಹೇಗೆ ಅಂತಃಸ್ರಾವಕ ಪರಿಸರವನ್ನು (Endocrine Environment) ಬದಲಾಯಿಸುತ್ತದೆ ಮತ್ತು ಸಾಮಾನ್ಯ ಶಾರೀರಿಕ ಸಂಕೇತಗಳನ್ನು ಅತ್ಯಂತ ತೀವ್ರವಾದ ಮೈಟೊಜೆನಿಕ್ (ಕೋಶ-ವಿಭಜಿಸುವ) ಕ್ಯಾಸ್ಕೇಡ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ಪತ್ತೆಹಚ್ಚಿತು.</p>
+      <p>ಕ್ಲಿನಿಕಲ್ ಡೇಟಾವು ಒಂದು ಅಪಾಯಕಾರಿ ಜೈವಿಕ ಕ್ರಾಸ್‌ಓವರ್ ಅನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು. ಕ್ಯಾನ್ಸರ್ ಕೋಶಗಳು ಇನ್ಸುಲಿನ್ ರಿಸೆಪ್ಟರ್‌ಗಳು ಮತ್ತು ಇನ್ಸುಲಿನ್-ಲೈಕ್ ಗ್ರೋತ್ ಫ್ಯಾಕ್ಟರ್-1 (IGF-1) ರಿಸೆಪ್ಟರ್‌ಗಳ ಅತಿ ಹೆಚ್ಚು ಸಾಂದ್ರತೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತವೆ. ಒಬ್ಬ ವ್ಯಕ್ತಿಯು ದೀರ್ಘಕಾಲದ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್‌ನಿಂದ ಬಳಲುತ್ತಿರುವಾಗ, ಮೇದೋಜೀರಕ ಗ್ರಂಥಿಯು ಪ್ರತಿರೋಧಕ ಸ್ನಾಯುಗಳೊಳಗೆ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ತಳ್ಳಲು ಇನ್ಸುಲಿನ್‌ನ ಭಾರಿ ಪೇಲೋಡ್ ಅನ್ನು ನಿರಂತರವಾಗಿ ಪಂಪ್ ಮಾಡುತ್ತದೆ. ಇನ್ಸುಲಿನ್‌ನ ಈ ವ್ಯವಸ್ಥಿತ ಅಲೆಯು ಕೇವಲ ಗ್ಲೂಕೋಸ್ ಟ್ರ್ಯಾಕಿಂಗ್‌ಗೆ ಸೀಮಿತವಾಗಿರುವುದಿಲ್ಲ; ಇದು ನೇರವಾಗಿ ಪ್ರೀ-ಕ್ಯಾನ್ಸರ್ ಅಥವಾ ಟ್ಯೂಮರ್ ಕೋಶಗಳ ಗುಂಪುಗಳಿಗೆ ಚಲಿಸುತ್ತದೆ, ಅವುಗಳ ರಿಸೆಪ್ಟರ್‌ಗಳೊಂದಿಗೆ ಜೋಡಿಸಲ್ಪಟ್ಟು ಒಂದು ಮಾಸ್ಟರ್ ಆನುವಂಶಿಕ ಓವರ್‌ರೈಡ್ ಸ್ವಿಚ್ ಆಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾವು ನೇರವಾಗಿ ಆಂತರಿಕ ಸಿಗ್ನಲಿಂಗ್ ನೆಟ್‌ವರ್ಕ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ, ಇದು ರೋಗನಿರೋಧಕ ವ್ಯವಸ್ಥೆಯನ್ನು ಕ್ಯಾನ್ಸರ್ ಇರುವುದರ ಬಗ್ಗೆ ಕುರುಡುಗೊಳಿಸುವ ಮೂಲಕ ಟ್ಯೂಮರ್ ಬೆಳವಣಿಗೆಯನ್ನು ಒತ್ತಾಯಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ಅಧ್ಯಯನವು ಸಾಬೀತುಪಡಿಸಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಆಣವಿಕ, ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ಆನುವಂಶಿಕ ಮಾರ್ಗಗಳ ಮೂಲಕ ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ಅತಿಯಾದ ಉತ್ಪಾದನೆಯು ಟ್ಯೂಮರ್ ಕೋಶಗಳ ಕೈನೆಟಿಕ್ಸ್ ಅನ್ನು ವೇಗಗೊಳಿಸುವ ಮತ್ತು ಕೋಶಗಳ ಸಾವು ತಡೆಯುವ ಪ್ರಕ್ರಿಯೆಗಳು ಅತ್ಯಂತ ನಿರ್ದಿಷ್ಟವಾಗಿವೆ:</p>
+      <ul><li><strong>ಹೈಬ್ರಿಡ್ IR/IGF-1R ಮೈಟೊಜೆನಿಕ್ ಕ್ಯಾಸ್ಕೇಡ್:</strong> ದೀರ್ಘಕಾಲದ ಹೈಪರ್‌ಇನ್ಸುಲಿನೀಮಿಯಾವು ರಿಸೆಪ್ಟರ್ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ, ಇದು ಕೋಶ ಪೊರೆಯ ಮೇಲೆ <strong>ಇನ್ಸುಲಿನ್/IGF-1 ಹಾಯಿಬ್ರಿಡ್ ರಿಸೆಪ್ಟರ್‌ಗಳ</strong> ನಿರ್ಮಾಣಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ. ಹೆಚ್ಚುವರಿ ಇನ್ಸುಲಿನ್ ಈ ಹೈಬ್ರಿಡ್ ರಿಸೆಪ್ಟರ್‌ಗಳೊಂದಿಗೆ ಜೋಡಿಸಲ್ಪಟ್ಟಾಗ, ಅದು <strong>Ras/MAPK</strong> (ಮೈಟೊಜೆನ್-ಆಕ್ಟಿವೇಟೆಡ್ ಪ್ರೋಟೀನ್ ಕೈನೇಸ್) ಸಿಗ್ನಲಿಂಗ್ ಮಾರ್ಗದ ತಕ್ಷಣದ, ಉನ್ನತ-ವೇಗದ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ. ಈ ಆಣವಿಕ ಕ್ಯಾಸ್ಕೇಡ್ ನೇರವಾಗಿ ಜೀವಕೋಶದ ನ್ಯೂಕ್ಲಿಯಸ್‌ಗೆ ಚಲಿಸುತ್ತದೆ, ಮತ್ತು ತೀವ್ರ, ಸ್ವಯಂಚಾಲಿತ ಟ್ಯೂಮರ್ ಕೋಶ ವಿಭಜನೆಯನ್ನು ಒತ್ತಾಯಿಸಲು ಕ್ರೋಮೋಸೋಮಲ್ ಪ್ರತಿಕೃತಿ ಯಂತ್ರೋಪಕರಣಗಳನ್ನು ಅಪ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡುತ್ತದೆ.</li><li><strong>PI3K/Akt/mTOR ಅಪೊಪ್ಟೋಸಿಸ್ ತಡೆಗಟ್ಟುವಿಕೆ:</strong> ಸಾಮಾನ್ಯ ಶಾರೀರಿಕ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ, ಹಾನಿಗೊಳಗಾದ ಅಥವಾ ರೂಪಾಂತರಗೊಂಡ ಜೀವಕೋಶಗಳು <strong>ಅಪೊಪ್ಟೋಸಿಸ್</strong> (Apoptosis) ಎಂದು ಕರೆಯಲಾಗುವ ಸ್ವಯಂಚಾಲಿತ ಕೋಶಗಳ ಆತ್ಮಹತ್ಯೆಯ ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಕಾರ್ಯಗತಗೊಳಿಸುತ್ತವೆ. ಆದಾಗ್ಯೂ, ಹೆಚ್ಚುವರಿ ಇನ್ಸುಲಿನ್ <strong>PI3K/Akt</strong> ಮಾರ್ಗವನ್ನು ತೀವ್ರವಾಗಿ ಪ್ರಚೋದಿಸುತ್ತದೆ, ಇದು ಮಾಸ್ಟರ್ ಬೆಳವಣಿಗೆಯ ನಿಯಂತ್ರಕವಾದ <strong>mTORC1</strong> ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ. ಈ ದೀರ್ಘಕಾಲದ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ನೇರವಾಗಿ ರಕ್ಷಣಾತ್ಮಕ ಪ್ರೊ-ಅಪೊಪ್ಟೋಟಿಕ್ ಪ್ರೋಟೀನ್‌ಗಳನ್ನು (ಉದಾಹರಣೆಗೆ BAD ಮತ್ತು ಕ್ಯಾಸ್ಪೇಸ್-9) ಡೌನ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡುತ್ತದೆ. ಜೀವಕೋಶದ ಆತ್ಮಹತ್ಯೆಯ ಕಾರ್ಯವಿಧಾನವನ್ನು ಪಂಗುಗೊಳಿಸುವ ಮೂಲಕ, ಇನ್ಸುಲಿನ್ ರೂಪಾಂತರಗೊಂಡ ಜೀವಕೋಶಗಳನ್ನು ಶಾರೀರಿಕವಾಗಿ ಅಮರವಾಗಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಅವು ದಟ್ಟವಾದ ಟ್ಯೂಮರ್‌ಗಳನ್ನು ರೂಪಿಸುತ್ತವೆ.</li><li><strong>ಹೆಪಾಟಿಕ್ SHBG ಮತ್ತು IGFBP-1 ದಮನ:</strong> ಇನ್ಸುಲಿನ್‌ನ ಹೆಚ್ಚಿನ ಪರಿಚಲನೆಯ ಮಟ್ಟಗಳು ಯಕೃತ್ತಿಗೆ ತಲುಪಿದಾಗ ಅವು ಸೆಕ್ಸ್ ಹಾರ್ಮೋನ್-ಬೈಂಡಿಂಗ್ ಗ್ಲೋಬ್ಯುಲಿನ್ (<strong>SHBG</strong>) ಮತ್ತು ಇನ್ಸುಲಿನ್-ಲೈಕ್ ಗ್ರೋತ್ ಫ್ಯಾಕ್ಟರ್-ಬೈಂಡಿಂಗ್ ಪ್ರೋಟೀನ್ 1 (<strong>IGFBP-1</strong>) ನ ಪ್ರತಿಲೇಖನವನ್ನು ಸಕ್ರಿಯವಾಗಿ ಹತ್ತಿಕ್ಕುತ್ತವೆ. ಈ ರಕ್ಷಣಾತ್ಮಕ ವಾಹಕ ಪ್ರೋಟೀನ್‌ಗಳಿಂದ ವಂಚಿತವಾಗುವುದರಿಂದ, ರಕ್ತಪ್ರವಾಹವು ಮುಕ್ತ ಸೆಕ್ಸ್ ಹಾರ್ಮೋನ್‌ಗಳು (ಈಸ್ಟ್ರೊಜೆನ್ ಮತ್ತು ಟೆಸ್ಟೋಸ್ಟೆರಾನ್) ಮತ್ತು <strong>ಮುಕ್ತ IGF-1</strong> ನ ಬೃಹತ್ ಅಲೆಯಿಂದ ತುಂಬಿಹೋಗುತ್ತದೆ. ಈ ಬದಲಾದ ಅಂತಃಸ್ರಾವಕ ಸ್ಥಿತಿಯು ನೇರವಾಗಿ ಹಾರ್ಮೋನ್-ಸೂಕ್ಷ್ಮ ಕಣಜಾಲಗಳನ್ನು ಕ್ರಾಸ್-ಆಕ್ಟಿವೇಟ್ ಮಾಡುತ್ತದೆ, ಇದು ಸ್ತನ, ಪ್ರೊಸ್ಟೇಟ್ ಮತ್ತು ಕೊಲೊರೆಕ್ಟಲ್ ಕ್ಯಾನ್ಸರ್‌ನ ಅಪಾಯವನ್ನು ನಾಟಕೀಯವಾಗಿ ಹೆಚ್ಚಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಚಯಾಪಚಯ ಆಂಕೊಜೆನೆಸಿಸ್‌ಗೆ (Metabolic Oncogenesis) ಮೂಲ ಕಾರಣವೆಂದರೆ ಆಧುನಿಕ ಕೈಗಾರಿಕಾ ಜೀವನಶೈಲಿಯಾಗಿದೆ, ಇದರಲ್ಲಿ ಸಂಸ್ಕರಿಸಿದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು, ರಾಸಾಯನಿಕ ಲಿಕ್ವಿಡ್ ಸಿಹಿಕಾರಕಗಳು ಮತ್ತು ನಿರಂತರ ತಿಂಡಿ ತಿನ್ನುವ ಅಭ್ಯಾಸವು ಪ್ರಮುಖವಾಗಿದೆ, ಇದು ಮೇದೋಜೀರಕ ಗ್ರಂಥಿಯನ್ನು ಕೊನೆಯಿಲ್ಲದ ಇನ್ಸುಲಿನ್ ಸ್ರವಿಸುವಿಕೆಯ ಸ್ಥಿತಿಗೆ ಒತ್ತಾಯಿಸುತ್ತದೆ.</p>
+      <ul><li><strong>ಟ್ಯೂಮರ್‌ನ ಸಿಂಕ್:</strong> ಕ್ಯಾನ್ಸರ್ ಕೋಶಗಳು ಆರೋಗ್ಯಕರ ಜೀವಕೋಶಗಳಿಗಿಂತ <strong>10 ಪಟ್ಟು ಹೆಚ್ಚು ಇನ್ಸುಲಿನ್ ರಿಸೆಪ್ಟರ್‌ಗಳನ್ನು</strong> ಹೊಂದಿರುವುದರಿಂದ, ಅವು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಒಂದು ಅಸಮಪಾರ್ಶ್ವದ ಚಯಾಪಚಯ ಸಿಂಕ್ (Metabolic Sink) ಆಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ. ಪ್ರತಿಯೊಂದು ಇನ್ಸುಲಿನ್-ಪ್ರತಿರೋಧಕ ವ್ಯಕ್ತಿಯು ನಿಯಂತ್ರಣವಿಲ್ಲದ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಲೋಡ್ ಅನ್ನು ಸೇವಿಸಿದಾಗ, ಅದರ ಪರಿಣಾಮವಾಗಿ ಬರುವ ಇನ್ಸುಲಿನ್ ಸ್ಪೈಕ್ ಟ್ಯೂಮರ್ ಕಣಜಾಲದ ವಿಸ್ತರಣೆಗೆ ಒಂದು ಬೃಹತ್ ಹಾರ್ಮೋನಲ್ ಹಸಿರು ಸಂಕೇತವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.</li><li><strong>ತಪಾಸಣೆಯ ಬ್ಲೈಂಡ್ ಸ್ಪಾಟ್:</strong> ಸಾಂಪ್ರದಾಯಿಕ ಆಂಕಾಲಜಿ ತಪಾಸಣೆಗಳು ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್ ಅಥವಾ ಹೋಮಿಯೋಸ್ಟಾಟಿಕ್ ಮಾಡೆಲ್ ಅಸೆಸ್‌ಮೆಂಟ್ (HOMA-IR) ಸ್ಕೋರ್‌ಗಳಂತಹ ಆರಂಭಿಕ ಹಂತದ ಚಯಾಪಚಯ ಡ್ರೈವರ್‌ಗಳ ಬದಲಿಗೆ ತಡವಾದ ಹಂತದ ಶಾರೀರಿಕ ಟ್ಯೂಮರ್ ದ್ರವ್ಯರಾಶಿಯನ್ನು ಪರಿಶೀಲಿಸುವುದರಿಂದ, ಕ್ಯಾನ್ಸರ್ ಅನ್ನು ಉತ್ತೇಜಿಸುವ ಶಾರೀರಿಕ ಚಯಾಪಚಯ ವಾತಾವರಣವು ದಶಕಗಳವರೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಬಗೆಹರಿಯದೆ ಉಳಿಯುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ವ್ಯವಸ್ಥೆಯು ಹೆಚ್ಚುವರಿ ಇನ್ಸುಲಿನ್‌ನಿಂದ ತುಂಬಿರುವವರೆಗೆ ನೀವು ನಿಜವಾದ ಕ್ಯಾನ್ಸರ್ ತಡೆಗಟ್ಟುವಿಕೆ ಅಥವಾ ದೀರ್ಘಕಾಲದ ಚಯಾಪಚಯ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವವನ್ನು ಸಾಧಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬ ಖಚಿತ ಜೈವಿಕ ಪುರಾವೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ಇನ್ಸುಲಿನ್ ಕೇವಲ ರಕ್ತದ ಸಕ್ಕರೆಯನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸುವ ಒಂದು ಹಾನಿಯಿಲ್ಲದ ಸಾಧನವಲ್ಲ; ಇದು ಒಂದು ಮಾಸ್ಟರ್ ಅನಾಬೊಲಿಕ್ ಬೆಳವಣಿಗೆಯ ಹಾರ್ಮೋನ್ ಆಗಿದೆ. ನೀವು ಅಲ್ಟ್ರಾ-ಪ್ರೊಸೆಸ್ಡ್ ಆಹಾರಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಚಯಾಪಚಯ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಒಡೆದಾಗ, ನೀವು ನಿಮ್ಮ ದೇಹವನ್ನು ಕ್ಯಾನ್ಸರ್ ಬೆಳವಣಿಗೆಗೆ ಅತ್ಯಂತ ಪರಿಣಾಮಕಾರಿ ಇನ್ಕ್ಯುಬೇಟರ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತೀರಿ. ನೈಜ ಕೋಶ ಆಧಾರಿತ ರಕ್ಷಣೆಗಾಗಿ ನಾವು ಈ ಆಂತರಿಕ ಬೆಳವಣಿಗೆಯ ರೇಖೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುವುದು ಅತ್ಯಗತ್ಯ. ನಮ್ಮ ಗ್ಲೂಕೋಸ್ ಕರ್ವ್ ಅನ್ನು ಸ್ಥಿರವಾಗಿಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ, ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಕಡಿಮೆ ಮಾಡಿಕೊಳ್ಳುವುದರ ಮೂಲಕ ಮತ್ತು ವ್ಯಾಯಾಮದ ಮೂಲಕ ಆಂತರಿಕ ಗ್ಲೈಕೋಜೆನ್ ನಿಕ್ಷೇಪಗಳನ್ನು ಖಾಲಿ ಇಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ, ನಾವು ವಿನಾಶದ ಆನುವಂಶಿಕ ಸ್ವಿಚ್‌ಗಳನ್ನು ಬಂದ್ ಮಾಡುತ್ತೇವೆ ಮತ್ತು ನಮ್ಮ ಇನ್ಸುಲಿನ್ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್ ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಕಡಿಮೆ ಇರಿಸಿ:</strong> ನಿಮ್ಮ ಸಾಮಾನ್ಯ ರಕ್ತದ ಪರೀಕ್ಷೆಯಲ್ಲಿ ನಿಮ್ಮ <strong>ಫಾಸ್ಟಿಂಗ್ ಇನ್ಸುಲಿನ್</strong> ಮಟ್ಟವನ್ನು ಸಕ್ರಿಯವಾಗಿ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ, ಇದರ ಗುರಿ <strong>5 µIU/mL ಗಿಂತ ಕೆಳಗಿನ</strong> ಅತ್ಯುತ್ತಮ ಬೇಸ್‌ಲೈನ್ ಆಗಿರಬೇಕು. ಇನ್ಸುಲಿನ್ ಅನ್ನು ಕಟ್ಟುನಿಟ್ಟಾದ ನಿಯಂತ್ರಣದಲ್ಲಿಡುವುದು ಹಾರ್ಮೋನ್ ಮೈಟೊಜೆನಿಕ್ ಕೋಶಗಳ ಪ್ರತಿಕೃತಿಯ ಬದಲಿಗೆ ಚಯಾಪಚಯ ಸ್ವಚ್ಛಗೊಳಿಸುವಿಕೆಯ ಇಂಜಿನ್ ಆಗಿ ಉಳಿಯುವುದನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ.</li><li><strong>ಲಿಕ್ವಿಡ್ ಫ್ರಕ್ಟೋಸ್ ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ನಿಲ್ಲಿಸಿ:</strong> ನಿಮ್ಮ ಜೀವನದಿಂದ ಹೈ-ಫ್ರಕ್ಟೋಸ್ ಕಾರ್ನ್ ಸಿರಪ್, ಕೈಗಾರಿಕಾ ಭೂಗತ ಸಕ್ಕರೆಗಳು ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ಧಾನ್ಯದ ಉತ್ಪನ್ನಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಿ. ಫ್ರಕ್ಟೋಸ್ ಆಯ್ದವಾಗಿ ಹೆಪಾಟಿಕ್ ಕೊಬ್ಬಿನ ಸಂಶ್ಲೇಷಣೆಯನ್ನು ಮತ್ತು ವಿಸರಲ್ ಬೊಜ್ಜನ್ನು ನಡೆಸುತ್ತದೆ, ಇದು ನೇರವಾಗಿ ಆ ವ್ಯವಸ್ಥಿತ ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಅನ್ನು ವೇಗಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಮೇದೋಜೀರಕ ಗ್ರಂಥಿಯನ್ನು ಇನ್ಸುಲಿನ್‌ನ ಅತಿಯಾದ ಉತ್ಪಾದನೆಗೆ ಒತ್ತಾಯಿಸುತ್ತದೆ.</li><li><strong>ಆಟೋಫಾಗಿ-ಪ್ರೇರಿತ ಉಪವಾಸದ ಅವಧಿಗಳನ್ನು ಬಳಸಿ:</strong> ದಿನಕ್ಕೆ 16 ರಿಂದ 18 ಘಂಟೇಗಳ ಸಂರಚಿತ ಇಂಟರ್ಮಿಟೆಂಟ್ ಫಾಸ್ಟಿಂಗ್ (Intermittent Fasting) ಅನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಿ. ಪರಿಚಲನೆಯಲ್ಲಿರುವ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಸಂಪೂರ್ಣ ಬೇಸ್‌ಲೈನ್ ಮಟ್ಟಕ್ಕೆ ಇಳಿಸುವುದು PI3K/Akt/mTOR ಮಾರ್ಗವನ್ನು ಬಂದ್ ಮಾಡುತ್ತದೆ, ಇದರಿಂದಾಗಿ ದೇಹವು <strong>ಆಟೋಫಾಗಿ</strong> (Autophagy) ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ—ಇದು ಹಾನಿಗೊಳಗಾದ ಪ್ರೋಟೀನ್‌ಗಳನ್ನು ಮತ್ತು ಪ್ರೀ-ಕೈಂಸರ ಕೋಶಗಳನ್ನು ಗುರುತಿಸಿ ನಾಶಪಡಿಸುವ ಪ್ರಮುಖ ಜೀವಕೋಶದ ಸ್ವಚ್ಛತಾ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ.</li><li><strong>ಇನ್ಸುಲಿನ್ ಮಾರ್ಗವನ್ನು ಬೈಪಾಸ್ ಮಾಡಲು ವ್ಯಾಯಾಮ ಮಾಡಿ:</strong> ಪ್ರತಿದಿನ ಪ್ರಗತಿಪರ ಪ್ರತಿರೋಧ ತರಬೇತಿ (Resistance Training) ಅಥವಾ ಝೋನ್ 2 ಏರೋಬಿಕ್ ವ್ಯಾಯಾಮವನ್ನು ಮಾಡಿ. ಯಾಂತ್ರಿಕ ಸ್ನಾಯುಗಳ ಸಂಕೋಚನವು ಇನ್ಸುಲಿನ್ ಸಂಕೇತಗಳ ಮಾರ್ಗಗಳಿಂದ ಸ್ವತಂತ್ರವಾಗಿ GLUT4 ಗ್ಲೂಕೋಸ್ ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ನೀವು ಮೇದೋಜೀರಕ ಗ್ರಂಥಿಯನ್ನು ಹೆಚ್ಚಿನ ಮಟ್ಟದ ಇನ್ಸುಲಿನ್ ಸ್ರವಿಸಲು ಒತ್ತಾಯಿಸದೆಯೇ ಊಟದ ನಂತರದ ರಕ್ತದ ಸಕ್ಕರೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸ್ವಚ್ಛಗೊಳಿಸಬಹುದು.</li><li><strong>ಕ್ರೂಸಿಫೆರಸ್ ಇಂಡೋಲ್ ಮತ್ತು ಪಾಲಿಫೆನಾಲ್ ರಕ್ಷಣೆಯನ್ನು ಹೆಚ್ಚಿಸಿ:</strong> ನಿಮ್ಮ ದೈನಂದಿನ ಪೌಷ್ಟಿಕಾಂಶದಲ್ಲಿ ಗ್ಲುಕೋರಾಫ್ಯಾನಿನ್‌ನಿಂದ ಸಮೃದ್ಧವಾಗಿರುವ ಜೈವಿಕ ಕ್ರೂಸಿಫೆರಸ್ ತರಕಾರಿಗಳೊಂದಿಗೆ (ಬ್ರೊಕೋಲಿ ಮೊಗ್ಗುಗಳು, ಎಲೆಕೋಸು) ಹಸಿರು ಚಹಾ (EGCG) ಯಂತಹ ಪಾಲಿಫೆನಾಲ್-ದಟ್ಟವಾದ ಆಹಾರಗಳನ್ನು ಸೇರಿಸಿ. ಈ ಸಸ್ಯದ ಸಂಯುಕ್ತಗಳು ನೇರವಾಗಿ Nrf2 ಮಾರ್ಗಗಳನ್ನು ಅಪ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡುತ್ತವೆ, ಇದರಿಂದಾಗಿ ಟ್ಯೂಮರ್‌ಗೆ ಸಂಬಂಧಿಸಿದ ಉರಿಯೂತದ ಪ್ರತಿಲೇಖನ ಕಾರಕಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಆಕ್ಸಿಡೇಟಿವ್ ಒತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡಬಹುದು.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Hyperinsulinemia and Cancer: Mechanisms and Clinical Implications</div>
+        <div class="evidence-meta">Arcidiacono B, I区域, et al. / Gallagher EJ, LeRoith D · <em>Endocrine-Related Cancer</em> · 2012 · PMID 23207292</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/23207292/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

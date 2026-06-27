@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 7 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 7 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 7: మొదటి పైలట్ ట్రయల్ – లో-కార్బోహైడ్రేట్ కీటోజెనిక్ డైట్ 6 నెలల్లో ఫ్యాటీ లివర్‌ను నయం చేసింది</h1>
+    <p class="lesson-meta">Tendler D, Lin S, Yancy WS Jr, Mavropoulos J, Sylvestre P, Rockey DC, Westman EC · <em>Digestive Diseases and Sciences</em> · PMID 17219068</p>
+  </header>
+
+  <blockquote class="key-quote">2000ల ప్రారంభం నాటికి, మెకానిస్టిక్ అధ్యయనాలు ఫ్యాటీ లివర్ అనేది కార్బోహైడ్రేట్ల నుండి వచ్చే హెపాటిక్ లిపోజెనిసిస్ (కాలేయంలో కొవ్వు ఉత్పత్తి) వల్ల వస్తుందని సూచించాయి. ఈ విధానం కార్బోహైడ్రేట్ల వలనే జరిగితే, ఒక స్పష్టమైన క్లినికల్ ప్రశ్న వచ్చింది: ఆహారంలో కార్బోహైడ్రేట్లను గణనీయంగా తగ్గించడం వల్ల నిజమైన రోగులలో ఫ్యాటీ లివర్ వ్యాధి నిజంగా నయమవుతుందా? డ్యూక్ విశ్వవిద్యాలయంలోని డాక్టర్ టెండ్లర్ మరియు ఆమె బృందం దీనిని తెలుసుకోవడానికి మొదటి క్లినికల్ ట్రయల్‌ను రూపొందించారు. ఇది ఒక చిన్న కానీ చారిత్రాత్మక నిరూపణ: కార్బోహైడ్రేట్ పరిమితి ద్వారా ఈ వ్యాధిని క్లినికల్‌గా నయం చేయవచ్చని, మరియు ఆ మార్పు కణజాల (Tissue) స్థాయిలో స్పష్టంగా కనిపించిందని ఇది నిరూపించింది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>దశాబ్దాలుగా, ఫ్యాటీ లివర్ వ్యాధితో బాధపడుతున్న ఏ రోగికైనా ఒకే రకమైన క్లినికల్ సలహా ఇచ్చేవారు: కొవ్వు వినియోగాన్ని తగ్గించండి, క్యాలరీలను లెక్కించండి变换 మరియు బరువు తగ్గండి. కాలేయంలో కొవ్వు పేరుకుపోవడం అనేది నేరుగా ఎక్కువ కొవ్వు (Dietary Fat) తినడం వల్ల లేదా శరీరంలో ఎక్కువ క్యాలరీలు చేరడం వల్ల వచ్చే ఫలితమేనని ప్రజలకు చెప్పారు. సాంప్రదాయ, సహజమైన వంట కొవ్వులను నిలిపివేశారు, కానీ పిండి పదార్థాలు మరియు ధాన్యాల వినియోగంపై ఎలాంటి శ్రద్ధ పెట్టలేదు. వ్యాధిలో మార్పును కేవలం బరువు చూసే మెషిన్‌పై తగ్గే నంబర్ల ద్వారా మాత్రమే అంచనా వేసేవారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2007లో, డ్యూక్ యూనివర్సిటీ మెడికల్ సెంటర్‌కు చెందిన డాక్టర్ డేవిడ్ టెండ్లర్ మరియు ఆయన బృందం—ఇందులో సీనియర్ లో-కార్బోహైడ్రేట్ క్లినికల్ పరిశోధకులు విలియం యాన్సీ మరియు ఎరిక్ వెస్ట్‌మన్ ఉన్నారు—<em>Digestive Diseases and Sciences</em> జర్నల్‌లో ఒక చారిత్రాత్మక పైలట్ ట్రయల్‌ను ప్రచురించారు. వారు బయాప్సీ ద్వారా ధృవీకరించబడిన (Biopsy-confirmed) నాన్-ఆల్కహాలిక్ ఫ్యాటీ లివర్ డిసీజ్ (NAFLD) ఉన్న ఐదుగురు పెద్దల ఆరోగ్యాన్ని గమనించారు.</p>
+      <p>నేరుగా లివర్ బయాప్సీ చేయడం వల్ల రోగుల బేస్‌లైన్ డేటా మైక్రోస్కోపిక్‌గా ధృవీకరించబడింది, దీనివల్ల కాలేయంలో కొవ్వు చేరడం, క్రియాశీల వాపు (Steatohepatitis) మరియు ప్రారంభ ఫైబ్రోసిస్ తీవ్రతను కచ్చితంగా కొలవగలిగారు. ఈ ట్రయల్ కింద రోగులు 6 నెలల పాటు ప్రతిరోజూ 20 గ్రాముల కంటే తక్కువ కార్బోహైడ్రేట్లు ఉండే కఠినమైన లో-కార్బోహైడ్రేట్, కీటోజెనిక్ డైట్‌ను పాటించాల్సి వచ్చింది. ప్రోటీన్ మరియు కొవ్వు తీసుకోవడంపై ఎటువంటి ఆంక్షలు లేవు. 6 నెలల ముగింపులో, మళ్లీ చేసిన లివర్ బయాప్సీ ఐదుగురు రోగులలోనూ హిస్టోలాజికల్ (కణజాల స్థాయిలో) మెరుగుదలను చూపించింది. ముఖ్యంగా, ఐదుగురిలో నలుగురు రోగులలో కాలేయంలో కొవ్వు పేరుకుపోవడం (Steatosis) నేరుగా తగ్గింది, మరియు ఐదుగురిలో ముగ్గురు రోగులలో కాలేయ వాపు తగ్గింది. దీనితో పాటు, రోగుల శరీర బరువు సగటున 12-13% తగ్గింది మరియు వారి లివర్ ఎంజైమ్‌లు (ALT మరియు AST) గణనీయంగా మెరుగుపడ్డాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>టెండ్లర్ ట్రయల్ మానవ శరీరం లోపల ఒక ప్రత్యక్ష బయోకెమికల్ మార్గానికి మొదటి పుక్తా క్లినికల్ నిరూపణను అందించింది:</p>
+      <ul><li><strong>కొవ్వు ఫ్యాక్టరీకి బ్రేక్:</strong> ఆహారంలో కార్బోహైడ్రేట్లను పరిమితం చేయడం వల్ల హెపాటిక్ డి నోవో లిపోజెనిసిస్ (DNL) కి కావలసిన ప్రాథమిక పదార్థాలు నిలిచిపోతాయి, దీనివల్ల కాలేయం లోపల కొవ్వు తయారయ్యే మార్గం పూర్తిగా మూసుకుపోతుంది.</li><li><strong>స్టోరేజ్ సిగ్నల్ తగ్గడం:</strong> పిండి పదార్థాలు మరియు చక్కెరలకు దూరంగా ఉండటం వల్ల శరీరంలో ఇన్సులిన్ స్థాయిలు తగ్గుతాయి, ఇది నేరుగా కాలేయ ఇన్సులిన్ సెన్సిటివిటీని మెరుగుపరుస్తుంది మరియు కొవ్వును నిల్వ చేయమని బలవంతం చేసే హార్మోనల్ సిగ్నల్‌ను నిలిపివేస్తుంది.</li><li><strong>కరియాశీల ఫ్యాట్ ఆక్సిడేషన్ (Fat Oxidation):</strong> శరీరంలో గ్లూకోజ్ లభ్యత తక్కువగా ఉన్నప్పుడు, మానవ శరీరం తన ప్రాథమిక ఇంధనంగా ఫ్యాటీ యాసిడ్ ఆక్సిడేషన్ వైపు మళ్లుతుంది. కాలేయం బయోకెమికల్‌గా తన లోపల అప్పటికే నిల్వ ఉన్న ట్రైగ్లిజరైడ్లను కరిగించి వాటిని కాల్చడానికి సిద్ధమవుతుంది.</li><li><strong>విసెరల్ ఫ్యాట్ తగ్గడం:</strong> దీని ఫలితంగా పొట్ట లోపలి భాగాలలో పేరుకుపోయిన మొండి కొవ్వు (Visceral Fat) తగ్గుతుంది, ఇది శరీరంలో ఇన్సులిన్ రెసిస్టెన్స్‌ను పెంచే దీర్ఘకాలిక వాపు సిగ్నళ్లను ముగిస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>ఈ పైలట్ డేటా యొక్క క్లినికల్ ఫలితాలు ఆధునిక హెపటాలజీకి ఒక పెద్ద ఆశను ఇస్తున్నాయి: ఫ్యాటీ లివర్ డిసీజ్ (ఇప్పుడు అధికారికంగా MASLD) పూర్తిగా నయం చేయదగిన (Reversible) పరిస్థితి,变换 మరియు కార్బోహైడ్రేట్ పరిమితి దీనికి అత్యంత ప్రత్యక్ష శారీరక లీవర్ (Physiological Levers) గా పనిచేస్తుంది. ఈ మూల ట్రయల్ క్లినికల్ ప్రూఫ్-ఆఫ్-కాన్సెప్ట్ కోసం రోజుకు 20 గ్రాముల కఠినమైన ప్రోటోకాల్‌ను ఉపయోగించినప్పటికీ, ఆధునిక అభ్యాసాలు సరళమైన మరియు మధ్యస్థ కార్బోహైడ్రేట్ మార్పులు (ఉదాహరణకు, రోజుకు 50-100 గ్రాములు) కూడా కాలేయాన్ని పునరుద్ధరించడంలో ఎంతో ప్రభావవంతంగా ఉంటాయని ధృవీకరిస్తున్నాయి. కాలేయ కొవ్వును తగ్గించడం అనేది ప్రాథమికంగా కార్బోహైడ్రేట్ నాణ్యత మరియు ఎండోక్రైన్ సిగ్నలింగ్‌ను సరిచేసే ప్రక్రియే కానీ, కేవలం క్యాలరీల ఆకలి కాదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>కార్బోహైడ్రేట్ నాణ్యత మరియు తగ్గింపుకు ప్రాధాన్యత ఇవ్వండి:</strong> మీ ఆహారంలో మొదటగా అదనపు చక్కెరలు, హై-ఫ్రక్టోజ్ కార్న్ సిరప్, తీపి పానీయాలు, రిఫైన్డ్ పిండితో చేసిన బేకరీ వస్తువులు మరియు ప్యాక్ చేసిన స్నాక్స్‌ను పూర్తిగా బంద్ చేయండి. పూర్తి కూరగాయల నుండి లభించే పోషకాలు సమృద్ధిగా ఉండే కార్బోహైడ్రేట్లను తీసుకోండి.</li><li><strong>లివర్ మరియు మెటబాలిక్ బయోమార్కర్లను ట్రాక్ చేయండి:</strong> కాలేయ రికవరీని కొలవడానికి కేవలం బరువు చూసే మెషిన్‌పై ఆధారపడకండి. కణజాల స్థాయిలో రికవరీని కచ్చితంగా అంచనా వేయడానికి సీరమ్ ALT, AST, GGT, ఫాస్టింగ్ గ్లూకోజ్, HbA1c మరియు ఫాలో-అప్ ఫైబ్రోస్కాన్ (FibroScan) రీడింగులను పర్యవేక్షించండి.</li><li><strong>మల్టీమోడల్ ఫ్రేమ్‌వర్క్ సిద్ధం చేయండి:</strong> లక్ష్యంగా చేసుకున్న ఆహార మార్పులను క్రమబద్ధమైన శారీరక శ్రమ (ఏరోబిక్ మరియు రెసిస్టెన్స్ ట్రైనింగ్ రెండూ) మరియు మెరుగైన నిద్ర లేదా ఒత్తిడి నిర్వహణతో జత చేయండి. బహుళ-ఆయామ మార్పులు ఎల్లప్పుడూ ఒకే కారకం కంటే మెరుగైన ఫలితాలను ఇస్తాయి.</li><li><strong>మందుల కోసం కఠినమైన క్లినికల్ పర్యవేక్షణ ఉంచండి:</strong> మీరు టైప్ 2 మధుమేహం లేదా అధిక రక్తపోటు కోసం మందులు వాడుతుంటే, మీ ఆహారంలో మార్పులు చేసే ముందు మీ వైద్యుడిని సంప్రదించండి. కార్బోహైడ్రేట్లను గణనీయంగా తగ్గించడం వల్ల బ్లడ్ గ్లూకోజ్ స్థాయిలు వేగంగా పడిపోవచ్చు, దీనివల్ల హైపోగ్లైసీమియాను నివారించడానికి మీ మందుల డోసులలో వెంటనే మార్పులు చేయాల్సి ఉంటుంది.</li><li><strong>అధునాతన కేసుల కోసం నిపుణుల సలహా తీసుకోండి:</strong> సంక్లిష్టమైన, అధునాతన లేదా ముందే ఉన్న తీవ్రమైన మెటబాలిక్ మరియు కాలేయ పరిస్థితుల కోసం, ఎల్లప్పుడూ ఒక అర్హత గల గ్యాస్ట్రోఎంటరాలజిస్ట్, హెపటాలజిస్ట్ లేదా ఎండోక్రినాలజిస్ట్‌తో కలిసి వ్యక్తిగత క్లినికల్ మార్గాన్ని రూపొందించుకోండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">The effect of a low-carbohydrate, ketogenic diet on nonalcoholic fatty liver disease: a pilot study</div>
+        <div class="evidence-meta">Tendler D, Lin S, Yancy WS Jr, Mavropoulos J, Sylvestre P, Rockey DC, Westman EC · <em>Digestive Diseases and Sciences</em> · 2007 · PMID 17219068</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/17219068/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

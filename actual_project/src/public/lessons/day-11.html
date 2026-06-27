@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 11 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 11 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 11: The PURE Study – High Carbohydrate Intake Linked to Higher Mortality, Fats Linked to Lower Mortality</h1>
+    <p class="lesson-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · PMID 28864332</p>
+  </header>
+
+  <blockquote class="key-quote">For half a century, global dietary guidelines recommended cutting fat and loading up on carbohydrates to prevent chronic disease. The PURE study, a massive prospective cohort tracking over 135,000 individuals across five continents, completely upended this paradigm. Published in <em>The Lancet</em> in 2017, the study revealed that high carbohydrate intake (greater than 60% of total energy) was significantly associated with an increased risk of total mortality. Conversely, higher intake of total fat and individual types of fat was associated with lower total mortality. The global crusade against dietary fat lacked an empirical foundation.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 What the Public Was Told</span>
+      <p>The public was systematically told that to live a long life free of chronic disease, they must adopt a low-fat, high-carbohydrate dietary pattern. Saturated fat was demonized as the primary driver of death and cardiovascular disease, leading to the mass substitution of traditional fats with refined grains, industrial starches, and highly processed "low-fat" products. Total fat intake was restricted, while the systemic consequences of massive carbohydrate consumption went unexamined.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 The Scientific Reality</span>
+      <p>In 2017, Dr. Mahshid Dehghan, Dr. Andrew Mente, Dr. Salim Yusuf, and the PURE (Prospective Urban Rural Epidemiology) study investigators published a monumental prospective cohort study in <em>The Lancet</em>. Unlike previous nutritional cohorts that were heavily concentrated in wealthy Western nations, PURE tracked 135,335 individuals aged 35–70 across 18 countries from five continents—spanning high, middle, and low-income regions—over a median follow-up of 7.4 years.</p>
+      <p>The epidemiological data shattered long-held nutritional dogmas. Participants in the highest quintile of carbohydrate intake had a <strong>28% higher risk of total mortality</strong> compared to those in the lowest quintile. In stark contrast, those with the highest total fat intake had a <strong>23% lower risk of total mortality</strong>.</p>
+      <p>Furthermore, higher consumption of individual fats, including saturated fat, monounsaturated fat, and polyunsaturated fat, was associated with a lower risk of mortality. Crucially, higher saturated fat consumption showed no association with cardiovascular disease events and was actually associated with a significantly <strong>lower risk of suffering a stroke</strong>.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ The Mechanism</span>
+      <p>The physiological explanation for the PURE study's findings centers on the systemic consequences of chronic carbohydrate excess versus fat metabolism:</p>
+      <ul><li><strong>The Glucose-Insulin Influx:</strong> High-carbohydrate diets, especially those heavy in refined grains, maida, and added sugars, cause persistent elevations in blood glucose and circulating insulin. This chronic hyperinsulinemia is the root driver of insulin resistance, visceral fat deposition, and systemic metabolic syndrome.</li><li><strong>Hepatic Lipogenesis Overdrive:</strong> When carbohydrate intake exceeds immediate energy and glycogen storage capacity, the liver converts excess glucose into palmitic acid (a saturated fat) through <em>de novo</em> lipogenesis (DNL). Ironically, eating a low-fat, high-refined-carbohydrate diet forces the body to manufacture its own internal fat while elevating blood triglycerides and lowering protective HDL.</li><li><strong>Nutrient Density and Cellular Integrity:</strong> Natural dietary fats are essential vehicles for fat-soluble vitamins (A, D, E, K) and serve as vital structural components of all cellular membranes. Restricting them in favor of nutrient-poor refined starches deprives cells of essential structural materials, promoting system-wide inflammation and cellular degradation.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 Closing Insight</span>
+      <p>The PURE study provided an unprecedented global reality check for modern medicine. It demonstrated that the conventional low-fat, high-carbohydrate prescription is metabolically hazardous on a population scale. True health optimization requires looking past the oversimplified "fat is bad" narrative, strictly limiting refined carbohydrates, and welcoming back nutrient-dense, traditional whole-food fats into daily eating patterns.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ Practical Actions</span>
+      <ol class="actions-list"><li><strong>Cap Refined Carbohydrate Intake:</strong> Shift your diet away from a heavy reliance on refined starches, white rice, white flour (maida), and sugars, ensuring carbohydrates do not dominate your total daily energy intake.</li><li><strong>Embrace Natural Whole-Food Fats:</strong> Include whole eggs, full-fat dairy, nuts, seeds, and traditional cooking fats (such as pure cow ghee or cold-pressed oils) as stable sources of energy and structural stability.</li><li><strong>Avoid the "Low-Fat" Trap:</strong> Prioritize whole, unprocessed foods over commercial products labeled "low-fat" or "fat-free," which are typically loaded with added sugars, starches, and chemical texturizers to compensate for missing flavor.</li><li><strong>Monitor Comprehensive Metabolic Panels:</strong> Track markers of metabolic health—such as HbA1c, fasting insulin, triglycerides, and the triglyceride-to-HDL ratio—rather than judging your health status solely by an isolated total cholesterol or LDL number.</li><li><strong>Tailor to Personal Clinical Goals:</strong> Work with an evidence-based practitioner to design a macronutrient split that matches your specific metabolic baseline, physical activity level, and clinical history.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 The Evidence</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Associations of fats and carbohydrate intake with cardiovascular disease and mortality in 18 countries from five continents (PURE): a prospective cohort study</div>
+        <div class="evidence-meta">Dehghan M, Mente A, Zhang X, et al · <em>The Lancet</em> · 2017 · PMID 28864332</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/28864332/" target="_blank" rel="noopener">Open on PubMed →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

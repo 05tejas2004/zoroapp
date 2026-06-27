@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 1 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">Lesson 1 · Heal From The Root</div>
+    <h1 class="lesson-title">Lesson 1: The Great Dietary Myth – How Fat Became the Enemy</h1>
+    <p class="lesson-meta">Kearns CE, Schmidt LA, Glantz SA · <em>JAMA Internal Medicine</em> · PMID 27617709</p>
+  </header>
+
+  <blockquote class="key-quote">In 1967, the Sugar Research Foundation funded Harvard researchers to shift the blame for heart disease from sugar to fat. For the next 50 years, this industry-influenced framing shaped global dietary guidelines. Traditional fats like ghee, butter, and eggs were wrongly stigmatized, replaced by refined oils and low-fat processed foods. Yet, global rates of obesity, diabetes, fatty liver, and heart disease continued to skyrocket. In 2016, UCSF researchers uncovered the original internal correspondence—finally bringing the truth to light.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 What the Public Was Told</span>
+      <p>For decades, we were led to believe that saturated fat—abundant in traditional foods like ghee, butter, whole milk, and egg yolks—was the primary driver of heart disease. The public was urged to replace these ancestral fats with "heart-healthy" alternatives like refined vegetable oils, margarine, and low-fat processed foods. Millions of families across India and the world made this switch, genuinely believing they were protecting their health. However, the foundation of this advice was built on deception.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 The Scientific Reality</span>
+      <p>In 2016, a landmark peer-reviewed study published in <em>JAMA Internal Medicine</em> by UCSF researchers (Kearns, Schmidt, and Glantz) exposed critical historical documents. These records revealed that in 1967, the Sugar Research Foundation (an industry trade group) secretly funded a literature review by Harvard scientists published in the <em>New England Journal of Medicine</em>.</p>
+      <p>This review deliberately minimized sugar's role in heart disease while pointing to dietary fat as the main culprit. The funding source was never disclosed. This single, biased narrative dictated global dietary advice for half a century, prompting generations to cut out natural fats and load up on refined carbohydrates.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 The Root Cause & Consequences</span>
+      <p>Despite families diligently removing ghee, avoiding butter, and discarding egg yolks for 50 years, chronic diseases did not decline. Instead, the low-fat guidelines correlated with an unprecedented global health crisis:</p>
+      <ul><li><strong>Surging Obesity:</strong> Rates of obesity climbed drastically worldwide and across India.</li><li><strong>Metabolic Crisis:</strong> Type 2 diabetes escalated into a global epidemic.</li><li><strong>Liver Disease:</strong> Fatty liver (now clinically termed MASLD) became widespread.</li><li><strong>Unchecked Heart Disease:</strong> Cardiovascular conditions continued to rise despite the reduction of dietary fat.</li><li><strong>Stigmatization of Tradition:</strong> Nutrient-dense foods like ghee, butter, and whole eggs were unfairly labeled dangerous, while highly processed industrial oils took over our kitchens.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 Closing Insight</span>
+      <p>The 1967 industry-funded research created an artificial fear of natural fats. Today, modern peer-reviewed evidence clearly shows that refined carbohydrates and added sugars—not traditional good fats—are the primary drivers of metabolic dysfunction. Traditional fats, used mindfully as our ancestors did for generations, deserve a rightful place back in our diets.</p>
+      <p>For every family that gave up ghee out of fear, and for every grandparent who watched the traditional kitchen disappear without understanding why: the science is finally in the open. We can reclaim our traditional foods with confidence.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ Practical Actions</span>
+      <ol class="actions-list"><li><strong>Reintroduce Pure Cow Ghee:</strong> Bring cow ghee back into your daily cooking in sensible, modest quantities. Use it for tempering dals, drizzling on rotis, or cooking vegetables. Modern meta-analyses (such as Siri-Tarino 2010 and Chowdhury 2014) confirm that the long-standing fear of natural saturated fat is not supported by rigorous science.</li><li><strong>Switch to Cold-Pressed Oils:</strong> Consider replacing highly refined industrial seed oils (sunflower, soybean, corn, or palm oil) with traditional, cold-pressed oils or cow ghee, coconut oil, mustard oil, and sesame oil based on your regional cooking style. Consult your healthcare provider if you have specific clinical conditions.</li><li><strong>Eat Whole Eggs:</strong> Stop discarding the yolk. Research published in the <em>BMJ</em> (Rong 2013) and updates by Berger 2015 show that consuming up to one whole egg per day does not increase cardiovascular risk in the general population.</li><li><strong>Verify the Facts:</strong> If you wish to read the historical evidence yourself, look up the Kearns 2016 paper on PubMed. It is open-access and completely transparent.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 The Evidence</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents</div>
+        <div class="evidence-meta">Kearns CE, Schmidt LA, Glantz SA · <em>JAMA Internal Medicine</em> · 2016 · PMID 27617709</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/27617709/" target="_blank" rel="noopener">Open on PubMed →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>SRINIVAS PATEL PUNYALA</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

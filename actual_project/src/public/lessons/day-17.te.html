@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 17 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 17 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 17: డబ్ల్యూహెచ్ఐ సివిడి అధ్యయనం (WHI CVD Study) — తక్కువ కొవ్వు గల ఆహారాలు గుండె జబ్బుల ప్రమాదాన్ని తగ్గించడంలో విఫలమవ్వడం</h1>
+    <p class="lesson-meta">Howard BV, Van Horn L, Hsia J, et al · <em>JAMA</em> · PMID 16467234</p>
+  </header>
+
+  <blockquote class="key-quote">వైద్య చరిత్రలోనే అత్యంత ఖరీదైన మరియు అతిపెద్ద క్లినికల్ ట్రయల్స్ లో ఒకటైన ఉమెన్స్ హెల్త్ ఇనిషియేటివ్ (WHI) ద్వారా గుండె జబ్బుల నివారణకు సంబంధించిన పాత నమ్మకాలు పూర్తిగా పటాపంచలయ్యాయి. 2006లో <em>JAMA (The Journal of the American Medical Association)</em> లో ప్రచురించబడిన ఈ మైలురాయి లాంటి అధ్యయనం, దాదాపు 49,000 మంది మహిళలపై ఎనిమిది సంవత్సరాలకు పైగా జరిపిన పరిశోధనల ఆధారంగా ఒక దిగ్భ్రాంతికరమైన వాస్తవాన్ని వెలుగులోకి తెచ్చింది: ఆహారంలో కొవ్వులను (Dietary Fat) మరియు సంతృప్త కొవ్వులను (Saturated Fat) గణనీయంగా తగ్గించి, పిండి పదార్థాలను (Carbohydrates) పెంచడం వల్ల గుండెపోటు, స్ట్రోక్ లేదా గుండె జబ్బుల ప్రమాదం ఏమాత్రం తగ్గలేదు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>దాదాపు మూడు దశాబ్దాల పాటు, ప్రతి ఒక్కరూ ఆరోగ్యంగా ఉండాలంటే మరియు గుండె జబ్బుల నుండి తప్పించుకోవాలంటే ఆహారంలో కొవ్వులను, ముఖ్యంగా జంతువుల నుండి వచ్చే సంతృప్త కొవ్వులను పూర్తిగా తగ్గించాలని ప్రజలకు విస్తృతంగా ప్రచారం చేశారు. తక్కువ కొవ్వు గల ఆహారాలు (Low-Fat Diets) ధమనులలో కొలెస్ట్రాల్ చేరకుండా కాపాడతాయని మరియు గుండె ఆరోగ్యాన్ని మెరుగుపరుస్తాయని వైద్య సంస్థలు సిఫార్సు చేశాయి. దీనివల్ల ప్రజలు సాంప్రదాయ కొవ్వులను వదిలి, పారిశ్రామికంగా తయారయ్యే లో-ఫ్యాట్ ప్రాసెస్డ్ ఆహారాలు మరియు పిండి పదార్థాలను ఎక్కువగా తీసుకోవడం ప్రారంభించారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2006లో, డాక్టర్ హోవార్డ్ మరియు వారి బృందం నేతృత్వంలో ప్రచురించబడిన డబ్ల్యూహెచ్ఐ (Women's Health Initiative) డైటరీ మోడిఫికేషన్ క్లినికల్ ట్రయల్ ఫలితాలు ఈ పాత "డైట్-హార్ట్ హైపోథెసిస్" సిద్ధాంతాన్ని పూర్తిగా తోసిపుచ్చాయి. 48,835 మంది రుతువిరతి పొందిన మహిళలపై సగటున 8.1 సంవత్సరాల పాటు సాగిన ఈ అత్యున్నత నియంత్రిత అధ్యయనంలో, ఒక సమూహానికి కొవ్వుల వినియోగాన్ని మొత్తం కేలరీలలో 20% కి తగ్గించి, ధాన్యాలు, కూరగాయలను పెంచేలా కఠినమైన శిక్షణ ఇచ్చారు.</p>
+      <p>ఎనిమిది సంవత్సరాల సుదీర్ఘ పర్యవేక్షణ తర్వాత డేటాను విశ్లేషించగా, తక్కువ కొవ్వు తీసుకున్న సమూహానికి మరియు సాధారణ ఆహారం తిన్న సమూహానికి మధ్య కోరోనరీ హార్ట్ డిసీజ్ (CHD), స్ట్రోక్ లేదా మొత్తం హృదయనాళ మరణాల రేటులో ఎటువంటి గణనీయమైన వ్యత్యాసం కనిపించలేదు. కొవ్వులను తగ్గించడం వల్ల గుండెకు ఎటువంటి ప్రత్యేక రక్షణ లభించలేదని ఈ అంతర్జాతీయ అధ్యయనం నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>ఆహారంలో కేవలం కొవ్వులను తగ్గించడం వల్ల గుండె ఆరోగ్యం మెరుగుపడకపోవడానికి గల శారీరక కారణాలు అత్యంత స్పష్టమైనవి:</p>
+      <ul><li><strong>హెచ్‌డీఎల్ మరియు ట్రైగ్లిసరైడ్ల అసమతుల్యత:</strong> ఆహారంలో కొవ్వులను తగ్గించి, వాటి స్థానంలో కార్బోహైడ్రేట్లను పెంచినప్పుడు, అది రక్షణ నిచ్చే హెచ్‌డీఎల్ (HDL) కొలెస్ట్రాల్‌ను తగ్గిస్తుంది మరియు రక్తంలో ఫాస్టింగ్ ట్రైగ్లిసరైడ్లను పెంచుతుంది, ఇది గుండెకు మరింత ప్రమాదకరం.</li><li><strong>చిన్న దట్టమైన ఎల్‌డీఎల్ కణాల పెరుగుదల:</strong> తక్కువ కొవ్వు, ఎక్కువ పిండి పదార్థాలు గల ఆహార శైలి వల్ల కాలేయం చిన్నవి, దట్టమైనవి అయిన 'స్మాల్ డెన్స్ ఎల్‌డీఎల్' (Small, Dense LDL) కణాలను ఉత్పత్తి చేస్తుంది, ఇవి ధమనుల గోడలలోకి సులభంగా చొచ్చుకుపోయి అథెరోస్క్లెరోసిస్ (Atherosclerosis)కు దారితీస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>గుండె జబ్బుల నివారణ అనేది కేవలం ఆహారంలో కొవ్వుల శాతాన్ని తగ్గించడం అనే సరళమైన సమీకరణం కాదని డబ్ల్యూహెచ్ఐ అధ్యయనం నిరూపించింది. అసలైన మెటబాలిక్ ఆరోగ్యం అనేది ఇన్సులిన్ సున్నితత్వాన్ని కాపాడుకోవడం మరియు రక్తంలో గ్లైసిమిక్ హెచ్చుతగ్గులను నియంత్రించడంపైనే ఆధారపడి ఉంటుంది. గుండెను రక్షించుకోవడానికి మనం ప్రాసెస్డ్ లో-ఫ్యాట్ ఆహారాలను వీడి, ప్రకృతి సిద్ధమైన సంపూర్ణ ఆహారాల వైపు మళ్లడం అత్యవసరం.</p>
+    </section>
+
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Low-Fat Dietary Pattern and Risk of Cardiovascular Disease: The Women's Health Initiative Randomized Controlled Dietary Modification Trial</div>
+        <div class="evidence-meta">Howard BV, Van Horn L, Hsia J, et al · <em>JAMA</em> · 2006 · PMID 16467234</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/16467234/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 22 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 22 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 22: దీర్ఘకాలిక వాపు మరియు కణితి తీవ్రత — క్యాన్సర్ వ్యాప్తిని మైక్రోఎన్విరాన్‌మెంట్ ఎలా నియంత్రిస్తుంది</h1>
+    <p class="lesson-meta">Coussens LM, Werb Z · <em>Nature</em> · PMID 12490959</p>
+  </header>
+
+  <blockquote class="key-quote">శతాబ్ద కాలానికి పైగా, ఆంకాలజీ పరిశోధనలు కేవలం క్యాన్సర్ కణం పైనే కేంద్రీకృతమయ్యాయి, మరియు కణితి (Tumor) పెరుగుదలను కేవలం జన్యు ఉత్పరివర్తనాల (Genetic Mutations) యొక్క ఒంటరి ఫలితంగా భావించాయి. అయితే, పరిశోధకులు కేవలం క్యాన్సర్ కణాన్ని మాత్రమే కాకుండా దాని చుట్టూ ఉన్న సెల్యులార్ వాతావరణాన్ని పరిశీలించినప్పుడు ఒక పెద్ద మార్పు వచ్చింది. 2002లో <em>Nature</em> జర్నల్‌లో ప్రచురించబడిన ఒక కీలకమైన సమీక్ష మన అవగాహనను పూర్తిగా మార్చివేసింది. కణితి చుట్టూ ఉండే ఇన్ఫ్లమేటరీ మైక్రోఎన్విరాన్‌మెంట్ (Inflammatory Microenvironment) అనేది కేవలం కణితికి శరీరం చూపే ఒక నిష్క్రియ స్పందన మాత్రమే కాదని వారు నిరూపించారు. బదులుగా, దీర్ఘకాలిక మరియు నిశ్శబ్ద వాపు (Chronic, Low-Grade Inflammation) నేరుగా క్యాన్సర్‌ను ప్రేరేపిస్తుంది—ఇది ఒక ముఖ్యమైన ఉత్ప్రేరకంలా పనిచేస్తూ కణితికి అవసరమైన గ్రోత్ ఫ్యాక్టర్లను అందిస్తుంది, కొత్త రక్తనాళాల పెరుగుదలను ప్రేరేపిస్తుంది మరియు క్యాన్సర్ కణాలను రోగనిరోధక వ్యవస్థ నుండి చురుగ్గా రక్షిస్తుంది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>క్యాన్సర్ అభివృద్ధి అనేది కేవలం ఒక రూపాంతరం చెందిన కణం లోపల జరిగే జన్యుపరమైన సమస్య మాత్రమేనని ప్రజలకు సాంప్రదాయకంగా చెప్పబడింది. ఒక కణంలో తగినన్ని యాదృచ్ఛిక జన్యు లోపాలు పేరుకుపోతే, అది చుట్టుపక్కల కణజాలాల స్థితితో సంబంధం లేకుండా స్వయంచాలకంగా ఒక ప్రమాదకరమైన కణితిగా మారుతుందని అందరూ నమ్మేవారు. వాపు లేదా ఇన్ఫ్లమేషన్ (Inflammation) అనేది కేవలం ఏదైనా గాయం లేదా ఇన్ఫెక్షన్ జరిగినప్పుడు వచ్చే ఒక తాత్కాలిక, ప్రయోజనకరమైన హీలింగ్ స్పందనగా మాత్రమే చూపించబడింది. కానీ, మన కణజాలాల లోపల వచ్చే దీర్ఘకాలిక, నిశ్శబ్ద వాపు అనేది కణితులను చురుగ్గా పెంచుతూ, రక్షించే ఒక ప్రత్యేకమైన సెల్యులార్ వాతావరణాన్ని సృష్టిస్తుందనే ప్రమాదకరమైన వాస్తవం ప్రజల అవగాహనకు పూర్తిగా దూరంగా ఉంచబడింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2002లో, <em>Nature</em> జర్నల్‌లో ప్రచురించబడిన ఒక మైలురాయి లాంటి సమీక్ష, దీర్ఘకాలిక వాపు క్యాన్సర్ అభివృద్ధికి ఒక ప్రాథమిక ఇంజిన్‌లా ఎలా పనిచేస్తుందో నిరూపించడం ద్వారా ఆధునిక ఆంకాలజీ ముఖచిత్రాన్ని మార్చివేసింది. ఈ పరిశోధన శాస్త్రీయ దృష్టిని కేవలం క్యాన్సర్ కణం నుండి మార్చి, మొత్తం ట్యూమర్ మైక్రోఎన్విరాన్‌మెంట్—అంటే దాని చుట్టూ ఉండే రోగనిరోధక కణాలు, సిగ్నలింగ్ అణువులు మరియు శారీరక కణజాలాల మిశ్రమం—పై కేంద్రీకరించింది.</p>
+      <p>జన్యు ఉత్పరివర్తనాలు క్యాన్సర్ యొక్క "బీజాలు" అయితే, దీర్ఘకాలిక వాపు అనేది ఆ బీజాలు పెరగడానికి, జీవించడానికి మరియు వ్యాపించడానికి అవసరమైన అత్యంత సారవంతమైన "నేల" అని డేటా స్పష్టం చేసింది. మొత్తం క్యాన్సర్ కేసులలో 21% వరకు నేరుగా దీర్ఘకాలిక ఇన్ఫ్లమేటరీ పరిస్థితుల (ఉదాహరణకు ఇన్ఫ్లమేటరీ బౌల్ డిసీజ్ వల్ల వచ్చే కొలొరెక్టల్ క్యాన్సర్) ద్వారానే ప్రారంభమవుతాయి. అంతకంటే ముఖ్యంగా, స్పష్టమైన ఇన్ఫెక్షన్ లేదా ఇన్ఫ్లమేషన్ పరిస్థితి నుండి ప్రారంభం కాని కణితులు కూడా, శరీరం యొక్క ఇన్ఫ్లమేటరీ రిపేర్ వ్యవస్థను (Inflammatory Repair Mechanisms) హైజాక్ చేస్తాయని ఈ అధ్యయనం నిరూపించింది. దీనివల్ల ఒక బలమైన రక్షణ కోట ఏర్పడి, శరీరం యొక్క రోగనిరోధక వ్యవస్థ క్యాన్సర్‌ను నాశనం చేయకుండా అడ్డుకుంటుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>దీర్ఘకాలిక వాపు క్యాన్సర్ విస్తరణను నడిపించే మాలిక్యులర్ మార్గాలు అత్యంత నిర్దిష్టమైనవి మరియు వ్యవస్థీకృతమైనవి:</p>
+      <ul><li><strong>ఆక్సిడేటివ్ స్ట్రెస్ ద్వారా డీఎన్ఏ నష్టం:</strong> వాపు ఉన్న వాతావరణంలో మాక్రోఫేజ్‌లు మరియు న్యూట్రోఫిల్స్ వంటి యాక్టివేట్ చేయబడిన రోగనిరోధక కణాలు భారీగా పేరుకుపోతాయి. ఈ కణాలు నిరంతరం అధిక స్థాయిలో రియాక్టివ్ ఆక్సిజన్ స్పీషీస్ (ROS) మరియు రియాక్టివ్ నైట్రోజన్ స్పీషీస్‌లను విడుదల చేస్తాయి. ఇవి నేరుగా పొరుగు కణాల డీఎన్ఏపై దాడి చేసి, మరిన్ని జన్యు ఉత్పరివర్తనాలు మరియు జీనోమిక్ అస్థిరతకు దారితీస్తాయి.</li><li><strong>ప్రో-సర్వైవల్ సిగ్నలింగ్ దుర్వినియోగం:</strong> మైక్రోఎన్విరాన్‌మెంట్‌లో NF-kB మరియు STAT3 వంటి కీలకమైన ఇన్ఫ్లమేటరీ ట్రాన్స్‌క్రిప్షన్ కారకాలు దీర్ఘకాలికంగా ఆన్‌లో ఉంటాయి. ఈ యాక్టివేషన్ వల్ల TNF-alpha, IL-1 మరియు IL-6 వంటి వాపును కలిగించే సైటోకిన్స్ నిరంతరం ఉత్పత్తి అవుతాయి. ఈ అణువులు క్యాన్సర్ కణాలకు నేరుగా యాంటి-అపోప్టోటిక్ సంకేతాలను పంపుతాయి, తద్వారా వాటి సహజ కణ మరణ (Self-Destruct) ప్రక్రియను పూర్తిగా నిలిపివేస్తాయి.</li><li><strong>మ్యాట్రిక్స్ రీమోడలింగ్ మరియు యాంజియోజెనిసిస్:</strong> దీర్ఘకాలిక వాపు మ్యాట్రిక్స్ మెటాలోప్రొటీనేసెస్ (MMPs) విడుదలను ప్రేరేపిస్తుంది. ఈ ఎంజైములు చుట్టుపక్కల ఉన్న కణజాల నిర్మాణాన్ని విచ్ఛిన్నం చేస్తాయి, దీనివల్ల క్యాన్సర్ కణాలు సులభంగా విడిపోయి పొరుగు ప్రాంతాలపై దాడి చేస్తాయి. అదే సమయంలో, ఇన్ఫ్లమేటరీ కణాలు వాస్కులర్ ఎండోథెలియల్ గ్రోత్ ఫ్యాక్టర్ (VEGF)ను స్రవిస్తాయి, ఇది కణితి యొక్క తీవ్రమైన శక్తి అవసరాలను తీర్చడానికి శరీరం నేరుగా కణితిలోకి కొత్త రక్తనాళాల జాలాన్ని నిర్మించేలా బలవంతం చేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>క్యాన్సర్‌ను ప్రోత్సహించే కణజాల వాపుకు మూల కారణం దీర్ఘకాలిక మెటబాలిక్ ఘర్షణ (Metabolic Friction), పరిష్కరించబడని కణజాల ఒత్తిడి మరియు నాణ్యత లేని జీవనశైలి అలవాట్లు.</p>
+      <ul><li><strong>రిపేర్ చక్రం వైఫల్యం:</strong> క్యాన్సర్ అనేది ఖచ్చితంగా "ఎప్పటికీ మానని ఒక గాయం" లాగా ప్రవర్తిస్తుంది. శరీరం ఇన్ఫ్లమేటరీ రిపేర్ ప్రక్రియకు ప్రయత్నిస్తుంది, కానీ అంతర్నిహిత మెటబాలిక్ ఒత్తిళ్లు లేదా సెల్యులార్ ఇన్‌పుట్‌లు మారకుండా అలాగే ఉండటం వల్ల, రిపేర్ సంకేతాలు ఎప్పటికీ ఆగిపోవు, ఇది నిరంతరం కణితి ఎదుగుదలకు తోడ్పడుతుంది.</li><li><strong>రోగనిరోధక వ్యవస్థ అణిచివేత:</strong> ఆరోగ్యకరమైన స్థితిలో, రోగనిరోధక వ్యవస్థ రూపాంతరం చెందిన కణాలను గుర్తించి నాశనం చేస్తుంది. అయితే, దీర్ఘకాలిక ఇన్ఫ్లమేటరీ మైక్రోఎన్విరాన్‌మెంట్లు మైలోయిడ్-డెరైవ్డ్ సప్రెసర్ కణాలు (MDSCs) మరియు రెగ్యులేటరీ T-కణాలను (Tregs) చురుగ్గా సేకరిస్తాయి, దీనివల్ల ఒక శక్తివంతమైన రోగనిరోధక-నిరోధక కవచం ఏర్పడుతుంది. ఇది నేచురల్ కిల్లర్ (NK) కణాలు మరియు సైటోటాక్సిక్ T-కణాలు కణితి ఉనికిని గుర్తించకుండా పూర్తిగా అంధులను చేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>క్యాన్సర్ కణాలు ఆరోగ్యకరమైన, సమతుల్య కణజాలాలలో వృద్ధి చెందలేవని ఈ పరిశోధన మనకు ఒక బలమైన హెచ్చరికను ఇస్తోంది. ఒక కణితి పెరగడానికి, పోషణ పొందడానికి మరియు తనను తాను రక్షించుకోవడానికి పూర్తిగా బలహీనపడిన, వాపుతో కూడిన అంతర్గత వాతావరణంపైనే ఆధారపడుతుంది. నిజమైన దీర్ఘకాలిక నివారణ మరియు సమర్థవంతమైన రికవరీ కోసం మనం కేవలం స్థానిక నష్టానికి చికిత్స చేయడంపై కాకుండా, దీర్ఘకాలిక వాపు యొక్క వ్యవస్థాగత మంటను చల్లార్చడంపై ఎక్కువ దృష్టి పెట్టాలి. మన శరీరం యొక్క అంతర్గత "నేల"ను మార్చడం ద్వారా, మనం క్యాన్సర్ నిర్మాణాలు అసలు వేరు నాటలేని వాతావరణాన్ని సృష్టించవచ్చు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>హై-సెన్సిటివిటీ సి-రియాక్టివ్ ప్రొటీన్ (hs-CRP) తనిఖీ చేయండి:</strong> మీ అంతర్గత దీర్ఘకాలిక వాపును పర్యవేక్షించడానికి సాధారణ బ్లడ్ రిపోర్టులతో పాటు hs-CRP పరీక్షను చేయించుకోండి. ఆప్టిమల్ మరియు తక్కువ ప్రమాదం ఉన్న ఆరోగ్య స్థితి కోసం దీని స్థాయి 1.0 mg/L కంటే తక్కువగా ఉండాలి.</li><li><strong>ఒమేగా-3 మరియు ఒమేగా-6 సమతుల్యతకు ప్రాధాన్యత ఇవ్వండి:</strong> పారిశ్రామిక గింజల నూనెల (కనోలా, సోయాబీన్, మొక్కజొన్న, సన్‌ఫ్లవర్ ఆయిల్స్) వినియోగాన్ని ఖచ్చితంగా తగ్గించండి, ఎందుకంటే వీటిలో వాపును పెంచే ఒమేగా-6 లినోలియాక్ యాసిడ్ ఎక్కువగా ఉంటుంది. వాటి స్థానంలో ఒమేగా-3 ఫ్యాటీ యాసిడ్లు పుష్కలంగా ఉండే చల్లటి నీటి చేపలు, నాణ్యమైన గుడ్లు మరియు ఎక్స్‌ట్రా వర్జిన్ ఆలివ్ ఆయిల్‌ను ఉపయోగించండి.</li><li><strong>గ్లైకేషన్ ఉత్ప్రేరకాలను దూరం పెట్టండి:</strong> మీ ఆహారం నుండి రిఫైన్డ్ చక్కెరలు, హై-ఫ్రక్టోజ్ కార్న్ సిరప్ మరియు అల్ట్రా-ప్రాసెస్డ్ ఆహారాలను పూర్తిగా తొలగించండి. అధిక రక్త చక్కెర అడ్వాన్స్‌డ్ గ్లైకేషన్ ఎండ్-ప్రొడక్ట్స్ (AGEs) ఏర్పడటానికి దారితీస్తుంది, ఇవి రోగనిరోధక కణాలపై ఉండే నిర్దిష్ట రిసెప్టర్లతో (RAGE) బంధించబడి శరీరాన్ని క్రోనిక్ సెల్యులార్ ఇన్ఫ్లమేషన్ స్థితిలోకి నెట్టేస్తాయి.</li><li><strong>ప్రేగుల గోడల (Gut Barrier) రక్షణను పెంచండి:</strong> ప్రేగులలో వాపును కలిగించే ఆహారాలను నివారించడం ద్వారా మరియు ఫైబర్ అధికంగా ఉండే సంపూర్ణ ఆహారాలపై దృష్టి పెట్టడం ద్వారా మీ ప్రేగుల లోపలి పొరను రక్షించుకోండి. లీకీ గట్ (Leaky Gut) సమస్య వల్ల బ్యాక్టీరియా ముక్కలు రక్తప్రవాహంలోకి ప్రవేశించి, నిరంతరం నిశ్శబ్ద వ్యవస్థాగత వాపుకు కారణమవుతాయి.</li><li><strong>సహజమైన యాంటి-ఇన్ఫ్లమేటరీ ఘనపదార్థాలను చేర్చండి:</strong> NF-kB మార్గాన్ని తగ్గించడంలో సహాయపడే ఆహార సమ్మేళనాలను క్రమబద్ధంగా ఉపయోగించండి. మీ దైనందిన పోషకాహారంలో పసుపు (నల్ల మిరియాలతో కూడిన కర్కుమిన్), అల్లం, గ్రీన్ టీ (EGCG) మరియు సల్ఫర్ అధికంగా ఉండే బ్రోకలీ వంటి క్రూసిఫెరస్ కూరగాయలను చేర్చండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Inflammation and cancer: an old idea with a new life</div>
+        <div class="evidence-meta">Coussens LM, Werb Z · <em>Nature</em> · 2002 · PMID 12490959</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/12490959/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 18 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 18 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 18: ಸಾರ್ಕೋಪೇನಿಕ್ ಬದನಿಕೆ (Sarcopenic Obesity) — ವಯಸ್ಸಾಗುವಿಕೆಯಲ್ಲಿ ಕಡಿಮೆ ಸ್ನಾಯು ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ಹೆಚ್ಚಿನ ಕೊಬ್ಬಿನ ದ್ರವ್ಯರಾಶಿಯ ಜಂಟಿ ಅಪಾಯ</h1>
+    <p class="lesson-meta">Batsis JA, Villareal DT · PMID 18827572</p>
+  </header>
+
+  <blockquote class="key-quote">ದಶಕಗಳ ಕಾಲ, ವೈದ್ಯಕೀಯ ಸಮುದಾಯ ಮತ್ತು ಸಾರ್ವಜನಿಕರು ಆರೋಗ್ಯದ ಅಪಾಯಗಳನ್ನು ಕೇವಲ ದೇಹದ ತೂಕ ಮತ್ತು ಬಾಡಿ ಮಾಸ್ ಇಂಡೆಕ್ಸ್ (BMI) ಮೂಲಕವೇ ಮೌಲ್ಯಮಾಪನ ಮಾಡುತ್ತಿದ್ದರು. ಆದಾಗ್ಯೂ, ಸಾಮಾನ್ಯ ತೂಕದ ಯಂತ್ರಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಪತ್ತೆಹಚ್ಚಲು ವಿಫಲವಾಗುವ ಒಂದು ರಹಸ್ಯ ಶಾರೀರಿಕ ಸ್ಥಿತಿಯನ್ನು ಸಂಶೋಧಕರು ದಾಖಲಿಸಿದಾಗ ಈ ತಿಳುವಳಿಕೆಯಲ್ಲಿ ದೊಡ್ಡ ಬದಲಾವಣೆ ಕಂಡುಬಂದಿತು: ಅದೇ ಅಸ್ಥಿಪಂಜರದ ಸ್ನಾಯು ದ್ರವ್ಯರಾಶಿಯ (Skeletal Muscle Mass) ಕ್ಷೀಣತೆ ಮತ್ತು ಅದೇ ಸಮಯದಲ್ಲಿ ಅತಿಯಾದ ಕೊಬ್ಬಿನ ಕಣಜಾಲದ (Adipose Tissue) ಶೇಖರಣೆ. 'ಸಾರ್ಕೋಪೇನಿಕ್ ಬದನಿಕೆ' (Sarcopenic Obesity) ಎಂದು ಕರೆಯಲ್ಪಡುವ ಈ ವಿಶಿಷ್ಟ ಚಯಾಪಚಯ ಫಿನೋಟೈಪ್ ಒಂದು ಅಪಾಯಕಾರಿ ಸ್ಥಿತಿಯಾಗಿದ್ದು, ಇಲ್ಲಿ ವಯಸ್ಸಾಗುವಿಕೆಯಿಂದ ದುರ್ಬಲಗೊಳ್ಳುವ ಸ್ನಾಯುಗಳು ಹೆಚ್ಚಿನ ಕೊಬ್ಬಿನಿಂದಾಗುವ ಚಯಾಪಚಯ ಹಾನಿಯನ್ನು ಮತ್ತಷ್ಟು ವೇಗಗೊಳಿಸುತ್ತವೆ, ಇದು ದೈಹಿಕ ಸಾಮರ್ಥ್ಯದ ಕುಸಿತ, ಹೃದಯ ಕಾಯಿಲೆ ಮತ್ತು ಮರಣದ ಅಪಾಯವನ್ನು ತೀವ್ರವಾಗಿ ಹೆಚ್ಚಿಸುತ್ತದೆ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಯಿತು?</span>
+      <p>ಆರೋಗ್ಯವಾಗಿರಲು ದೇಹದ ತೂಕವನ್ನು ನಿಯಂತ್ರಣದಲ್ಲಿಟ್ಟುಕೊಳ್ಳುವುದು ಅಥವಾ ಸಾಮಾನ್ಯ ಬಿಎಂಐ (BMI) ಹೊಂದಿರಬೇಕಾದುದು ಅತ್ಯಂತ ಪ್ರಮುಖ ಮಾನದಂಡ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ಕಲ್ಪಿಸಲಾಗಿತ್ತು. ಬಾತ್‌ರೂಮ್ ತೂಕದ ಯಂತ್ರದಲ್ಲಿನ ಸಂಖ್ಯೆ ಬದಲಾಗದೆ ಸ್ಥಿರವಾಗಿದ್ದರೆ ಅಥವಾ ಕಡಿಮೆಯಾಗುತ್ತಿದ್ದರೆ ಆಂತರಿಕ ಆರೋಗ್ಯವು ಸುರಕ್ಷಿತವಾಗಿದೆ ಎಂದು ಜನರು ಭಾವಿಸಿದ್ದರು. ಚರ್ಮದ ಅಡಿಯಲ್ಲಿ ಜರುಗುವ ರಹಸ್ಯ ಶಾರೀರಿಕ ಬದಲಾವಣೆಗಳು—ಅಂದರೆ ಕ್ರಿಯಾತ್ಮಕ ಸ್ನಾಯುಗಳ ಸ್ಥಾನವನ್ನು ಮೆಟಬಾಲಿಕ್ ಕೊಬ್ಬಿನ ನಿಕ್ಷೇಪಗಳು ಆಕ್ರಮಿಸಿಕೊಳ್ಳುತ್ತಿರುವುದು—ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಸಲಹೆಗಳಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ದೂರವಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>ವಯೋವೃದ್ಧ ವೈದ್ಯಕೀಯ ವಿಜ್ಞಾನದಲ್ಲಿ ಸ್ನಾಯುಗಳ ಕ್ಷೀಣತೆ (ಸಾರ್ಕೋಪೇನಿಯಾ) ಮತ್ತು ಕೊಬ್ಬಿನ ಹೆಚ್ಚಳದ (ಬದನಿಕೆ) ಅಪಾಯಕಾರಿ ಸಮ್ಮಿಲನದ ಪುರಾವೆಗಳನ್ನು ನಿರಂತರವಾಗಿ ಅಧ್ಯಯನ ಮಾಡಲಾಗಿದೆ. ದೇಹದ ತೂಕವು ಸ್ಥಿರವಾಗಿದ್ದರೂ ಶಾರೀರಿಕ ರಚನೆಯಲ್ಲಿ ಭಾರಿ ಬದಲಾವಣೆಗಳು ಸಂಭವಿಸಬಹುದು ಎಂಬ ರಹಸ್ಯ ತೊಂದರೆಯನ್ನು ಕ್ಲಿನಿಕಲ್ ಸಂಶೋಧನೆಗಳು ವಿವರಿಸಿವೆ.</p>
+      <p>ವಯಸ್ಸಾಗುವಿಕೆ, ನಿಶ್ಚಲ ದಿನಚರಿ ಅಥವಾ ಕಳಪೆ ಪೌಷ್ಟಿಕಾಂಶದ ಕಾರಣದಿಂದಾಗಿ ಸ್ನಾಯು ದ್ರವ್ಯರಾಶಿಯು ನಶಿಸಿದಾಗ, ಆ ತೂಕ ಮತ್ತು ಜಾಗವನ್ನು ಕೊಬ್ಬಿನ ಕಣಜಾಲವು ಆಕ್ರಮಿಸಿಕೊಳ್ಳುತ್ತದೆ. ಸ್ನಾಯುವಿನ ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ಕೊಬ್ಬಿನ ದ್ರವ್ಯರಾಶಿ ಸಮಾನವಾಗಿ ಬದಲಾಗುವುದರಿಂದ, ಸಾಮಾನ್ಯ ತೂಕದ ಯಂತ್ರವು ಸಂಪೂರ್ಣವಾಗಿ ಸ್ಥಿರವಾದ ತೂಕವನ್ನು ತೋರಿಸುತ್ತದೆ ಮತ್ತು ವೈದ್ಯರ ಚಾರ್ಟ್‌ನಲ್ಲಿ ಬಿಎಂಐ ಸಂಪೂರ್ಣವಾಗಿ ಸಾಮಾನ್ಯವೆಂದು ಕಂಡುಬರುತ್ತದೆ. ಕೇವಲ ಬದನಿಕೆ ಅಥವಾ ಕೇವಲ ಸ್ನಾಯುಗಳ ಕೊರತೆಗಿಂತ ಈ ಸಾರ್ಕೋಪೇನಿಕ್ ಬದನಿಕೆಯು ಅತ್ಯಂತ ದೊಡ್ಡ ಚಯಾಪಚಯ ಮುಪ್ಪನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ ಎಂದು ಈ ಅಧ್ಯಯನವು ಸಾಬೀತುಪಡಿಸತು, ಇದು ಕಣ್ಣಿಗೆ ಕಾಣಿಸದಂತೆ ದೈಹಿಕ ಅಸಮರ್ಥತೆ, ದೀರ್ಘಕಾಲದ ಮೆಟಬಾಲಿಕ್ ಸಿಂಡ್ರೋಮ್ ಮತ್ತು ಹೃದಯ ಕಾಯಿಲೆಯ ಸಾವಿನ ಅಪಾಯವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ಸಾರ್ಕೋಪೇನಿಕ್ ಬದನಿಕೆಯು ಪರಸ್ಪರ ಹೆಚ್ಚಿಸುವ ಒಂದು ಅಪಾಯಕಾರಿ ಜೈವಿಕ ವಿಷವೃತ್ತದಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ:</p>
+      <ul><li><strong>ಮೆಟಬಾಲಿಕ್ ಸಿಂಕ್‌ನ ನಾಶ:</strong> ಅಸ್ಥಿಪಂಜರದ ಸ್ನಾಯುಗಳು ದೇಹದಲ್ಲಿನ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಬಳಸಿಕೊಳ್ಳಲು ಮತ್ತು ಬಾಸಲ್ ಮೆಟಬಾಲಿಕ್ ರೇಟ್ ಅನ್ನು ಬಲವಾಗಿಡಲು ಇರುವ ಪ್ರಮುಖ ವ್ಯವಸ್ಥೆಯಾಗಿದೆ. ಸ್ನಾಯು ಕಡಿಮೆಯಾದಾಗ, ದೇಹದ ಮೂಲಭೂತ ಶಕ್ತಿಯ ವೆಚ್ಚವು ತೀವ್ರವಾಗಿ ಕುಸಿಯುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಆಹಾರವನ್ನು ಹೆಚ್ಚಿಸದಿದ್ದರೂ ಕೊಬ್ಬು ಸುಲಭವಾಗಿ ಸಂಗ್ರಹಗೊಳ್ಳುತ್ತದೆ.</li><li><strong>ಕೊಬ್ಬಿನಿಂದ ಸ್ನಾಯುಗಳ ನಾಶ:</strong> ಹೆಚ್ಚುವರಿ ಕೊಬ್ಬಿನ ಕೋಶಗಳು, ವಿಶೇಷವಾಗಿ ಕರುಳಿನ ಸುತ್ತಲಿನ ಆಂತರಿಕ ಕೊಬ್ಬು, ನಿರಂತರವಾಗಿ ಉರಿಯೂತವನ್ನು ಉಂಟುಮಾಡುವ ರಸಾಯನಿಕಗಳನ್ನು (TNF-alpha ಮತ್ತು IL-6 ರಂತಹ ಸೈಟೊಕಿನ್ಸ್‌) ಸ್ರವಿಸುತ್ತವೆ. ಈ ದೀರ್ಘಕಾಲದ ಉರಿಯೂತವು ಸ್ನಾಯುಗಳ ಪ್ರೊಟೀನ್ ತಯಾರಿಕೆಯನ್ನು ನೇರವಾಗಿ ಹಾನಿಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಸ್ನಾಯುಗಳ ಕ್ಷೀಣತೆಯನ್ನು ವೇಗಗೊಳಿಸುತ್ತದೆ.</li><li><strong>ಲಿಪೋಟಾಕ್ಸಿಕ್ ಕ್ಯಾಸ್ಕೇಡ್:</strong> ಕೊಬ್ಬಿನ ಕೋಶಗಳಿಂದ ಹೆಚ್ಚುವರಿ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳು走出 ಬಂದು ಇನ್ನುಳಿದಿರುವ ಸ್ನಾಯು ತಂತುಗಳೊಳಗೆ ನುಗ್ಗುತ್ತವೆ (ಇಂಟ್ರಾಮಸ್ಕುಲರ್ ಲಿಪಿಡ್ಸ್). ಈ ಅಸಹಜ ಕೊಬ್ಬಿನ ಶೇಖರಣೆಯು ಸ್ನಾಯುಗಳ ಆಂತರಿಕ ಮೈಟೊಕಾಂಡ್ರಿಯದ ಕಾರ್ಯವನ್ನು ಹಾನಿಗೊಳಿಸುತ್ತದೆ, ಇದು ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಅನ್ನು ಉಂಟುಮಾಡಿ ಸ್ನಾಯುಗಳ ಸಂಕೋಚನ ಸಾಮರ್ಥ್ಯವನ್ನು ನಾಶಪಡಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಕೇವಲ ತೂಕ ಇಳಿಸುವ ಗುರಿಗಳ ಮೇಲೆ ಅತಿಯಾದ ಒತ್ತು ನೀಡುವುದರೊಂದಿಗೆ ಆಹಾರದಲ್ಲಿ ಪ್ರೊಟೀನ್ ಕೊರತೆ ಮತ್ತು ಸ್ನಾಯುಗಳ ಆರೋಗ್ಯವನ್ನು ದೀರ್ಘಕಾಲದವರೆಗೆ ನಿರ್ಲಕ್ಷಿಸುವುದೇ ಈ ಸ್ಥಿತಿಗೆ ಮೂಲ ಕಾರಣವಾಗಿದೆ.</p>
+      <ul><li><strong>ದೈಹಿಕ ಅಸಮರ್ಥತೆ:</strong> ದಿನದಿಂದ ದಿನಕ್ಕೆ ದುರ್ಬಲಗೊಳ್ಳುತ್ತಿರುವ ಸ್ನಾಯುಗಳ ಚೌಕಟ್ಟಿನ ಮೇಲೆ ಹೆಚ್ಚಿನ ಕೊಬ್ಬಿನ ತೂಕವನ್ನು ಹೊರುವುದರಿಂದ ದೈಹಿಕ ಸಾಮರ್ಥ್ಯವು ವೇಗವಾಗಿ ಕುಸಿಯುತ್ತದೆ, ಇದು ನಡಿಗೆಯ ವೇಗವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ, ಸಮತೋಲನವನ್ನು ಕೆಡಿಸುತ್ತದೆ ಮತ್ತು ಬೀಳುವ ಅಪಾಯವನ್ನು ತೀವ್ರವಾಗಿ ಹೆಚ್ಚಿಸುತ್ತದೆ.</li><li><strong>ವೇಗವರ್ಧಿತ ಚಯಾಪಚಯ ವೈಫಲ್ಯ:</strong> ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಬಳಸಿಕೊಳ್ಳುವ ಸ್ನಾಯುಗಳ ನಾಶ ಮತ್ತು ಉರಿಯೂತದ ಕೊಬ್ಬಿನ ಹೆಚ್ಚಳದಿಂದಾಗಿ ಮೇದೋಜೀರಕ ಗ್ರಂಥಿಯು (Pancreas) ನಿರಂತರವಾಗಿ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಹೆಚ್ಚು ಉತ್ಪಾದಿಸಬೇಕಾಗುತ್ತದೆ, ಇದು ಟೈಪ್ 2 ಮಧುಮೇಹ ಮತ್ತು ರಕ್ತನಾಳಗಳ ಹಾನಿಯನ್ನು ವೇಗಗೊಳಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ಆರೋಗ್ಯವನ್ನು ಕೇವಲ ಸಾಮಾನ್ಯ ತೂಕದ ಯಂತ್ರದಿಂದ ಅಳೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂದು ಈ ಸಂಶೋಧನೆಯು ನಮಗೆ ವಿನಮ್ರವಾಗಿ ನೆನಪಿಸುತ್ತದೆ. ನೀವು ಕಳೆದುಕೊಳ್ಳುತ್ತಿರುವ ತೂಕವು ನಿಮ್ಮ ದೇಹಕ್ಕೆ ಆಧಾರವಾಗಿರುವ, ನಿಮ್ಮನ್ನು ಸ್ವತಂತ್ರವಾಗಿಡುವ ಸ್ನಾಯು ದ್ರವ್ಯರಾಶಿಯಾಗಿದ್ದರೆ ಆ ತೂಕ ಇಳಿಕೆ ಎಂದಿಗೂ ವಿಜಯವಲ್ಲ. ಹೃದಯದ ಆರೋಗ್ಯವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವ ಅಷ್ಟೇ ತೀವ್ರತೆಯಿಂದ ನಮ್ಮ ಸ್ನಾಯುಗಳ ರಚನೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಅತ್ಯಗತ್ಯ. ನಮ್ಮ ಗಮನವನ್ನು ಕೇವಲ ಆಹಾರ ನಿರ್ಬಂಧಗಳಿಂದ ದೂರವಿಟ್ಟು, ದೇಹದ ಅಡಿಪಾಯವನ್ನು ಬಲಪಡಿಸುವ ಪೋಷಕಾಂಶಗಳನ್ನು ಒದಗಿಸುವತ್ತ ಹರಿಸಬೇಕು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಸಾಮಾನ್ಯ ತೂಕದ ಯಂತ್ರದ ಮೇಲಿನ ಅವಲಂಬನೆಯನ್ನು ಬಿಡಿ:</strong> ತೂಕವನ್ನು ಮಾತ್ರ ಆರೋಗ್ಯದ ಸೂಚಕವಾಗಿ ಬಳಸಬೇಡಿ. ದೇಹದಲ್ಲಿನ ಕೊಬ್ಬು ಮತ್ತು ಸ್ನಾಯುಗಳ ನಿಖರವಾದ ಶಾತವನ್ನು ತಿಳಿಯಲು ಡಿಎಕ್ಸ್‌ಎ (DXA) ಸ್ಕ್ಯಾನ್ ಅಥವಾ ಬಯೋಎಲೆಕ್ಟ್ರಿಕಲ್ ಇಂಪಿಡೆನ್ಸ್ ಅನಾಲಿಸಿಸ್‌ನಂತಹ ಸುಧಾರಿತ ವಿಧಾನಗಳನ್ನು ಬಳಸಿ.</li><li><strong>ಪ್ರೊಟೀನ್ ಸಮೃದ್ಧತೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ:</strong> ಸ್ನಾಯುಗಳ ಪ್ರೊಟೀನ್ ತಯಾರಿಕೆಯನ್ನು ಉತ್ತೇಜಿಸಲು ನಿಮ್ಮ ಆಹಾರದಲ್ಲಿ ಸಾಕಷ್ಟು ಅಮೈನೋ ಆಮ್ಲಗಳು ಇರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಪ್ರತಿದಿನ ನಿಮ್ಮ ದೇಹದ ತೂಕದ ಪ್ರತಿ ಕಿಲೋಗೆ 1.2 ರಿಂದ 1.5 ಗ್ರಾಂನಷ್ಟು ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಪ್ರೊಟೀನ್ ಅನ್ನು ನಿಮ್ಮ ಆಹಾರದಲ್ಲಿ ಸಮನಾಗಿ ಹಂಚಿಕೊಳ್ಳಿ.</li><li><strong>ಪ್ರೋಗ್ರೆಸಿವ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಟ್ರೈನಿಂಗ್‌ಗೆ ಆದ್ಯತೆ ನೀಡಿ:</strong> ಸಾರ್ಕೋಪೇನಿಯಾವನ್ನು ತಡೆಯಲು ಕೇವಲ ನಡಿಗೆ ಅಥವಾ ಸಾಮಾನ್ಯ ಕಾರ್ಡಿಯೋ ವ್ಯಾಯಾಮಗಳು ಸಾಲುವುದಿಲ್ಲ ಎಂಬುದನ್ನು ಗ್ರಹಿಸಿ. ಸ್ನಾಯುಗಳ ಬಲವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು ವಾರಕ್ಕೆ ಕನಿಷ್ಠ 2 ರಿಂದ 3 ಬಾರಿ ರೆಸಿಸ್ಟೆನ್ಸ್ ಟ್ರೈನಿಂಗ್ (ಭಾರ ಎತ್ತುವುದು, ಬಾಡಿವೇಯ್ಟ್ ವ್ಯಾಯಾಮಗಳು) ಮಾಡಿ.</li><li><strong>ಮೈಕ್ರಾನ್ಯೂಟ್ರಿಯೆಂಟ್ ಮಾರ್ಕರ್‌ಗಳನ್ನು ಉತ್ತಮಗೊಳಿಸಿ:</strong> ಸ್ನಾಯುಗಳ ಆರೋಗ್ಯ ಮತ್ತು ದುರಸ್ತಿಗೆ ಅಗತ್ಯವಿರುವ ಪೋಷಕಾಂಶಗಳನ್ನು ದೇಹಕ್ಕೆ ನೀಡಿ. ಸ್ನಾಯುಗಳ ಸಂಕೋಚನವನ್ನು ನಿಯಂತ್ರಿಸುವ ವಿಟಮಿನ್ ಡಿ ಮಟ್ಟವನ್ನು ಮತ್ತು ಪ್ರೊಟೀನ್ ಸಂಶ್ಲೇಷಣೆಗೆ ನೆರವಾಗುವ ಮ್ಯಾಗ್ನೇಸಿಯಮ್ ಪ್ರಮಾಣವನ್ನು ಉತ್ತಮ ಮಟ್ಟದಲ್ಲಿರಿಸಿ.</li><li><strong>ವೈದ್ಯಕೀಯ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ವ್ಯಾಯಾಮ ಮಾಡಿ:</strong> ನಿಮಗೆ ಈಗಾಗಲೇ ಕೀಲು ನೋವು, ಮೆಟಬಾಲಿಕ್ ಸಮಸ್ಯೆಗಳು ಅಥವಾ ಚಲನವಲನದ ಮಿತಿಗಳಿದ್ದರೆ, ನಿಮ್ಮ ಶಾರೀರಿಕ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ವ್ಯಾಯಾಮ ಮತ್ತು ಪೌಷ್ಟಿಕಾಂಶದ ಯೋಜನೆಯನ್ನು ರೂಪಿಸಲು ಅರ್ಹ ವೈದ್ಯರು ಅಥವಾ ಫಿಸಿಯೋಥೆರಪಿಸ್ಟ್ ಅವರೊಂದಿಗೆ ಕೆಲಸ ಮಾಡಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Sarcopenic obesity: a review of the clinical and health consequences</div>
+        <div class="evidence-meta">Batsis JA, Villareal DT · PMID 18827572</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/18827572/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

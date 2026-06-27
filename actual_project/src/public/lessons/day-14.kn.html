@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 14 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 14 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 14: ಅಣು ಗಡಿಯಾರ (The Molecular Clock) – ಪ್ರತಿ ಜೀವಕೋಶದಲ್ಲಿ 24 ಗಂಟೆಯ ಆಂದೋಲಕ (Oscillator) ಪತ್ತೆಯಾದದ್ದು ಹೇಗೆ</h1>
+    <p class="lesson-meta">Jeffrey C. Hall, Michael Rosbash, Michael W. Young · PMID 31768006</p>
+  </header>
+
+  <blockquote class="key-quote">ಇತಿಹಾಸದ ಹೆಚ್ಚಿನ ಭಾಗದಲ್ಲಿ, ಮಾನವ ಜೀವಶಾಸ್ತ್ರದ ದೈನಂದಿನ ಲಯಗಳು—ಬೆಳಿಗ್ಗೆ ಎಚ್ಚರವಾಗಿರುವುದು, ರಾತ್ರಿ ನಿದ್ದೆ ಬರುವುದು, ಪರಿಚಿತ ಸಮಯಗಳಲ್ಲಿ ಹಸಿವಾಗುವುದು—ಇವೆಲ್ಲವೂ ಸೂರ್ಯನ ಬೆಳಕು ಅಥವಾ ಸಾಮಾಜಿಕ ದಿನಚರಿಯಂತಹ ಬಾಹ್ಯ ಸೂಚನೆಗಳಿಗೆ ಕೇವಲ ನಿಷ್ಕ್ರಿಯ ಪ್ರತಿಕ್ರಿಯೆಗಳೆಂದು ಭಾವಿಸಲಾಗಿತ್ತು. ಆದಾಗ್ಯೂ, ಜೆಫ್ರಿ ಸಿ. ಹಾಲ್, ಮೈಕೆಲ್ ರೋಶ್‌ಬಾಶ್ ಮತ್ತು ಮೈಕೆಲ್ ಡಬ್ಲ್ಯು. ಯಂಗ್ ಅವರ ಸಂಶೋಧನೆಗಳು ಈ ತಿಳುವಳಿಕೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಬದಲಿಸಿದವು. 2017 ರಲ್ಲಿ ಶರೀರಶಾಸ್ತ್ರ ಅಥವಾ ವೈದ್ಯಕೀಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ನೊಬೆಲ್ ಪ್ರಶಸ್ತಿಯನ್ನು ಪಡೆದ ಇವರ ದಶಕಗಳ ಸಂಶೋಧನೆಯು ನಮ್ಮ ಆಂತರಿಕ ಗಡಿಯಾರದ ಹಿಂದಿನ ಆನುವಂಶಿಕ ಯಂತ್ರವನ್ನು ಪ್ರತ್ಯೇಕಿಸಿತು. ಇದು ಸ್ವಯಂ-ನಿರಂತರವಾಗಿರುವ, 24 ಗಂಟೆಗಳ ಅಣು ಆಂದೋಲಕವು ನಮ್ಮ ಜೀವಶಾಸ್ತ್ರದ ಭಾಗವಾಗಿದ್ದು, ಮಾನವ ದೇಹದ ಪ್ರತಿಯೊಂದು ಜೀವಕೋಶದೊಳಗೆ ನಿಶ್ಯಬ್ದವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂದು ಅವರು ಸಾಬೀತುಪಡಿಸಿದರು.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ತಲೆಮಾರುಗಳವರೆಗೆ ಸಾರ್ವಜನಿಕ ನಂಬಿಕೆ ಏನಿತ್ತೆಂದರೆ, ನಮ್ಮ ದೈನಂದಿನ ನಿದ್ರೆ-ಎಚ್ಚರದ ಚಕ್ರಗಳು ಮತ್ತು ಜೈವಿಕ ನಡವಳಿಕೆಗಳು ಕೇವಲ ಹೊರಗಿನ ಪ್ರಪಂಚಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯೆಯಾಗಿ ರೂಪುಗೊಂಡ ಅಭ್ಯಾಸಗಳೆಂದು. ಜನರಿಗೆ, ಅವರು ನಿರ್ದಿಷ್ಟ ಸಮಯದಲ್ಲಿ ಸುಸ್ತಾಗುವುದು ಅಥವಾ ಹಸಿವಾಗುವುದು ಕೇವಲ ಸೂರ್ಯೋದಯ-ಸೂರ್ಯಾಸ್ತ ಅಥವಾ ನಿಗದಿತ ಸಾಮಾಜಿಕ ವೇಳಾಪಟ್ಟಿಗೆ ದೇಹವು ಅಭ್ಯಾಸ ಮಾಡಿಕೊಂಡಿರುವುದರಿಂದ ಎಂದು ಹೇಳಲಾಗಿತ್ತು. ಈ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ನಡೆಸುವ ಆಳವಾದ, ಜೀನ್-ಮಟ್ಟದ ರಚನಾತ್ಮಕ ಸಮಯ (Architectural Timing) ಸಾರ್ವಜನಿಕ ಪ್ರಜ್ಞೆಯಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ಮರೆಯಾಗಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>ಅಕ್ಟೋಬರ್ 2017 ರಲ್ಲಿ, ಜೆಫ್ರಿ ಸಿ. ಹಾಲ್, ಮೈಕೆಲ್ ರೋಶ್‌ಬಾಶ್ ಮತ್ತು ಮೈಕೆಲ್ ಡಬ್ಲ್ಯು. ಯಂಗ್ ಅವರಿಗೆ ಸರ್ಕಾಡಿಯನ್ ಲಯವನ್ನು (Circadian Rhythm) ನಿಯಂತ್ರಿಸುವ ಆಣ್ವಿಕ ಕಾರ್ಯವಿಧಾನಗಳನ್ನು ಮ್ಯಾಪಿಂಗ್ ಮಾಡಿದ್ದಕ್ಕಾಗಿ ಜಂಟಿಯಾಗಿ ನೊಬೆಲ್ ಪ್ರಶಸ್ತಿಯನ್ನು ನೀಡಲಾಯಿತು. ಅವರ ಪ್ರಯಾಣವು 1984 ರಲ್ಲಿ ಪ್ರಾರಂಭವಾಯಿತು, ಆಗ ಅವರು ಫ್ರೂಟ್ ಫ್ಲೈಸ್ (ಹಣ್ಣಿನ ನೊಣ) ನಲ್ಲಿ <em>ಪೀರಿಯಡ್</em> (period) ಜೀನ್ ಅನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಪ್ರತ್ಯೇಕಿಸಿ ಕ್ಲೋನ್ ಮಾಡಿದರು, ಇದು ದೈನಂದಿನ ಜೈವಿಕ ಸಮಯವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ ಎಂದು ಮೊದಲು ಗುರುತಿಸಲಾಗಿತ್ತು.</p>
+      <p>ಮುಂದಿನ ಕೆಲವು ದಶಕಗಳಲ್ಲಿ, ಅವರು ಜೀವಕೋಶದೊಳಗೆ ಸುಂದರವಾಗಿ ಸಂಯೋಜಿಸಲ್ಪಟ್ಟ ನೆಗೆಟಿವ್-ಫೀಡ್‌ಬ್ಯಾಕ್ ಲೂಪ್ (Negative-feedback loop) ಅನ್ನು ಕಂಡುಹಿಡಿದರು. PER ಪ್ರೋಟೀನ್ (ಇದು ಪೀರಿಯಡ್ ಜೀನ್‌ನಿಂದ ಎನ್ಕೋಡ್ ಆಗುತ್ತದೆ) ರಾತ್ರಿಯಲ್ಲಿ ಜೀವಕೋಶದ ಸೈಟೋಪ್ಲಾಸಂನಲ್ಲಿ ನಿರಂತರವಾಗಿ ಬೆಳೆಯುತ್ತದೆ, ಜೀವಕೋಶದ ನ್ಯೂಕ್ಲಿಯಸ್ ಪ್ರವೇಶಿಸುತ್ತದೆ ಮತ್ತು ತನ್ನದೇ ಆದ ಉತ್ಪಾದನೆಯನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಸ್ಥಗಿತಗೊಳಿಸುತ್ತದೆ ಎಂದು ಅವರು ಕಂಡುಹಿಡಿದರು. ಹಗಲಿನಲ್ಲಿ, ಈ ಪ್ರೋಟೀನ್ ಕ್ರಮೇಣ ಕ್ಷೀಣಿಸುತ್ತದೆ. ಒಮ್ಮೆ ಅದರ ಮಟ್ಟವು ಒಂದು ನಿರ್ದಿಷ್ಟ ಮಿತಿಗಿಂತ ಕಡಿಮೆಯಾದ ನಂತರ, ಅಣುವಿನ ಬ್ರೇಕ್ ಬಿಡುಗಡೆಯಾಗುತ್ತದೆ ಮತ್ತು ಚಕ್ರವು ಮತ್ತೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ. ಒಂದು ಸ್ವಯಂ-ನಿರಂತರ ಲೂಪ್ ಅನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಈ ಇಡೀ ಪ್ರಕ್ರಿಯೆಗೆ ಸುಮಾರು 24 ಗಂಟೆಗಳು ಬೇಕಾಗುತ್ತದೆ. ಈ ಇಂಟರ್‌ಲಾಕಿಂಗ್ ಪ್ರೋಟೀನ್ ನೆಟ್‌ವರ್ಕ್ ನಂತರ ಮಾನವರೂ ಸೇರಿದಂತೆ ಎಲ್ಲಾ ಸಸ್ತನಿಗಳಲ್ಲಿ ಮ್ಯಾಪ್ ಮಾಡಲ್ಪಟ್ಟಿತು, ಇದು ಮಾನವ ದೇಹದ ಪ್ರತಿ ಜೀವಕೋಶದಲ್ಲಿ 24 ಗಂಟೆಗಳ ಅಣು ಗಡಿಯಾರ ಇರುತ್ತದೆ ಎಂದು ದೃಢಪಡಿಸಿತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಇದರ ಜೈವಿಕ್ ಪ್ರಕ್ರಿಯೆ (The Mechanism)</span>
+      <p>ಈ ಆನುವಂಶಿಕ ಗಡಿಯಾರವು ಅತ್ಯಂತ ಸಮನ್ವಯದ, ಸ್ವಯಂ-ನಿರ್ದೇಶಿತ ಜೈವಿಕ ರಸಾಯನಿಕ ಲೂಪ್ ಆಗಿ ವರ್ತಿಸುತ್ತದೆ:</p>
+      <ul><li><strong>ಸ್ವತಂತ್ರ ಲಯ (Autonomous Rhythm):</strong> ಗಡಿಯಾರವು ಮುಂದುವರಿಯಲು ಯಾವುದೇ ಬಾಹ್ಯ ಸಂಕೇತದ ಅಗತ್ಯವಿಲ್ಲ. ಪ್ರಯೋಗಾಲಯದ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ ಸಂಪೂರ್ಣ ಕತ್ತಲೆಯಲ್ಲಿಯೂ, ಈ ಸೆಲ್ಯುಲಾರ್ ಆಂದೋಲಕವು ದಿನಗಳವರೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಈ ಲಯವು ಜೀವಕೋಶಕ್ಕೆ ಆಂತರಿಕವಾಗಿದೆ.</li><li><strong>ಮಾಸ್ಟರ್ ಸಿಂಕ್ರೊನೈಜರ್:</strong> ಈ ಗಡಿಯಾರವು ವೈಯಕ್ತಿಕ ಜೀವಕೋಶಗಳಿಗೆ ಆಂತರಿಕವಾಗಿದ್ದರೂ, ಬಾಹ್ಯ ಸೂಚನೆಗಳು (zeitgebers)—ಸೂರ್ಯನ ಬೆಳಕು, ಆಹಾರ ಮತ್ತು ದೈಹಿಕ ಚಟುವಟಿಕೆ—ಈ ಸೆಲ್ಯುಲಾರ್ ಗಡಿಯಾರಗಳನ್ನು ಒಂದಕ್ಕೊಂದು ಮತ್ತು ಹೊರಗಿನ ಪ್ರಪಂಚದೊಂದಿಗೆ ಸಿಂಕ್ರೊನೈಸ್ ಮಾಡಲು ಆಂಕರ್‌ಗಳಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ.</li><li><strong>ರೆಟಿನಾದ ಪ್ರಸಾರ:</strong> ಮೆದುಳಿನ ಮುಖ್ಯ ಗಡಿಯಾರ—ಸುಪ್ರಾಕಿಯಾಸ್ಮಾಟಿಕ್ ನ್ಯೂಕ್ಲಿಯಸ್ (SCN)—ನಲ್ಲಿರುವ ವಿಶೇಷ ನರಕೋಶಗಳು ರೆಟಿನಾದಿಂದ ನೇರ ಬೆಳಕಿನ ಸಂಕೇತಗಳನ್ನು ಪಡೆಯುತ್ತವೆ ಮತ್ತು ಎಲ್ಲಾ ಪ್ರಮುಖ ಅಂಗಗಳ ಜೀವಕೋಶಗಳ ಗಡಿಯಾರಗಳನ್ನು ಹೊಂದಿಸಲು ನಿರಂತರ ಸಮಯದ ಸಂಕೇತಗಳನ್ನು ಪ್ರಸಾರ ಮಾಡುತ್ತವೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಆಂತರಿಕ ಜೈವಿಕ ಅಸಮತೋಲನವೇ ಆಧುನಿಕ ಜೀವನದಲ್ಲಿ ಚಯಾಪಚಯ ಕುಸಿತದ ಮೂಲ ಕಾರಣವಾಗಿದೆ.</p>
+      <ul><li><strong>ಹಾರ್ಮೋನ್ ಅಸಮತೋಲನ:</strong> ಆಂತರಿಕ ಗಡಿಯಾರಗಳು ತಪ್ಪಾದಾಗ (Misaligned), ಕಾರ್ಟಿಸೋಲ್, ಇನ್ಸುಲಿನ್ ಮತ್ತು ಮೆಲಟೋನಿನ್ ಸ್ರವಿಸುವಿಕೆಯ ಮಾದರಿಗಳು ಕ್ರಮ ತಪ್ಪುತ್ತವೆ, ಇದರಿಂದ ಚೇತರಿಕೆ (Recovery) ಅಡ್ಡಿಯಾಗುತ್ತದೆ.</li><li><strong>ಮೆಟಬಾಲಿಕ್ ರೆಸಿಸ್ಟೆನ್ಸ್:</strong> ತಪ್ಪು ಗಡಿಯಾರಗಳು ಜೀವಕೋಶಗಳನ್ನು ಅವು ದುರಸ್ತಿ ಅಥವಾ ವಿಶ್ರಾಂತಿ ಸ್ಥಿತಿಯಲ್ಲಿರಬೇಕಾದ ಸಮಯದಲ್ಲಿಯೂ ಶಕ್ತಿಯನ್ನು ನಿರ್ವಹಿಸಲು ಒತ್ತಾಯಿಸುತ್ತವೆ, ಇದು ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ಗೆ ಕಾರಣವಾಗುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>2017 ರ ನೊಬೆಲ್ ಪ್ರಶಸ್ತಿಯು ಜೈವಿಕ ಸಮಯವು ಕೇವಲ ಬದಲಾಯಿಸಬಹುದಾದ ಜೀವನಶೈಲಿಯ ಆಯ್ಕೆಯಲ್ಲ; ಅದು ಜೀನ್-ಮಟ್ಟದ ಆಣ್ವಿಕ ವಾಸ್ತವ ಎಂದು ಸಾಬೀತುಪಡಿಸಿತು. ಹಾರ್ಮೋನ್ ಸ್ರವಿಸುವಿಕೆ ಮತ್ತು ಚಯಾಪಚಯ ಸಿದ್ಧತೆಯಿಂದ ಹಿಡಿದು ಕೋಶಗಳ ದುರಸ್ತಿಯವರೆಗೆ—ಪ್ರತಿಯೊಂದು ದೈಹಿಕ ವ್ಯವಸ್ಥೆಯು ಗಡಿಯಾರದಿಂದ ನಿಯಂತ್ರಿಸಲ್ಪಡುತ್ತದೆ. ಆರೋಗ್ಯವನ್ನು ಸುಧಾರಿಸಲು ನಮ್ಮ ದೈನಂದಿನ ಬೆಳಕಿನ ಸಂಪರ್ಕ, ನಿದ್ರೆಯ ಮಾದರಿಗಳು ಮತ್ತು ಆಹಾರದ ಸಮಯವನ್ನು ನಮ್ಮ ನೈಸರ್ಗಿಕ ಜೈವಿಕ ವಿನ್ಯಾಸದೊಂದಿಗೆ ಹೊಂದಿಸುವ ಮೂಲಕ ಈ ಆಂತರಿಕ ರಚನೆಯನ್ನು ಗೌರವಿಸುವುದು ಅತ್ಯಗತ್ಯ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಬೆಳಿಗ್ಗಿನ ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಪಡೆಯಿರಿ:</strong> ಎಚ್ಚರಾದ ತಕ್ಷಣ 20-30 ನಿಮಿಷಗಳ ಕಾಲ ನೈಸರ್ಗಿಕ, ಹೊರಾಂಗಣ ಹಗಲಿನ ಬೆಳಕಿಗೆ ನಿಮ್ಮ ಕಣ್ಣುಗಳನ್ನು ಒಡ್ಡಿಕೊಳ್ಳಿ. ಇದು ನಿಮ್ಮ ಮೆದುಳಿನ ಮುಖ್ಯ ಆಣ್ವಿಕ ಗಡಿಯಾರವನ್ನು ಮರುಹೊಂದಿಸಲು ಮತ್ತು ಸ್ಥಿರಗೊಳಿಸಲು ಅತ್ಯಂತ ಬಲವಾದ ಸಂಕೇತವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.</li><li><strong>ಮೆಲಟೋನಿನ್ ವಿಂಡೋವನ್ನು ರಕ್ಷಿಸಿ:</strong> ತಡರಾತ್ರಿಯಲ್ಲಿ ಪ್ರಕಾಶಮಾನವಾದ ಕೃತಕ ಬೆಳಕು ಮತ್ತು ಡಿಜಿಟಲ್ ಪರದೆಯ ಸಂಪರ್ಕವನ್ನು ಕಡಿಮೆ ಮಾಡಿ. ನೀಲಿ-ಸ್ಪೆಕ್ಟ್ರಮ್ ಬೆಳಕು ಹಗಲಿನ ಸಂಕೇತಗಳನ್ನು ಅನುಕರಿಸುತ್ತದೆ, ಇದು ಸುಪ್ರಾಕಿಯಾಸ್ಮಾಟಿಕ್ ನ್ಯೂಕ್ಲಿಯಸ್ ಅನ್ನು ಗೊಂದಲಕ್ಕೀಡು ಮಾಡಿ ನಿಮ್ಮ ಆಂತರಿಕ ಜೈವಿಕ ರಾತ್ರಿಯನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.</li><li><strong>ನಿದ್ರೆಯ ಸಮಯವನ್ನು ಸ್ಥಿರವಾಗಿಡಿ:</strong> ವಾರಾಂತ್ಯಗಳನ್ನೂ ಒಳಗೊಂಡಂತೆ ಪ್ರತಿದಿನ ಸರಿಸುಮಾರು ಒಂದೇ ಸಮಯಕ್ಕೆ ಎಚ್ಚರಾಗಿ ಮತ್ತು ಮಲಗಿ. ವಾರಾಂತ್ಯದಲ್ಲಿ ನಿದ್ರೆಯ ಸಮಯದಲ್ಲಿನ ಭಾರಿ ಬದಲಾವಣೆಗಳು "ಸಾಮಾಜಿಕ ಜೆಟ್ ಲ್ಯಾಗ್" (Social jet lag) ಎಂಬ ಆಂತರಿಕ ಅಸಮತೋಲನವನ್ನು ಸೃಷ್ಟಿಸುತ್ತವೆ.</li><li><strong>ತಡರಾತ್ರಿಯ ಭಾರಿ ಊಟವನ್ನು ತಪ್ಪಿಸಿ:</strong> ನಿಮ್ಮ ಊಟದ ಸಮಯವನ್ನು ಜೈವಿಕ ಹಗಲಿಗೆ ಮಾತ್ರ ಸೀಮಿತಗೊಳಿಸಿ. ತಡರಾತ್ರಿಯಲ್ಲಿ ಸೇವಿಸುವ ಭಾರಿ ಊಟವು ಯಕೃತ್ತು, ಮೇದೋಜೀರಕ ಗ್ರಂಥಿ ಮತ್ತು ಕರುಳಿನ ಮೆಟಬಾಲಿಕ್ ಗಡಿಯಾರಗಳಿಗೆ ಪರಸ್ಪರ ವಿರೋಧಾಭಾಸದ ಸಮಯದ ಸಂಕೇತಗಳನ್ನು ಕಳುಹಿಸುತ್ತದೆ.</li><li><strong>ದೀರ್ಘಕಾಲದ ಅಡಚಣೆಗಳಿಗೆ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ:</strong> ನಿರಂತರ ನಿದ್ರಾಹೀನತೆ, ಗಂಭೀರ ಸ್ಲೀಪ್ ಫೇಸ್ ಅಸ್ವಸ್ಥತೆಗಳು ಅಥವಾ ಶಿಫ್ಟ್-ವರ್ಕ್‌ನಿಂದ ಉಂಟಾಗುವ ಗೊಂದಲಗಳಿಗೆ, ವೈಯಕ್ತಿಕ ಕ್ಲಿನಿಕಲ್ ಪ್ರೋಟೋಕಾಲ್‌ಗಳಿಗಾಗಿ ಅರ್ಹ ವೈದ್ಯರನ್ನು ಅಥವಾ ಪ್ರಮಾಣೀಕೃತ ಸ್ಲೀಪ್-ಮೆಡಿಸಿನ್ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Nobel Prize in Physiology or Medicine 2017: Discoveries of molecular mechanisms controlling the circadian rhythm</div>
+        <div class="evidence-meta">Jeffrey C. Hall, Michael Rosbash, Michael W. Young · PMID 31768006</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/31768006/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

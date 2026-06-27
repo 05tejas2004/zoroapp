@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 60 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 60 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 60: ವೇಗಲ್ ಟೋನ್, ಹಾರ್ಟ್ ರೇಟ್ ವೇರಿಯೆಬಿಲಿಟಿ ಮತ್ತು ಸ್ವಾಯತ್ತ ಸಮತೋಲನ — ವೇಗಸ್ ನರವು ಚಯಾಪಚಯ ಪುನಶ್ಚೇತನವನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುತ್ತದೆ</h1>
+    <p class="lesson-meta">Thayer JF, Yamamoto SS, Brosschot JF · <em>International Journal of Cardiology</em> · PMID 20034686</p>
+  </header>
+
+  <blockquote class="key-quote">ತಲೆಮಾರುಗಳಿಂದ, ಕಾರ್ಡಿಯಾಲಜಿ ವಿಭಾಗವು ಕೇವಲ ಹೃದಯ ಬಡಿತದ (Heart Rate) ಸರಾಸರಿ ಸಂಖ್ಯೆಯ ಮೇಲೆ ಮಾತ್ರ ಗಮನ ಹರಿಸಿತ್ತು—ನರಮಂಡಲದ ನಮ್ಯತೆಯನ್ನು ಪ್ರಕಟಿಸುವ ನಿಖರವಾದ ಬೀಟ್-ಟು-ಬೀಟ್ ವ್ಯತ್ಯಾಸವನ್ನು (<strong>Beat-to-beat Variation</strong>) ಸಂಪೂರ್ಣವಾಗಿ ನಿರ್ಲಕ್ಷಿಸಿತ್ತು. ಆದಾಗ್ಯೂ, ಸ್ವಾಯತ್ತ ಅಂತಃಸ್ರಾವಶಾಸ್ತ್ರದಲ್ಲಿ (Autonomic Endocrinology) ಒಂದು ಪ್ರಮುಖ ಮಾದರಿ ಬದಲಾವಣೆ ಸಂಭವಿಸಿತು. ಹೃದ್ರೋಗ ತಜ್ಞರು ಹಾರ್ಟ್ ರೇಟ್ ವೇರಿಯೆಬಿಲಿಟಿ (HRV) ಅನ್ನು ವೇಗಲ್ ಟೋನ್ (Vagal Tone)—ಅಂದರೆ ಪ್ಯಾರಾಸಿಂಪಥೆಟಿಕ್ 'ರೆಸ್ಟ್-ಅಂಡ್-ಡೈಜೆಸ್ಟ್' ನರಮಂಡಲ—ಇದರ ನೇರ ಬಯೋಮಾರ್ಕರ್ ಆಗಿ ನಕ್ಷೆ ಮಾಡಿದರು. 2010 ರಲ್ಲಿ <em>International Journal of Cardiology</em> ಜರ್ನಲ್‌ನಲ್ಲಿ ಥಾಯರ್ ಮತ್ತು ತಂಡದವರು ಪ್ರಕಟಿಸಿದ ಸಮಗ್ರ ವಿಶ್ಲೇಷಣೆಯು (<strong>Thayer et al. 2010</strong>), ಕಡಿಮೆ HRV ಮಟ್ಟವು ಸ್ವತಂತ್ರವಾಗಿ ಹೃದಯರಕ್ತನಾಳದ ಕಾಯಿಲೆಗಳು, ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್, ದೀರ್ಘಕಾಲದ ಉರಿಯೂತ ಮತ್ತು ಆಲ್-ಕಾಸ್ (ಎಲ್ಲಾ ಕಾರಣಗಳ) ಮರಣ ಪ್ರಮಾಣವನ್ನು ಮುನ್ಸೂಚಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ಸಾಬೀತುಪಡಿಸಿತು. ಸ್ವಾಯತ್ತ ನರಮಂಡಲದ ಸಮತೋಲನವೇ ನಮ್ಮ ಇಡೀ ದೇಹದ ಚಯಾಪಚಯ ಪುನಶ್ಚೇತನವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಇದು ಖಚಿತ ಪುರಾವೆಯಾಗಿದೆ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಗಿತ್ತು?</span>
+      <p>ಹೃದಯದ ಆರೋಗ್ಯಕ್ಕೆ ಅತ್ಯಂತ ಪ್ರಮುಖವಾದ ಏಕೈಕ ಮಾಪನವೆಂದರೆ ಕೇವಲ ವಿಶ್ರಾಂತಿ ಹೃದಯ ಬಡಿತ (Resting Heart Rate) ಎಂಬ ಸ್ಥಿರವಾದ, ಒಂಟಿ ಸಂಖ್ಯೆ ಎಂದು ಸಾರ್ವಜನಿಕರಿಗೆ ವ್ಯವಸ್ಥಿತವಾಗಿ ಕಲಿಸಲಾಗಿತ್ತು. ಮುಖ್ಯವಾಹಿನಿಯ ಮಾರ್ಗಸೂಚಿಗಳು ಮತ್ತು ವಾಣಿಜ್ಯ ಫಿಟ್‌ನೆಸ್ ಕಾರ್ಯಕ್ರಮಗಳು ನಿಮ್ಮ ನಾಡಿಮಿಡಿತದ ಸರಾಸರಿ ಸಂಖ್ಯೆಯು ಒಂದು ಸಾಮಾನ್ಯ ಶ್ರೇಣಿಯೊಳಗೆ ಬಂದರೆ, ನಿಮ್ಮ ಆಂತರಿಕ ಇಂಜಿನ್ ಸಂಪೂರ್ಣವಾಗಿ ಆರೋಗ್ಯಕರವಾಗಿದೆ ಮತ್ತು ಒತ್ತಡವನ್ನು ತಡೆದುಕೊಳ್ಳುವ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದೆ ಎಂದು ಪ್ರತಿಪಾದಿಸಿದ್ದವು. ಲಕ್ಷಾಂತರ ಜನರಲ್ಲಿ "ಸಾಮಾನ್ಯ" ನಾಡಿಮಿಡಿತ ಇದ್ದಾಗಲೂ ಹಠಾತ್ ಹೃದಯರಕ್ತನಾಳದ ತೊಂದರೆಗಳು, ದೀರ್ಘಕಾಲದ ಉರಿಯೂತ ಮತ್ತು ತೀವ್ರ ಚಯಾಪಚಯ ಮರಗಟ್ಟುವಿಕೆ ಕಂಡುಬಂದಾಗ, ಅವರಿಗೆ ಕೇವಲ ದುರenvironmentಷ್ಟ ಅಥವಾ ಆನುವಂಶಿಕ ಅನಿವಾರ್ಯತೆ ಎಂದು ಹೇಳಲಾಯಿತು. ಆದರೆ ಮೆಟ್ರೋನೋಮ್‌ನಂತೆ ಕಟ್ಟುನಿಟ್ಟಾದ, ಸಂಪೂರ್ಣವಾಗಿ ಏಕರೂಪವಾಗಿರುವ ಹೃದಯ ಬಡಿತವು ಚಯಾಪಚಯದ ದೃಷ್ಟಿಯಿಂದ ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಸಂಕೇತವಾಗಿದೆ—ಇದು ದಣಿದ ವೇಗಸ್ ನರ (Vagus Nerve) ಮತ್ತು ದೇಹವು ನಿರಂತರವಾಗಿ ತುರ್ತು ಬದುಕುಳಿಯುವಿಕೆಯ ಸ್ಥಿತಿಯಲ್ಲಿ (<strong>Survival Mode</strong>) ಸಿಲುಕಿಕೊಂಡಿರುವುದರ ಸಂಕೇತವಾಗಿದೆ ಎಂಬ ಶಾರೀರಿಕ ಸತ್ಯದ ಬಗ್ಗೆ ಸಾರ್ವಜನಿಕರನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಕತ್ತಲಿನಲ್ಲಿ ಇಡಲಾಗಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2010 ರಲ್ಲಿ, <em>International Journal of Cardiology</em> ನಿಯತಕಾಲಿಕೆಯಲ್ಲಿ ಪ್ರಕಟವಾದ ಖಚಿತವಾದ ನ್ಯೂರೋಲಾಜಿಕಲ್ ಮತ್ತು ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಮೆಟಾ-ವಿಶ್ಲೇಷಣೆಯು, ನರಮಂಡಲದ ನಮ್ಯತೆ ಮತ್ತು ಜೀವಕೋಶದ ರಕ್ಷಣೆಯ ಹಿಂದೆ ಇರುವ ನಿಖರವಾದ ಜೀವಕೋಶದೊಳಗಿನ ಯಾಂತ್ರಿಕತೆಯನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು, ಇದನ್ನು ಕ್ಲಿನಿಕಲ್ ಆಗಿ <strong>ಕೋಲಿನರ್ಜಿಕ್ ಉರಿಯೂತ-ವಿರೋಧಿ ಮಾರ್ಗ ಮತ್ತು ಸ್ವಾಯತ್ತ ನ್ಯೂರೋ-ಇಮ್ಯೂನೋಮಾಡ್ಯುಲೇಷನ್ (Cholinergic Anti-Inflammatory Pathway and Autonomic Neuro-Immunomodulation)</strong> ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ. ಈ ಅಧ್ಯಯನವು ವೇಗಸ್ ನರವು ಹೇಗೆ ನೇರವಾಗಿ ವ್ಯವಸ್ಥಿತ ಉರಿಯೂತ, ಹೃದಯದ ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ಪ್ಯಾಂಕ್ರಿಯಾಟಿಕ್ ಇನ್ಸುಲಿನ್ ಸಂವೇದನೆಯನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ ಎಂಬುದರ ನಿಖರ ಶಾರೀರಿಕ ಮಾರ್ಗಗಳನ್ನು ವಿಶ್ಲೇಷಿಸಿತು.</p>
+      <p>ಈ ಅಧ್ಯಯನದ ಡೇಟಾವು ಸಾಂಪ್ರದಾಯಿಕ ಒಂಟಿ ಹೃದಯದ ಕಲ್ಪನೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಧ್ವಂಸಗೊಳಿಸುವ ಅತ್ಯಂತ ಕ್ರಿಯಾತ್ಮಕ ಆಣವಿಕ ಪರಿಧಿಯನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು. ಮಾನವನ ಹೃದಯವು ಎಂದಿಗೂ ಸಂಪೂರ್ಣವಾಗಿ ಕಠಿಣವಾದ, ಮುನ್ಸೂಚಿಸಬಹುದಾದ ಏಕರೂಪದ ಅಂತರದಲ್ಲಿ ಬಡಿಯಬಾರದು; ಅದು ಸಕ್ರಿಯವಾದ, ಪ್ರಮುಖ ಪ್ಯಾರಾಸಿಂಪಥೆಟಿಕ್ ಬ್ರೇಕ್ ಅನ್ನು ಸೂಚಿಸಲು ಅತ್ಯಂತ ಅಸ್ಥಿರವಾದ, ಸದಾ ಬದಲಾಗುವ ಬೀಟ್-ಟು-ಬೀಟ್ ವ್ಯತ್ಯಾಸವನ್ನು ಬಯಸುತ್ತದೆ—ಇದನ್ನೇ <strong>ಹಾರ್ಟ್ ರೇಟ್ ವೇರಿಯೆಬಿಲಿಟಿ (HRV)</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ದೀರ್ಘಕಾಲದ ಮಾನಸಿಕ ಘರ್ಷಣೆ ಮತ್ತು ಪರಿಸರದ ವಿಷಕಾರಿ ಹೊರೆಗಳಿಂದ ಈ ವೇಗಲ್ ಬ್ರೇಕ್ ಸವೆಯಲ್ಪಟ್ಟಾಗ, ದೇಹವು ಶಾಶ್ವತ ಸ್ವಾಯತ್ತ ನರಮಂಡಲದ ಅಸಮತೋಲನದ ಸ್ಥಿತಿಗೆ ತಲುಪುತ್ತದೆ. ಈ ನರಗಳ ಪತನವು ಇಡೀ ಆಂತರಿಕ ವ್ಯವಸ್ಥೆಯನ್ನು ಉನ್ನತ-ಒತ್ತಡದ, ಉರಿಯೂತದ ಭಟ್ಟಿಯಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ. ಇದು ದೈಹಿಕ ಫಿಟ್‌ನೆಸ್ ಮಟ್ಟದಿಂದ ಸಂಪೂರ್ಣ ಸ್ವತಂತ್ರವಾಗಿ ವ್ಯವಸ್ಥಿತ ಚಯಾಪಚಯ ಕ್ಷೀಣತೆಯನ್ನು ಚಾಲನೆ ಮಾಡುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಕಾರ್ಯವಿಧಾನ</span>
+      <p>ವೇಗಲ್ ಟೋನ್ ಮತ್ತು ಹೆಚ್ಚಿನ ಹಾರ್ಟ್ ರೇಟ್ ವೇರಿಯೆಬಿಲಿಟಿ ಚಯಾಪಚಯ ಶುದ್ಧೀಕರಣ ಮತ್ತು ಹೃದಯನಾಳದ ರಕ್ಷಣೆಯನ್ನು ನಿರ್ದೇಶಿಸುವ ನಿಖರವಾದ ಆಣವಿಕ, ಜೈವಿಕ ರಾಸಾಯನಿಕ ಮತ್ತು ಕೋಶ ಆಧಾರಿತ ಮಾರ್ಗಗಳು ಅತ್ಯಂತ ಸಂಯೋಜಿತವಾಗಿವೆ:</p>
+      <ul><li><strong>ಕೋಲಿನರ್ಜಿಕ್ ಉರಿಯೂತ-ವಿರೋಧಿ ಮಾರ್ಗ ಮತ್ತು $\alpha7nAChR$ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆ:</strong> ವೇಗಸ್ ನರವು ಪ್ಯಾರಾಸಿಂಪಥೆಟಿಕ್ ನರಮಂಡಲದ ಪ್ರಾಥಮಿಕ ಸೂಪರ್‌ಹೈವೆಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ವೇಗಲ್ ಟೋನ್ ಹೆಚ್ಚಾಗಿದ್ದಾಗ, ವೇಗಸ್ ನರವು <strong>ಅಸೆಟೈಲ್‌ಕೋಲಿನ್ (Acetylcholine - ACh)</strong> ಎಂಬ ನ್ಯೂರೋಟ್ರಾನ್ಸ್‌ಮಿಟರ್ ಅನ್ನು ನೇರವಾಗಿ ದೇಹದ ಕಣಜಾಲಗಳು ಮತ್ತು ಪ್ಲೀಹದ (Splenic) ನಿಧಿಗಳಿಗೆ ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ. ಈ ಅಸೆಟೈಲ್‌ಕೋಲಿನ್ ರಕ್ತಪರಿಚಲನೆಯಲ್ಲಿರುವ ಮ್ಯಾಕ್ರೋಫೇಜ್‌ಗಳ ಮೇಲ್ಮೈಯಲ್ಲಿರುವ <strong>ಆಲ್ಫಾ-7 ನಿಕೋಟಿನಿಕ್ ಅಸೆಟೈಲ್‌ಕೋಲಿನ್ ರಿಸೆಪ್ಟರ್‌ಗಳಿಗೆ ($\alpha7nAChR$)</strong> ಗಟ್ಟಿಯಾಗಿ ಬಂಧಿಸುತ್ತದೆ. ಈ ಬಂಧನವು <strong>NF-κB</strong> ನ ಪರಮಾಣು ಸ್ಥಳಾಂತರವನ್ನು (Nuclear Translocation) ಸಂಪೂರ್ಣವಾಗಿ ತಡೆಯುತ್ತದೆ, ಆ ಮೂಲಕ ವಿನಾಶಕಾರಿ ಉರಿಯೂತದ ಸೈಟೊಕಿನ್‌ಗಳ (TNF-alpha, IL-1beta, ಮತ್ತು IL-6 ನಂತಹವು) ಉತ್ಪಾದನೆಯನ್ನು ಮೂಲದಲ್ಲೇ ಶಾಂತಗೊಳಿಸುತ್ತದೆ.</li><li><strong>ಮಸ್ಕಾರಿನಿಕ್ $M_2$ ರಿಸೆಪ್ಟರ್ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆ ಮತ್ತು ಅಸೆಟೈಲ್‌ಕೋಲಿನ್-ಪ್ರೇರಿತ ಹೃದಯ ರಕ್ಷಣೆ:</strong> ಹೃದಯದ ಸಿನೊಆಟ್ರಿಯಲ್ (SA) ನೋಡ್ ಒಳಗೆ, ವೇಗಲ್ ಅಸೆಟೈಲ್‌ಕೋಲಿನ್ ಬಿಡುಗಡೆಯು <strong>$M_2$ ಮಸ್ಕಾರಿನಿಕ್ ಅಸೆಟೈಲ್‌ಕೋಲಿನ್ ರಿಸೆಪ್ಟರ್‌ಗಳನ್ನು</strong> ಪ್ರಚೋದಿಸುತ್ತದೆ, ಇದು ಪೇಸ್‌ಮೇಕರ್ ಸಾಮರ್ಥ್ಯವನ್ನು ವಿಳಂಬಗೊಳಿಸಲು ನಿರ್ದಿಷ್ಟ ಪೊಟ್ಯಾಸಿಯಮ್ ಚಾನಲ್‌ಗಳನ್ನು ($I_{KACh}$) ತೆರೆಯುತ್ತದೆ. ಈ ಕ್ಷಿಪ್ರ, ಬೀಟ್-ಟು-ಬೀಟ್ ಬದಲಾವಣೆಯು ಹೆಚ್ಚಿನ HRV ಮೆಟ್ರಿಕ್ಸ್ ಅನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ. ಅದೇ ಸಮಯದಲ್ಲಿ, ವೇಗಲ್ ಪ್ರಚೋದನೆಯು ವೆಂಟ್ರಿಕ್ಯುಲರ್ ಸಿಂಪಥೆಟಿಕ್ ಓವರ್‌ಡ್ರೈವ್ ಅನ್ನು ಡೌನ್-ರೆಗ್ಯುಲೇಟ್ ಮಾಡುತ್ತದೆ, ಆ ಮೂಲಕ ಅಪಾಯಕಾರಿ ಕ್ಯಾಲ್ಸಿಯಂ ಸ್ಪಾರ್ಕ್‌ಗಳನ್ನು ಹತ್ತಿಕ್ಕುತ್ತದೆ ಮತ್ತು ಹೃದಯದ ವಿದ್ಯುತ್ ಅವಾಂತರಗಳನ್ನು ತಡೆಯುತ್ತದೆ. ಜೊತೆಗೆ ಜೀವಕೋಶಗಳನ್ನು ರಕ್ಷಿಸಲು ಮಯೋಕಾರ್ಡಿಯಲ್ <strong>HSP70</strong> (Heat Shock Protein 70) ನಿಧಿಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.</li><li><strong>ವೇಗಲ್ ಹೆಪಟಿಕ್-ಪ್ಯಾಂಕ್ರಿಯಾಟಿಕ್ ಕ್ರಾಸ್-ಟಾಕ್ ಮತ್ತು IRS-1 ಸಂವೇದನೆ:</strong> ಹೆಚ್ಚಿನ ವೇಗಲ್ ಟೋನ್ ಚಯಾಪಚಯ ಶುದ್ಧೀಕರಣಕ್ಕೆ ನೇರ ನರ ವೇಗವರ್ಧಕವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಪ್ಯಾರಾಸಿಂಪಥೆಟಿಕ್ ಸಂಕೇತಗಳು ವೇಗಸ್ ನರದ ಯಕೃತ್ತು ಮತ್ತು ಪ್ಯಾಂಕ್ರಿಯಾಟಿಕ್ ಶಾಖೆಗಳ ಮೂಲಕ ಕೆಳಗೆ ಚಲಿಸುತ್ತವೆ, ಇವು ಪ್ಯಾಂಕ್ರಿಯಾಟಿಕ್ ಬೀಟಾ-ಕೋಶಗಳನ್ನು ಶುದ್ಧ ಹಂತ-1 ಇನ್ಸುಲಿನ್ ಪ್ರತಿಕ್ರಿಯೆಗಳನ್ನು ಕಾರ್ಯಗತಗೊಳಿಸಲು ನೇರವಾಗಿ ಪ್ರಚೋದಿಸುತ್ತವೆ, ಅದೇ ಸಮಯದಲ್ಲಿ ಯಕೃತ್ತಿನ ಅತಿಯಾದ ಗ್ಲೂಕೋಸ್ ಉತ್ಪಾದನೆಯನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ತಡೆಯುತ್ತವೆ. ಈ ಸಮತೋಲಿತ ನರ ಇನ್‌ಪುಟ್ ಕঙ্কালের ಸ್ನಾಯು ಮತ್ತು ಯಕೃತ್ತಿನ ಕಣಜಾಲದಲ್ಲಿ <strong>ಇನ್ಸುಲಿನ್ ರಿಸೆಪ್ಟರ್ ಸಬ್‌ಸ್ಟ್ರೇಟ್-1 (IRS-1)</strong> ನ ಟೈರೋಸಿನ್ ಫಾಸ್ಫೋರೈಲೇಷನ್ ಅನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಆ ಮೂಲಕ ಚಯಾಪಚಯ ದಿಗ್ಬಂಧನವನ್ನು ಬೈಪಾಸ್ ಮಾಡಿ ಪ್ಯಾಂಕ್ರಿಯಾಸ್ ಮೇಲೆ ಹೊರೆ ಹಾಕದೆ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ರಕ್ತನಾಳಗಳಿಂದ ಯಶಸ್ವಿಯಾಗಿ ತೆರವುಗೊಳಿಸುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಪರಿಣಾಮಗಳು</span>
+      <p>ಅಪಧಮನಿಗಳ ಪ್ರಗತಿಶೀಲ ಗಟ್ಟಿಯಾಗುವಿಕೆ, ವ್ಯವಸ್ಥಿತ ಕಡಿಮೆ-ದರ್ಜೆಯ ಕಣಜಾಲಗಳ ಉರಿಯೂತ ಮತ್ತು ಅಚಲ ಚಯಾಪಚಯ ರೆಸಿಸ್ಟೆನ್ಸ್‌ಗೆ ಸಂಪೂರ್ಣ ಮೂಲ ಕಾರಣವೆಂದರೆ ನಿರಂತರ ಸಿಂಪಥೆಟಿಕ್ ಅತಿಯಾದ ಪ್ರಚೋದನೆಯಿಂದ ಉಂಟಾಗುವ ವೇಗಲ್ ಟೋನ್‌ನ ದೀರ್ಘಕಾಲದ, ಕೈಗಾರಿಕಾ ಕ್ಷೀಣತೆಯಾಗಿದೆ.</p>
+      <ul><li><strong>ಸಿಂಪಥೆಟಿಕ್ ಓವರ್‌ಡ್ರೈವ್ ಜೈಲು (Sympathetic Overdrive Prison):</strong> ಮಾನವನ ಚೌಕಟ್ಟು ನಿರಂತರವಾಗಿ ದೀರ್ಘಕಾಲದ ಬ್ಲೂ-ಲೈಟ್ ವಿಷಕಾರಿತೆ, ಪರಿಹರಿಸಲಾಗದ ಸ್ಲೀಪ್ ಅಪ್ನಿಯಾ (ಪಾಠ 59 ರಲ್ಲಿ ವಿವರಿಸಿದಂತೆ), ಕೈಗಾರಿಕಾ ಆಹಾರ ರಾಸಾಯನಿಕಗಳು ಮತ್ತು ನಿರಂತರ ಮಾನಸಿಕ ಗದ್ದಲದಿಂದ ಸ್ಯಾಚುರೇಟ್ ಆಗಿದ್ದಾಗ, ಸಿಂಪಥೆಟಿಕ್ ನರಮಂಡಲವು ಶಾಶ್ವತವಾಗಿ "ಆನ್" ಸ್ಥಿತಿಯಲ್ಲಿ ಲಾಕ್ ಆಗುತ್ತದೆ. ಈ ನರಗಳ ಜೈಲು ವ್ಯವಸ್ಥಿತವಾಗಿ ವೇಗಲ್ ಬ್ರೇಕ್‌ನ ವೈರ್‌ಗಳನ್ನು ಕತ್ತರಿಸುತ್ತದೆ, ಇದರಿಂದಾಗಿ ವ್ಯವಸ್ಥಿತ ಅಸೆಟೈಲ್‌ಕೋಲಿನ್ ನಿಧಿಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಒಣಗಿಹೋಗುತ್ತವೆ ಮತ್ತು ಉರಿಯೂತದ ಮಾಸ್ಟರ್ ಕ್ಯಾಸ್ಕೆಡ್‌ಗಳು ದಶಕಗಳ ಕಾಲ ರಕ್ತನಾಳಗಳನ್ನು ಸುಡಲು ಅನುಮತಿಸುತ್ತದೆ.</li><li><strong>ವಿಶ್ರಾಂತಿ ನಾಡಿಯ ಕುರುಡುತನ:</strong> ಸಾಂಪ್ರದಾಯಿಕ ವೈದ್ಯಕೀಯ ಪದ್ಧತಿಯು ಕೇವಲ ಸ್ಥಿರ ರಕ್ತದೊತ್ತಡದ ಕಫ್‌ಗಳು ಅಥವಾ ಸರಾಸರಿ ವಿಶ್ರಾಂತಿ ನಾಡಿಯ ಮೂಲಕ ಹೃದಯರಕ್ತನಾಳದ ಮತ್ತು ಚಯಾಪಚಯ ಆರೋಗ್ಯದ ಅಪಾಯವನ್ನು ಅಳೆಯುವುದರಿಂದ, ಆರಂಭಿಕ ಹಂತದ ಸ್ವಾಯತ್ತ ನರಮಂಡಲದ ದಿವಾಳಿತನವು ದಶಕಗಳವರೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಪತ್ತೆಯಾಗದೆ ಉಳಿಯುತ್ತದೆ. ಒಬ್ಬ ರೋಗಿಯು ನಿಮಿಷಕ್ಕೆ 70 ಬಡಿತಗಳ "ಸಾಮಾನ್ಯ" ವಿಶ್ರಾಂತಿ ಹೃದಯ ಬಡಿತದೊಂದಿಗೆ ಪ್ರಸ್ತುತಪಡಿಸಬಹುದು, ಆದರೆ <strong>ಅವರ ಬೀಟ್-ಟು-ಬೀಟ್ ವ್ಯತ್ಯಾಸವು (HRV) ಸಂಪೂರ್ಣವಾಗಿ ಶೂನ್ಯಕ್ಕೆ ಕುಸಿದಿರುತ್ತದೆ</strong>, ಅಂದರೆ ಅವರ ವೇಗಲ್ ಬ್ರೇಕ್ ಸಂಪೂರ್ಣವಾಗಿ ಪಾರ್ಶ್ವವಾಯುವಿಗೆ ಒಳಗಾಗಿದೆ. ಇದು ಅವರ ಇಡೀ ಆಂತರಿಕ ವ್ಯವಸ್ಥೆಯನ್ನು ಹಠಾತ್ ಹೃದಯದ ಅವಾಂತರಗಳಿಗೆ ಒಡ್ಡುತ್ತದೆ.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ನಿಮ್ಮ ಪ್ರಾಥಮಿಕ ಪ್ಯಾರಾಸಿಂಪಥೆಟಿಕ್ ಬ್ರೇಕ್—ಅಂದರೆ ವೇಗಸ್ ನರವು—ಸಂಪೂರ್ಣ ಕೈಗಾರಿಕಾ ದೌರ್ಬಲ್ಯದ ಸ್ಥಿತಿಯಲ್ಲಿರುವವರೆಗೆ ನೀವು ನೈಜ ಜೀವಕೋಶದ ಪುನರುಜ್ಜೀವನ, ಬ್ಲಡ್ ಶುಗರ್ ನಮ್ಯತೆ ಅಥವಾ ಕಠಿಣ ಹೃದಯನಾಳದ ರಕ್ಷಣೆಯನ್ನು ಸಾಧಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬ ಖಚಿತ ಜೈವಿಕ ಪುರಾವೆಯನ್ನು ಈ ಸಂಶೋಧನೆಯು ನೀಡುತ್ತದೆ. ನಿಮ್ಮ ಹೃದಯ ಮತ್ತು ಚಯಾಪಚಯ ಅಂಗಗಳು ಪ್ರತ್ಯೇಕ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳಲ್ಲಿ ಚಲಿಸುವ ಸ್ವತಂತ್ರ ಯಂತ್ರಗಳಲ್ಲ; ಅವು ನಿಮ್ಮ ಸ್ವಾಯತ್ತ ನರಮಂಡಲದ ನಿಯಂತ್ರಕ ಲಯಕ್ಕೆ ಆಳವಾಗಿ ಬಂಧಿಸಲ್ಪಟ್ಟಿವೆ. ನಿಮ್ಮ ವೇಗಲ್ ನಿಧಿಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸದೆ ನೀವು ಶಾಶ್ವತ ತಾಪಮಾನ-ತಟಸ್ಥ, ಉನ್ನತ-ಒತ್ತಡದ ಒಳಗಿನ ಬುಲ್ಬುಲೆಯಲ್ಲಿ ಬದುಕಿದಾಗ, ನೀವು ನಿಮ್ಮ ಆಂತರಿಕ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಜೀವಕೋಶದ ತುಕ್ಕಿನ ಉರಿಯೂತದ ಗೋದಾಮಾಗಿ ಬದಲಾಯಿಸುತ್ತೀರಿ. ನೈಜ ವಯಸ್ಸಾಗುವಿಕೆಯನ್ನು ಹಿಮ್ಮೆಟ್ಟಿಸಲು ನಾವು ನಮ್ಮ ವೇಗಲ್ ಟೋನ್ ಅನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಅಭಿವೃದ್ಧಿಪಡಿಸುವುದು ಅಗತ್ಯವಾಗಿದೆ. ನಮ್ಮ ಶ್ವಾಸದ ಗತಿಯನ್ನು ಸ್ಥಿರವಾಗಿಟ್ಟುಕೊಳ್ಳುವುದರ ಮೂಲಕ, ತಣ್ಣೀರಿನ ಮುಳುಗಡೆಯಂತಹ ಥರ್ಮೋಡೈನಾಮಿಕ್ ಒತ್ತಡಗಳನ್ನು ಬಳಸುವುದರ ಮೂಲಕ ಮತ್ತು ನಮ್ಮ ಗ್ಲೂಕೋಸ್ ಕರ್ವ್ ಅನ್ನು ಸ್ಥಿರಗೊಳಿಸುವುದರ ಮೂಲಕ, ನಾವು ನಮ್ಮ ಮೂಲ ಕೋಲಿನರ್ಜಿಕ್ ಕವಚವನ್ನು ಮರುಸಂಪರ್ಕಿಸುತ್ತೇವೆ, ದೀರ್ಘಕಾಲದ ಉರಿಯೂತವನ್ನು ಶಾಂತಗೊಳಿಸುತ್ತೇವೆ, ಮತ್ತು ಇಡೀ ಜೀವನಾವಧಿಗೆ ಒಂದು ಬಲವಾದ ಜೈವಿಕ ಚೌಕಟ್ಟನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸುತ್ತೇವೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>R-R ಅಂತರದ ಮೈಕ್ರೋ-ಮ್ಯಾಪಿಂಗ್ ಮೂಲಕ ನಿಖರವಾದ HRV ಟ್ರ್ಯಾಕಿಂಗ್ ಕಡ್ಡಾಯಗೊಳಿಸಿ:</strong> ಸರಾಸರಿ ನಾಡಿಮಿಡಿತದ ದರಗಳ ಮೇಲೆ ಅವಲಂಬಿತವಾಗುವುದನ್ನು ನಿಲ್ಲಿಸಿ. ನಿಮ್ಮ ನೈಜ ಬೀಟ್-ಟು-ಬೀಟ್ R-R ಅಂತರದ ವ್ಯತ್ಯಾಸವನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಲು ಸ್ಪಷ್ಟವಾಗಿ <strong>RMSSD</strong> ಅಥವಾ <strong>SDNN</strong> ಮೆಟ್ರಿಕ್ ಅನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವ ಸಾಮರ್ಥ್ಯವಿರುವ ವಿಶೇಷ ಎದೆಯ ಪಟ್ಟಿ (Chest Strap) ಅಥವಾ ಪ್ರೀಮಿಯಂ ಧರಿಸಬಹುದಾದ ಸಾಧನವನ್ನು (Wearable) ಬಳಸಿ. ನಿಮ್ಮ ಸ್ವಾಯತ್ತ ಬೇಸ್‌ಲೈನ್ ಮತ್ತು ವೇಗಲ್ ಚೇತರಿಕೆಯ ವೇಗವನ್ನು ನಿಖರವಾಗಿ ನಕ್ಷೆ ಮಾಡಲು ಮುಂಜಾನೆ ಎದ್ದ ತಕ್ಷಣ ಅಥವಾ ರಾತ್ರಿಯಿಡೀ ಈ ಮೆಟ್ರಿಕ್ ಅನ್ನು ನಿರಂತರವಾಗಿ ಅಳೆಯಿರಿ.</li><li><strong>ವೇಗಲ್ ರೆಸೋನೆನ್ಸ್ ಒತ್ತಾಯಿಸಲು ರೆಸೋನೆಂಟ್ ಕೋಹೆರೆಂಟ್ ಬ್ರೀದಿಂಗ್ (Coherent Breathing) ಬಳಸಿ:</strong> ಪ್ರತಿದಿನ 10 ರಿಂದ 15 ನಿಮಿಷಗಳ ಕಾಲ ಕೋಹೆರೆಂಟ್ ಬ್ರೀದಿಂಗ್‌ನಲ್ಲಿ ತೊಡಗಿಕೊಳ್ಳಿ. ಕಟ್ಟುನಿಟ್ಟಾಗಿ <strong>5.5 ಸೆಕೆಂಡುಗಳ</strong> ಕಾಲ ಸರಾಗವಾಗಿ ಉಸಿರನ್ನು ಒಳಗೆ ತೆಗೆದುಕೊಳ್ಳಿ ಮತ್ತು ಕಟ್ಟುನಿಟ್ಟಾಗಿ <strong>5.5 ಸೆಕೆಂಡುಗಳ</strong> ಕಾಲ ಉಸಿರನ್ನು ಹೊರಗೆ ಬಿಡಿ, ಆ ಮೂಲಕ ನಿಮಿಷಕ್ಕೆ 5.5 ಶ್ವಾಸಗಳ ಆದರ್ಶ ಲಯವನ್ನು ಸ್ಥಾಪಿಸಿ. ಈ ನಿರ್ದಿಷ್ಟ ರಚನಾತ್ಮಕ ಆವರ್ತನವು <strong>ರೆಸ್ಪಿರೇಟರಿ ಸೈನಸ್ ಅರೆತ್ಮಿಯಾ (Respiratory Sinus Arrhythmia - RSA)</strong> ಅನ್ನು ಗರಿಷ್ಠಗೊಳಿಸುತ್ತದೆ, ನಿಮ್ಮ ಹೃದಯ ಬಡಿತವನ್ನು ನಿಮ್ಮ ಶ್ವಾಸದೊಂದಿಗೆ ಪರಿಪೂರ್ಣ ಲಯಕ್ಕೆ ತರುತ್ತದೆ ಮತ್ತು ವೇಗಲ್ ಬ್ಯಾರೋರಿಸೆಪ್ಟರ್‌ಗಳನ್ನು ರಕ್ಷಣಾತ್ಮಕ ಅಸೆಟೈಲ್‌ಕೋಲಿನ್‌ನೊಂದಿಗೆ ತುಂಬಲು ತಕ್ಷಣವೇ ಪ್ರಚೋದಿಸುತ್ತದೆ.</li><li><strong>ಪ್ಯಾರಾಸಿಂಪಥೆಟಿಕ್ ಬ್ರೇಕ್ ಅನ್ನು ಜಾಗೃತಗೊಳಿಸಲು ಲಕ್ಷಿತ ಟ್ರೈಜಿಮಿನಲ್-ವೇಗಲ್ ಕೋಲ್ಡ್ ಡೆಲ್ಯೂಜ್ ಕಾರ್ಯಗತಗೊಳಿಸಿ:</strong> ನಿಮ್ಮ ಮುಖವನ್ನು 30 ರಿಂದ 60 ಸೆಕೆಂಡುಗಳ ಕಾಲ ಐಸ್-ತಣ್ಣೀರಿನಲ್ಲಿ ($4^\circ\text{C}\text{–}10^\circ\text{C}$) ಸಂಪೂರ್ಣವಾಗಿ ಮುಳುಗಿಸಿ, ಅಥವಾ ನಿಮ್ಮ ದೈನಂದಿನ ಸ್ನಾನವನ್ನು ನಿಮ್ಮ ಮುಖ ಮತ್ತು ಕುತ್ತಿಗೆಯ ಮೇಲೆ 2 ನಿಮಿಷಗಳ ತಣ್ಣೀರಿನ ಮುಖಕ್ಷಾಲನೆಯೊಂದಿಗೆ ಮುಗಿಸಿ (ಪಾಠ 58 ರಲ್ಲಿ ವಿವರಿಸಿದಂತೆ). <strong>ಟ್ರೈಜಿಮಿನಲ್ ನರದ (Trigeminal Nerve)</strong> ಆಪ್ಟಾಲ್ಮಿಕ್ ಶಾಖೆಯ ಈ ತಂಪಾದ ಪ್ರಚೋದನೆಯು ಮ್ಯಾಮೆಲಿಯನ್ ಡೈವ್ ರಿಫ್ಲೆಕ್ಸ್ (Mammalian Dive Reflex) ಅನ್ನು ಜಾಗೃತಗೊಳಿಸುತ್ತದೆ, ವೇಗಸ್ ನರವನ್ನು ತಕ್ಷಣವೇ ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ, ಹೃದಯ ಬಡಿತವನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ರಾತ್ರಿಯ HRV ಚೇತರಿಕೆಯ ಮೆಟ್ರಿಕ್ಸ್ ಅನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.</li><li><strong>ತೀವ್ರ ಒತ್ತಡದ ಅವಧಿಗಳಲ್ಲಿ ವೇಗಲ್-ಉತ್ತೇಜಕ ಫಿಸಿಯೋಲಾಜಿಕಲ್ ಸೈ (Physiological Sighs) ಬಳಸಿ:</strong> ದಿನವಿಡೀ ನೀವು ತೀವ್ರವಾದ ಮಾನಸಿಕ ಅಥವಾ ಚಯಾಪಚಯ ಒತ್ತಡವನ್ನು ಅನುಭವಿಸಿದಾಗಲೆಲ್ಲಾ, ತಕ್ಷಣವೇ 3 ರಿಂದ 5 ಫಿಸಿಯೋಲಾಜಿಕಲ್ ಸೈಗಳನ್ನು ಕಾರ್ಯಗತಗೊಳಿಸಿ: ಮೂಗಿನ ಮೂಲಕ ಆಳವಾದ, ಗರಿಷ್ಠ ಎರಡು-ಉಸಿರಾಟಗಳನ್ನು (Double-inhalation) ತೆಗೆದುಕೊಳ್ಳಿ, ನಂತರ ಸಡಿಲವಾದ ತುಟಿಗಳ ಮೂಲಕ ದೀರ್ಘವಾದ, ನಿಧಾನವಾದ, ವಿಸ್ತರಿಸಿದ ಉಸಿರನ್ನು ಹೊರಹಾಕಿ. ಈ ವಿಸ್ತರಿಸಿದ ಉಸಿರು ಹೊರಹಾಕುವಿಕೆಯು ಭೌತಿಕವಾಗಿ ಹೃದಯವು ನೇರ ಪ್ಯಾರಾಸಿಂಪಥೆಟಿಕ್ ವೇಗಲ್ ಸಂಕೋಚನದ ಅಡಿಯಲ್ಲಿ ಕಳೆಯುವ ಸಮಯವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಇದು ನೈಜ ಸಮಯದಲ್ಲಿ ಕಾರ್ಡಿಯೋರೆಸ್ಪಿರೇಟರಿ ಒತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.</li><li><strong>4 ಗಂಟೆಗಳ ಡಿಜಿಟಲ್ ಬ್ಲ್ಯಾಕೌಟ್ ಜಾರಿಗೊಳಿಸುವ ಮೂಲಕ ರಾತ್ರಿಯ ಸಿಂಪಥೆಟಿಕ್ ಟ್ರಿಗರ್‌ಗಳನ್ನು ನಿವಾರಿಸಿ:</strong> ನಿಮ್ಮ ರಾತ್ರಿಯ HRV ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ರಕ್ಷಿಸಲು, ನಿದ್ರೆಗೆ ಹೋಗುವ 3 ರಿಂದ 4 ಗಂಟೆಗಳ ಒಳಗೆ ಪ್ರಕಾಶಮಾನವಾದ, ಫಿಲ್ಟರ್ ಇಲ್ಲದ ಬ್ಲೂ-ಲೈಟ್ ಡಿಜಿಟಲ್ ಪರದೆಗಳು, ಭಾರೀ ಆಹಾರ ಮತ್ತು ತೀವ್ರವಾದ ಕೆಲಸದ ಇನ್‌ಪುಟ್‌ಗಳ ಸಂಪರ್ಕವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲಿಸಿ. ಇವು ಮೆಲನೊಪ್ಸಿನ್ ರಿಸೆಪ್ಟರ್‌ಗಳು ಮತ್ತು ಅಡ್ರಿನಲ್ ಹೆದ್ದಾರಿಯನ್ನು ಅತಿಯಾಗಿ ಪ್ರಚೋದಿಸುತ್ತವೆ, ಇದರಿಂದಾಗಿ ನಿಮ್ಮ ರಾತ್ರಿಯ ನಿದ್ರೆಯ ಪ್ರೊಫೈಲ್ ಸಿಂಪಥೆಟಿಕ್ ಫ್ಲೈಟ್ ಲೂಪ್‌ನಲ್ಲಿ (Sympathetic Flight Loop) ಲಾಕ್ ಆಗಲು ಬಲವಂತವಾಗುತ್ತದೆ. ಇದು ನಿಮ್ಮ ವೇಗಲ್ ಟೋನ್ ಅನ್ನು ನಾಶಪಡಿಸಿ ಮುಂಜಾನೆಯ ಫಾಸ್ಟಿಂಗ್ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">The relationship of autonomic imbalance, heart rate variability and cardiovascular disease risk factors</div>
+        <div class="evidence-meta">Thayer JF, Yamamoto SS, Brosschot JF · <em>International Journal of Cardiology</em> · 2010 · PMID 20034686</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20034686/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

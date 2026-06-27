@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 9 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 9 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 9: ఆహారంలోని కొలెస్ట్రాల్ రక్త కొలెస్ట్రాల్‌పై అత్యల్ప ప్రభావాన్ని చూపుతుంది – కాలేయం దీనిని నియంత్రిస్తుంది</h1>
+    <p class="lesson-meta">Berger S, Raman G, Vishwanathan R, Jacques PF, Johnson EJ · <em>American Journal of Clinical Nutrition (AJCN)</em> · PMID 26109578</p>
+  </header>
+
+  <blockquote class="key-quote">గుడ్లు, షెల్‌ఫిష్, ఆర్గాన్ మీట్ (అవయవాల మాంసం), మరియు డైరీ ఫ్యాట్స్ (పాల కొవ్వులు) అన్నింటిలోనూ కొలెస్ట్రాల్ ఉంటుంది. 50 సంవత్సరాల పాటు, ప్రజారోగ్య సలహాలు ఆహార కొలెస్ట్రాల్‌ను రోజుకు <strong>300 mg/day</strong> కు పరిమితం చేయాలని కోరాయి. 2010ల నాటికి, శరీరం కొలెస్ట్రాల్ వినియోగాన్ని ఎలా నిర్వహిస్తుందనే దానిపై విస్తృతమైన మరియు లోతైన ఆధారాలు సేకరించబడ్డాయి. 2015 నాటి ఒక సమగ్ర సిస్టమాటిక్ రివ్యూ, ఆహారంలో కొలెస్ట్రాల్ తీసుకోవడం వల్ల రక్తంలోని లిపిడ్ మార్కర్లలో చాలా తక్కువ, మరియు తరచుగా గణాంకపరవాగి ప్రాముఖ్యతె లేని (Statistically Insignificant) మార్పులు మాత్రమే వస్తాయని నిరూపించింది. అంతేకాక సాధారణ జనాభాలో ఇది కోరోనరీ హార్ట్ డిసీజ్ లేదా స్ట్రోక్ ప్రమాదంతో నిరంతరం ముడిపడి లేదు. శరీరం యొక్క అంతర్గత హోమియోస్టాటిక్ నియంత్రణ (Homeostatic Regulation) ఆహారంలోని చాలా మార్పులను తట్టుకుంటుంది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>అర శతాబ్ద కాలంగా, ప్రజారోగ్య సలహాల యొక్క ముఖ్య ఉద్దేశం ఆహారంలోని కొలెస్ట్రాల్ పట్ల భయపడటం మరియు దానిని పరిమితం చేయడం. ప్రజలు తమ రోజువారీ వినియోగాన్ని రోజుకు <strong>300 mg/day</strong> ల కఠినమైన పరిమితికి లోబడి ఉంచుకోవాలని ఆదేశించారు. ఈ హెచ్చరికల కారణంగా, కొలెస్ట్రాల్ తినడం వల్ల రక్తంలో కొలెస్ట్రాల్ నేరుగా పెరిగి కార్డియోవాస్కులర్ ప్రమాదాన్ని పెంచుతుందనే భయంతో, తరతరాలుగా కుటుంబాలు గుడ్లు, షెల్‌ఫిష్, ఆర్గాన్ మీట్, నెయ్యి, వెన్న మరియు పూర్తి కొవ్వు గల పాల ఉత్పత్తుల వంటి పోషకాలు సమృద్ధిగా ఉండే పూర్తి ఆహారాలకు (Whole Foods) దూరంగా ఉన్నారు లేదా వాటిని భారీగా తగ్గించారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>2015లో, టఫ్ట్స్ విశ్వవిద్యాలయం (Tufts University) మరియు ఫ్రీడ్‌మన్ స్కూల్ ఆఫ్ న్యూట్రిషన్ సైన్స్ అండ్ పాలసీకి చెందిన పరిశోధకరు సమంతా బెర్గర్, గౌరీ రమన్, రోషిణి విశ్వనాథన్,ポール ఎఫ్. జాక్వెస్ మరియు ఎలిజబెత్ జె. జాన్సన్ ప్రతిష్టాత్మక జర్నల్ <em>American Journal of Clinical Nutrition (AJCN)</em> లో ఒక సమగ్ర సిస్టమాటిక్ రివ్యూను ప్రకటించారు. వారు రాండమైజ్డ్ కంట్రోల్డ్ ట్రయల్స్ మరియు ప్రొస్పెక్టివ్ కోహోర్ట్స్ రెండింటి నుండి సేకరించిన భారీ ఆధారాలను విశ్లేషించారు, ఆహార కొలెస్ట్రాల్, రక్త లిపిడ్ మార్కర్లు空间 మరియు కోరోనరీ హార్ట్ డిసీజ్, స్ట్రోక్ వంటి నిజమైన క్లినికల్ ఎండ్‌పాయింట్ల మధ్య సంబంధాలను పరిశీలించారు.</p>
+      <p>ఈ రివ్యూ ఆహార కొలెస్ట్రాల్ వల్ల రక్తంలోని లిపిడ్‌లలో చాలా తక్కువ, మరియు తరచుగా గణాంకపరవాగి ప్రాముఖ్యతె లేని మార్పులు మాత్రమే జరుగుతాయని వెల్లడించింది. ఆహారంలోని నిర్దిష్ట మిల్లీగ్రాముల కొలెస్ట్రాల్ రక్త కొలెస్ట్రాల్‌ను ఒక స్థిరమైన మొత్తంలో పెంచుతుందని వాదించే పాత, కఠినమైన సూత్రాలు విస్తృత క్లినికల్ విخلేషణలో సరియైనవిగా నిలబడలేదు. ముఖ్యంగా, దీర్ఘకาลిక ప్రొస్పెక్టివ్ కోహోర్ట్ డేటాలో, సాధారణ జనాభాలో ఆహార కొలెస్ట్రాల్ తీసుకోవడానికి మరియు కోరోనరీ హార్ట్ డిసీజ్ లేదా స్ట్రోక్ ప్రమాదానికి మధ్య ఎటువంటి స్థిరమైన సంబంధం కనిపించలేదు. ఈ మైలురాయి లాంటి పరిశోధనా పత్రం 2015 నాటి యుఎస్ డైటరీ గైడ్‌లైన్స్ అడ్వైసరి కమిటీకి దశాబ్దాల నాటి పరిమితిని అధికారికవాగి తొలగించడానికి ఒక ప్రాథమిక స్వతంత్ర ఆధారంగా పనిచేసింది, దీనిలో "కొలెస్ట్రాల్ అనేది అతిగా తీసుకోవడం కోసం ఆందోళన చెందాల్సిన పోషక పదార్ధం కాదు" అని ప్రసిద్ధంగా ప్రకటించారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>మానవ శరీరం మనుగడ సాగించడానికి కొలెస్ట్రాల్ అవసరం; ఇది ప్రతి ఒక్క కణ త్వచం (Cell Membrane) యొక్క అనివార్య నిర్మాణ ઘટకం, కీలకమైన స్టెరాయిడ్ హార్మోన్ల (టెస్టోస్టెరాన్, ఈస్ట్రోజెన్, కార్టిసాల్ మరియు ఆల్డోస్టెరాన్) తయారీకి అవసరమైన ముడి పదార్థం, కొవ్వు జీర్ణక్రియకు అవసరమైన బైల్ యాసిడ్ (Bile Acid) సంశ్లేషణకు నిర్మాణ ఆధారం, మరియు విటమిన్ డి కి ప్రత్యక్ష మూల అణువు. ఇది పూర్తిగా అవసరమైనది అయినందున, మానవ జీవశాస్త్రం రెగ్యులర్ ఆహార వినియోగంపై మాత్రమే ఆధారపడదు. దీనికి బదులుగా, ప్రధాన నియంత్రణ ఎంజైమ్ HMG-CoA రిడక్టేజ్ (HMG-CoA Reductase) ద్వారా నిర్వహించబడే కఠినమైన ఫీడ్‌బ్యాక్ మార్గం ద్వారా కాలేయం (Liver) శరీరంలోని దాదాపు 80% కొలెస్ట్రాల్‌ను అంతర్గతంగా స్వయంగా తయారు చేసుకుంటుంది.</p>
+      <p>ఈ మార్గం హోమియోస్టాటిక్ స్వీయ-నియంత్రణ (Homeostatic Self-Regulation) యొక్క కఠినమైన సూత్రంపై పనిచేస్తుంది:</p>
+      <ul><li>ఆహారంలో కొలెస్ట్రాల్ వినియోగం పెరిగినప్పుడు, కాలేయం నేరుగా ఆ లభ్యతను గుర్తించి తన అంతర్గత ఉత్పత్తిని తగ్గించుకుంటుంది.</li><li>ఆహారంలో కొలెస్ట్రాల్ తగ్గినప్పుడు, కాలేయం తన అంతర్గత ఉత్పత్తిని పెంచడం ద్వారా లోటును భర్తీ చేస్తుంది, తద్వారా తన లక్ష్య బేస్‌లైన్ స్థాయిని సురక్షితంగా కాపాడుకుంటుంది.</li></ul>
+      <p>దాదాపు 75% మంది పెద్దలు "నార్మో-రెస్పాండర్స్" (Normo-responders) గా ఉంటారు, వీరు ఆహార మార్పుల వల్ల రక్త కొలెస్ట్రాల్‌లో చాలా తక్కువ మార్పును అనుభవిస్తారు, అయితే దాదాపు 25% మంది "ハーパー-రెస్పాండర్స్" (Hyper-responders) గా వర్గీకరింపబడ్డారు, వీరి రక్తంలో కొలెస్ట్రాల్ స్థాయిలు మరింత వేగంగా మారవచ్చు. అయినప్పటికీ, హైపర్-రెస్పాండర్లలో కూడా క్లినికల్ ప్రమాదం అంత సులభం కాదు, ఎందుకంటే దీని ఫలితంగా వచ్చే LDL-కొలెస్ట్రాల్ ప్రతిస్పందన ప్రధానంగా పెద్ద, తేలియాడే (Large, Buoyant) మరియు తక్కువ ప్రమాదకరమైన కణాలలో కేంద్రీకృతమై ఉంటుంది. ఆధునిక క్లినికల్ అభ్యాసం కేవలం ఆహార కొలెస్ట్రాల్ మాత్రమే గుండె జబ్బులను తగ్గించడానికి ప్రాథమిక సాధనం కాదని గుర్తిస్తుంది; దీనికి బదులుగా, నిజమైన ప్రమాదాన్ని తగ్గించడం అనేది రిఫైన్డ్ కార్బోహైడ్రేట్ల వినియోగం, ఇన్సులిన్ రెసిస్టెన్స్, రక్తపోటు, ధూమపానం, నిద్ర నాణ్యతె మరియు దీర్ఘకาลిక ఒత్తడిని లక్ష్యంగా చేసుకోవడం ద్వారా సాధించబడుతుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>ఆహార కొలెస్ట్రాల్‌ను మైక్రో-మేనేజ్ చేయడానికి చాలా కాలంగా సాగిన ప్రజారోగ్య ప్రచారం ఒక సాధారణ సరళ తర్కంపై (Linear Logic) నిర్మించబడింది, ఇది పెద్ద ఎత్తున మానవ ఫలితాల డేటా ముందు నిలబడలేకపోయింది. 2015 రివ్యూ అధికారిక డైటరీ గైడ్‌లైన్స్‌ను దశాబ్దాల నాటి శారీరక డేటాతో నేరుగా ఏకీకృతం చేసింది. రోజువారీ పోషకాహారం విషయానికొస్తే, సహజంగా కొలెస్ట్రాల్ సమృద్ధిగా ఉండే పూర్తి ఆహారాలను భయంతో దూరం పెట్టాల్సిన అవసరం లేదు మరియు వాటిని సాంప్రదాయ, రిఫైన్ చేయని వంట పద్ధతుల్లో సురక్షితంగా తిరిగి చేర్చుకోవచ్చు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>పోషకాలు సమృద్ధిగా ఉండే పూర్తి ఆహారాలను తిరిగి చేర్చుకోండి:</strong> సహజ కొలెస్ట్రాల్ కలిగిన సాంప్రదాయ పూర్తి ఆహారాలను—అంటే పూర్తి గుడ్లు, పూర్తి కొవ్వు గల పాల ఉత్పత్తులు, షెల్‌ఫిష్, ఆర్గాన్ మీట్, సాంప్రదాయ వెన్న మరియు స్వచ్ఛమైన ఆవు నెయ్యి—కేవలం వాటిలోని కొలెస్ట్రాల్ పరిమాణం ఆధారితంగానే దూరం పెట్టాల్సిన అవసరం లేదని గ్రహించండి.</li><li><strong>ప్రాసెస్ చేయని సంప్రదాయ వెర్షన్లకే ప్రాధాన్యて ఇవ్వండి:</strong> సహజంగా కొలెస్ట్రాల్ కలిగిన కొవ్వులను తీసుకునేటప్పుడు, పారిశ్రామికంగా (Industrially) ప్రాసెస్ చేయబడిన లేదా రసాయనాలతో మార్చబడిన ప్రت్యామ్నాయాల కంటే ప్రాసెస్ చేయని, సాంప్రదాయ పూర్తి ఆహార రూపాలనే ఎంచుకోండి.</li><li><strong>ఆహార ధ్యానాన్ని రిఫైన్డ్ కార్బోహైడ్రేట్ల వైపు మళ్లించండి:</strong> మీ ప్రాథమిక పోషకాహార జాగ్రత్తను కొలెస్ట్రాల్ లెక్కింపు నుండి మార్చి, రిఫైన్డ్ కార్బోహైడ్రేట్ల (అదనపు చక్కెరలు మరియు రిఫైన్డ్ పిండి పదార్థాలు) వినియోగాన్ని తగ్గించడంపై దృష్టి పెట్టండి, దీనినే ఆధునిక పరిశోధనగళు గుండె మరియు మెటబాలిక్ ప్రమాదాలకు ప్రధాన కారణమని గుర్తిస్తున్నాయి.</li><li><strong>సూచించిన క్линикаల్ దినచర్యను కొనసాగించండి:</strong> మీరు ప్రస్తుతం స్టాటిన్ (Statin) లేదా ఇతర కొలెస్ట్రాల్ తగ్గించే మందులు వాడుతుంటే, ఆహార మార్పుల ఆధారంగా మీ డోసును మార్చవద్దు లేదా నిలిపివేయవద్దు. ఈ మందులు కాలేయం యొక్క అంతర్గత ఉత్పత్తిని (HMG-CoA రిడక్టేజ్) నేరుగా నిరోధించడం ద్వారా పనిచేస్తాయి మరియు వైద్యుని పర్యవేక్షణలో మొత్తం సిస్టమిక్ బేస్‌లైన్ నమూనాలతో విభిన్నంగా వ్యవహరిస్తాయి.</li><li><strong>నిర్దిష్ట రుగ్మతల కోసం వ్యక్తిగత అంచనాను పొందండి:</strong> ఫ్యామిలియల్ ハイパーకొలెస్ట్రోలేమియా (Familial hypercholesterolaemia), మిశ్రమ డిస్లిపిడెమియా, లేదా ధృవీకరించబడిన హైపర్-రెస్పాండర్ స్థితి వంటి సంక్లిష్ట లిపిడ్ సమస్యలు ఉన్న వ్యక్తులు ఎల్లప్పుడూ తమ జన్యు మరియు క్లినికల్ చరిత్రకు అనుగుణంగా వ్యక్తిగతీకరించిన చికిత్స ప్రణాళికను రూపొందించడానికి తమ వైద్యుడితో కలిసి పని చేయాలి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Dietary cholesterol and cardiovascular disease: a systematic review and meta-analysis</div>
+        <div class="evidence-meta">Berger S, Raman G, Vishwanathan R, Jacques PF, Johnson EJ · <em>American Journal of Clinical Nutrition (AJCN)</em> · 2015 · PMID 26109578</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/26109578/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

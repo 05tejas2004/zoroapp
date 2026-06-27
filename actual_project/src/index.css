@@ -1,0 +1,400 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* NutriRoot Design System v1.0 — exact tokens (Cormorant + DM Sans).
+     Tailwind shim: these HSL values map to the exact NutriRoot hex colours
+     via Tailwind's hsl(var(--x)) references in tailwind.config.ts.
+     Semantics: primary=forest, accent=gold, muted=cream, destructive=danger. */
+  :root {
+    --background: 43 28% 95%;          /* cream   #F7F3EC */
+    --foreground: 0 0% 29%;            /* mid     #4A4A4A */
+
+    --muted: 43 28% 95%;                /* cream   #F7F3EC */
+    --muted-foreground: 0 0% 48%;        /* soft    #7A7A7A */
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;      /* dark    #1A1A1A */
+
+    --card: 0 0% 100%;                   /* white */
+    --card-foreground: 0 0% 10%;         /* dark    #1A1A1A */
+
+    --border: 40 17% 89%;               /* cream-dark #EDE7D9 */
+    --input: 40 17% 89%;                 /* cream-dark #EDE7D9 */
+
+    --primary: 146 27% 33%;              /* forest #2D5A3D */
+    --primary-foreground: 0 0% 100%;     /* white */
+
+    --secondary: 146 27% 33%;            /* forest #2D5A3D */
+    --secondary-foreground: 0 0% 100%;   /* white */
+
+    --accent: 43 37% 71%;                /* gold-light #F0C96B */
+    --accent-foreground: 40 47% 47%;     /* gold #C9963A */
+
+    --destructive: 5 60% 48%;            /* danger #C0392B */
+    --destructive-foreground: 0 0% 100%;
+
+    --ring: 146 27% 33%;                 /* forest #2D5A3D */
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 222.2 47.4% 6%;
+    --foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --popover: 222.2 47.4% 6%;
+    --popover-foreground: 210 40% 98%;
+
+    --card: 222.2 47.4% 9%;
+    --card-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+
+    --primary: 173 80% 50%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --accent: 173 80% 20%;
+    --accent-foreground: 173 80% 90%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 173 80% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply text-foreground;
+    /* NutriRoot — warm cream background #F7F3EC */
+    background-color: #F7F3EC;
+    min-height: 100vh;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.005em;
+  }
+  .dark body {
+    background-color: hsl(222 47% 6%);
+  }
+}
+
+/* Hide scrollbar utility */
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    Gateway auth screens styling: override gray/tailwind classes
+    Target is http://localhost:5173/login (Login page). Responsive mobile additions updated.
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+@layer base {
+  /* Outer page background - Responsive updates */
+  .min-h-screen.items-center.justify-center.bg-gray-900 {
+    background-color: #F7F3EC !important; /* tint-sepia/cream */
+    background-image: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 1rem !important; /* Ensures buffer spacing on mobile viewport edges */
+  }
+
+  /* Card container - Responsive layout overrides */
+  .max-w-md.space-y-8.rounded-xl.bg-gray-800.p-8.shadow-lg {
+    background: rgba(255, 255, 255, 0.75) !important;
+    border: 1px solid #EDE7D9 !important;
+    box-shadow: 0 10px 30px rgba(45, 90, 61, 0.08) !important;
+    width: 100% !important;
+    max-width: 28rem !important; /* Standardized 448px wide layout max */
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Media query optimization for small device views */
+  @media (max-w: 640px) {
+    .max-w-md.space-y-8.rounded-xl.bg-gray-800.p-8.shadow-lg {
+      padding: 1.5rem !important; /* Slightly snugger internal padding on mobile devices */
+    }
+  }
+
+  /* ── New Zoro Branding / Logo Elements ── */
+  .zoro-login-logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .zoro-brand-icon {
+    background: #2D5A3D;
+    color: #FDF3DC;
+    border-radius: var(--radius);
+    padding: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(45, 90, 61, 0.15);
+    margin-bottom: 0.75rem;
+  }
+
+  .zoro-main-heading {
+    font-family: var(--font-display), 'Cormorant Garamond', serif !important;
+    font-size: 1.85rem !important;
+    font-weight: 700 !important;
+    color: #1A3D28 !important;
+    line-height: 1.2 !important;
+  }
+
+  .zoro-sub-heading {
+    font-size: 11px !important;
+    font-weight: 600;
+    color: #7A7A7A !important;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 0.25rem;
+  }
+
+  /* Original Title fallback structure if text-3xl targets remain */
+  .text-center.text-3xl.font-extrabold.text-white {
+    color: #1A3D28 !important;
+  }
+
+  /* Error pill */
+  .rounded.bg-red-500\/20.p-3.text-sm.text-red-400 {
+    background: rgba(255, 225, 210, 0.6) !important;
+    color: #8C2C1D !important;
+    border: 1px solid rgba(201, 150, 58, 0.25) !important;
+  }
+
+  /* Inputs */
+  input[placeholder="Email Address"].w-full.rounded.bg-gray-700.p-3.text-white,
+  input[type="email"][placeholder="Email Address"].w-full.rounded.bg-gray-700.p-3.text-white {
+    background: #FDF3DC !important;
+    color: #1A3D28 !important;
+    border: 1px solid #EDE7D9 !important;
+  }
+
+  input[type="password"][placeholder="Password"].w-full.rounded.bg-gray-700.p-3.text-white {
+    background: #FDF3DC !important;
+    color: #1A3D28 !important;
+    border: 1px solid #EDE7D9 !important;
+  }
+
+  /* Buttons */
+  button.w-full.rounded.bg-indigo-600.py-3.font-semibold.text-white.hover\:bg-indigo-700 {
+    background: #2D5A3D !important;
+    border: 1px solid rgba(45, 90, 61, 0.15) !important;
+    color: #FFFFFF !important;
+  }
+  button.w-full.rounded.bg-indigo-600.py-3.font-semibold.text-white.hover\:bg-indigo-700:hover {
+    background: #244B33 !important;
+  }
+
+  /* Footer links */
+  .flex.justify-between.text-sm.text-gray-400 a.hover\:text-white {
+    color: #7A7A7A !important;
+  }
+  .flex.justify-between.text-sm.text-gray-400 a.hover\:text-white:hover {
+    color: #2D5A3D !important;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    TIER 2 LOCKED — Animation Keyframes
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes progressFill {
+  to { width: var(--target-width, 100%); }
+}
+@keyframes plateBreath {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.02); }
+}
+@keyframes leafGrow {
+  0%   { transform: scale(0) rotate(-15deg); opacity: 0; }
+  60%  { transform: scale(1.1) rotate(5deg);  opacity: 1; }
+  100% { transform: scale(1) rotate(0);       opacity: 1; }
+}
+@keyframes voicePulse {
+  0%, 100% { box-shadow: 0 0 0 0   rgba(45,90,61,0.4); }
+  50%      { box-shadow: 0 0 0 20px rgba(45,90,61,0);   }
+}
+@keyframes confettiDrop {
+  0%   { transform: translateY(-20px) rotate(0deg);   opacity: 1; }
+  100% { transform: translateY(60px)  rotate(180deg); opacity: 0; }
+}
+@keyframes shimmer {
+  from { background-position: -200% center; }
+  to   { background-position:  200% center; }
+}
+
+/* Card entry animation — applied to screen-level cards */
+.zoro-card {
+  animation: cardIn .55s cubic-bezier(.22,1,.36,1) both;
+}
+.zoro-card:nth-child(1)  { animation-delay: .04s; }
+.zoro-card:nth-child(2)  { animation-delay: .10s; }
+.zoro-card:nth-child(3)  { animation-delay: .16s; }
+.zoro-card:nth-child(4)  { animation-delay: .22s; }
+.zoro-card:nth-child(5)  { animation-delay: .28s; }
+.zoro-card:nth-child(6)  { animation-delay: .34s; }
+.zoro-card:nth-child(7)  { animation-delay: .40s; }
+.zoro-card:nth-child(8)  { animation-delay: .46s; }
+.zoro-card:nth-child(9)  { animation-delay: .52s; }
+.zoro-card:nth-child(10) { animation-delay: .58s; }
+
+/* Plate breathing (Today's Plate visual) */
+.plate-visual {
+  animation: plateBreath 4s ease-in-out infinite;
+}
+
+/* Progress fill (progress bars) */
+.progress-fill {
+  animation: progressFill 1.5s .6s cubic-bezier(.4,0,.2,1) forwards;
+  width: 0;
+}
+
+/* Voice recording pulse */
+.voice-recording {
+  animation: voicePulse 1.5s infinite;
+}
+
+/* Leaf grow (onboarding step 1) */
+.leaf-grow {
+  animation: leafGrow 1.2s cubic-bezier(.22,1,.36,1) forwards;
+}
+
+/* Phosphor icon base */
+.ph, [class*="ph-"] {
+  font-size: 1.05em;
+  vertical-align: -0.12em;
+  color: var(--forest);
+  line-height: 1;
+}
+.ph-gold   { color: var(--gold) !important; }
+.ph-mid    { color: var(--text-mid) !important; }
+.ph-soft   { color: var(--text-soft) !important; }
+.ph-white  { color: var(--white) !important; }
+.ph-danger { color: var(--danger) !important; }
+
+/* Indic CAPS — kill letter-spacing */
+html[lang="hi"] .eyebrow, html[lang="te"] .eyebrow, html[lang="kn"] .eyebrow,
+html[lang="hi"] .progress-label, html[lang="te"] .progress-label, html[lang="kn"] .progress-label,
+html[lang="hi"] .lesson-tag, html[lang="te"] .lesson-tag, html[lang="kn"] .lesson-tag,
+html[lang="hi"] .nav-label, html[lang="te"] .nav-label, html[lang="kn"] .nav-label {
+  letter-spacing: 0 !important;
+}
+
+/* Lang-aware font swap */
+html[lang="hi"] body { font-family: var(--font-hindi); }
+html[lang="te"] body { font-family: var(--font-telugu); }
+html[lang="kn"] body { font-family: var(--font-kannada); }
+
+/* Indic body bump — 15px / line-height 1.7 */
+html[lang="hi"] .text-base,
+html[lang="te"] .text-base,
+html[lang="kn"] .text-base {
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}
+
+/* Brand wordmark display font injection */
+.tb-zoro, .tb-nutri {
+  font-family: var(--font-display) !important;
+}
+
+/* Patch R34 (2026-05-25) — Print configuration rules */
+@media print {
+  *, *::before, *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+  .no-print { display: none !important; }
+  .print-page-break { page-break-after: always; }
+}
+
+/* Patch R60 (2026-05-27) — Focus indicators rules */
+*:focus-visible {
+  outline: 2px solid hsl(152 40% 30%);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Patch R48 (2026-05-26) — Reduced Motion support rules */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    POSITIVE PASTEL PALETTE — Glass effects & Tints
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.glass-card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+.dark .glass-card {
+  background: rgba(30, 41, 59, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tint-warm     { background: #FDF3DC;  border-color: #EDE7D9; }
+.tint-mint     { background: #E8F2EB;  border-color: #EDE7D9; }
+.tint-lavender { background: #E8F2EB;  border-color: #EDE7D9; }
+.tint-sepia    { background: #F7F3EC;  border-color: #EDE7D9; }
+.tint-rose     { background: #FDF3DC;  border-color: #EDE7D9; }
+.tint-sky      { background: #E8F2EB;  border-color: #EDE7D9; }
+.tint-amber    { background: #FDF3DC;  border-color: #EDE7D9; }
+.tint-coral    { background: #FDF3DC;  border-color: #EDE7D9; }
+.tint-emerald  { background: #E8F2EB;  border-color: #EDE7D9; }
+.tint-forest   { background: #E8F2EB;  border-color: #EDE7D9; }
+.tint-gold     { background: #FDF3DC;  border-color: #EDE7D9; }
+.tint-gold-dark { background: #F9E6B8; border-color: #EDE7D9; }
+.tint-danger   { background: #FDECEA;  border-color: #EDE7D9; }
+
+.healing-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  border: 1px solid hsl(45 55% 78%);
+  background: linear-gradient(135deg, #2D5A3D0F 0%, #FDF3DC80 100%);
+}
+.healing-banner > * { position: relative; z-index: 1; }
+.deco-leaves { position: relative; }
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    ZORO TYPOGRAPHY SYSTEM v1 — 6 LOCKED TOKENS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.z-section  { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #2D5A3D; }
+.z-card-eye { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #2D5A3D; background: #E8F2EB; padding: 2px 10px; border-radius: 999px; display: inline-block; line-height: 1.45; }
+.z-gold-eye { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #C9963A; background: #FDF3DC; padding: 2px 10px; border-radius: 999px; display: inline-block; line-height: 1.45; }
+.z-card-title { font-family: 'DM Sans', sans-serif; font-size: 17px; font-weight: 600; color: #1A3D28; line-height: 1.35; }
+.z-body      { font-size: 15px; color: #4A4A4A; line-height: 1.60; }
+.z-meta      { font-size: 13px; color: #7A7A7A; font-weight: 400; line-height: 1.55; }

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 1 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 1 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 1: आहार का सबसे बड़ा भ्रम – फैट को विलन कैसे बनाया गया</h1>
+    <p class="lesson-meta">Kearns CE, Schmidt LA, Glantz SA · <em>JAMA Internal Medicine</em> · PMID 27617709</p>
+  </header>
+
+  <blockquote class="key-quote">सन 1967 में, 'शुगर रिसर्च फाउंडेशन' ने हार्वर्ड के वैज्ञानिकों को गुप्त रूप से फंडिंग दी ताकि दिल की बीमारियों का दोष चीनी (Sugar) से हटाकर फैट (Vasa) पर मढ़ दिया जाए। अगले 50 सालों तक, इंडस्ट्री के दबाव में बनी इसी थ्योरी ने पूरी दुनिया के डाइटरी गाइडलाइन्स को तय किया। घी, मक्खन और अंडों को गलत तरीके से बदनाम किया गया और उनकी जगह रिफाइंड तेल और लो-फैट प्रोसेस्ड फूड्स ने ले ली। इसके बावजूद मोटापा, डायबिटीज, फैटी लीवर और दिल की बीमारियां लगातार बढ़ती गईं। साल 2016 में, यूसीएसएफ (UCSF) के शोधकर्ताओं ने इस साजिश के असली दस्तावेज़ दुनिया के सामने रखकर सच को उजागर किया।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया</span>
+      <p>दशकों तक हमसे कहा गया कि सैचुरेटेड फैट (जैसे घी, मक्खन, फुल-क्रीम दूध और अंडे की जर्दी) दिल की बीमारी का सबसे बड़ा कारण है। रिफाइंड वेजीटेबल ऑयल, वनस्पति घी और लो-फैट पैकेटबंद चीजों को "हार्ट-हेल्दी" कहकर प्रमोट किया गया। नतीजतन, भारत और दुनिया भर के करोड़ों परिवारों ने अपने पारंपरिक घी को छोड़कर रिफाइंड सनफ्लावर, सोयाबीन और पाम ऑयल का इस्तेमाल शुरू कर दिया। लोगों को लगा कि वे अपने परिवार के दिल की भलाई के लिए सही फैसला ले रहे हैं, लेकिन इस सलाह के पीछे का सच कुछ और ही था।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2016 में, कैलिफोर्निया यूनिवर्सिटी (UCSF) के वैज्ञानिकों (कीर्न्स, श्मिट और ग्लैंट्ज़) ने <em>JAMA Internal Medicine</em> जर्नल में एक रिसर्च पब्लिश की। इस शोध में शुगर इंडस्ट्री के 1960 के दशक के कुछ गोपनीय आंतरिक दस्तावेज़ मिले। इनसे खुलासा हुआ कि 1967 में 'शुगर रिसर्च फाउंडेशन' ने हार्वर्ड के रिसर्चर्स को पैसे देकर एक रिव्यू आर्टिकल लिखवाया था, जिसे <em>New England Journal of Medicine</em> में छापा गया।</p>
+      <p>इस आर्टिकल में जानबूझकर दिल की बीमारियों में चीनी की भूमिका को छुपाया गया और सारा दोष फैट पर डाल दिया गया। इस रिसर्च के लिए चीनी उद्योग से पैसा मिला था, यह बात कभी सामने नहीं आने दी गई। इसी एक पक्षपाती गाइडलाइन के कारण आधी सदी तक लोगों को फैट कम करने और कार्बोहाइड्रेट से भरपूर चीजें ज्यादा खाने की गलत सलाह दी जाती रही।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 मूल कारण और दुष्परिणाम</span>
+      <p>पिछले 50 सालों से परिवारों ने घी खाना छोड़ दिया, मक्खन से डरने लगे और अंडे का पीला हिस्सा फेंक दिया। लेकिन इसका नतीजा क्या निकला? इन 50 सालों में बीमारियां घटने के बजाय और तेजी से बढ़ीं:</p>
+      <ul><li><strong>मोटापे में भारी बढ़ोतरी:</strong> भारत सहित पूरी दुनिया में मोटापे के आंकड़े रिकॉर्ड स्तर पर पहुंच गए।</li><li><strong>डायबिटीज महामारी:</strong> टाइप-2 डायबिटीज सबसे आम क्रॉनिक बीमारी बन गई।</li><li><strong>फैटी लीवर की समस्या:</strong> फैटी लीवर (जिसे अब MASLD कहा जाता है) घर-घर की कहानी बन गया।</li><li><strong>दिल की बीमारियां:</strong> जिस बीमारी को रोकने के लिए गाइडलाइंस बदली गई थीं, वही दिल की बीमारियां और ज्यादा बढ़ गईं।</li><li><strong>पारंपरिक भोजन का बहिष्कार:</strong> घी, मक्खन और पूरे अंडे जैसे पोषक तत्वों से भरपूर शुद्ध भोजन को जहर की तरह देखा जाने लगा और फैक्ट्रियों में बने रिफाइंड तेलों ने हमारी रसोई पर कब्जा कर लिया।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>1967 के उस उद्योग-प्रायोजित शोध ने हमारे मन में प्राकृतिक फैट को लेकर एक झूठा डर पैदा किया था। आज के आधुनिक वैज्ञानिक प्रमाण साफ बताते हैं कि रिफाइंड कार्बोहाइड्रेट और एडेड शुगर (ऊपर से मिलाई गई चीनी) ही हमारे मेटाबॉलिज्म को खराब करने वाले असली गुनहगार हैं, न कि हमारे पारंपरिक अच्छे फैट्स। दादा-दादी के जमाने से रसोई में इस्तेमाल होने वाला शुद्ध घी और पारंपरिक तेल हमारी सेहत के दुश्मन नहीं हैं।</p>
+      <p>जिस भी परिवार ने डर के मारे घी खाना छोड़ दिया था, और जिन बुजुर्गों को कभी समझ नहीं आया कि अचानक उनकी रसोई का खाना क्यों बदल गया—यह पाठ उन सभी के सम्मान में है। सच अब पूरी तरह सामने आ चुका है, और हम पूरे भरोसे के साथ अपनी परंपरा की ओर लौट सकते हैं।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>गाय के शुद्ध घी को वापस लाएं:</strong> रोज के खाने में सीमित और सही मात्रा में गाय के घी का इस्तेमाल शुरू करें। दाल में तड़का लगाने, रोटी पर चुपड़ने या सब्जी पकाने के लिए इसका बेझिझक इस्तेमाल करें। सिरी-तारिनो (2010) और चौधरी (2014) जैसे कई बड़े आधुनिक अध्ययनों से साबित हो चुका है कि सैचुरेटेड फैट से डरने का कोई वैज्ञानिक आधार नहीं है।</li><li><strong>कोल्ड-प्रेस (कच्ची घानी) तेल अपनाएं:</strong> फैक्ट्रियों में अत्यधिक केमिकल प्रोसेस से बने रिफाइंड तेलों (जैसे रिफाइंड सनफ्लावर या सोयाबीन ऑयल) की जगह अपनी क्षेत्रीय परंपरा के अनुसार कच्ची घानी या कोल्ड-प्रेस्ड तेलों का उपयोग करें, जैसे सरसों का तेल, नारियल तेल या तिल का तेल। किसी विशेष बीमारी की स्थिति में अपने डॉक्टर से सलाह लें।</li><li><strong>पूरा अंडा खाएं:</strong> अंडे की जर्दी (पीले हिस्से) से डरना बंद करें। <em>BMJ</em> (रॉन्ग 2013) और बर्गर (2015) के शोध बताते हैं कि आम जनता के लिए रोजाना एक पूरा अंडा खाने से दिल की बीमारी का कोई खतरा नहीं बढ़ता है।</li><li><strong>खुद सच को वेरिफाई करें:</strong> यदि आप इस ऐतिहासिक सच को खुद पढ़ना चाहते हैं, तो PubMed पर जाकर 'Kearns 2016' पेपर को सीधे सर्च करके पढ़ सकते हैं। यह पूरी तरह ओपन-एक्सेस है।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents</div>
+        <div class="evidence-meta">Kearns CE, Schmidt LA, Glantz SA · <em>JAMA Internal Medicine</em> · 2016 · PMID 27617709</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/27617709/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

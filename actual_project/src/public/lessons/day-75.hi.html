@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 75 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 75 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 75: प्रतिरोधी स्टार्च और बृहदान्त्र स्वास्थ्य — कैसे अपचनीय कार्बोहाइड्रेट फायदेमंद पेट के बैक्टीरिया को पोषण देते हैं और डीएनए क्षति से रक्षा करते हैं</h1>
+    
+  </header>
+
+  <blockquote class="key-quote">दशकों तक, सभी कार्बोहाइड्रेट को केवल तुरंत ऊर्जा देने वाले ईंधन स्रोतों के रूप में वर्गीकृत किया गया था — बिना सोचे-समझे या तो उनका अंधाधुंध सेवन किया गया या उन्हें पूरी तरह से प्रतिबंधित कर दिया गया। इस प्रक्रिया में पचने योग्य और प्रतिरोधी स्टार्च (Resistant Starch) के बीच के महत्वपूर्ण शारीरिक अंतर को पूरी तरह से नजरअंदाज कर दिया गया। हालांकि, आंत माइक्रोबायोम प्रतिमान में एक बड़ा बदलाव तब आया जब कॉनलन एट अल. ने <em>The Journal of Nutrition</em> में एक ऐतिहासिक अध्ययन (<strong>Conlon et al. 2012</strong>) प्रकाशित किया। इसमें दिखाया गया कि प्रतिरोधी स्टार्च — जो पके हुए फिर ठंडे किए गए चावल, हल्के हरे केले, कच्चे ओट्स और मसूर की दाल में पाए जाते हैं — छोटी आंत के एंजाइमी पाचन से बचकर सीधे बड़ी आंत (Colon) में पहुंच जाते हैं। वहाँ, <strong>बिफिडोबैक्टीरियम</strong> और <strong>लैक्टोबैसिलस</strong> प्रजातियां उन्हें ब्यूटायरेट, प्रोपियोनेट और एसीटेट जैसे महत्वपूर्ण शॉर्ट-चेन फैटी एसिड (SCFAs) में किण्वित (Ferment) करती हैं। अध्ययन ने साबित किया कि प्रतिरोधी स्टार्च का सेवन आंतों के सूक्ष्मजीवों की संरचना को सकारात्मक रूप से बदलता है, SCFA के उत्पादन को अधिकतम करता है, और बृहदान्त्र (Colon) कोशिकाओं में ऑक्सीडेटिव और मिथाइलेशन डीएनए क्षति को महत्वपूर्ण रूप से कम करता है — यह स्थापित करते हुए कि प्रतिरोधी स्टार्च आंतों के अवरोध स्वास्थ्य (Gut Barrier Health) के लिए प्राथमिक सुरक्षात्मक ईंधन है।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया?</span>
+      <p>जनता को व्यवस्थित रूप से यह निर्देश दिया गया था कि सभी कार्बोहाइड्रेट चयापचय के दृष्टिकोण से समान थे, और वजन घटाने या प्रणालीगत चयापचय रोग को उलटने के लिए, किसी को अपने जीवन से सभी स्टार्च-युक्त खाद्य पदार्थों को कड़ाई से समाप्त करना होगा। मुख्यधारा के आहार रुझानों और व्यावसायिक कैलोरी-काउंटिंग ऐप ने केवल कुल कार्बोहाइड्रेट इनपुट पर ध्यान केंद्रित किया। वे पूरी तरह से इस बात से अनजान रहे कि भोजन की आणविक संरचना (Molecular Architecture) यह तय करती है कि वह साधारण शर्करा के रूप में अवशोषित होगा या निचले आंत के गहरे सूक्ष्मजीवविज्ञानी पारिस्थितिकी तंत्र को वितरित किया जाएगा। जब लाखों लोगों ने कार्बोहाइड्रेट को प्रतिबंधित किया, फिर भी वे गंभीर चिड़चिड़ा आंत सिंड्रोम (IBS), क्रॉनिक कब्ज, प्रणालीगत आंत अवरोध रिसाव (Leaky Gut), और प्रतिरक्षा प्रतिक्रिया से पीड़ित रहे, तो उन्हें केवल सामान्य फाइबर सप्लीमेंट निगलने के लिए कहा गया। जनता को इस गहरे शारीरिक वास्तविकता से पूरी तरह से अनजान छोड़ दिया गया था कि एक स्वच्छ कार्बोहाइड्रेट की भौतिक संरचना को बदलना — जैसे कि केवल स्टार्च को पकाना और ठंडा करना — इसे कोलन के लिए एक शक्तिशाली, डीएनए-सुरक्षात्मक दवा में बदल देता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2012 में, <em>The Journal of Nutrition</em> में प्रकाशित एक ऐतिहासिक पोषण और आनुवंशिक विश्लेषण ने अपचनीय कार्बोहाइड्रेट किण्वन के पीछे के सटीक आणविक, सूक्ष्मजीवविज्ञानी और एपिजेनेटिक तंत्र को उजागर किया, जिसे नैदानिक रूप से <strong>सूक्ष्मजीवविज्ञानी किण्वन गतिशीलता और ब्यूटायरेट-प्रेरित कोलोनिक जेनोप्रोटेक्शन (Microbial Fermentation Dynamics and Butyrate-Induced Colonic Genoprotection)</strong> के रूप में मान्यता प्राप्त है। इस शोध ने पारंपरिक आहार सिद्धांतों को पूरी तरह से उलट दिया, जिससे यह साबित हुआ कि मानव बृहदान्त्र को आक्रामक कोशिकीय उत्परिवर्तन (Cellular Mutations) और क्रॉनिक सूजन संबंधी ऊतक क्षय से बचाना सामान्य फाइबर पर नहीं, बल्कि श्लेष्म परत (Mucosal Lining) के साथ सीधे लक्षित शॉर्ट-चेन फैटी एसिड के निरंतर उत्पादन पर निर्भर करता है।</p>
+      <p>इस क्लिनिकल डेटा ने एक अत्यधिक अस्थिर मैक्रोमोलेक्यूलर परिदृश्य को उजागर किया जो आधुनिक गैस्ट्रोएंटरोलॉजी को पूरी तरह से फिर से परिभाषित करता है। जब एक मानक प्रसंस्कृत पश्चिमी आहार (Western Diet) का सेवन किया जाता है, तो यह अत्यधिक विषाक्त अमोनिया और हाइड्रोजन सल्फाइड के बैक्टीरिया उत्पादन को तेज करता है, जो सुरक्षात्मक श्लेष्म अवरोध को सक्रिय रूप से भंग करते हैं और कोलन कोशिकाओं के भीतर गंभीर डीएनए क्षति को प्रेरित करते हैं। हालांकि, जब <strong>प्रतिरोधी स्टार्च (विशेष रूप से प्रकार RS2 और RS3)</strong> पेश किया जाता है, तो इसकी अनूठी क्रिस्टलीय संरचना इसे छोटी आंत में अग्नाशयी $\alpha$-एमाइलेज द्वारा गिरावट का पूरी तरह से विरोध करने की अनुमति देती है। यह निचले आंत में एक असम्बद्ध प्रीबायोटिक पेलोड के रूप में पहुंचता है, जो सुरक्षात्मक ब्यूटायरेट में कोलन की दीवार को कोट करने और कोशिकीय डीएनए विनाश को रोकने के लिए किण्वन की एक भारी लहर को ट्रिगर करता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ कार्यविधि</span>
+      <p>प्रतिरोधी स्टार्च जिसके माध्यम से आंत माइक्रोबायोम मैट्रिक्स को अनुकूलित करता है और कोलोनिक जीनोम को ऑक्सीडेटिव फ्रैक्चर से बचाता है, वे आणविक, जैव रासायनिक और कोशिकीय मार्ग अत्यधिक विशिष्ट हैं:</p>
+      <ul><li><strong>रेट्रोग्रेडेशन क्रिस्टलाइजेशन और एंजाइमी चोरी:</strong> जब स्टार्च के भीतर एमाइलोज़ और एमाइलोपेक्टिन अणुओं को पकाया जाता है और बाद में ठंडा किया जाता है, तो वे एक संरचनात्मक पुनर्गठन से गुजरते हैं जिसे <strong>रेट्रोग्रेडेशन (Retrogradation)</strong> के रूप में जाना जाता है। यह थर्मोडायनामिक पुनर्गठन ग्लूकोज श्रृंखलाओं को कसकर बंधे, अघुलनशील क्रिस्टलीय शीट (<strong>प्रकार-3 प्रतिरोधी स्टार्च</strong>) में पैक करता है। यह घना मैक्रोमोलेक्यूलर मैट्रिक्स छोटी आंत के पाचक एंजाइमों के बाइंडिंग साइटों को भौतिक रूप से अवरुद्ध करता है, जिससे यह मुक्त ग्लूकोज (जैसा कि पाठ 72 में मैप किया गया है) में टूटने से बच जाता है और सीधे बड़ी आंत में स्थानांतरित हो जाता है।</li></ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

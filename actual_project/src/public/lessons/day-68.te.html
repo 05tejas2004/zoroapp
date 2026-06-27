@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 68 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 68 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 68: విటమిన్ K2 (మెనాక్వినోన్) మరియు ధమనుల కాల్సిఫికేషన్ — ఒక విస్మరించబడిన విటమిన్ క్యాల్షియంను దాని సరైన స్థానానికి ఎలా నిర్దేశిస్తుంది</h1>
+    <p class="lesson-meta">Geleijnse JM, Vermeer C, Grobbee DE, et al · <em>Journal of Nutrition</em> · PMID 15514282</p>
+  </header>
+
+  <blockquote class="key-quote">దశాబ్దాలుగా, ఎముకల ఆరోగ్యం కోసం విడిగా క్యాల్షియం కార్బోనేట్ సప్లిమెంట్ల అధిక వినియోగాన్ని తీవ్రంగా ప్రోత్సహించారు, అయితే ఆ అదనపు క్యాల్షియం మానవ శరీరంలో అసలు ఎక్కడ పేరుకుపోతుందో సంపూర్ణంగా నిర్లక్ష్యం చేశారు. అయితే, వాస్కులర్ బయాలజీ (Vascular Biology) వైద్యశాస్త్రంలో ఒక మైలురాయి లాంటి నమూనా మార్పు (Paradigm Shift) సంభవించింది. పరిశోధకులు <strong>విటమిన్ K2 (మెనాక్వినోన్ - Menaquinone)</strong> ను <strong>మ్యాట్రిక్స్ గ్లా ప్రోటీన్ (MGP)</strong> ను యాక్టివేట్ చేసే మాస్టర్ ఎంజైమాటిక్ నియంత్రకగా గుర్తించారు — ఇది రక్తనాళాల కాల్సిఫికేషన్ (ధమనులు గట్టిపడటం) ను నిరోధించే శరీరం యొక్క ప్రాథమిక అంతర్గత రక్షణ కవచం. <em>The Journal of Nutrition</em> లో గెలింజ్ మరియు బృందం ప్రచురించిన చారిత్రాత్మక రోటర్‌డ్యామ్ అధ్యయనం (<strong>Geleijnse et al. 2004</strong>), 10 సంవత్సరాల కాల వ్యవధిలో 4,807 మంది పెద్దలను ట్రాక్ చేసి, ఆహారం ద్వారా అధిక మెనాక్వినోన్ సేవనం గుండె జబ్బుల మరణాల రేటును 50% తగ్గించిందని మరియు విటమిన్ K1 (ఫిలోక్వినోన్) సేవనంతో సంబంధం లేకుండా తీవ్రమైన అయోర్టిక్ కాల్సిఫికేషన్‌ను నిరోధించిందని ఖచ్చితంగా నిరూపించింది — విటమిన్ K2 లేకపోతే, క్యాల్షియం ఎముకలను నిర్మించే నిర్మాణ ఖనిజంగా కాకుండా ప్రమాదకరమైన రక్తనాళాల టాక్సిన్ (Vascular Toxin) గా మారుతుందని ఇది స్పష్టం చేసింది.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ఎముకల సాంద్రత (Bone Density) అనేది కేవలం సంఖ్యల ఆట అని, దీని కోసం విడిగా క్యాల్షియం కార్బోనేట్ సప్లిమెంట్లు మరియు పాశ్చరైజ్డ్ వాణిజ్య డైరీ ఉత్పత్తులను నిరంతరాయంగా, అధిక మోతాదులో తీసుకోవాలని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. శరీరంలో క్యాల్షియంను నింపడం సంపూర్ణ సురక్షితమని మరియు ఆస్టియోపోరోసిస్ నుండి సహజంగా రక్షణ ఇస్తుందని ప్రధాన స్రవంతి వైద్య మార్గదర్శకాలు పేర్కొన్నాయి. లక్షలాది మంది రోగులు తమ "దట్టమైన ఎముకల" నివేదికలు ఉన్నప్పటికీ ఆకాశాన్నంటుతున్న కోరోనరీ ఆర్టరీ క్యాల్షియం (CAC) స్కోర్లు, గుండెపోటులు మరియు తీవ్రమైన వాల్వ్యులర్ స్టెనోసిస్‌ను ఎదుర్కొన్నప్పుడు, అది కేవలం వయస్సు లేదా జన్యువుల యొక్క అనివార్య దుష్ఫలితమేనని చెప్పారు. కానీ విటమిన్ K2 లోపం ఉన్న శరీరంలోకి క్యాల్షియంను కుమ్మరించడం అనేది నాజూకైన ఇంజిన్‌లోకి తడి సిమెంట్ వేయడం లాంటిదనే శారీరక సత్యాన్ని ప్రజల నుండి సంపూర్ణంగా దాచిపెట్టారు — ఇది వారి రక్తనాళాల హెద్దారిని లోపలి నుండి గట్టిగా మారుస్తూ మృదువైన గుండె కణజాలాలను కాల్సిఫైడ్ రాతిగా మారుస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>2004లో, <em>The Journal of Nutrition</em> లో ప్రచురితమైన ఒక మైలురాయి లాంటి జనాభా అధ్యయనం, క్యాల్షియం పంపిణీ మరియు రక్తనాళాల రక్షణ వెనుక ఉన్న ఖచ్చితమైన కణాంతర, ఎంజైమాటిక్ మరియు వాస్కులర్ యంత్రాంగాన్ని బయటపెట్టింది. దీనినే క్లినికల్ గా <strong>క్యాల్షియం వైరుధ్యం (The Calcium Paradox) మరియు మెనాక్వినోన్-ఆధారిత విటమిన్ K కార్బాక్సిలేషన్</strong> అని గుర్తిస్తున్నారు. ఈ పరిశోధన పాత నిర్మాణ పోషకాహార కల్పనలను పూర్తిగా తలకిందులు చేసింది, శారీరక వయస్సును తిప్పికొట్టడం మరియు ఎముకల రీమోడలింగ్ అనేది ఖనిజాల శోషణ యొక్క ఖచ్చితమైన దిశను నిర్దేశించే ఒక ద్విముఖ ట్రాఫిక్ కంట్రోలర్ పైనే ఆధారపడి ఉంటుందని నిరూపించింది.</p>
+      <p>ఈ క్లినికల్ డేటా ఆధునిక నివారణ కార్డియాలజీని (Preventive Cardiology) పూర్తిగా మరువ్రాసే ఒక అత్యంత కఠినమైన మాలిక్యులర్ పరిదృశ్యాన్ని వెల్లడించింది. ఆకుకూరల నుండి లభించే విటమిన్ K1 (ఫిలోక్వినోన్) రక్తం గడ్డకట్టే కారకాలను యాక్టివేట్ చేయడానికి కచ్చితంగా కాలేయానికి (Liver) మాత్రమే ప్రయాణిస్తుంది, దీనితో రక్తనాళాలు సంపూర్ణంగా రక్షణ లేకుండా మిగిలిపోతాయి. దీనికి భిన్నంగా, <strong>విటమిన్ K2 (మెనాక్వినోన్)</strong> కలిగి ఉన్న సుదీర్ఘ-గొలుసు మాలిక్యులర్ నిర్మాణం కాలేయ క్లియరెన్స్‌ను దాటి మొత్తం రక్తప్రసరణ వ్యవస్థను చేరుకోవడానికి అనుమతిస్తుంది. ఒక్కసారి అది రక్తనాళాలను చేరుకున్నప్పుడు, అది ప్రసిద్ధ ప్రోటీన్ల మ్యాట్రిక్స్‌ను యాక్టివేట్ చేసే సహ-కారకంగా పనిచేస్తుంది, రక్తనాళాల మృదువైన గోడల నుండి ఉచితంగా హరించే క్యాల్షియంను బృహత్ పరిమాణంలో వ్యాక్యూమ్ చేసి ఎముకల మ్యాట్రిక్స్ లోపల భద్రంగా లాక్ చేస్తుంది, ఆ రకంగా ఇస్కీమిక్ గుండె జబ్బుల ప్రమాదాన్ని శాశ్వతంగా నిరోధిస్తుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>విటమిన్ K2 రక్షణాత్మక ప్రోటీన్ మార్గాలను యాక్టివేట్ చేసే మరియు రక్తనాళాల ఖనిజీకరణను నిరోధించే ఖచ్చితమైన మాలిక్యులర్, బయోకెమికల్ మరియు సెల్యులార్ మార్గాలు అత్యంత సమగ్రమైనవి:</p>
+      <ul><li><strong>మ్యాట్రిక్స్ గ్లా ప్రోటీన్ (MGP) యొక్క కార్బాక్సిలేషన్ మరియు యాక్టివేషన్:</strong> మీ గుండె ధమనుల రక్తనాళాల మృదు కండరాల కణాల లోపల (VSMCs), <strong>MGP</strong> ఒక నిష్క్రియ ప్రవక్తగా సంశ్లేషణ చేయబడుతుంది. విటమిన్ K2 ఎంజైమ్ <strong>$\gamma$-గ్లూటామైల్ కార్బాక్సిలేస్</strong> కు కడ్డాయ సహ-కారకంగా పనిచేస్తుంది. ఇది MGP పై ఉన్న నిర్దిష్ట గ్లూటామిక్ యాసిడ్ అవశేషాలను క్యాల్షియం-బంధించే $\gamma$-కార్బాక్సిగ్లూటామిక్ యాసిడ్ (Gla) అవశేషాలుగా మార్చడానికి ఎలక్ట్రాన్లను దానం చేస్తుంది. సంపూర్ణంగా సక్రియం చేయబడిన MGP ఒక ప్రబల ఆణవిక కవచాన్ని నిర్మిస్తుంది, ఇది నేరుగా రక్తంలో హరించే క్యాల్షియం స్పటికాలను బంధించి తటస్థీకరిస్తుంది, ఆ రకంగా అవి రక్తనాళ గోడలకు అంటుకోకుండా నిరోధిస్తుంది.</li><li><strong>ఎముకల రక్షణ కోసం ఆస్టియోకాల్సిన్ యొక్క గామా-కార్బాక్సిలేషన్:</strong> దీనితో పాటు, ఎముక కణజాలం లోపల, ఆస్టియోబ్లాస్ట్ కణాలు ఇంకా కార్బాక్సిలేట్ కాని హార్మోన్‌ను స్రవిస్తాయి, దీనిని <strong>ఆస్టియోకాల్సిన్ (Osteocalcin)</strong> అంటారు. విటమిన్ K2 ఎముకల ఈ భాగాలకు బంధించి నిఖరమైన గామా-కార్బాక్సిలేషన్ ప్రక్రియను అమలు చేస్తుంది. కార్బాక్సిలేట్ అయిన ఆస్టియోకాల్సిన్ ఒక నిర్మాణ మార్పుకు గురై క్యాల్షియంను భద్రంగా పట్టుకునే ఆణవిక పంజాను నిర్మిస్తుంది. ఈ పంజా రక్తప్రవాహం నుండి క్యాల్షియంను బలవంతంగా లాగి ఎముకల హైడ్రాక్సీఅపటైట్ స్ఫటిక జాలం లోపల లాక్ చేస్తుంది, ఆ రకంగా రక్తనాళాల వ్యవస్థను స్వచ్ఛంగా ఉంచుతూ ఎముక ఖనిజ సాంద్రతను పెంచుతుంది.</li><li><strong>Gas6 సంకేతం ద్వారా VSMC ట్రాన్స్‌డిఫరెన్సియేషన్ అణిచివేత:</strong> శరీరంలో విటమిన్ K2 స్థాయి తగ్గినప్పుడు, కార్బాక్సిలేట్ కాని ప్రోటీన్లు పనిచేయడంలో విఫలమవుతాయి, దీనితో రక్తనాళ గోడలలో క్యాల్షియం పేరుకుపోతుంది. ఈ టాక్సిక్ అధిక లోడ్ రక్తనాళాల మృదు కండరకణాలను ఒక వక్రీకరణ ప్రక్రియకు గురయ్యేలా బలవంతం చేస్తుంది, దీనిని <strong>ఆస్టియోజెనిక్ ట్రాన్స్‌డిఫరెన్సియేషన్</strong> అంటారు — ఇది వాటి కణాల నమ్యతను కలిగిన స్నాయు కణజాలం నుండి గట్టి ఎముక లాంటి ఆస్టియోబ్లాస్ట్ కణాలుగా మార్చేస్తుంది. విటమిన్ K2 <strong>Gas6</strong> ప్రోటీన్ మార్గాన్ని యాక్టివేట్ చేస్తుంది, ఇది కణాల ఈ వినాశకర రూపాంతరతను అడ్డుకుని, రక్తనాళాల కాల్సిఫికేషన్‌ను అణిచివేస్తుంది మరియు మొత్తం ఎండోథీలియల్ స్థితిస్థాపకతను రక్షిస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఆధునిక ఆహార గొలుసు నుండి విటమిన్ K2 మ్యాట్రిక్స్‌ను వ్యవస్థాగతంగా, పారిశ్రామిక రూపంలో తొలగించడమే నేటి వ్యాపక ధమనుల గట్టిపడటం, వేగవంతమైన ఎముకల క్షీణత (ఆస్టియోపోరోసిస్) మరియు అకాల ఇస్కీమిక్ గుండెపోటులకు సంపూర్ణ మూల కారణం.</p>
+      <ul><li><strong>పారిశ్రామిక పశుగ్రాసం మరియు వెలికితీత ఉచ్చు:</strong> ఈ ప్రజా ఆరోగ్య సంక్షోభానికి ప్రాథమిక కారణం పచ్చిక బయళ్ల ఆధారిత సాంప్రదాయ వ్యవసాయం నుండి ధాన్య ఆధారిత పారిశ్రామిక ఫ్యాక్టరీ ఫార్మింగ్‌కు జాతీయంగా సంభవించిన మార్పు. పచ్చటి గడ్డి విటమిన్ K1 తో నిండి ఉంటుంది; జంతువులు నైసర్గికంగా గడ్డి మేసినప్పుడు, వాటి జీర్ణక్రియ వ్యవస్థ K1 ను ఉన్నత జైవ లభ్యత కలిగిన విటమిన్ K2 (ముఖ్యంగా <strong>మెనాక్వినోన్-4 / MK-4</strong>) గా ఫెర్మెంట్ చేస్తుంది, ఇది వాటి కొవ్వు, మాంసం మరియు పాలలో సమృద్ధిగా ఉంటుంది. జంతువులను బోనులలో బంధించి కేవలం పొడి పారిశ్రామిక మొక్కజొన్న మరియు సోయా గింజలను అందించినప్పుడు, ఈ జైవిక పరివర్తన శూన్యమవుతుంది, దీనితో నేటి ఆహార సరఫరా K2 కవచం నుండి సంపూర్ణంగా వంచించబడింది.</li><li><strong>పైపై బ్లైండ్ CAC పథం:</strong> సాంప్రదాయ వైద్య విధానం రక్తనాళ గోడల భౌతిక కాల్సిఫికేషన్‌ను నిర్లక్ష్యం చేసి కేవలం రక్తంలోని ఎల్‌డిఎల్ (LDL) కొలెస్ట్రాల్ లాంటి పైపై నివేదికల ద్వారా హృదయనాళ ప్రమాదాన్ని అంచనా వేయడం వల్ల, ప్రారంభ దశ క్యాల్షియం ట్రాఫిక్ నియంత్రణ కుసితం దశాబ్దాల తరబడి పూర్తిగా మరుగునపడి ఉంటుంది. ఒక రోగి "పర్ఫెక్ట్" కొలెస్ట్రాల్ రిపోర్టుతో ఉండవచ్చు, కానీ <strong>వారి కార్బాక్సిలేట్ కాని MGP స్థాయి పెరుగుతూ ఉంటుంది. దీని అర్థం వారి గుండె ధమనులు సక్రియంగా కాల్సిఫికేషన్ చెందుతూ ఎముకగా మారుతున్నాయని అర్థం</strong>, ఇది హఠాత్తుగా ప్లేక్ పగిలి రక్తం గడ్డకట్టడానికి కారణమవుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>మీ అంతర్గత వ్యవస్థలో ప్రతిరోజూ అత్యవసర విటమిన్ K2 ట్రాఫిక్ కంట్రోలర్లు లేనంత కాలం మీరు నిజమైన రక్తనాళాల స్థితిస్థాపకతను, లోతైన నిర్మాణ ఎముకల రీమోడలింగ్‌ను లేదా హృదయనాళ వ్యాధులపై కఠినమైన రక్షణను సాధించడం అసాధ్యమనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ కణాలు కేవలం విడిగా తీసుకునే క్యాల్షియం సప్లిమెంట్ల లేబుళ్లను చదవవు; అవి కచ్చితంగా <strong>కార్బాక్సిలేషన్, ఎంజైమాటిక్ యాక్టివేషన్ మరియు సాంప్రదాయ పోషకాహార సమన్వయం</strong> యొక్క ఆణవిక భాషకు మాత్రమే స్పందిస్తాయి. విటమిన్ K2 లోపం ఉన్న స్థితిలో శరీరంలోకి క్యాల్షియంను నింపడం ఇడి హృదయనాళ వ్యవస్థను ధమనులు గట్టిపడే ఆక్సిడేటివ్ భట్టీగా మారుస్తుంది. నిజమైన దీర్ఘాయువు కోసం మన నైసర్గిక ఖనిజ ట్రాఫిక్ కవచాలను ఆక్రామకంగా మోహరించడం అవసరం. మన గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, మన ఆళమైన కాల్సిఫికేషన్ నివేదికలను తనిఖీ చేసుకోవడం ద్వారా మరియు సంస్కరించని, సావయవ, పచ్చిక మేసిన ఆవుల సంపూర్ణ ఆహారాలలో మన దినచర్యను అన్వయించుకోవడం ద్వారా, మనం రక్షణాత్మక MGP మార్గాలను యాక్టివేట్ చేస్తాము, ఎముకల గేట్లను సీల్ చేస్తాము, మరియు జీవితాంతం ఒక బలమైన జైవిక చట్రాన్ని సురక్షితం చేసుకుంటాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>అధునాతన కోరోనరీ ఆర్టరీ క్యాల్షియం (CAC) స్కాన్‌ను తప్పనిసరి చేయండి మరియు కార్బాక్సిలేట్ కాని MGPని ట్రాక్ చేయండి:</strong> రక్తనాళాల వృద్ధాప్య స్థాయిని కేవలం ఊహించడం మానేయండి. గట్టి పడిన ధమనుల ప్లేక్ యొక్క బేస్‌లైన్ స్కోర్‌ను స్థాపించడానికి సిటి ఇమేజింగ్ ద్వారా తక్కువ మోతాదు <strong>CAC స్కాన్</strong> ను అభ్యర్థించండి. ఈ నివేదికను <strong>కార్బాక్సిలేట్ కాని మ్యాట్రిక్స్ గ్లా ప్రోటీన్ (ucMGP)</strong> ను ట్రాక్ చేసే ప్రత్యేక రక్త పరీక్షతో జోడించండి; పెరిగిన ucMGP స్థాయి మీ హృదయనాళ వ్యవస్థలో తీవ్ర K2 లోపం ఉందని మరియు రక్తనాళాలు సక్రియంగా కాల్సిఫికేషన్ చెందుతున్నాయని తక్షణ ఆణవిక హెచ్చరికను ఇస్తుంది.</li><li><strong>నాట్టో (Natto) మరియు పరిణతి చెందిన చీస్ ద్వారా విటమిన్ K2 యొక్క సాంప్రదాయ ఫెర్మెంట్ మ్యాట్రిక్స్‌ను మరళి పొందండి:</strong> సుదీర్ఘ-గొలుసు మెనాక్వినోన్ల (ముఖ్యంగా <strong>మెనాక్వినోన్-7 / MK-7</strong>) దట్టమైన ఆహార మూలాలను మీ దినచర్యలో మళ్లీ చేర్చండి. సాంప్రదాయ, నైసర్గికంగా ఫెర్మెంట్ చేసిన జపానీస్ <strong>నాట్టో</strong> ను ఆహారంలో చేర్చండి (కేవలం ఒక చెంచా నాట్టో భారీ పరిమాణంలో MK-7 ను సరఫరా చేస్తుంది), లేదా నైసర్గిక పచ్చిక మేసిన జంతువుల నుండి తయారైన చీస్ (గూడ లేదా ఎడమ్ వంటివి) మరియు సాంప్రదాయ ఇల్లుగా ఫెర్మెంట్ చేసిన ఆహారాలను ఉపయోగించండి, ఇక్కడ నైసర్గిక సూక్ష్మజీవుల ఫెర్మెంటేషన్ సంపూర్ణంగా సంరక్షించబడి ఉంటుంది.</li><li><strong>దైనందిన ఉన్నత శుద్ధత కలిగిన విటమిన్ K2 (MK-7) యొక్క చికిత్సక విభిజిత-డోస్ ను ఉపయోగించండి:</strong> ప్రతిరోజూ <strong>MK-7 రూపంలో 100 నుండి 200 mcg శుద్ధ విటమిన్ K2</strong> తో సప్లిమెంట్ తీసుకోవడం ద్వారా రక్తనాళాల ఖనిజీకరణను ముగించండి. మీ K2 నైసర్గిక శనగల (Chickpea) ఫెర్మెంటేషన్ నుండి లభించిందని మరియు కొవ్వులో కరిగే మాధ్యమంలో ఎన్‌క్యాప్సులేట్ చేయబడిందని నిర్ధారించుకోండి. ప్రేగులలో దాని గరిష్ట శోషణ కోసం ఎల్లప్పుడూ మీ విటమిన్ K2 ను నేరుగా మీ ప్రాథమిక కొవ్వు కలిగిన సాంప్రదాయ భోజనంతో తీసుకోండి.</li><li><strong>విటమిన్ D3, K2, మరియు మెగ్నీషియంను జోడించి కఠినమైన బహుళ-పోషక సమన్వయం జారీ చేయండి:</strong> అధిక మోతాదు విటమిన్ D3 లేదా క్యాల్షియంను ఎప్పుడూ విడిగా తీసుకోకండి. అధిక మోతాదు D3 క్యాల్షియం శోషణను తీవ్రంగా పెంచుతుంది మరియు కార్బాక్సిలేట్ కాని MGP మరియు ఆస్టియోకాల్సిన్ ఉత్పత్తిని ప్రేరేపిస్తుంది. ఆ ప్రోటీన్లను యాక్టివేట్ చేయడానికి మీరు <strong>విటమిన్ K2</strong> యొక్క నిఖరమైన సమతోలనాన్ని అందించాలి, దానితో పాటు క్యాల్షియం ఎముకల మ్యాట్రిక్స్ చేరేవరకు దానిని రక్తం లో కరిగి ఉంచడానికి <strong>మెగ్నీషియం</strong> (పాఠం 66 లో వివరించినట్లు) ఇవ్వాలి.</li><li><strong>తక్కువ కొవ్వు పారిశ్రామిక ఆహారాలను సంపూర్ణంగా నిలిపివేయండి మరియు పచ్చిక మేసిన ఆవుల శుద్ధ A2 కొవ్వుకు మారండి:</strong> కొవ్వులో కరిగే మెనాక్వినోన్లు నైసర్గికంగా ఉండే కొవ్వు అంశాన్ని సంపూర్ణంగా తొలగించే అన్ని పారిశ్రామిక "తక్కువ కొవ్వు" (Low-fat) లేదా వెన్న తీసిన వాణిజ్య డైరి ఉత్పత్తులను సంపూర్ణంగా నిషేధించండి. మీ వంట చట్రాన్ని కఠినంగా నైసర్గిక, పచ్చిక మేసిన ఆవుల శుద్ధ <strong>A2 నెయ్యి</strong>, పచ్చిక గుడ్డు పచ్చసొన మరియు ముక్తంగా సూర్యకాంతిలో హరిత పచ్చిక బయళ్లలో మేసిన జంతువుల నుండి పొందిన సాంప్రదాయ కొవ్వుకు మార్చండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Dietary intake of menaquinone is associated with a reduced risk of coronary heart disease: the Rotterdam Study</div>
+        <div class="evidence-meta">Geleijnse JM, Vermeer C, Grobbee DE, et al · <em>Journal of Nutrition</em> · 2004 · PMID 15514282</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/15514282/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

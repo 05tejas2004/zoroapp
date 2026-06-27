@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 52 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 52 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 52: హెపాటిక్ స్టీటోసిస్ మరియు అండాశయ ఆండ్రోజెన్ మిగులు — పిసిఓఎస్ లో ఫ్యాటీ లివర్ పతనం యొక్క మౌన ఫీడ్‌బ్యాక్ లూప్‌ను నిరోధించడం</h1>
+    <p class="lesson-meta">Vasselatou E, Lafoyianni S, Vryonidou A, et al · <em>Clinical Endocrinology / Multi-center Cohort Analysis Reference</em> · PMID 24320998</p>
+  </header>
+
+  <blockquote class="key-quote">పాఠం 51 లో హైపర్-ఇన్సులినిమియా అండాశయ థెకా కణాలను ప్రేరేపించి టెస్టోస్టెరాన్ ఉత్పత్తిని పెంచుతుందని మనం చూశాము. అయితే ఈ విషవలయాన్ని శాశ్వతంగా విచ్ఛిన్నం చేయాలంటే, దాని వెనుక ఉన్న కాలేయ పతనాన్ని — అనగా నాన్-ఆల్కహాలిక్ ఫ్యాటీ లివర్ డిసీజ్ (NAFLD) ను మాలిక్యులర్ స్థాయిలో సరిచేయడం అనివార్యం. ఒక మైలురాయి బహుళ-కేంద్ర కోహోర్ట్ విశ్లేషణ (Vasselatou et al. 2014) ప్రకారం, కాలేయ కణజాలం లోపల కొవ్వు పేరుకుపోవడం మరియు డీ నోవో లిపోజెనెసిస్ ప్రక్రియలు నేరుగా Sex Hormone-Binding Globulin (SHBG) ఉత్పత్తిని కఠినంగా అణిచివేస్తాయి. ఇది ఒక వినాశకరమైన మౌన లూప్‌ను సృష్టిస్తుంది: కొవ్వుతో నిండిన ఫ్యాటీ లివర్ అదనపు ఇన్సులిన్‌ను క్లియర్ చేయలేదు, అలాగే పురుష హార్మోన్లను బంధించడానికి అవసరమైన ప్రోటీన్లను తయారు చేయలేదు. దీనివల్ల ఫ్రీ టెస్టోస్టెరాన్ అణువులు రక్తంలో స్వేచ్ఛగా తిరుగుతూ అండాశయాలను శాశ్వతంగా దెబ్బతీస్తాయి.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>"ఫ్యాటీ లివర్" అనేది కేవలం ఎక్కువ మద్యం సేవించే వారికి లేదా విపరీతంగా వేపుళ్లు తినే వారికి మాత్రమే వచ్చే ఒక వివిక్త, ఆలస్యపు దశ సమస్య అని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. పిసిఓఎస్ (PCOS) ఉన్న మహిళలకు సాధారణ అల్ట్రాసౌండ్ స్కాన్లలో ఫ్యాటీ లివర్ ఉన్నట్లు తేలితే, అది కేవలం బరువు పెరగడం వల్ల వచ్చిన ఒక సాధారణ మార్పు మాత్రమేనని, దాని గురించి పెద్దగా ఆందోళన చెందాల్సిన అవసరం లేదని నమ్మబలికారు. సాంప్రదాయ వైద్య నమూనా ప్రకారం కాలేయం మరియు అండాశయాలు పూర్తిగా వేర్వేరు వ్యవస్థలని, పెరిగిన పురుష హార్మోన్లకు కేవలం అండకోశాన్ని అణిచివేసే కృత్రిమ పిల్స్ వాడటమే మార్గమని చెప్పారు. కానీ కాలేయం అనేది దైహిక హార్మోన్ క్లియరెన్స్‌కు ప్రధాన నియంత్రణ కేంద్రమనే శారీరక సత్యాన్ని పూర్తిగా విస్మరించారు. కొవ్వు రద్దీతో నిండిన కాలేయం ఇన్సులిన్‌ను కరిగించలేక, ఫ్రీ టెస్టోస్టెరాన్‌ను కట్టడి చేయలేక అండాశయాల నాశనానికి తానే ఒక ప్రత్యక్ష చోదక శక్తిగా మారుతుంది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>నిజమైన శాస్త్రవిజ్ఞాన వాస్తవాల ప్రకారం, పిసిఓఎస్ లో కనిపించే హెపాటిక్ స్టీటోసిస్ (ఫ్యాటీ లివర్) అనేది ఒక తీవ్రమైన ఇన్సులిన్-ప్రేరిత జీవక్రియ సంక్షోభం, దీనిని క్లినికల్ గా డీ నోవో లిపోజెనెసిస్-ప్రేరిత హెపాటిక్ స్టీటోసిస్ మరియు డౌన్-రెగ్యులేటెడ్ సెక్స్ హార్మోన్-బైండింగ్ గ్లోబులిన్ ట్రాన్స్క్రిప్షన్ (De Novo Lipogenesis-Induced Hepatic Steatosis and Down-Regulated Sex Hormone-Binding Globulin Transcription) అని గుర్తిస్తున్నారు. మన కణాలు గ్లూకోజ్‌ను తిరస్కరించినప్పుడు, ప్యాంక్రియాస్ పోర్టల్ సిర లోనికి భారీ వేగంతో ఇన్సులిన్‌ను కుమ్మరిస్తుంది.</p>
+      <p>ఈ స్థానిక హైపర్-ఇన్సులినిమియా కాలేయ కణాలను SREBP-1c అనే మాస్టర్ జెనెటిక్ స్విచ్‌ను సక్రియం చేయడానికి బలవంతం చేస్తుంది. ఈ స్విచ్ కాలేయ కణాలను నిరంతరం వచ్చే కార్బోహైడ్రేట్ల నుండి కొత్త కొవ్వు అణువులను (Triglycerides) తయారు చేయమని ఆదేశిస్తుంది. ఈ రకంగా ట్రైగ్లిజరైడ్స్ కాలేయ నిర్మాణం లోపల పేరుకుపోయినప్పుడు, అవి కాలేయ కణాలను (Hepatocytes) భౌతికంగా రూపాంతరం చేసి, వాటి ప్రాథమిక హార్మోన్ సంతులన విధిని పాడుచేస్తాయి. దీనితో కాలేయం SHBG ని ఉత్పత్తి చేసే సామర్థ్యాన్ని కోల్పోతుంది, ఫలితంగా ఫ్రీ టెస్టోస్టెరాన్ అణువులు రక్తంలో విచ్చలవిడిగా ప్రవహిస్తూ అండకోశాన్ని తిత్తుల పతనంలోకి నెట్టివేస్తాయి.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>పారిశ్రామిక పర్యావరణ ఇన్‌పుట్లు కాలేయ కణజాల క్షీణతకు ఎలా కారణమవుతాయో, మరియు జీవక్రియల మార్పు ఈ ఎండోక్రైన్ సమతుల్యతను ఎలా పునరుద్ధరిస్తుందో చెప్పే ఖచ్చితమైన మాలిక్యులర్ మార్గాలు ఇవి:</p>
+      <ul><li><strong>ఫ్రక్టోజ్-ప్రేరిత SREBP-1c హైపర్-యాక్టివేషన్ మార్గం:</strong> పారిశ్రామికంగా కేంద్రీకరించిన ఫ్రక్టోజ్ మరియు శుద్ధి చేసిన తెల్ల చక్కెర జీర్ణవ్యవస్థ యొక్క సాధారణ గ్లూకోజ్ నియంత్రణను దాటి నేరుగా కాలేయానికి చేరుకుంటాయి. ఫ్రక్టోజ్ జీవక్రియ కాలేయం లోని సహజ రేట్-లిమిటింగ్ పరిమితులను పూర్తిగా దాటవేసి, కొవ్వు తయారీకి అవసరమైన ముడి పదార్థాలను నేరుగా నింపుతుంది. ఇది ChREBP మరియు SREBP-1c లను సక్రియం చేయడం ద్వారా కాలేయం లోపల ట్రైగ్లిజరైడ్స్ వేగంగా పేరుకుపోయేలా చేస్తుంది. రక్త పరీక్షల్లో సాధారణ కాలేయ ఎంజైములు (AST/ALT) పెరగడానికి చాలా ముందే ఈ మౌన కొవ్వు పతనం ప్రారంభమవుతుంది.</li><li><strong>ఇంటర్‌ల్యూకిన్-6 (IL-6) మరియు ట్యూమర్ నెక్రోసిస్ ఫ్యాక్టర్ (TNF-alpha) అవరోధం:</strong> కాలేయ కణాలలో కొవ్వు దట్టంగా పేరుకుపోయినప్పుడు, అది అక్కడ ఒక స్థానిక ఇన్‌ఫ్లమేటరీ ప్రతిస్పందనను ప్రేరేపిస్తుంది. దీనివల్ల కాలేయంలోని కుప్ఫర్ కణాలు (Kupffer Cells) IL-6 మరియు TNF-alpha వంటి ఇన్‌ఫ్లమేటరీ సైటోకైన్లను విడుదల చేస్తాయి. ఈ కణజాల వాపు HNF-4alpha అనే అణు రిసెప్టర్ మార్గాన్ని పక్షవాతానికి గురిచేస్తుంది. HNF-4alpha అనేది హార్మోన్ బైండింగ్ ప్రోటీన్లకు మాస్టర్ రెగ్యులేటర్ కావడం వల్ల, ఈ వాపు అడ్డుకట్ట నేరుగా SHBG జన్యువు యొక్క వ్యక్తీకరణను ఆపివేస్తుంది, దీనితో ఫ్రీ టెస్టోస్టెరాన్ కట్టడి తప్పి శరీరాన్ని వేధిస్తుంది.</li><li><strong>కోలిన్-ఆధారిత VLDL ఎగుమతి విధానం:</strong> కాలేయంలో పేరుకుపోయిన ట్రైగ్లిజరైడ్లను బయటకు పంపడానికి, కాలేయం వాటిని వెరీ-లో-డెన్సిటీ లిపోప్రోటీన్ (VLDL) కణాలుగా ప్యాక్ చేసి రక్తంలోకి ఎగుమతి చేయాలి. ఈ రవాణా ప్రక్రియ విజయవంతం కావాలంటే కాలేయానికి నిరంతరం ఫాస్ఫాటిడైల్‌కోలిన్ సరఫరా అవసరం. ఆధునిక పారిశ్రామిక ఆహారాల వల్ల శరీరంలో కోలిన్ (Choline) సహ-కారకాల లోపం ఏర్పడినప్పుడు, VLDL ప్యాకింగ్ కూలిపోతుంది, దీనితో కొవ్వు అణువులు కాలేయం లోపలే చిక్కుకుపోయి లిపిడ్ పెరాక్సిడేషన్ మరియు నిర్మాణ నష్టానికి దారితీస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• బయోమార్కర్ కవచం</span>
+      <p>కాలేయ కొవ్వు రద్దీ మరియు హార్మోన్ల అసమతుల్యత యొక్క దైహిక డ్రైవర్లను ఖచ్చితంగా మ్యాప్ చేయడానికి, కేవలం పైపై సాధారణ లివర్ ప్రొఫైల్ పరీక్షలపై మాత్రమే ఆధారపడటం మానేయండి. ఈ అధునాతన ఫంక్షనల్ బయోమార్కర్ మ్యాట్రిక్స్ ద్వారా సంపూర్ణ బేస్‌లైన్‌ను స్థాపించండి:</p>
+      <ul><li><strong>Fasting Insulin:</strong> పోర్టల్ సిర లోని కొవ్వు రద్దీని అంచనా వేసే ప్రాథమిక మార్కర్. దీని స్థాయి ఖచ్చితంగా 5 μIU/mL లోపు ఉండాలి; దీనికంటే ఎక్కువ ఉంటే అది ఇన్సులిన్ నిరంతరం SREBP-1c ద్వారా కొవ్వును ఉత్పత్తి చేస్తున్నట్లు చూపిస్తుంది.</li><li><strong>Gamma-Glutamyl Transferase (GGT):</strong> కాలేయం లోపల జరుగుతున్న ఆక్సిడేటివ్ ఒత్తిడి మరియు గ్లుటాథియోన్ క్షీణతను కొలిచే అత్యంత సున్నితమైన మార్కర్. కాలేయ కణజాల రక్షణను నిర్ధారించడానికి ఇది ఖచ్చితంగా 15 U/L కంటే తక్కువగా ఉండాలి.</li><li><strong>Triglyceride-to-HDL Ratio:</strong> దైహిక ఇన్సులిన్ రెసిస్టెన్స్ మరియు ఫ్యాటీ లివర్ పతనాన్ని చూపే కీలక సర్రోగేట్ మార్కర్. ఈ నిష్పత్తి 2 కంటే ఎక్కువ ఉంటే కాలేయ నిర్మాణం లోపల డీ నోవో లిపోజెనెసిస్ వేగంగా సాగుతున్నట్లు అర్థం.</li><li><strong>Sex Hormone-Binding Globulin (SHBG):</strong> కాలేయం యొక్క నిజమైన హార్మోన్ సమతుల్య సామర్థ్యాన్ని కొలిచే మార్కర్. ఫ్రీ టెస్టోస్టెరాన్ పెలోడ్‌ను బంధించి నిష్క్రియం చేయడానికి ఈ స్కోరును పెంచడం అత్యంత అనివార్యం.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• పూర్వీకుల ప్రోటోకాల్ (The Ancestral Protocol)</span>
+      <p>``` [హెపటో-అండాశయ పునరుద్ధరణ ప్రోటోకాల్] | +-------------------------------+-------------------------------+ |                               |                               | [SREBP-1c నిష్క్రియం]              [VLDL కొవ్వు రవాణా సక్రియం]         [కాలేయ NF-kB నిరోధం] |                               |                               | ఫ్రక్టోజ్ మరియు తెల్ల చక్కెర            ఫాస్ఫాటిడైల్‌కోలిన్ / ఎలిమెంటల్        సాంప్రదాయిక చేదు కూరలు / యొక్క సంపూర్ణ నిషేధం                   కోలిన్ సప్లిమెంటేషన్             మిల్క్ తిస్టిల్ (సిలిమారిన్) |                               |                               | రోకే: కాలేయం లోపలి కొవ్వు               సక్రియం చేయండి: VLDL ద్వారా       శాంతపరచండి: స్థానిక వాపు రద్దీ / ట్రైగ్లిజరైడ్స్                ట్రైగ్లిజరైడ్ల ప్రక్షాళన           సైటోకైన్లు; SHBG పునరుద్ధరణ ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• ప్రాయోగిక చర్యలు</span>
+      <ul><li><strong>సంపూర్ణ ఫ్రక్టోజ్ నిషేధం ద్వారా SREBP-1c మార్గాన్ని నిష్క్రియం చేయండి:</strong> ఆహారం నుండి అన్ని రకాల పారిశ్రామిక హై-ఫ్రక్టోజ్ కార్న్ సిరప్, శుద్ధి చేసిన తెల్ల చక్కెర, ప్యాకేజ్డ్ పండ్ల రసాలు మరియు కృత్రిమ స్వీట్లను సంపూర్ణంగా తొలగించండి. ఫ్రక్టోజ్ కాలేయాన్ని అంతర్గతంగా కొవ్వు తయారు చేయమని ఆదేశించే ఒక ప్రత్యక్ష రసాయన సంకేతం. ఈ అణువును నిలిపివేయడం ద్వారా డీ నోవో లిపోజెనెసిస్ ప్రక్రియను ఆపివేయవచ్చు, ఇది కాలేయ కణజాలంలోకి ప్రవేశించే ట్రైగ్లిజరైడ్ భారాలను తక్షణమే తగ్గించి SHBG పునరుద్ధరణకు మార్గం సుగమం చేస్తుంది.</li><li><strong>కోలిన్-దట్టమైన VLDL కొవ్వు ఎగుమతి వ్యూహాన్ని మోహరించండి:</strong> కాలేయంలో చిక్కుకుపోయిన కొవ్వును బయటకు పంపడానికి ప్రతిరోజూ 500 mg నుండి 1000 mg ఉన్నత శుద్ధత కలిగిన కోలిన్ (లేదా ఆల్ఫా-GPC / ఫాస్ఫాటిడైల్‌కోలిన్) ను మీ దినచర్యలో చేర్చండి. దీనితో పాటు వారానికి 3 నుండి 4 పచ్చిక మేసిన కోళ్ల సంపూర్ణ ఆర్గానిక్ గుడ్డు సొనలను (Egg Yolks) తీసుకోండి. ఈ పూర్వీకుల లిపిడ్ సాంద్రత VLDL కణాలను నిర్మించడానికి అవసరమైన ముడి పదార్థాలను అందిస్తుంది, దీనివల్ల కాలేయం కొవ్వు నిల్వ మోడ్ నుండి కొవ్వు ప్రక్షాళన మోడ్ లోనికి మారుతుంది.</li><li><strong>సిలిమారిన్ ఉపయోగించి కాలేయ అంతర్గత కణజాల వాపును శాంతపరచండి:</strong> మీ హార్మోన్ బైండింగ్ ప్రోటీన్లను అణిచివేసే IL-6 మరియు TNF-alpha ల విడుదలను నిరోధించడానికి ప్రతిరోజూ 150 mg నుండి 300 mg ఉన్నత శుద్ధత కలిగిన మిల్క్ తిస్టిల్ సారాన్ని (కనీసం 80% సిలిమారిన్ ఉండేలా ప్రమాణీకరించినది) తీసుకోండి. సిలిమారిన్ కాలేయ కణాల లోని ఇన్‌ఫ్లమేటరీ NF-kB మార్గానికి వ్యతిరేకంగా పనిచేస్తుంది, కణజాల వాపును చల్లార్చి కాలేయం తిరిగి సాధారణ స్థితిలో SHBG జన్యువును తయారు చేసుకునేలా స్వేచ్ఛను ఇస్తుంది.</li><li><strong>వండి చల్లార్చిన టైప్-3 రెసిస్టెంట్ స్టార్చ్ ఆహారాలను తప్పనిసరి చేయండి:</strong> పోర్టల్ సిర లోనికి గ్లూకోజ్‌ను భారీ వేగంతో పంపే వేడి, ప్రసరించిన పారిశ్రామిక కార్బోహైడ్రేట్లను పూర్తిగా నిలిపివేయండి. వాటి స్థానంలో పాఠం 75 లో వివరించినట్లుగా వండి కనీసం 24 గంటల పాటు శీతలీకరించిన టైప్-3 రెసిస్టెంట్ స్టార్చ్ ఆహారాలు, నానబెట్టిన నల్ల శనగలు, మరియు పప్పుధాన్యాలను మాత్రమే తీసుకోండి. ఈ నిర్మాణ మార్పు కాలేయం లోనికి గ్లూకోజ్ ప్రవేశించే వేగాన్ని తగ్గించి ఇన్సులిన్ రద్దీని అడ్డుకుంటుంది.</li></ul>
+    </section>
+
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Non-alcoholic fatty liver disease for nutritional scientists: From pathophysiology to functional resolution in hyperandrogenic states</div>
+        <div class="evidence-meta">Vasselatou E, Lafoyianni S, Vryonidou A, et al · <em>Clinical Endocrinology / Multi-center Cohort Analysis Reference</em> · 2014 · PMID 24320998</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/24320998/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

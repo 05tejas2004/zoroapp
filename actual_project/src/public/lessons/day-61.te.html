@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 61 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 61 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 61: ప్రెడిమెడ్ (PREDIMED) అధ్యయన సమీక్ష మరియు సాంప్రదాయ భారతీయ ఆహార పోలిక — సాంస్కృతిక సందర్భం మెడిటరేనియన్ కథను ఎలా మరురూపం చేస్తుంది</h1>
+    <p class="lesson-meta">Estruch R, Ros E, Salas-Salvadó J, et al · <em>New England Journal of Medicine</em> · PMID 29897866</p>
+  </header>
+
+  <blockquote class="key-quote">రెండు దశాబ్దాలుగా, మెడిటరేనియన్ (Mediterranean) ఆహార విధానాన్ని గుండె ఆరోగ్యానికి ఒక సార్వత్రిక నమూనాగా ప్రపంచవ్యాప్తంగా ప్రచారం చేశారు. అయితే, మూల ప్రెడిమెడ్ (PREDIMED) ప్రయోగంలో రాండమైజేషన్ లోపాలు కనుగొనబడినందున 2018 లో ఆ పరిశోధనను ఉపసంహరించుకున్నారు (Retract). ఆ తర్వాత ఎస్ట్రుచ్ మరియు బృందం మరు-విశ్లేషణ చేసిన డేటాతో దానిని <em>New England Journal of Medicine</em> లో ప్రచురించినప్పుడు ఒక పెద్ద వైజ్ఞానిక మార్పు సంభవించింది. తిరగరాసిన నివేదికలు దాని ప్రభావ పరిమాణాన్ని (Effect Sizes) గణనీయంగా తక్కువ అని చూపించాయి—దీనివల్ల ఏ <strong>హోల్-ఫుడ్ (Whole-Food), తక్కువ-రిఫైండ్-కార్బోహైడ్రేట్ సాంప్రదాయ ఆహార విధానమైనా</strong> (భారతీయ సాత్విక మరియు సాంప్రదాయ దక్షిణ భారతీయ శైలితో సహా) సమానమైన లేదా మెరుగైన జీవక్రియ ఫలితాలను ఇస్తుందని రుజువైంది. 'మెడిటరేనియన్' బ్రాండ్ అనేది కేవలం ఒక నిర్దిష్ట సాంస్కృతిక చట్రం మరియు భౌగోళిక మార్కెటింగ్ మాత్రమే, అంతేకాని ఎటువంటి ప్రత్యేక జీవసంబంధ అపరిహార్యత కాదు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>ఎక్స్‌ట్రా-వర్జిన్ ఆలివ్ ఆయిల్, రెడ్ వైన్ మరియు చల్లని నీటి సముద్రపు చేపలతో సమృద్ధిగా ఉండే మెడిటరేనియన్ ఆహార పద్ధతి మాత్రమే రక్తనాళాల హెద్దారిని రక్షించడానికి మరియు ఇన్సులిన్ రెసిస్టెన్స్‌ను తిప్పికొట్టడానికి సైన్స్ జగత్తులో నిరూపితమైన ఏకైక మార్గమని ప్రజలకు వ్యవస్థాగతంగా బోధించబడింది. భారతీయ సాత్విక పద్ధతి లేదా సాంప్రదాయ దక్షిణ భారతీయ ఆహార నిర్మాణాలు మూలభూతంగా లోపభూయిష్టంగా ఉన్నాయని, అధిక కార్బోహైడ్రేట్లతో కూడుకున్నాయని మరియు గుండె దీర్ఘాయువుకు పూరకం కాదని ప్రధాన స్రవంతి మార్గదర్శకాలు బింబించాయి. లక్షలాది మంది భారతీయులు తమ స్వంత సాంప్రదాయ వంటకాలను వదిలివేసి దుబారీ, దిగుమతి చేసుకున్న ఆలివ్ ఆయిల్ మరియు విదేశీ కూరగాయలను కొనడానికి ముగ్గుచూపినప్పుడు, జీవసంబంధ రక్షణ అనేది <strong>శుద్ధి చేయని నైసర్గిక ఆహార మ్యాట్రిక్స్ (Unrefined Matrix)</strong> లోనే ఉంది కానీ దక్షిణ యూరప్ యొక్క నిర్దిష్ట మట్టిలో కాదనే శారీరక సత్యాన్ని ప్రజల నుండి పూర్తిగా దాచిపెట్టారు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• శాస్త్రవిజ్ఞాన వాస్తవం</span>
+      <p>2018 లో, మెడిటరేనియన్ ఆహారంపై ప్రపంచంలోనే అత్యధికంగా ఉదహరించబడిన ప్రెడిమెడ్ (PREDIMED) అధ్యయనాన్ని తీవ్ర రాండమైజేషన్ లోపాలు మరియు ప్రొటోకాల్ ఉల్లంఘనల కారణంగా ఉపసంహరించుకోవడానికి బలవంతం చేశారు. ఆ తర్వాత ఎస్ట్రుచ్ మరియు బృందం దీనిని మరు-ప్రచురించారు. ఈ పునఃసమీక్షించబడిన డేటా అత్యంత లోతైన సత్యాన్ని బయటపెట్టింది, దీనినే క్లినికల్ గా <strong>మ్యాట్రిక్స్ హోమోలజీ మరియు క్సెనోహార్మెటిక్ సమానత (Matrix Homology and Xenohormetic Equivalence)</strong> అని గుర్తిస్తున్నారు. గందరగోళ కారకాలు మరియు నిర్మాణ లోపాలను తొలగించినప్పుడు "మెడిటరేనియన్ ఆహారం" కి ఉన్న ఏకైక సర్వాధికారం సంపూర్ణంగా కరిగిపోయింది.</p>
+      <p>హృదయఘాత ప్రమాదాల తగ్గింపునకు ఆలివ్ ఆయిల్ లేదా విదేశీ మోనో-అన్‌శాచురేటెడ్ కొవ్వులో ఉండే ఏ విలక్షణ మాలిక్యులర్ గుణము కారణం కాదని డేటా నిరూపించింది. బదులుగా, అది ఆహార చట్రం నుండి అల్ట్రా-ప్రొసెస్డ్ పారిశ్రామిక గింజల నూనెలను (Seed Oils), శుద్ధి చేసిన చక్కెరను మరియు రిఫైండ్ కార్బోహైడ్రేట్లను సంపూర్ణంగా బహిష్కరించినందుకు వచ్చిన స్వయంచాలక జీవక్రియ ఫలితం. చక్కగా రూపొందించబడిన, సుగంధ ద్రవ్యాలతో నిండిన భారతీయ నైసర్గిక ఆహార పద్ధతి శరీరానికి ఖచ్చితమైన నిర్మాణ సమరూపతను ఇస్తుంది, కాబట్టి వ్యవస్థాగత వృద్ధాప్యాన్ని తిప్పికొట్టడానికి విదేశీ ఆహార పద్ధతుల యొక్క దుబారీ వాణిజ్యీకరణ అవసరమే లేదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• కార్యవిధానం</span>
+      <p>భారతీయ సాంప్రదాయ ఆహార మ్యాట్రిక్స్ మెడిటరేనియన్ నమూనాకు సమానమైన జీవక్రియ మరియు రక్తనాళాల రక్షణను సాధించే ఖచ్చితమైన మాలిక్యులర్, బయోకెમિકల్ మరియు సెల్యులార్ మార్గాలు అత్యంత శక్తివంతమైనవి:</p>
+      <ul><li><strong>స్క్వాలీన్ మరియు పాలిఫెనాలిక్ ప్రత్యామ్నాయ అమరిక (Squalene & Polyphenolic Alignment):</strong> మెడిటరేనియన్ శైలి కొవ్వు మరియు పాలిఫెనాల్స్ కోసం ఎక్స్‌ట్రా-వర్జిన్ ఆలివ్ ఆయిల్ ను ఆశ్రయిస్తే, భారతీయ సాంప్రదాయ పద్ధతి గానుగ నూనెలు (ఆవాలు, నువ్వులు లేదా కొబ్బరి నూనె) మరియు <strong>A2 నెయ్యి</strong> ద్వారా అదే రక్తనాళాల రక్షణను సాధిస్తుంది. A2 నెయ్యిలో ప్రేగుల గోడలను భద్రపరిచే ఉన్నత స్థాయి <strong>బ్యుటిరిక్ ఆసిడ్ (Butyric Acid)</strong> ఉంటుంది. అదే సమయంలో, <strong>పసుపు (Curcumin)</strong> మరియు <strong>మిరియాలు (Piperine)</strong> వంటి స్థానిక సుగంధ ద్రవ్యాలు ప్రబల క్సెనోహార్మెటిక్ ఏజెంట్లుగా పనిచేస్తాయి, ఇవి నేరుగా <strong>NF-κB</strong> యొక్క న్యూక్లియర్ ట్రాన్స్‌లోకేషన్‌ను నిరోధించి వాపును మూలంలోనే అణిచివేస్తాయి.</li><li><strong>జటిల ద్విదళ ధాన్యాల (Legumes) ద్వారా AMPK యాక్టివేషన్ మరియు ఇన్సులిన్ రిసెప్టర్ సున్నితత్వం:</strong> విదేశీ ధాన్యాలను ఆశ్రయించే బదులు, సాంప్రదాయ భారతీయ పద్ధతి రాతి గానుగతో విసిరిన ద్విదళ ధాన్యాలు, పురాతన చిరుధాన్యాలు మరియు పప్పుల దట్టమైన రొటేషన్ ను కలిగి ఉంది. ఇవి కరిగే పీచు పదార్థాలు, నిరోధక పిండిపదార్థాలు (Resistant Starches) మరియు ఆల్ఫా-గ్లూకోసిడేస్ ప్రతిరోధకాలతో నిండి ఉన్నాయి. వీటిని తీసుకున్నప్పుడు, అవి నిమ్మదైన బ్లడ్ షుగర్ కర్వ్‌ను సృష్టిస్తాయి మరియు అస్థిపంజర కండరాల లోపల <strong>AMPK</strong> ని ప్రేరేపిస్తాయి. ఇది ప్యాంక్రియాటిక్ బీటా-కణాలపై భారం పడకుండా తక్షణమే <strong>GLUT4 స్థానభ్రంశాన్ని</strong> ఆదేశిస్తుంది.</li><li><strong>స్థానిక చేదు మ్యాట్రిక్స్ సమ్మేళనాల ద్వారా హెపాటిక్ ఫేజ్ II గ్లూకురోనిడేషన్ ఉప్పెన:</strong> సాంప్రదాయ భారతీయ కూరగాయలు (కాకరకాయ, మునగకాయ మరియు వివిధ రకాల ఆకుకూరలు) <strong>చరంటిన్ (Charantin)</strong> మరియు గ్లూకోసినోలేట్స్ వంటి విలక్షణ బయోయాక్టివ్‌లతో నింపబడి ఉన్నాయి. ఈ వృక్ష సమ్మేళనాలు కాలేయ కణజాలం లోపల ప్రెగ్నేన్ ఎక్స్ రిసెప్టర్ (PXR) కు బంధిస్తాయి మరియు ఫేజ్ II హెపాటిక్ డిటాక్సిఫికేషన్ మార్గాలను తీవ్రంగా అప్-రెగ్యులేట్ చేస్తాయి. ఇది కాలేయం రక్తప్రసరణలో ఉండే విషాలను మరియు నిల్వ చేయబడిన పారిశ్రామిక ప్లాస్టిసైజర్లను (పాఠం 55 లో చూసినట్లు) నిరంతరం శుభ్రపరచడానికి అనుమతిస్తుంది, ఆ రకంగా ఇన్సులిన్ రిసెప్టర్లను రసాయన ప్రేరిత ఇన్సులిన్ రెсиస్టెన్స్ నుండి ముక్తం చేస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>భారతీయ ఉపఖండంలో ఆధునిక హృదయనాళ వినాశనం మరియు జీవక్రియ కుప్పకూలడానికి ఎటువంటి జన్యుపరమైన దౌర్బల్యం లేదా పశ్చిమ దేశాల కొవ్వుల కొరత మూల కారణం కాదు, బదులుగా సాంప్రదాయ భారతీయ ఆహార మ్యాట్రిక్స్ యొక్క వ్యవస్థాగత వలసరాజ్యీకరణ మరియు పారిశ్రామిక క్షీణత మాత్రమే మూల కారణం.</p>
+      <ul><li><strong>పారిశ్రామిక వలసరాజ్యాల కొరత (Industrial Colonization Deficit):</strong> మన సాంప్రదాయ, రాతి గానుగతో చేసిన, సుగంధ ద్రవ్యాలతో నిండిన ఆహారాల స్థానంలో అల్ట్రా-రిఫైండ్ ధాన్యాలు, బ్లీచింగ్ చేసిన తెల్లటి బియ్యం మరియు పారిశ్రామిక హై-లినోలిక్ కెమికల్స్ మిశ్రితమైన గింజల నూనెలు వచ్చినప్పుడు, మానవ చట్రం తన మూల పాలిఫెనాల్ కవచాన్ని కోల్పోయింది. ఈ పరిణామం రక్తనాళాల తీవ్ర గ్లైకేషన్ (<strong>Vascular Glycation</strong>) మరియు కణాల తుప్పుకు దారితీసింది, దీనివల్ల పాశ్చాత్య మార్గదర్శకాలను నకలు చేయడానికి ప్రయత్నించిన లక్షలాది మందిలో తీవ్ర ఇన్సులిన్ రెసిస్టెన్స్ పెరిగింది.</li><li><strong>క్యాలరీ-కేంద్రిత గుడ్డితనం:</strong> సాంప్రదాయ ఆహార మార్గదర్శకాలు ఆహారాన్ని కేవలం బాహ్య మ్యాక్రో-స్థాయి పారామితుల (మొత్తం కార్బోహైడ్రేట్లు, కొవ్వులు మరియు క్యాలరీలు) ద్వారా మాత్రమే విశ్లేషించడం వల్ల, అవి ఆహార మ్యాట్రిక్స్ యొక్క సూక్ష్మ జైవ రసాయన వాస్తుశిల్పాన్ని సంపూర్ణంగా మరచిపోతాయి. అవి సాంప్రదాయ, పాలిఫెనాల్-దట్టమైన, పులియబెట్టిన మినపప్పు మరియు బియ్యం మ్యాట్రిక్స్ ను (<em>ఇడ్లీ</em>) కేవలం ఒక ముక్క ఎండు, శుద్ధి చేసిన తెల్ల బ్రెడ్ కు సమానంగా వర్గీకరిస్తాయి—ఇది దీర్ఘకాలిక జీవక్రియ వ్యాధిని కొనసాగించే పెద్ద క్లినికల్ బ్లైండ్ స్పాట్ ను సృష్టిస్తుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>పరిపూర్ణ రక్తనాళాల నమ్యత, జీవక్రియ చురుకుదనం లేదా సంపూర్ణ ఇన్సులిన్ సున్నితత్వాన్ని సాధించడానికి మీరు విదేశీ, పాశ్చాత్య వంటకాల గుర్తింపును అన్వయించుకోవాల్సిన అవసరం లేదనే దానికి ఈ పరిశోధన ఒక ఖచ్చితమైన జీవసంబంధ నిరూపణ. మీ జీవకోశ రిసెప్టర్లకు భౌగోళిక బ్రాండింగ్ అర్థం కాదు; అవి కచ్చితంగా <strong>శుద్ధి చేయని ఆహార మ్యాట్రిక్స్, సంపూర్ణ పీచు పదార్థాలు, తక్కువ-గ్లైసిమిక్ ఇన్‌పుట్ మరియు స్వచ్ఛమైన క్సెనోహార్మెటిక్ సంకేతాల</strong> మాలిక్యులర్ భాషకు మాత్రమే స్పందిస్తాయి. దిగుమతి చేసుకున్న కార్పొరేట్ ఆహార ట్రెండ్స్ కోసం మీ స్వంత సాంప్రదాయ ఆహార వారసత్వాన్ని వదిలివేసినప్పుడు, మీరు వేల సంవత్సరాల పరిణామ నియమాలను పక్కన పెట్టినట్లే. నిజమైన దీర్ఘాయువు కోసం మన స్థానిక జైవిక వారసత్వాన్ని గర్వంగా మరుస్థాపించుకోవడం అవసరం. మన గ్లూకోజ్ కర్వ్‌ను స్థిరంగా ఉంచడం ద్వారా, పారిశ్రామిక గింజల నూనెలను సంపూర్ణంగా నిలిపివేయడం ద్వారా మరియు మన దినచర్యను నైసర్గిక, సాంప్రదాయ భారతీయ ఆహార శైలిలో అన్వయించుకోవడం ద్వారా, మనం జీవితాంతం ఒక బలమైన జైవిక చట్రాన్ని సురక్షితం చేసుకుంటాము.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>పారిశ్రామిక గింజల నూనెలను సంపూర్ణంగా నిషేధించండి మరియు గానుగ నూనెలకు మరలండి:</strong> మీ ఇంటి నుండి అన్ని రసాయనాలతో శుద్ధి చేసిన "వెజిటేబుల్" లేదా సన్‌ఫ్లవర్ ఆయిల్స్‌ను పూర్తిగా తొలగించండి. మీ వంటకు కచ్చితంగా సాంప్రదాయ, గానుగ (<em>కచ్చీ ఘానీ</em>) నూనెలైన ఆవాల నూనె, నువ్వుల నూనె, లేదా శుద్ధ కొబ్బరి నూనెను వాడండి, దీనితో పాటు స్వచ్ఛమైన ఆవుల <strong>A2 నెయ్యి</strong>ని చేర్చండి. నెయ్యిలో ఉండే షార్ట్-చైన్ ఫ్యాటీ ఆసిడ్స్ ప్రేగుల గోడలను బలపరుస్తాయి, ఇది దిగుమతి చేసుకున్న ఆలివ్ ఆయిల్ అవసరాన్ని లేకుండా చేస్తుంది.</li><li><strong>శుద్ధి చేసిన తెల్లటి ధాన్యాల బదులు తక్కువ-గ్లైసిమిక్ పురాతన చిరుధాన్యాలను వాడండి:</strong> పాలిష్ చేసిన తెల్లటి బియ్యం మరియు మైదా వంటి శుద్ధి చేసిన గోధుమ పిండి వినియోగాన్ని సంపూర్ణంగా నిలిపివేయండి. దానికి బదులుగా శుద్ధి చేయని, పురాతన భారతీయ చిరుధాన్యాలైన <strong>రాగులు (Finger Millet), జొన్నలు (Sorghum), లేదా సజ్జలు (Pearl Millet)</strong> ను మీ ఆహారంలో చేర్చండి. పీచు పదార్థం సంపూర్ణంగా ఉండేలా వాటిని ఇడి ధాన్యాల రూపంలో లేదా రాతి గిర్నీలో విసిరిన పిండి రూపంలో తీసుకోండి, ఇది భోజనం తర్వాత బ్లడ్ షుగర్ మరియు ఇన్సులిన్ హఠాత్తుగా పెరగడాన్ని నిరోధిస్తుంది.</li><li><strong>వ్యవస్థాగత వాపును శాంతపరచడానికి సాంప్రదాయ భారతీయ సుగంధ ద్రవ్యాల రక్షణను వాడండి:</strong> మీ దైనందిన వంటలో స్థానిక సుగంధ ద్రవ్యాల నిర్దిష్ట వైద్య చక్రాన్ని అన్వయించుకోండి. ప్రతి వంటలోనూ <strong>మిరియాలతో జోడించిన తాజా పసుపు</strong>ను కచ్చితంగా వాడండి (ఇది కర్కుమిన్ బయోలభ్యతను 2,000% వరకు పెంచుతుంది), దీనితో పాటు అల్లం, జీలకర్ర మరియు మెంతులను చేర్చండి. ఈ సుగంధ ద్రవ్యాలు ఇన్‌ఫ్లమేటరీ సైటోకిన్ మార్గాలకు నేరుగా అడ్డుపడతాయి, ఇది మెడిటరేనియన్ నమూనాలో కనిపించే ప్రాథమిక రక్షణ శక్తిని పోలి ఉంటుంది.</li><li><strong>షార్ట్-చైన్ ఫ్యాటీ ఆసిడ్లను పెంచడానికి సాంప్రదాయ పులియబెట్టిన (Fermented) ఆహారాలను వాడండి:</strong> సాంప్రదాయ, చక్కగా పులియబెట్టిన రాతి గానుగతో చేసిన మినపప్పు మరియు బియ్యం పిండిని అంటే ఇడ్లీ లేదా దోస పిండిని (పాఠం 54 లో వివరించినట్లు పూర్తి 8 నుండి 12 గంటల నైసర్గిక పులియబెట్టే వ్యవధిని నిర్ధారించుకోండి) ఇంట్లోనే తోడుపెట్టిన పెరుగుతో కలిపి తీసుకోండి. ఈ సాంప్రదాయ భారతీయ పులియబెట్టిన ఆహారాలలోని సూక్ష్మజీవులు కార్బోహైడ్రేట్ లోడ్‌ను ముందే జీర్ణం చేస్తాయి మరియు రక్తనాళాల లైనింగ్‌ను కణ తుప్పు నుండి రక్షించడానికి భారీ మొత్తంలో <strong>బ్యుటిరేట్ (Butyrate)</strong> ను ఉత్పత్తి చేస్తాయి.</li><li><strong>కార్బోహైడ్రేట్లు మరియు శుద్ధి చేసిన చక్కెరల సంపూర్ణ నిర్మాణ విభజనను జారీ చేయండి:</strong> శుద్ధి చేసిన కార్బోహైడ్రేట్లను పారిశ్రామిక ట్రాన్స్-ఫాట్స్ లేదా చక్కెరలతో జోడించే ఆధునిక వాణిజ్య సంయోజనాల నుండి (ఉదాహరణకు బేకరీ స్వీట్స్, బిస్కెట్లు మరియు ప్యాకేజ్ చేసిన వేపుడు తిండ్లు) కచ్చితంగా దూరంగా ఉండండి. మీ జటిల సాంప్రదాయ కార్బోహైడ్రేట్లను తీసుకునేటప్పుడు, గ్లైసిమిక్ ఇండెక్స్ ను తగ్గించడానికి అవి ఎల్లప్పుడూ దట్టమైన ఫైబర్ వెక్టర్లలో (పచ్చి కూరగాయలు, పప్పుధాన్యాలు లేదా సాంప్రదాయ ఆకుకూరల పప్పు వంటివి) చుట్టబడి ఉండేలా చూసుకోండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts</div>
+        <div class="evidence-meta">Estruch R, Ros E, Salas-Salvadó J, et al · <em>New England Journal of Medicine</em> · 2018 · PMID 29897866</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/29897866/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

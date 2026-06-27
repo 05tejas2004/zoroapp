@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 6 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 6 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 6: जब फैटी लिवर डिजीज का नाम बदलकर उसका असली कारण बताया गया</h1>
+    <p class="lesson-meta">Rinella ME, Lazarus JV, Ratziu V, et al · <em>Journal of Hepatology</em> · PMID 37363821</p>
+  </header>
+
+  <blockquote class="key-quote">चार दशकों तक, फैटी लिवर डिजीज को 'नॉन-अल्कोहलिक फैटी लिवर डिजीज' (NAFLD) कहा जाता था—एक ऐसा नाम जो इस बात से परिभाषित होता था कि बीमारी क्या <em>नहीं</em> है (अल्कोहल से संबंधित), न कि इससे कि इसका असली कारण क्या है। 2023 में, लिवर की बीमारियों के विशेषज्ञों के एक वैश्विक संघ (Multinational Consortium) ने इस नाम को वास्तविक विज्ञान के अनुरूप बदला। सबसे बड़ा वैचारिक बदलाव: "नॉन-अल्कोहलिक" शब्द को हटा दिया गया और "मेटाबॉलिक डिस्फंक्शन" (मेटाबॉलिक खराबी) को बीमारी के नाम के केंद्र में रखा गया, जिससे 'मेटाबॉलिक डिस्फंक्शन-एसोसिएटेड स्टीयोटिक लिवर डिजीज' (MASLD) को आधिकारिक नाम बनाया गया।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">• ऐतिहासिक संदर्भ</span>
+      <p>1980 में, किसी बीमारी का नाम इस आधार पर रखना कि वह क्या नहीं है—"नॉन-अल्कोहलिक"—एक क्लीनिकल समझौता था जो उस समय समझ में आता था। ऐसा इसलिए क्योंकि अल्कोहल से होने वाला फैटी लिवर अच्छी तरह से समझा जा चुका था, जबकि शराब न पीने वाले लोगों में भी वैसा ही दिखने वाला लक्षण पाया जा रहा था। उस समय इसके पीछे का मुख्य कारण स्पष्ट नहीं था, इसलिए अल्कोहल न पीने की स्थिति ही एकमात्र अंतर थी।</p>
+      <p>लेकिन 2010 के दशक तक, चिकित्सा क्षेत्र ने महसूस किया कि इस पुराने नाम से कई समस्याएं पैदा हो रही थीं: यह उन मरीजों को भी अल्कोहल के नाम से कलंकित (Stigmatize) करता था जिनका शराब से कोई लेना-देना नहीं था, यह डॉक्टरों और मरीजों से बीमारी के असली शारीरिक कारण (Physiological Mechanism) को छुपाता था, और मेटाबॉलिक सिंड्रोम के साथ इसके गहरे जुड़ाव को नजरअंदाज करता था जो कि इलाज का मुख्य आधार होना चाहिए।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>साल 2023 में, मैरी ई. रिनेला और लिवर रोगों के वैश्विक विशेषज्ञों के एक संघ ने, जिसे तीन प्रमुख हेपेटोलॉजी सोसायटियों—यूरोपियन एसोसिएशन फॉर द स्टडी ऑफ द लिवर (EASL), अमेरिकन एसोसिएशन फॉर द स्टडी ऑफ लिवर डिजीज (AASLD), और एसोसिएशियोन लेटिनोामेरिकाना पैरा एल एस्टुडियो डेल हिगाडो (ALEH)—द्वारा सह-प्रायोजित किया गया था, एक ऐतिहासिक आम सहमति बयान (Consensus Statement) प्रकाशित किया।</p>
+      <p>एक औपचारिक, बहु-चरणीय डेल्फी आम सहमति पद्धति (Delphi consensus methodology) का उपयोग करते हुए, 56 देशों के 236 विशेषज्ञों ने इस पुराने नाम को बदलने के लिए मतदान किया। इस पैनल में हेपेटोलॉजिस्ट, गैस्ट्रोएंटेरोलॉजिस्ट, एंडोक्राइनोलॉजिस्ट, पैथोलॉजिस्ट, रेडियोलॉजिस्ट और मरीज प्रतिनिधि शामिल थे। इस वैश्विक आम सहमति ने एक नया आधिकारिक छत्र नाम (Umbrella Term) स्थापित किया: स्टीयोटिक लिवर डिजीज (SLD)। इसके तहत, NAFLD को आधिकारिक तौर पर <strong>मेटाबॉलिक डिस्फंक्शन-एसोसिएटेड स्टीयोटिक लिवर डिजीज (MASLD)</strong> से बदल दिया गया, और NASH को <strong>मेटाबॉलिक डिस्फंक्शन-एसोसिएटेड स्टीटोहेपेटाइटिस (MASH)</strong> से बदल दिया गया।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 इसका मूल कारण</span>
+      <p>चार दशकों के शोध ने यह पूरी तरह साफ कर दिया है कि यह स्थिति सीधे तौर पर सिस्टमिक मेटाबॉलिक खराबी (Systemic Metabolic Dysfunction) के कारण होती है। विशेष रूप से, यह इंसुलिन रेजिस्टेंस, लिवर में अत्यधिक डी नोवो लिपोजेनेसिस (लिवर द्वारा कार्बोहाइड्रेट से फैट का निर्माण), विसरल फैट (Visceral adiposity), और मेटाबॉलिक सिंड्रोम के कारण होता है। रिफाइंड कार्बोहाइड्रेट और फ्रुक्टोज युक्त चीनी का सेवन लिवर में इस फैट के निर्माण का मुख्य आहार कारण पाया गया है। नया नाम, MASLD, डॉक्टरों और मरीजों दोनों को स्पष्ट रूप से बताता है कि अंदर क्या चल रहा है: मेटाबॉलिक खराबी के कारण लिवर में फैट (Steatosis) जमा हो गया है, जिसका मतलब है कि इलाज का पूरा ध्यान उस मूल मेटाबॉलिक खराबी को ठीक करने पर होना चाहिए।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 अंतिम निष्कर्ष</span>
+      <p>1980 का नाम बताता था कि बीमारी क्या नहीं है, लेकिन 2023 का नाम बताता है कि बीमारी वास्तव में क्या है। MASLD केवल लिवर की कोई रहस्यमयी या अलग-थलग समस्या नहीं है; यह उसी मेटाबॉलिक खराबी का रूप है जो टाइप 2 डायबिटीज, मोटापा, हाई ब्लड प्रेशर और डिस्लिपिडेमिया पैदा करती है। अच्छी बात यह है कि शुरुआती चरणों में MASLD पूरी तरह से प्रतिवर्ती (Reversible) है, बशर्ते लिवर में गंभीर फाइब्रोसिस (Fibrosis) न हुआ हो। इसे ठीक करने के लिए केवल किसी एक कारक पर ध्यान देने के बजाय इंसुलिन संवेदनशीलता को सुधारने और लिवर में फैट बनाने वाले आहार तत्वों को कम करने पर ध्यान देना होगा।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>बीमारी को मेटाबॉलिक रूप में समझें:</strong> यह जानें कि यदि अल्ट्रासाउंड, एमआरआई या ब्लड टेस्ट में फैट लिवर (अब आधिकारिक रूप से MASLD) आता है, तो यह सीधे तौर पर आपके मेटाबॉलिक स्वास्थ्य से जुड़ा है, जिसका संबंध टाइप 2 डायबिटीज, मोटापा, हाई ब्लड प्रेशर और डिस्लिपिडेमिया से है।</li><li><strong>कार्बोहाइड्रेट की गुणवत्ता को प्राथमिकता दें:</strong> रिफाइंड कार्बोहाइड्रेट और एडेड शुगर पर विशेष ध्यान दें, क्योंकि ये सीधे लिवर में फैट के निर्माण (DNL) को बढ़ाते हैं। मीठे पेय पदार्थ, चीनी वाले पैकेटबंद खाद्य पदार्थ और रिफाइंड अनाज कम करना सबसे बड़ा आहार बदलाव है।</li><li><strong>तीन स्तंभों पर ध्यान दें:</strong> भोजन की गुणवत्ता (विशेषकर कार्बोहाइड्रेट), नियमित शारीरिक सक्रियता (जो इंसुलिन संवेदनशीलता बढ़ाती है), और नींद या तनाव प्रबंधन (जो कोर्टिसोल और इंसुलिन को संतुलित करते हैं) पर एक साथ काम करें।</li><li><strong>क्लीनिकल जांच कराएं:</strong> बीमारी की सही स्थिति जानने के लिए फाइब्रोस्कैन (FibroScan) या उन्नत इमेजिंग और ब्लड मार्कर्स की मदद से किसी योग्य गैस्ट्रोएंटेरोलॉजिस्ट या हेपेटोलॉजिस्ट से सलाह लें।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">A multisociety Delphi consensus statement on new fatty liver disease nomenclature</div>
+        <div class="evidence-meta">Rinella ME, Lazarus JV, Ratziu V, et al · <em>Journal of Hepatology</em> · 2023 · PMID 37363821</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/37363821/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

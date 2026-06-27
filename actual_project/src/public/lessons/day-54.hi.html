@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पाठ 54 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">पाठ 54 · Heal From The Root</div>
+    <h1 class="lesson-title">पाठ 54: पेरिफेरल माइक्रोवास्कुलर रेयरफैक्शन और न्यूरोपैथी मैट्रिक्स क्षय — प्रणालीगत ग्लूकोज विषाक्तता (Systemic Glucotoxicity) में केशिका बेड बर्नआउट और सोमैटोसेंसरी तंत्रिका विमुद्रीकरण को रोकना</h1>
+    <p class="lesson-meta">Vinik AI, Erbas T, Park TS, et al · <em>Diabetes Care / Neuromuscular Lineage Reference</em> · PMID 21709291</p>
+  </header>
+
+  <blockquote class="key-quote">जबकि पाठ 53 ने मैक्रोवास्कुलर कतरनी तनाव और एंडोथेलियल नाइट्रिक ऑक्साइड सिंथेस अनकप्लिंग के पीछे के आणविक उत्प्रेरकों को स्थापित किया, वहीं उच्च-वेग ग्लूकोज पेलोड का प्रणालीगत प्रतिधारण एक साथ पेरिफेरल माइक्रोवास्कुलर ग्रिड को नष्ट कर देता है। एक ऐतिहासिक बहु-केंद्र न्यूरोमस्कुलर कोहोर्ट विश्लेषण (Vinik et al. 2011) ने प्रदर्शित किया कि कैपिलरी बेड रेयरफैक्शन (Capillary Bed Rarefaction) — पेरिफेरल ऊतकों को आपूर्ति करने वाली सूक्ष्म वाहिकाओं का भौतिक रूप से कम होना और सिकुड़ना — डाउनस्ट्रीम दैहिक एक्सॉन को आवश्यक ऑक्सीजन और पोषक तत्वों के भंडार से वंचित कर देता है। यह लगातार स्थानीयकृत इस्कीमिया (Ischemia) पेरिफेरल तंत्रिका तंतुओं का गहरा संरचनात्मक क्षरण उत्पन्न करता है — यह साबित करते हुए कि संवेदी-मास्किंग एनाल्जेसिक दवाओं के माध्यम से पेरिफेरल न्यूरोपैथी या कोशिकीय इंसुलिन प्रतिरोध को प्रबंधित करना व्यर्थ है; वास्तविक चिकित्सीय समाधान के लिए केशिका वासोडिलेशन के स्पष्ट अनुकूलन और इसकी संरचनात्मक जड़ पर एंडोन्यूरियल मायलिन वास्तुकला के स्थिरीकरण की आवश्यकता होती है।</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 जनता को क्या बताया गया?</span>
+      <p>जनता को व्यवस्थित रूप से यह निर्देश दिया गया था कि "पेरिफेरल न्यूरोपैथी" और कंकाल की मांसपेशियों का इंसुलिन प्रतिरोध कालानुक्रमिक उम्र बढ़ने या नियत आनुवंशिक दुर्भाग्य के दो पूरी तरह से असंबंधित, देर के चरण के लक्षण थे। जब व्यक्ति पेरिफेरल तंत्रिका जलन के शुरुआती संकेतों के साथ प्रस्तुत होते हैं — जैसे कि निचले अंगों में जलन, स्थानीय सुन्नता, मांसपेशियों में अकारण ऐंठन, या क्रॉनिक व्यायाम असहिष्णुता — तो उन्हें बताया जाता है कि ये अलग-अलग तंत्रिका संबंधी खराबी हैं जिनके लिए आजीवन दर्द निवारक दवाओं या न्यूरो-शामक दवाओं की आवश्यकता होती है। मुख्यधारा के न्यूरोलॉजिकल कार्यक्रमों ने दावा किया कि पेरिफेरल तंत्रिकाएं एक शारीरिक निर्वात (Vacuum) में मौजूद थीं, जो सामान्य चयापचय और केशिका गतिकी से पूरी तरह से अलग थीं। जनता को इस गहरे शारीरिक वास्तविकता से पूरी तरह अंधा छोड़ दिया गया था कि एक तंत्रिका केवल उतनी ही स्वस्थ होती है जितनी कि उसे खिलाने वाली सूक्ष्म वाहिकाएं, और यह कि निरंतर ग्लूकोज संतृप्ति सक्रिय रूप से पेरिफेरल तंत्रिका मैट्रिक्स को ऑक्सीजन की आपूर्ति करने वाली सूक्ष्म केशिकाओं को जलाकर उनका दम घोंट देती है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 वैज्ञानिक सच्चाई</span>
+      <p>वास्तविक वैज्ञानिक सच्चाई यह स्थापित करती है कि पेरिफेरल तंत्रिका क्षय और कंकाल की मांसपेशियों का इंसुलिन प्रतिरोध एक संयुक्त, उच्च-वेग माइक्रो-वास्कुलर और एंजाइमैटिक संकट का प्रतिनिधित्व करते हैं, जिसे नैदानिक रूप से उन्नत ग्लाइकेशन एंड-प्रोडक्ट (AGE)-प्रेरित एंडोन्यूरियल इस्कीमिया और पॉलीओल मार्ग हाइपर-एक्टिवेशन (Advanced Glycation End-Product-Induced Endoneurial Ischemia and Polyol Pathway Hyper-Activation) के रूप में मान्यता प्राप्त है। जब पेरिफेरल ऊतक ग्लूकोज को अस्वीकार करते हैं, तो निरंतर केशिका ग्लूकोज भीड़ अतिरिक्त ग्लूकोज को वैकल्पिक पॉलीओल मार्ग (Polyol Pathway) में जाने के लिए मजबूर करती है।</p>
+      <p>यह चयापचय बाईपास ग्लूकोज को सॉर्बिटॉल (Sorbitol) में बदलने के लिए एल्डोज रिडक्टेस एंजाइम का उपयोग करता है। चूंकि सॉर्बिटॉल एक बड़ा, अत्यधिक हाइड्रोफिलिक क्रिस्टलीय चीनी है जो आसानी से कोशिका झिल्ली को पार नहीं कर सकता है, यह एंडोथेलियल कोशिकाओं और सोमैटिक श्वान कोशिकाओं (Schwann Cells) के भीतर स्थायी रूप से फंस जाता है। यह संरचनात्मक फंसाव एक बड़े इंट्रासेल्युलर आसमाटिक दबाव (Osmotic Pressure) की लहर पैदा करता है, जिससे तंत्रिका को खिलाने वाली नाजुक सूक्ष्म वाहिकाएं सूज जाती हैं, केशिका बेड का लुमेन शारीरिक रूप से ढह जाता है (माइक्रोवास्कुलर रेयरफैक्शन), और पेरिफेरल तंत्रिका मैट्रिक्स का तत्काल, स्थानीयकृत इस्केमिक भुखमरी का कारण बनता है।</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ कार्यविधि</span>
+      <p>औद्योगिक पर्यावरणीय इनपुट जिसके माध्यम से पेरिफेरल ऊतक के क्षय को चलाते हैं, और जिसके माध्यम से लक्षित कार्यात्मक प्रोटोकॉल न्यूरोमस्कुलर अखंडता को बहाल करते हैं, वे अत्यधिक विशिष्ट कोशिकीय स्विचों के माध्यम से काम करते हैं:</p>
+      <ul><li><strong>सॉर्बिटॉल घुसपैठ और ऑस्मोटिक एंडोथेलियल संपीड़न मार्ग:</strong> अकोशिकीय परिष्कृत कार्बोहाइड्रेट के क्रॉनिक उच्च-वेग स्पाइक्स कोशिकीय ग्लाइकोलाइसिस को ओवरलोड करते हैं, जिससे अतिरिक्त ग्लूकोज एल्डोज रिडक्टेस इंजन के माध्यम से बाहर निकलता है। यह इंट्रासेल्युलर सॉर्बिटॉल के तत्काल संचय को चलाता है, जो एंडोथेलियल दीवारों में बड़े पैमाने पर द्रव पेलोड खींचता है, स्थानीय सूक्ष्म केशिकाओं को संपीड़ित करता है, कुल केशिका घनत्व को कम करता है, और डाउनस्ट्रीम पेरिफेरल एक्सॉन को बनाए रखने के लिए आवश्यक महत्वपूर्ण रक्त प्रवाह को काट देता है।</li><li><strong>मायो-इनोसिटॉल की कमी और Na+/K+-ATPase पंप विफलता:</strong> पेरिफेरल तंत्रिका कोशिकाओं के भीतर सॉर्बिटॉल का आक्रामक संचय एक प्रतिस्पर्धी निषेध ब्लॉक (Competitive Inhibition Block) को प्रेरित करता है जो मायो-इनोसिटॉल के स्थानीय ऊतक सांद्रता को पूरी तरह से समाप्त कर देता है। मायो-इनोसिटॉल सह-कारकों से वंचित, एक्सॉन झिल्ली पर विशेष सोडियम-पोटेशियम एटीपेस (Na+/K+-ATPase) पंप अपनी विद्युत गति खो देता है, तंत्रिका चालन वेग को पंगु बना देता है, एक्सॉन को उसके आराम के विभव (Resting Potential) से वंचित कर देता है, और क्रॉनिक पेरिफेरल जलन और सुन्नता को ट्रिगर करता है।</li><li><strong>प्रोटीन काइनेज सी (PKC) अति-सक्रियण और माइलिन म्यान संक्षारण:</strong> स्थानीय ग्लूकोज विषाक्तता और इस्कीमिया का संयुक्त दबाव तंत्रिका मैट्रिक्स के भीतर प्रोटीन काइनेज सी (PKC-beta) सिग्नलिंग कैस्केड को सक्रिय करता है। PKC का हाइपर-सक्रियण तुरंत एंडोथेलिन-1 और स्थानीय प्रो-इन्फ्लेमेटरी साइटोकिन्स की एक विस्फोटक रिहाई को ट्रिगर करता है, जिससे सुरक्षात्मक माइलिन म्यान (Myelin Sheath) का सीधा संरचनात्मक क्षरण होता है और नाजुक सोमैटोसेंसरी तंत्रिका तंतुओं का एक अपरिवर्तनीय विमुद्रीकरण (Demyelination) होता है।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• बायोमार्कर कवच</span>
+      <p>पेरिफेरल माइक्रोवास्कुलर क्षय और तंत्रिका ऊतक क्षरण के प्रणालीगत ड्राइवरों को सटीक रूप से मैप और मॉनिटर करने के लिए, अकेले देर के चरण के व्यवहार संवेदी परीक्षणों पर भरोसा करना बंद करें। इस उन्नत कार्यात्मक बायोमार्कर मैट्रिक्स का उपयोग करके एक वस्तुनिष्ठ बेसलाइन स्थापित करें:</p>
+      <ul><li><strong>फास्टिंग इंसुलिन (Fasting Insulin):</strong> वास्तविक केशिका और पोर्टल शिरा भीड़ का मूल्यांकन करने वाला पूर्ण प्राथमिक मीट्रिक। स्तर को कड़ाई से 5 μIU/mL से नीचे बनाए रखा जाना चाहिए; कोई भी वृद्धि पुष्टि करती है कि सक्रिय हाइपर-इंसुलिनिमिया निरंतर एंडोथेलियल सूजन को चला रहा है।</li><li><strong>HbA1c:</strong> पिछले 90 दिनों में औसत प्रणालीगत ग्लूकोज विषाक्तता भीड़ को प्रतिबिंबित करने वाला एक स्थिर रीडआउट। कुल पेरिफेरल माइक्रो-वास्कुलर सुरक्षा के लिए, इस मार्कर को कड़ाई से 5.3% सीमा के भीतर बनाए रखें।</li><li><strong>प्रणालीगत होमोसिस्टीन:</strong> कोशिकीय मिथाइलेशन क्षमता और माइक्रो-वास्कुलर ऊतक अखंडता का मूल्यांकन करने वाला एक महत्वपूर्ण रीडआउट। स्तर 9 μmol/L से नीचे रखा जाना चाहिए; बढ़ा हुआ होमोसिस्टीन माइक्रो-केशिका एंडोन्यूरियल संरचनाओं को नुकसान पहुंचाता है, जिससे स्थानीयकृत तंत्रिका भुखमरी बदतर हो जाती है।</li><li><strong>हाई-सेंसिटिविटी सी-रिएक्टिव प्रोटीन (hs-CRP):</strong> वैश्विक संवहनी सूजन को मापने वाला एक महत्वपूर्ण रक्त मार्कर। पेरिफेरल माइलिन मैट्रिक्स के साथ प्रो-इन्फ्लेमेटरी PKC कैस्केड के सक्रियण को रोकने के लिए स्तर कड़ाई से 0.5 mg/L से नीचे बनाए रखा जाना चाहिए।</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">• पूर्वज प्रोटोकॉल (The Ancestral Protocol)</span>
+      <p>``` [पेरिफेरल न्यूरोमस्कुलर रिकवरी प्रोटोकॉल] | +--------------------------------------+--------------------------------------+ |                                      |                                      | [पॉलीओल मार्ग निषेध]                 [एक्सोनल चालन रीबूट]                 [माइलिन म्यान सुरक्षा] |                                      |                                      | उच्च-शुद्धता बेनफोटियामाइन               शुद्ध अल्फा-लिपोइक एसिड (ALA)          मिथाइलेटेड बी-विटामिन स्टैक (वसा में घुलनशील विटामिन B1)            (600mg चिकित्सीय खुराक)                एसीटिल-L-कार्निटाइन (ALCAR) के साथ |                                      |                                      | रोके: सॉर्बिटॉल संचय और                 बहाल करें: Na+/K+-ATPase पंप          बेअसर करें: PKC-बीटा क्षति; माइक्रोवास्कुलर रेयरफैक्शन संपीड़न        गति; एंडोन्यूरियल ROS को साफ करें      तंतुओं को फिर से माइलिनेट करें ```</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ व्यावहारिक कदम</span>
+      <ol class="actions-list"><li><strong>उच्च-शुद्धता बेनफोटियामाइन स्प्लिंटिंग के माध्यम से पॉलीओल मार्ग को निष्क्रिय करें:</strong> 300 मिलीग्राम से 600 मिलीग्राम बेनफोटियामाइन (Benfotiamine), जो विटामिन B1 का एक अत्यधिक उन्नत, वसा में घुलनशील रूप है, का दैनिक सेवन करके एल्डोज रिडक्टेस और सॉर्बिटॉल संचय को तुरंत बंद करने के लिए मजबूर करें। मानक पानी में घुलनशील थियामिन के विपरीत, बेनफोटियामाइन आसानी से एंडोथेलियल और तंत्रिका कोशिकाओं की लिपिड झिल्ली में प्रवेश करता है, हानिकारक पॉलीओल मार्ग से अतिरिक्त ग्लूकोज चयापचयों को सुरक्षित रूप से बाहर निकालने के लिए ट्रांसकेटोलेज एंजाइम को सक्रिय करता है, तुरंत इंट्रासेल्युलर सॉर्बिटॉल संचय को समाप्त करता है और माइक्रोवास्कुलर केशिका घनत्व को सुरक्षित रखता है।</li><li><strong>चिकित्सीय अल्फा-लिपोइक एसिड के माध्यम से एक्सोनल चालन वेग को रीबूट करें:</strong> सुबह के पूर्वज भोजन से 30 मिनट पहले खाली पेट ठीक 600 मिलीग्राम उच्च-शुद्धता वाले अल्फा-लिपोइक एसिड (ALA) का दैनिक सेवन करके अपने पेरिफेरल तंत्रिका मैट्रिक्स की विद्युत अखंडता को बहाल करें। ALA एक असाधारण, सार्वभौमिक एंटीऑक्सीडेंट के रूप में कार्य करता है जो आसानी से एंडोन्यूरियल ऊतक में प्रवेश करता है, स्थानीय लिपिड पेरोक्साइड को पूरी तरह से बेअसर करता है, प्राचीन Na+/K+-ATPase पंप वेग को बहाल करता है, और निचले छोरों में क्रॉनिक जलन और सुन्न सनसनी को उलट देता है।</li><li><strong>एक ALCAR-मिथाइल मैट्रिक्स के माध्यम से सोमैटोसेंसरी तंत्रिका तंतुओं को फिर से माइलिनेट करें:</strong> दैनिक रूप से 1000 मिलीग्राम एसीटिल-L-कार्निटाइन (ALCAR) को 1000 mcg मिथाइलकोबालामिन (B12) और 800 mcg L-5-मिथाइलटेट्राहाइड्रोफोलेट (L-5-MTHF) युक्त उच्च-क्षमता वाले मिथाइलेटेड सह-कारक स्टैक के साथ जोड़कर संरचनात्मक रूप से क्षीण पेरिफेरल माइलिन मैट्रिक्स का पुनर्निर्माण करें। यह शक्तिशाली आणविक संयोजन न्यूरोट्रॉफिक कारकों को नाटकीय रूप से अप-रेगुलेट करता है, तंत्रिका विकास कारक (NGF) रिसेप्टर संवेदनशीलता को बढ़ाता है, और विमुद्रित (Demyelinated) पेरिफेरल तंत्रिका कोटिंग्स की शारीरिक रूप से मरम्मत और पैच करने के लिए आवश्यक संरचनात्मक सबस्ट्रेट्स प्रदान करता है।</li><li><strong>रेट्रोग्रेडेड क्रिस्टलीय स्टार्च के सख्त अंतर्ग्रहण को अनिवार्य करें:</strong> उन सभी गर्म, प्रसंस्कृत, अकोशिकीय औद्योगिक स्टार्च और उच्च-फ्रुक्टोज घटकों को पूरी तरह से समाप्त कर दें जो रक्तप्रवाह में अचानक ग्लूकोज के प्रवेश को ट्रिगर करते हैं। इन इनपुट को विशेष रूप से जैविक फलियों और रेट्रोग्रेडेड क्रिस्टलीय कार्बोहाइड्रेट के साथ बदलें जिन्हें 24 घंटे के लिए पकाया और ठंडा किया गया है (प्रकार-3 प्रतिरोधी स्टार्च, जैसा कि पाठ 75 में मैप किया गया है)। यह संरचनात्मक संशोधन इंट्रालुमिनल ग्लूकोज प्रवेश को नाटकीय रूप से धीमा कर देता है, प्रणालीगत इंसुलिन के उछाल को रोकता है और नाजुक पेरिफेरल केशिका बेड को उच्च-वेग सिग्नलिंग घर्षण से बचाता है।</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 वैज्ञानिक प्रमाण</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Peripheral microvascular rarefaction, endoneurial ischemia, and neuropathy matrix decay in glucotoxic and insulin-resistant states: Pathophysiology and functional axonal recovery</div>
+        <div class="evidence-meta">Vinik AI, Erbas T, Park TS, et al · <em>Diabetes Care / Neuromuscular Lineage Reference</em> · 2011 · PMID 21709291</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/21709291/" target="_blank" rel="noopener">PubMed पर खोलें →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>श्रीनिवास पटेल पुण्याला</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పాఠం 14 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">పాఠం 14 · Heal From The Root</div>
+    <h1 class="lesson-title">పాఠం 14: అణు గడియారం (The Molecular Clock) – ప్రతి కణంలో 24 గంటల ఆసిలేటర్ ఎలా కనుగొనబడింది</h1>
+    <p class="lesson-meta">Jeffrey C. Hall, Michael Rosbash, Michael W. Young · PMID 31768006</p>
+  </header>
+
+  <blockquote class="key-quote">మానవ జీవశాస్త్రంలోని రోజువారీ లయలు—ఉదయాన్నే చురుకుగా ఉండటం, రాత్రిపూట నిద్రపోవడం, తెలిసిన సమయాల్లో ఆకలి వేయడం—సూర్యరశ్మి లేదా సామాజిక దినచర్య వంటి బాహ్య సంకేతాలకు కేవలం నిష్క్రియ ప్రతిస్పందనలే అని చరిత్రలో ఎక్కువ భాగం భావించబడింది. అయితే, జెఫ్రీ సి. హాల్, మైఖేల్ రోష్‌బాష్ మరియు మైఖేల్ డబ్ల్యూ. యంగ్ చేసిన సంచలనాత్మక ఆవిష్కరణలు ఈ అవగాహనను పూర్తిగా మార్చివేశాయి. 2017లో ఫిజియాలజీ లేదా మెడిసిన్‌లో నోబెల్ బహుమతిని అందుకున్న వీరి దశాబ్దాల పరిశోధన మన అంతర్గత గడియారం వెనుక ఉన్న జన్యు యంత్రాంగాన్ని ఆవిష్కరించింది. స్వయం-నిర్వహణ కలిగిన, 24 గంటల మాలిక్యులర్ ఆసిలేటర్ మన జీవశాస్త్రంలో అంతర్భాగమని, ఇది మానవ శరీరంలోని దాదాపు ప్రతి కణం లోపల నిశ్శబ్దంగా పనిచేస్తుందని వారు నిరూపించారు.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ప్రజలకు ఏమి చెప్పారు?</span>
+      <p>తరతరాలుగా మన రోజువారీ నిద్ర-మేల్కొనే చక్రాలు మరియు జీవసంబంధమైన ప్రవర్తనలు కేవలం బయటి ప్రపంచానికి ప్రతిస్పందనగా ఏర్పడిన అలవాట్లు అని ప్రజలు నమ్మారు. ఒక నిర్దిష్ట సమయంలో అలసట లేదా ఆకలిని అనుభవిస్తే, అది సూర్యోదయం మరియు సూర్యాస్తమయం లేదా నిర్ణీత సామాజిక సమయాలకు శరీరం ప్రవర్తనాపరంగా అలవాటు పడిందని ప్రజలకు చెప్పారు. ఈ ప్రక్రియలను నడిపించే లోతైన, జన్యు-స్థాయి నిర్మాణపరమైన టైమింగ్ (Architectural Timing) గురించి ప్రజలకు ఏమీ తెలియదు.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 శాస్త్రీయ వాస్తవం</span>
+      <p>అక్టోబర్ 2017లో, జెఫ్రీ సి. హాల్, మైఖేల్ రోష్‌బాష్ మరియు మైఖేల్ డబ్ల్యూ. యంగ్ సంయుక్తంగా నోబెల్ బహుమతిని అందుకున్నారు. వీరి ప్రయాణం 1984లో ప్రారంభమైంది, అప్పుడు వారు ఫ్రూట్ ఫ్లైస్ (పండ్ల ఈగలు) లో <em>పీరియడ్</em> (period) జన్యువును విజయవంతంగా వేరు చేసి క్లోన్ చేశారు, ఇది రోజువారీ జీవసంబంధ సమయాన్ని నియంత్రిస్తుందని గుర్తించారు.</p>
+      <p>తదుపరి దశాబ్దాలలో, వారు కణం లోపల అందంగా సమన్వయం చేయబడిన నెగటివ్-ఫీడ్‌బ్యాక్ లూప్‌ను వెలికితీశారు. రాత్రి సమయంలో కణంలోని సైటోప్లాజం లోపల PER ప్రోటీన్ స్థిరంగా తయారవుతుందని, అది కణ కేంద్రకంలోకి (Nucleus) ప్రవేశించి, తన సొంత జన్యు ఉత్పత్తిని పూర్తిగా ఆపివేస్తుందని వారు కనుగొన్నారు. పగటిపూట, ఈ ప్రోటీన్ క్రమంగా క్షీణిస్తుంది. దాని స్థాయి ఒక నిర్దిష్ట పరిమితి కంటే పడిపోయినప్పుడు, అణు బ్రేక్ విడుదలవుతుంది మరియు చక్రం మళ్ళీ ప్రారంభమవుతుంది. ఒకే, స్వయం-నిర్వహణ లూప్‌ను పూర్తి చేయడానికి ఈ మొత్తం ప్రక్రియకు సుమారు 24 గంటలు పడుతుంది. ఈ ఇంటర్‌లాకింగ్ ప్రోటీన్ నెట్‌వర్క్ తర్వాత మానవులతో సహా అన్ని క్షీరదాలలో మ్యాప్ చేయబడింది, ఇది మానవ శరీరంలోని ప్రతి కణంలో 24 గంటల అణు గడియారం ఉంటుందని నిరూపించింది.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ దీని జీవ విధానం (The Mechanism)</span>
+      <p>ఈ జన్యుపరమైన గడియారం అత్యంత సమన్వయంతో కూడిన, స్వయంప్రతిపత్తి గల బయోకెమికల్ లూప్‌గా పనిచేస్తుంది:</p>
+      <ul><li><strong>స్వయంప్రతిపత్తి లయ (Autonomous Rhythm):</strong> గడియారం టిక్ అవ్వడానికి ఎటువంటి బాహ్య సంకేతం అవసరం లేదు. ప్రయోగశాల పరిస్థితుల్లో సంపూర్ణ చీకటిలో కూడా, ఈ సెల్యులార్ ఆసిలేటర్ రోజుల తరబడి ఖచ్చితంగా పనిచేస్తూనే ఉంటుంది.</li><li><strong>మాస్టర్ సింక్రొనైజర్:</strong> ఈ గడియారం వ్యక్తిగత కణాలకు అంతర్గతంగా ఉన్నప్పటికీ, బాహ్య సంకేతాలు (zeitgebers)—సూర్యరశ్మి, ఆహారం మరియు శారీరక కదలికలు—ఈ సెల్యులార్ గడియారాలను ఒకదానికొకటి మరియు బాహ్య ప్రపంచంతో సమన్వయం చేయడానికి యాంకర్లుగా పనిచేస్తాయి.</li><li><strong>రెటినా ప్రసారం:</strong> మెదడులోని మాస్టర్ గడియారం—సుప్రాకియాస్మాటిక్ న్యూక్లియస్ (SCN)—లో ఉండే ప్రత్యేక నాడీ కణాలు రెటినా నుండి నేరుగా కాంతి సంకేతాలను అందుకుంటాయి మరియు అన్ని ప్రధాన అవయవ కణజాలాలలోని గడియారాలను సర్దుబాటు చేయడానికి నిరంతరం టైమింగ్ సంకేతాలను ప్రసారం చేస్తాయి.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 మూల కారణం మరియు పరిణామాలు</span>
+      <p>ఆధునిక జీవితంలో మెటబాలిక్ క్షీణతకు అంతర్గత జీవసంబంధ అసమతుల్యత మూల కారణం.</p>
+      <ul><li><strong>హార్మోన్ల అసమతుల్యత:</strong> అంతర్గత గడియారాలు తప్పుగా సర్దుబాటు అయినప్పుడు (Misaligned), కార్టిసోల్, ఇన్సులిన్ మరియు మెలటోనిన్ స్రావాల నమూనాలు క్రమం తప్పుతాయి, దీనివల్ల రికవరీ దెబ్బతింటుంది.</li><li><strong>మెటబాలిక్ రెసిస్టెన్స్:</strong> తప్పుగా సర్దుబాటు అయిన గడియారాలు, శరీరం రిపేర్ లేదా విశ్రాంతి స్థితిలో ఉండాలని ప్రోగ్రామ్ చేయబడిన సమయంలో కూడా శక్తిని నిర్వహించాల్సి వచ్చేలా కణాలను ఒత్తిడికి గురిచేస్తాయి, దీనివల్ల ఇన్సులిన్ రెసిస్టెన్స్ ఏర్పడుతుంది.</li></ul>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ముగింపు సందేశం</span>
+      <p>2017 నాటి నోబెల్ బహుమతి జీవసంబంధ సమయపాలన అనేది కేవలం ఒక సరళమైన జీవనశైలి ప్రాధాన్యత కాదని; అది కఠినమైన, జన్యు-స్థాయి అణు వాస్తవమని అధికారికంగా ధృవీకరించింది. హార్మోన్ స్రావం మరియు మెటబాలిక్ సంసిద్ధత నుండి సెల్యులార్ రిపేర్ వరకు—దాదాపు ప్రతి శారీరక వ్యవస్థ గడియారం ద్వారా నియంత్రించబడుతుంది. ఆరోగ్యాన్ని ఆప్టిమైజ్ చేయడానికి, మన రోజువారీ కాంతి బహిర్గతం, నిద్ర విధానాలు మరియు భోజన సమయాలను మన సహజ పరిణామ క్రమంతో సరిదిద్దుకోవడం ద్వారా ఈ అంతర్గత నిర్మాణాన్ని గౌరవించడం అవసరం.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ఆచరణాత్మక చర్యలు</span>
+      <ol class="actions-list"><li><strong>ఉదయం కాంతిని పొందండి:</strong> మేల్కొన్న తర్వాత 20-30 నిమిషాల పాటు సహజమైన, బయటి పగటి కాంతికి మీ కళ్లను బహిర్గతం చేయండి. ఇది మీ మెదడు యొక్క మాస్టర్ మాలిక్యులర్ గడియారాన్ని రీసెట్ చేయడానికి మరియు స్థిరీకరించడానికి అత్యంత బలమైన సంకేతంగా పనిచేస్తుంది.</li><li><strong>మెలటోనిన్ విండోను రక్షించండి:</strong> రాత్రిపూట ప్రకాశవంతమైన కృత్రిమ కాంతి మరియు డిజిటల్ స్క్రీన్ల బహిర్గతాన్ని తగ్గించండి. బ్లూ-స్పెక్ట్రం కాంతి పగటి సంకేతాలను అనుకరిస్తుంది, ఇది సుప్రాకియాస్మాటిక్ న్యూక్లియస్‌ను అయోమయానికి గురిచేసి మీ అంతర్గత జీవసంబంధ రాత్రిని మారుస్తుంది.</li><li><strong>నిద్ర సమయాలను స్థిరంగా ఉంచండి:</strong> వారాంతాలతో సహా ప్రతిరోజూ దాదాపు ఒకే సమయానికి నిద్రపోవడం మరియు మేల్కొనడం చేయండి. వారాంతాల్లో నిద్ర సమయాల్లో భారీ మార్పులు "సోషల్ జెట్ లాగ్" అనే అంతర్గత అసమతుల్యతను సృష్టిస్తాయి.</li><li><strong>రాత్రిపూట భారీ భోజనాన్ని నివారించండి:</strong> మీ భోజన సమయాలను పగటిపూట మాత్రమే పరిమితం చేయండి. రాత్రిపూట భారీగా భోజనం చేయడం వల్ల కాలేయం, ప్యాంక్రియాస్ మరియు పేగులలోని మెటబాలిక్ గడియారాలకు పరస్పర విరుద్ధమైన సంకేతాలు అందుతాయి.</li><li><strong>దీర్ఘకాలిక సమస్యల కోసం నిపుణులను సంప్రదించండి:</strong> నిరంతర నిద్రలేమి, తీవ్రమైన స్లీప్ ఫేజ్ డిజార్డర్స్ లేదా షిఫ్ట్-వర్క్ వల్ల కలిగే గందరగోళం కోసం, వ్యక్తిగత క్లినికల్ ప్రోటోకాల్‌ల కోసం అర్హత కలిగిన వైద్యుడిని లేదా సర్టిఫైడ్ స్లీప్-మెడిసిన్ నిపుణుడిని సంప్రదించండి.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 శాస్త్రీయ ఆధారాలు</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Nobel Prize in Physiology or Medicine 2017: Discoveries of molecular mechanisms controlling the circadian rhythm</div>
+        <div class="evidence-meta">Jeffrey C. Hall, Michael Rosbash, Michael W. Young · PMID 31768006</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/31768006/" target="_blank" rel="noopener">PubMedలో చూడండి →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>శ్రీనివాస్ పటేల్ పుణ్యాల</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

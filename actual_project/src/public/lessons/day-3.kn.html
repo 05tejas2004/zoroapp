@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 3 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 3 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 3: ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ಮೇಲಿನ ಚರ್ಚೆ – 3,50,000 ರೋಗಿಗಳ ವಿಶ್ಲೇಷಣೆ ಏನು ಬಹಿರಂಗಪಡಿಸಿತು?</h1>
+    <p class="lesson-meta">Siri-Tarino PW, Sun Q, Hu FB, Krauss RM · <em>American Journal of Clinical Nutrition (AJCN)</em> · PMID 20071648</p>
+  </header>
+
+  <blockquote class="key-quote">ನಾಲ್ಕು ದಶಕಗಳ ಕಾಲ, sಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಸಂದೇಶಗಳು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬನ್ನು (Saturated Fat) ಹೃದಯ ಕಾಯಿಲೆಗೆ ಪ್ರಮುಖ ವಿಲನ್ ಎಂದು ಬಿಂಬಿಸಿದವು. 2010 ರ ಹೊತ್ತಿಗೆ, ಲಕ್ಷಾಂತರ ಜನರನ್ನು ಪರಿಶೀಲಿಸಿದ ದೊಡ್ಡ ಅಧ್ಯಯನಗಳು ಸಂಗ್ರಹವಾಗಿದ್ದವು. 3,47,747 ವಯಸ್ಕರನ್ನು 23 ವರ್ಷಗಳವರೆಗೆ ಫಾಲೋ-ಅಪ್ ಮಾಡಿದ 21 ಕಟ್ಟುನಿಟ್ಟಾದ ಕೋಹೋರ್ಟ್ ಅಧ್ಯಯನಗಳ (Cohort Studies) ಡೇಟಾವನ್ನು ಒಟ್ಟುಗೂಡಿಸಿ ಒಂದು ಐತಿಹಾಸಿಕ ಮೆಟಾ-ಅನಾಲಿಸಿಸ್ ಮಾಡಲಾಯಿತು. ಈ ವಿಶ್ಲೇಷಣೆಯು ಒಂದು ಸ್ಪಷ್ಟವಾದ ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳಿತು: ಆಹಾರದಲ್ಲಿರುವ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ನಿಜವಾಗಿಯೂ ಹೃದಯ ಕಾಯಿಲೆಯ ಅಪಾಯವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆಯೇ? ಇದರ ಮುಖ್ಯ ತೀರ್ಮಾನವು ಸಂಪೂರ್ಣವಾಗಿ ಸ್ಪಷ್ಟವಾಗಿತ್ತು—ಆಹಾರದಲ್ಲಿ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ಸೇವಿಸುವುದಕ್ಕೂ ಮತ್ತು ಕೋರೊನರಿ ಹಾರ್ಟ್ ಡಿಸೀಸ್, ಸ್ಟ್ರೋಕ್ ಅಥವಾ ಒಟ್ಟಾರೆ ಹೃದಯ ಕಾಯಿಲೆಯ (CVD) ಅಪಾಯಕ್ಕೂ ನಡುವೆ ಯಾವುದೇ ಮಹತ್ವದ ಸಂಬಂಧವಿರಲಿಲ್ಲ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಯಿತು?</span>
+      <p>ಸುಮಾರು ಅರ್ಧ ಶತಮಾನದವರೆಗೆ, ಮುಖ್ಯವಾಹಿನಿಯ ಪೌಷ್ಟಿಕಾಂಶದ ಪ್ರಮುಖ ಮಾರ್ಗದರ್ಶನ ಸರಳವಾಗಿತ್ತು: ನಿಮ್ಮ ಹೃದಯವನ್ನು ರಕ್ಷಿಸಲು ಆಹಾರದಿಂದ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಿ. ಭಾರತ ಮತ್ತು ಪ್ರಪಂಚದಾದ್ಯಂತದ ಕೋಟ್ಯಂತರ ಕುಟುಂಬಗಳು ಈ ನಂಬಿಕೆಯ ಆಧಾರದ ಮೇಲೆಯೇ ತಮ್ಮ ಅಡುಗೆಮನೆಯ ಅಭ್ಯಾಸಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಬದಲಾಯಿಸಿಕೊಂಡವು. ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪ, ಬೆಣ್ಣೆ, ಹಾಲು ಮತ್ತು ಮೊಟ್ಟೆಯ ಹಳದಿ ಲೋಳೆಯಂತಹ ಸಾಂಪ್ರದಾಯಿಕ ಆಹಾರಗಳನ್ನು ವ್ಯವಸ್ಥಿತವಾಗಿ ಗುರಿಪಡಿಸಿ ಅವುಗಳನ್ನು ಅಪಾಯಕಾರಿ ಎಂದು ಘೋಷಿಸಲಾಯಿತು. ಸೂಪರ್ ಮಾರ್ಕೆಟ್ ಶೆಲ್ಫ್‌ಗಳು ರಿಫೈನ್ಡ್ ಕೈಗಾರಿಕಾ ವನಸ್ಪತಿ ಎಣ್ಣೆಗಳಿಂದ ಮತ್ತು ಲೋ-ಫ್ಯಾಟ್ ಸಂಸ್ಕರಿಸಿದ ಆಹಾರಗಳಿಂದ ತುಂಬಿಹೋದವು, ಇವುಗಳಲ್ಲಿ ನೈಸರ್ಗಿಕ ಕೊಬ್ಬಿನ ಸ್ಥಾನವನ್ನು ತುಂಬಲು ಹೆಚ್ಚಿನ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಸೇರಿಸಲಾಗಿತ್ತು.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2010 ರಲ್ಲಿ, ಸಂಶೋಧಕರಾದ ಪ್ಯಾಟಿ ಡಬ್ಲ್ಯೂ. ಸಿರಿ-ತಾರಿನೋ, ಚೀ ಸುನ್, ಫ್ರಾಂಕ್ ಬಿ. ಹು ಮತ್ತು ರೊನಾಲ್ಡ್ ಎಮ್. ಕ್ರಾಸ್ ಪೌಷ್ಟಿಕಾಂಶ ಶಾಸ್ತ್ರದ ಪ್ರತಿಷ್ಠಿತ ಜರ್ನಲ್ <em>American Journal of Clinical Nutrition (AJCN)</em> ನಲ್ಲಿ ಒಂದು ಸಮಗ್ರ ಸಿಸ್ಟಮಾಟಿಕ್ ರಿವ್ಯೂ ಮತ್ತು ಮೆಟಾ-ಅನಾಲಿಸಿಸ್ ಅನ್ನು ಪ್ರಕಟಿಸಿದರು. ಅವರು 21 ಸ್ವತಂತ್ರ ಕೋಹೋರ್ಟ್ ಅಧ್ಯಯನಗಳ ಡೇಟಾವನ್ನು ವಿಶ್ಲೇಷಿಸಿದರು, ಇದರಲ್ಲಿ 3,47,747 ವಯಸ್ಕರ ಆರೋಗ್ಯವನ್ನು 5 ರಿಂದ 23 ವರ್ಷಗಳವರೆಗೆ ಸೂಕ್ಷ್ಮವಾಗಿ ಗಮನಿಸಲಾಗಿತ್ತು.</p>
+      <p>ಹೃದಯಾಘಾತ (Heart Attacks), ಸ್ಟ್ರೋಕ್ ಮತ್ತು ಹೃದಯ ಕಾಯಿಲೆಯಿಂದ ಬರುವ ಮರಣಗಳಂತಹ ಕ್ಲಿನಿಕಲ್ ಎಂಡ್‌ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿದಾಗ, ಹೆಚ್ಚಿನ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ಸೀಫಿಸುವ ಗುಂಪುಗಳಲ್ಲಿ, ಕಡಿಮೆ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ಸೇವಿಸುವ ಗುಂಪುಗಳಿಗಿಂತ ಯಾವುದೇ ಹೆಚ್ಚುವರಿ ಅಪಾಯವಿಲ್ಲ ಎಂದು ಸಂಶೋಧಕರು ಕರುಕೊಂಡರು. ನೈಸರ್ಗಿಕ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳ ವಿರುದ್ಧ ದಶಕಗಳ ಕಾಲ ನೀಡಲಾಗಿದ್ದ ಜಾಗತಿಕ ಎಚ್ಚರಿಕೆಗೆ ದೀರ್ಘಕಾಲದ ವೈಜ್ಞಾನಿಕ ಡೇಟಾದ ಯಾವುದೇ ಬೆಂಬಲವಿರಲಿಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಮೂಲ ಕಾರಣ ಮತ್ತು ಸೆಲ್ಯುಲಾರ್ ಪ್ರಕ್ರಿಯೆ (Cellular Mechanism)</span>
+      <p>ಕೊಬ್ಬು-ವಿರೋಧಿ ಮೂಲ ಪರಿಕಲ್ಪನೆಯು ಒಂದು ಸರಳ ತರ್ಕದ ಮೇಲೆ ಆಧಾರಿತವಾಗಿತ್ತು: ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ರಕ್ತದಲ್ಲಿ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಕೊಲೆಸ್ಟ್ರಾಲ್‌ನಿಂದ ಧಮನಿಗಳಲ್ಲಿ ತಡೆ (Plaque) ಉಂಟಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನಿಂದ ಹೃದಯ ಕಾಯಿಲೆ ಬರುತ್ತದೆ. ಆಧುನಿಕ ಲಿಪಿಡ್ ರಿಸರ್ಚ್ (Lipid Research) ಒಂದು ವಿಭಿನ್ನ ಮತ್ತು ಕಟ್ಟುನಿಟ್ಟಾದ ವೈಜ್ಞಾನಿಕ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಬಹಿರಂಗಪಡಿಸುತ್ತದೆ:</p>
+      <ul><li><strong>LDL ಪಾರ್ಟಿಕಲ್ಸ್ ವ್ಯತ್ಯಾಸ:</strong> ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳು ದೊಡ್ಡದಾದ, ತೇಲಾಡುವ (Large, Buoyant) LDL ಕಣಗಳನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ, ಇವು ಮೆಟಬಾಲಿಕ್ ಆಗಿ ಹಾನಿ ಮಾಡದ ಮತ್ತು ಧಮನಿಗಳನ್ನು ದೆಬ್ಬೆಗೊಳಿಸದ ಕಣಗಳಾಗಿವೆ.</li><li><strong>ಅಸಲಿ ಗುಣಗಾರರು:</strong> ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ಸಕ್ಕರೆಗಳು (Added Sugars) ಸಣ್ಣದಾದ, ದಟ್ಟವಾದ (Small, Dense) LDL ಕಣಗಳ ನಿರ್ಮಾಣವನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುತ್ತವೆ, ಇವು ಸುಲಭವಾಗಿ ಆಕ್ಸಿಡೀಕರಣಗೊಂಡು ಧಮನಿಗಳಲ್ಲಿ ಪ್ಲೇಕ್ ಏರ್ಪಡುವ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತವೆ.</li><li><strong>HDL ಬೆಂಬಲ:</strong> ನೈಸರ್ಗಿಕ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳು HDL ("ಒಳ್ಳೆಯ" ಕೊಲೆಸ್ಟ್ರಾಲ್) ಅನ್ನು ಸಹ ಹೆಚ್ಚಿಸುತ್ತವೆ, ಇದರಿಂದಾಗಿ ಒಟ್ಟಾರೆ ಲಿಪಿಡ್ ಪ್ರೊಫೈಲ್ ಸಮತೋಲನದಲ್ಲಿರುತ್ತದೆ.</li></ul>
+      <p>ಲೋ-ಫ್ಯಾಟ್ ಯುಗದಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬುಗಳ ಸ್ಥಾನವನ್ನು ಆಕ್ರಮಿಸಿದ ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ಮತ್ತು ಸಂಸ್ಕರಿಸಿದ ಸಕ್ಕರೆಗಳೇ ಮೆಟಬಾಲಿಕ್ ಲೋಪಗಳು, ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್, ಫ್ಯಾಟಿ ಲಿವರ್ ಮತ್ತು ಟೈಪ್ 2 ಮಧುಮೇಹಕ್ಕೆ ಅಸಲಿ ಕಾರಣಗಳೆಂದು ಡೇಟಾ ಸ್ಪಷ್ಟವಾಗಿ ನಿರ್ಧರಿಸುತ್ತದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">💚 ಸಮಾರೋಪ ಸಂದೇಶ</span>
+      <p>ಕೇವಲ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ಇರುವುದರಿಂದಲೇ ಒಂದು ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬಿನ ಮೂಲವು ಆರೋಗ್ಯಕ್ಕೆ ಅಸುರಕ್ಷಿತ ಎಂದು ಹೇಳಲು ಸಾಧ್ಯವಿಲ್ಲ. ತಲತಲಾಂತರದಿಂದ ಹಸುವಿನ ತುಪ್ಪ, ಗಾಣದ ಎಣ್ಣೆಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಆಹಾರಗಳನ್ನು (Whole Foods) ಉಪಯೋಗಿಸುತ್ತಿರುವ ಕುಟುಂಬಗಳಿಗೆ ಈ ವಿಜ್ಞಾನವು ಒಂದು ದೊಡ್ಡ ಸಾಕ್ಷಿಯಾಗಿದೆ. ಹೃದಯ ಕಾಯಿಲೆಯ ಅಪಾಯವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಅನ್ನು ನಿರ್ವಹಿಸುವುದು, ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು, ನಿದ್ರೆಯನ್ನು ಸುಧಾರಿಸುವುದು ಮತ್ತು ದೀರ್ಘಕಾಲದ ಉರಿಯೂತವನ್ನು (Chronic Inflammation) ನಿರ್ವಹಿಸುವುದು ಅತ್ಯಂತ ಪರಿಣಾಮಕಾರಿ ಮಾರ್ಗಗಳೇ ಹೊರತು ನೈಸರ್ಗಿಕ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬನ್ನು ಒಂದೊಂದು ಗ್ರಾಂ ಕಡಿಮೆ ಮಾಡುವುದಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬುಗಳನ್ನು ಮರುಪರಿಶೀಲಿಸಿ:</strong> ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪ, ತೆಂಗಿನ ಎಣ್ಣೆ, ಸಾಸಿವೆ ಎಣ್ಣೆ ಅಥವಾ ಬೆಣ್ಣೆಯಂತಹ ನೈಸರ್ಗಿಕ ಕೊಬ್ಬುಗಳು ಕೇವಲ ತಮ್ಮ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ಪ್ರೊಫೈಲ್‌ನಿಂದಾಗಿ ಸ್ವಭಾವತಃ ಅಪಾಯಕಾರಿಯಲ್ಲ ಎಂಬುದನ್ನು ಅರಿಯಿರಿ.</li><li><strong>ನೈಜ ಆರೋಗ್ಯದ ಮೇಲೆ ಗಮನಹರಿಸಿ:</strong> ಹಳೆಯ ಕಾಲದ, ಒಂಟಿ ಟೋಟಲ್ ಕೊಲೆಸ್ಟ್ರಾಲ್ ರೀಡಿಂಗ್‌ಗಳಿಗಿಂತ ನಿಮ್ಮ ಒಟ್ಟಾರೆ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಮತ್ತು ಮೆಟಬಾಲಿಕ್ ಆರೋಗ್ಯದ ಮಾನದಂಡಗಳನ್ನು (ಇನ್ಸುಲಿನ್ ಸೆನ್ಸಿಟಿವಿಟಿ ಮತ್ತು ಟ್ರೈಗ್ಲಿಸರೈಡ್ಸ್ ನಂತಹವು) ನೋಡಿ.</li><li><strong>ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ಕಡೆಗೆ ಗಮನಹರಿಸಿ:</strong> ನಿಮ್ಮ ಆಹಾರದಲ್ಲಿ ಸಂಸ್ಕರಿಸಿದ ಸಕ್ಕರೆಗಳು, ಸಿಹಿ ಪಾನೀಯಗಳು ಮತ್ತು ರಿಫೈನ್ಡ್ ಧಾನ್ಯಗಳನ್ನು ಸಾಧ್ಯವಾದಷ್ಟು ಕಡಿಮೆ ಮಾಡುವುದರ ಮೇಲೆ ಗಮನಹರಿಸಿ, ಇವು ನೇರವಾಗಿ ಪ್ಲೇಕ್ ಮತ್ತು ಇನ್ಸುಲಿನ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಅನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ.</li><li><strong>ನಿಮ್ಮ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ:</strong> ನಿಮ್ಮ ಆಹಾರದ ಅಭ್ಯಾಸಗಳಲ್ಲಿ ಯಾವುದೇ ದೊಡ್ಡ ಬದಲಾವಣೆಗಳನ್ನು ಮಾಡುವ ಮುನ್ನ ಯಾವಾಗಲೂ ನಿಮ್ಮ ಬ್ಲಡ್ ಪ್ರೊಫೈಲ್, ಕುಟುಂಬದ ಇತಿಹಾಸ ಮತ್ತು ವೈಯಕ್ತಿಕ ಕ್ಲಿನಿಕಲ್ ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಒಬ್ಬ ಅರ್ಹ ವೈದ್ಯರೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ, ವಿಶೇಷವಾಗಿ ನಿಮಗೆ ಮೊದಲೇ ಯಾವುದೇ ಲಿಪಿಡ್ ಅಥವಾ ಮೆಟಬಾಲಿಕ್ ಸಮಸ್ಯೆ ಇದ್ದರೆ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Meta-analysis of prospective cohort studies evaluating the association of saturated fat with cardiovascular disease</div>
+        <div class="evidence-meta">Siri-Tarino PW, Sun Q, Hu FB, Krauss RM · <em>American Journal of Clinical Nutrition (AJCN)</em> · 2010 · PMID 20071648</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/20071648/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

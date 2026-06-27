@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಠ 4 · Heal From The Root</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { overflow-x: hidden; }
+  body { font-family:'DM Sans','Noto Sans Devanagari','Noto Sans Telugu','Noto Sans Kannada',Helvetica,Arial,sans-serif; background:#F7F3EC; color:#3A3A3A; line-height:1.7; padding:20px 14px; -webkit-font-smoothing:antialiased; }
+  .container { max-width:760px; margin:0 auto; background:#FFFFFF; border-radius:22px; box-shadow:0 6px 28px rgba(45,90,61,.10); overflow:hidden; }
+  .header { padding:28px 30px 18px; border-bottom:1px solid #EDE7D9; background:linear-gradient(180deg,#FBF7EE 0%,#FFFFFF 100%); }
+  .day-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9B9588; margin-bottom:10px; }
+  .day-tag::before { content:'📖  '; }
+  h1.lesson-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; letter-spacing:-.02em; line-height:1.22; margin-bottom:10px; color:#1A2A1F; }
+  .lesson-meta { font-size:13px; font-style:italic; color:#7A7A7A; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:18px 30px 6px; }
+  .stat { background:linear-gradient(135deg,#FDF3DC,#F0C96B); border:1px solid #E2B450; border-radius:14px; padding:14px 10px; text-align:center; }
+  .stat-value { font-size:22px; font-weight:800; color:#7A4F0B; line-height:1.1; margin-bottom:4px; }
+  .stat-label { font-size:11px; color:#6B4F1A; line-height:1.35; font-weight:500; }
+  .key-quote { font-style:italic; font-size:15.5px; color:#3A3A3A; border-left:4px solid #2D5A3D; background:#EAF2EC; margin:14px 30px 18px; padding:16px 20px; border-radius:0 14px 14px 0; }
+  .key-quote strong { color:#1A2A1F; font-style:normal; }
+  main.body { padding:8px 30px 28px; }
+  section.lesson-section { margin-bottom:24px; }
+  .section-badge { display:inline-block; padding:5px 13px; border-radius:999px; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:12px; background:#EAF2EC; color:#2D5A3D; border:1px solid #C7DFCB; }
+  section.lesson-section h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; color:#1A2A1F; margin-bottom:8px; letter-spacing:-.01em; display:none; }
+  section.lesson-section p { font-size:15.5px; line-height:1.78; color:#4A4A4A; margin-bottom:12px; }
+  section.lesson-section p strong { color:#1A2A1F; }
+  section.lesson-section ul { list-style:none; padding:0; margin:0 0 12px 0; }
+  section.lesson-section ul li { position:relative; padding-left:22px; font-size:15.5px; line-height:1.7; color:#4A4A4A; margin-bottom:10px; }
+  section.lesson-section ul li::before { content:'▸'; position:absolute; left:0; top:0; color:#2D5A3D; font-weight:800; }
+  section.lesson-section ul li strong { color:#1A2A1F; }
+  ol.actions-list { list-style:none; padding:0; margin:0; }
+  ol.actions-list li { display:flex; gap:14px; padding:14px 16px; background:#FDF7E8; border:1px solid #EDE0BC; border-radius:14px; margin-bottom:12px; font-size:15px; line-height:1.65; color:#3A3A3A; }
+  ol.actions-list li::before { counter-increment:actno; content:counter(actno); flex-shrink:0; width:30px; height:30px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:800; }
+  ol.actions-list { counter-reset:actno; }
+  ol.actions-list li strong { color:#1A2A1F; }
+  .evidence-card { background:#F2F8F3; border:1.5px solid #C7DFCB; border-radius:14px; padding:18px 20px; margin-top:8px; }
+  .evidence-title { font-size:14.5px; font-weight:700; color:#1A2A1F; margin-bottom:6px; line-height:1.45; }
+  .evidence-meta { font-size:12.5px; color:#6E6E6E; margin-bottom:14px; }
+  .evidence-link { display:inline-block; padding:10px 18px; background:#2D5A3D; color:#FFFFFF; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; }
+  .evidence-link:hover { background:#1F4029; }
+  .footer { padding:20px 30px 24px; border-top:1px solid #EDE7D9; text-align:center; background:#FBF7EE; }
+  .footer-attr { font-size:12px; font-style:italic; color:#7A7A7A; line-height:1.6; word-wrap:break-word; overflow-wrap:break-word; white-space:normal; max-width:100%; padding:0 8px; }
+  .footer-attr strong { color:#1A2A1F; font-style:normal; }
+  @media (max-width:600px) {
+    body { padding:14px 10px; }
+    .header { padding:22px 20px 14px; }
+    h1.lesson-title { font-size:22px; }
+    .stats { grid-template-columns:1fr; padding:14px 20px 4px; }
+    .key-quote { margin:12px 20px 14px; padding:14px 16px; font-size:14.5px; }
+    main.body { padding:6px 20px 22px; }
+    .footer { padding:18px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="day-tag">ಪಾಠ 4 · Heal From The Root</div>
+    <h1 class="lesson-title">ಪಾಠ 4: ಫ್ಯಾಟಿ ಆಸಿಡ್ ವಿಶ್ಲೇಷಣೆ – ಹೃದಯ ಕಾಯಿಲೆಗೆ ಯಾವ ಕೊಬ್ಬು ನಿಜವಾಗಿಯೂ ಮುಖ್ಯ?</h1>
+    <p class="lesson-meta">Chowdhury R, Warnakula S, Kunutsor S, et al · <em>Annals of Internal Medicine</em> · PMID 24723079</p>
+  </header>
+
+  <blockquote class="key-quote">ಪ್ರಸ್ತುತ ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು ಪಾಲಿಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳ ಹೆಚ್ಚಿನ ಬಳಕೆಯನ್ನು ಮತ್ತು ಒಟ್ಟು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳ ಕಡಿಮೆ ಬಳಕೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಬೆಂಬಲಿಸುವುದಿಲ್ಲ. ಒಟ್ಟುಗೂಡಿಸಲಾದ ಕೋಹೋರ್ಟ್ ಡೇಟಾದಲ್ಲಿ ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬು ಮತ್ತು ಕೋರೊನರಿ ಅಪಾಯದ ನಡುವೆ ಯಾವುದೇ ಮಹತ್ವದ ಸಂಬಂಧ ಕಂಡುಬಂದಿಲ್ಲ. ಹೃದಯ ಕಾಯಿಲೆಗೆ ಪ್ರಮುಖ ಕಾರಣವೆಂದು ನಿರಂತರವಾಗಿ ಎದ್ದುಕಾಣುವ ಕೊಬ್ಬಿನ ಪ್ರಕಾರವೆಂದರೆ ಕೈಗಾರಿಕಾ ಮಟ್ಟದಲ್ಲಿ ಉತ್ಪಾದಿಸಲಾಗುವ ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳು (Trans fats) ಮಾತ್ರ.</blockquote>
+
+  <main class="body">
+    <section class="lesson-section">
+      <span class="section-badge">📰 ಸಾರ್ವಜನಿಕರಿಗೆ ಏನು ಹೇಳಲಾಯಿತು?</span>
+      <p>1977 ರ ಹಳೆಯ ಆಹಾರದ ಸಲಹೆಯು ಸಾರ್ವಜನಿಕರಿಗೆ ಎಲ್ಲಾ ರೀತಿಯ ಕೊಬ್ಬುಗಳ ಬಗ್ಗೆ ಭಯಪಡುವಂತೆ ಸ್ಪಷ್ಟವಾಗಿ ನಿರ್ದೇಶಿಸಿತ್ತು. ದಶಕಗಳ ಕಾಲ, ಮುಖ್ಯವಾಹಿನಿಯ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್ ಮಾರ್ಗಸೂಚಿಗಳು ಪಾಲಿಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಫ್ಯಾಟಿ ಆಸಿಡ್‌ಗಳ ಹೆಚ್ಚಿನ ಬಳಕೆಯನ್ನು ಆಕ್ರಮಣಕಾರಿಯಾಗಿ ಪ್ರೋತ್ಸಾಹಿಸಿದವು, ಅದೇ ಸಮಯದಲ್ಲಿ ಒಟ್ಟು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ಬಳಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುವುದನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸಿದವು. ದೊಡ್ಡ ಪ್ರಮಾಣದ ಕೋಹೋರ್ಟ್ ಡೇಟಾ ಸಂಗ್ರಹವಾದ ನಂತರವೂ, ಪೌಷ್ಟಿಕಾಂಶ ವಿಜ್ಞಾನದಲ್ಲಿ ಒಂದು ಮೂಲಭೂತ ಪ್ರಶ್ನೆ ಮುಕ್ತವಾಗಿ ಉಳಿದಿತ್ತು: ಆಹಾರದಲ್ಲಿನ ವಿವಿಧ ರೀತಿಯ ಕೊಬ್ಬುಗಳಲ್ಲಿ—ಸ್ಯಾಚುರೇಟೆಡ್, ಮೋನೋಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್, ಪಾಲಿಅನ್‌ಸ್ಯಾಚುರೇಟೆಡ್ ಮತ್ತು ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳಲ್ಲಿ—ಯಾವ ನಿರ್ದಿಷ್ಟ ಕೊಬ್ಬುಗಳು ನಿಜವಾಗಿಯೂ ಕೋರೊನರಿ ಹಾರ್ಟ್ ಡಿಸೀಸ್ ಅಪಾಯವನ್ನು ನಿರ್ಧರಿಸುತ್ತವೆ?</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🔬 ವೈಜ್ಞಾನಿಕ ಸತ್ಯ</span>
+      <p>2014 ರಲ್ಲಿ, ಕೇಂಬ್ರಿಡ್ಜ್ ವಿಶ್ವವಿದ್ಯಾಲಯದ (University of Cambridge) ನೇತೃತ್ವದ ಬಹು-ಸಂಸ್ಥೆಗಳ ಸಂಶೋಧನಾ ತಂಡವು ವೈದ್ಯಕೀಯ ಇತಿಹಾಸದಲ್ಲೇ ಅತ್ಯಂತ ದೊಡ್ಡ ಜಂಟಿ ವಿಶ್ಲೇಷಣೆಗಳಲ್ಲಿ ಒಂದರ ಮೂಲಕ ಈ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸಿತು. ಪ್ರತಿಷ್ಠಿತ ಜರ್ನಲ್ <em>Annals of Internal Medicine</em> ನಲ್ಲಿ ಪ್ರಕಟವಾದ ಈ ಸಿಸ್ಟಮಾಟಿಕ್ ರಿವ್ಯೂ ಮತ್ತು ಮೆಟಾ-ಅನಾಲಿಸಿಸ್‌ನಲ್ಲಿ 6,0,000 ಕ್ಕೂ ಹೆಚ್ಚು ವಯಸ್ಕರನ್ನು ಒಳಗೊಳ್ಳಲಾಗಿತ್ತು.</p>
+      <p>ಸಂಶೋಧಕರು ಮೂರು ವಿಭಿನ್ನ ಡೇಟಾ ವಿಭಾಗಗಳನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ಒಟ್ಟುಗೂಡಿಸಿದರು: ಆಹಾರದಲ್ಲಿನ ಕೊಬ್ಬಿನ ಸೇವನೆ ಮತ್ತು ನಂತರದ ಹೃದಯ ಸಂಬಂಧಿ ಘಟನೆಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು ಗಮನಿಸಿದ 32 ಪ್ರೊಸ್ಪೆಕ್ಟಿವ್ ಅಬ್ಸರ್ವೇಶನಲ್ ಕೋಹೋರ್ಟ್‌ಗಳು (Prospective Observational Cohorts), ಫ್ಯಾಟಿ ಆಸಿಡ್ ಸಪ್ಲಿಮೆಂಟೇಶನ್‌ನ (ಒಮೆಗಾ-3, ಒಮೆಗಾ-6 ಇತ್ಯಾದಿ) 27 ರ‍್ಯಾಂಡಮೈಸ್ಡ್ ಕಂಟ್ರೋಲ್ಡ್ ಟ್ರಯಲ್ಸ್‌ಗಳು ಮತ್ತು ರಕ್ತ ಹಾಗೂ ಅಂಗಾಂಶಗಳಲ್ಲಿ (Tissues) ನೇರವಾಗಿ ಆಬ್ಜೆಕ್ಟಿವ್ ಫ್ಯಾಟಿ-ಆಸಿಡ್ ಬಯೋಮಾರ್ಕರ್‌ಗಳನ್ನು ಅಳೆದ 17 ಕ್ಲಿನಿಕಲ್ ಅಧ್ಯಯನಗಳು. ಒಟ್ಟುಗೂಡಿಸಲಾದ ಕೋಹೋರ್ಟ್ ಡೇಟಾ ಒಂದು ನೇರವಾದ ಸತ್ಯವನ್ನು ಬಹಿರಂಗಪಡಿಸಿತು: ಒಟ್ಟು ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬಿನ ಸೇವನೆಗೂ ಮತ್ತು ಕೋರೊನರಿ ಹಾರ್ಟ್ ಡಿಸೀಸ್ ಅಪಾಯಕ್ಕೂ ನಡುವೆ ಯಾವುದೇ ಮಹತ್ವದ ಸಂಬಂಧವಿರಲಿಲ್ಲ. ಇದಕ್ಕೆ ವಿರುದ್ಧವಾಗಿ, ಹೃದಯ ಕಾಯಿಲೆಯ ಮರಣ ಪ್ರಮಾಣವನ್ನು ಹೆಚ್ಚಿಸುವ ಪ್ರಮುಖ ಕಾರಣವೆಂದು ನಿರಂತರವಾಗಿ ಎದ್ದುಕಾಣುವ ಕೊಬ್ಬಿನ ಪ್ರಕಾರವೆಂದರೆ ಕೈಗಾರಿಕಾ ಮಟ್ಟದಲ್ಲಿ ಉತ್ಪಾದಿಸಲಾಗುವ ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳು (Trans Fats) ಮಾತ್ರ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">⚙️ ಇದರ ಜೈವಿಕ ಪ್ರಕ್ರಿಯೆ (The Mechanism)</span>
+      <p>ನೈಸರ್ಗಿಕ ಆಹಾರದ ಕೊಬ್ಬುಗಳಿಗೆ ಭಿನ್ನವಾಗಿ, ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬು ಪ್ರಕೃತಿಯಲ್ಲಿ ಸಿಗುವ ಸಂಪೂರ್ಣ ಆಹಾರ ಪದಾರ್ಥವಲ್ಲ (Whole Food); ಇದು 20 ನೇ ಶತಮಾನದ ಆರಂಭದಲ್ಲಿ ಅಗ್ಗದ ಸಸ್ಯಜನ್ಯ ಎಣ್ಣೆಗಳನ್ನು ಗಟ್ಟಿಗೊಳಿಸಲು ಮತ್ತು ಪ್ಯಾಕ್ ಮಾಡಿದ ಆಹಾರ ಪದಾರ್ಥಗಳ ಶೆಲ್ಫ್ ಲೈಫ್ (ನಿಲ್ವ ಕಾಲ) ಹೆಚ್ಚಿಸಲು ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾದ ಒಂದು ಕೈಗಾರಿಕಾ ಹೈಡ್ರೋಜನೀಕರಣ (Hydrogenation) ಪ್ರಕ್ರಿಯೆಯ ಸಿಂಥೆಟಿಕ್ ಉತ್ಪನ್ನವಾಗಿದೆ. ಈ ಅಣುಗಳು (Molecules) ಸಾಂಪ್ರದಾಯಿಕ ಅಡುಗೆಯಲ್ಲಿ ಕಂಡುಬರುವ ಯಾವುದೇ ಪದಾರ್ಥದೊಂದಿಗೆ ರಚನಾತ್ಮಕವಾಗಿ ಸಂಪೂರ್ಣವಾಗಿ ಭಿನ್ನವಾಗಿರುತ್ತವೆ. ಮಾನವನ ದೇಹದಲ್ಲಿ, ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳು ವ್ಯವಸ್ಥಿತವಾಗಿ ಕೋಶ ಪೊರೆಗಳಲ್ಲಿ (Cell Membranes) ಸೇರಿಕೊಳ್ಳುತ್ತವೆ, ಅಲ್ಲಿ ಅವು ಸಾಮಾನ್ಯ ಕೋಶ ಪೊರೆಗಳ ಕಾರ್ಯಗಳನ್ನು ತೀವ್ರವಾಗಿ ಅಡ್ಡಿಪಡಿಸುತ್ತವೆ.</p>
+      <p>ವಿಶೇಷವಾಗಿ, ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳು ಸಣ್ಣ ದಟ್ಟವಾದ (Small, Dense) LDL ಕೊಲೆಸ್ಟ್ರಾಲ್ ಕಣಗಳನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ (ಇವು ಧಮನಿಗಳಲ್ಲಿ ಪ್ಲೇಕ್ ಉಂಟಾಗಲು ಕಾರಣವಾಗುವ ನಿರ್ದಿಷ್ಟ ಉಪವರ್ಗವಾಗಿದೆ), ರಕ್ಷಣೆ ನೀಡುವ HDL ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ, ಸಿಸ್ಟಮಿಕ್ ಇನ್‌ಫ್ಲಮೇಷನ್ (ದೇಹದಲ್ಲಿನ ಉರಿಯೂತ) ಮಾರ್ಕರ್‌ಗಳನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ ಮತ್ತು ರಕ್ತನಾಳಗಳ ಎಂಡೋಥೆಲಿಯಲ್ ಪದರದ ಕಾರ್ಯನಿರ್ವಹಣೆಯನ್ನು ತೀವ್ರವಾಗಿ ಬಾಧಿಸುತ್ತವೆ. ಇದಕ್ಕೆ ವಿರುದ್ಧವಾಗಿ, ಸ್ಯಾಚುರೇಟೆಡ್ ಕೊಬ್ಬುಗಳು ದೇಹದಾದ್ಯಂತ ಕೋಶ ಪೊರೆಗಳ ಪ್ರಮುಖ ಘಟಕಗಳಾಗಿದ್ದು, ದೇಹದಿಂದಲೇ ನೈಸರ್ಗಿಕವಾಗಿ ಉತ್ಪಾದಿಸಲ್ಪಡುತ್ತವೆ ಮತ್ತು ಇವು ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳಿಗಿಂತ ಸಂಪೂರ್ಣವಾಗಿ ಭಿನ್ನವಾಗಿ ವರ್ತಿಸುತ್ತವೆ. ಈ ಸ್ಪಷ್ಟ ಪುರಾವೆಯ ನಂತರ, ಆಹಾರ ತಯಾರಿಕೆಯಿಂದ ಕೈಗಾರಿಕಾ ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳನ್ನು ಮಿತಿಗೊಳಿಸಲು ಅಥವಾ ಸಂಪೂರ್ಣವಾಗಿ ತೆಗೆದುಹಾಕಲು ಹಲವು ದೇಶಗಳು (ಡೆನ್ಮಾರ್ಕ್, ಯುಎಸ್ ಎಫ್‌ಡಿಎ ಮತ್ತು ಭಾರತದ FSSAI ಸೇರಿದಂತೆ) ಕಟ್ಟುನಿಟ್ಟಿನ ನಿಯಮಗಳನ್ನು ಜಾರಿಗೆ ತಂದವು—ಇದು ಎವಿಡೆನ್ಸ್-ಬೇಸ್ಡ್ (ಪುರಾವೆ ಆಧಾರಿತ) ಆಧುನಿಕ ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ನೀತಿಗೆ ಒಂದು ಸ್ವರ್ಣ-ಪ್ರಮಾಣದ ಉದಾಹರಣೆಯಾಗಿದೆ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">🌱 ಮೂಲ ಕಾರಣ ಮತ್ತು ಸತ್ಯ</span>
+      <p>ನೈಸರ್ಗಿಕ ಕೊಬ್ಬುಗಳ ಬಗ್ಗೆ ಸಾರ್ವಜನಿಕರಲ್ಲಿ ದೀರ್ಘಕಾಲದಿಂದ ಇದ್ದ ಭಯವು ಮೆಟಬಾಲಿಕ್ ಕಾಯಿಲೆಗಳ ಅಸಲಿ ಮೂಲ ಕಾರಣದಿಂದ ಗಮನವನ್ನು ಬೇರೆಡೆಗೆ ಸೆಳೆಯಿತು: ಅದೇ ವಿಪರೀತ ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು. ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ಅತಿಯಾದ ಬಳಕೆಯೇ—ನೈಸರ್ಗಿಕ ಆಹಾರದ ಕೊಬ್ಬು ಅಲ್ಲ—ನಿಶ್ಯಬ್ದವಾಗಿ ಸಿಸ್ಟಮಿಕ್ ಇನ್‌ಫ್ಲಮೇಷನ್ ಅನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಕೊಲೆಸ್ಟ್ರಾಲ್ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಹಾಳು ಮಾಡುತ್ತದೆ ಮತ್ತು ಪ್ರಪಂಚದಾದ್ಯಂತ ಬೊಜ್ಜಿನ ಸಾಂಕ್ರಾಮಿಕ ರೋಗವನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುತ್ತದೆ. ದೇಹಕ್ಕೆ ಪ್ರಾಥಮಿಕವಾಗಿ ಬೇಕಾಗಿರುವುದು ನಿಜವಾದ ಆಹಾರ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಸ್ಥಿರವಾದ ಕೊಬ್ಬುಗಳಿಂದ ಸಿಗುವ ಆಳವಾದ ಪೌಷ್ಟಿಕಾಂಶ ಮತ್ತು ರಚನಾತ್ಮಕ ಶಕ್ತಿಯೇ ಹೊರತು, ರಿಫೈನ್ಡ್ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ಮತ್ತು ಅದರ ದೈನಂದಿನ ಗ್ಲೂಕೋಸ್ ಪ್ರವಾಹವಲ್ಲ.</p>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">✅ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳು</span>
+      <ol class="actions-list"><li><strong>ಕೈಗಾರಿಕಾ ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲಿಸಿ:</strong> ಆಹಾರದ ಲೇಬಲ್‌ಗಳನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ಪರಿಶೀಲಿಸಿ ಮತ್ತು "ಭಾಗಶಃ ಹೈಡ್ರೋಜನೀಕರಿಸಿದ ಎಣ್ಣೆಗಳು" (Partially Hydrogenated Oils) ಎಂದು ಪಟ್ಟಿ ಮಾಡಲಾದ ಪದಾರ್ಥಗಳಿಗೆ ದೂರವಿರುವುದರ ಮೂಲಕ ಕೈಗಾರಿಕಾ ಟ್ರಾನ್ಸ್ ಕೊಬ್ಬುಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನಿಲ್ಲಿಸಿ. ಭಾರತದಲ್ಲಿ "ವನಸ್ಪತಿ" ಅಥವಾ "ವನಸ್ಪತಿ ತುಪ್ಪ", ಹಾರ್ಡ್ ಮಾರ್ಗರಿನ್, ಕಮರ್ಷಿಯಲ್ ಬೇಕರಿ ಉತ್ಪನ್ನಗಳು, ಡೀಪ್-ಫ್ರೈಡ್ ಫಾಸ್ಟ್ ಫುಡ್ಸ್ ಮತ್ತು ವಿಪರೀತವಾಗಿ ಸಂಸ್ಕರಿಸಿದ ಪ್ಯಾಕ್ ಮಾಡಿದ ಸ್ನ್ಯಾಕ್ಸ್‌ನಿಂದ ಸಂಪೂರ್ಣವಾಗಿ ದೂರವಿರಿ.</li><li><strong>ಗಾಣದ ಸಾಂಪ್ರದಾಯಿಕ ಕೊಬ್ಬುಗಳಿಗೇ ಆದ್ಯತೆ ನೀಡಿ:</strong> ನಿಮ್ಮ ಪ್ರಾದೇಶಿಕ ಅಡುಗೆ ಸಂಪ್ರದಾಯದ ಆಧಾರದ ಮೇಲೆ ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪ, ನೈಸರ್ಗಿಕ ಬೆಣ್ಣೆ ಮತ್ತು ಕೋಲ್ಡ್-ಪ್ರೆಸ್ಡ್ (ಗಾಣದ) ತೆಂಗಿನ ಎಣ್ಣೆ, ಸಾಸಿವೆ ಎಣ್ಣೆ ಅಥವಾ ಎಳ್ಳೆಣ್ಣೆಯಂತಹ ಸಾಂಪ್ರದಾಯಿಕ, ರಿಫೈನ್ ಮಾಡದ ಕೊಬ್ಬುಗಳನ್ನು ನಿಮ್ಮ ದೈನಂದಿನ ಆಯ್ಕೆಯನ್ನಾಗಿ ಮಾಡಿ.</li><li><strong>ಕೈಗಾರಿಕಾ ಸೀಡ್ ರಿಫೈನಿಂಗ್‌ಗೆ ದೂರವಿರಿ:</strong> ಇಲ್ಲಿ ಪ್ರಮುಖ ಪದ "ಕೋಲ್ಡ್-ಪ್ರೆಸ್ಡ್" (ಗಾಣದ ನೂನೆ); ಎಣ್ಣೆಕಾಳುಗಳಿಂದ ವಿಪರೀತವಾಗಿ ಸಂಸ್ಕರಿಸಿದ, ವಾಸನೆ ರಹಿತಗೊಳಿಸಿದ (Deodorized), ಬ್ಲೀಚ್ ಮಾಡಿದ ಮತ್ತು ಪದೇ ಪದೇ ಅಧಿಕ ಶಾಖದಿಂದ ಶುದ್ಧೀಕರಿಸಿದ ಕೈಗಾರಿಕಾ ಆವೃತ್ತಿಯ ಎಣ್ಣೆಗಳು ಹೃದಯದ ಆರೋಗ್ಯಕ್ಕೆ ಅಪಾಯಕಾರಿಯಾಗ ಹೊರತು, ಸಾಂಪ್ರದಾಯಿಕ ಇಡೀ ಕೊಬ್ಬುಗಳಲ್ಲ.</li><li><strong>ಹೋಲ್-ಫುಡ್ ಫ್ಯಾಟ್ಸ್ ಸೇರಿಸಿ:</strong> ನಿಮ್ಮ ಪೌಷ್ಟಿಕಾಂಶದಲ್ಲಿ ನೈಸರ್ಗಿಕ ಕೊಬ್ಬುಗಳು ಸಮೃದ್ಧವಾಗಿರುವ ಇಡೀ-ಆಹಾರ ಮೂಲಗಳನ್ನು—ಅಂದರೆ ಮೊಟ್ಟೆಗಳು, ಹಸಿ ನಟ್ಸ್, ಬೀಜಗಳು, ಫ್ಯಾಟಿ ಫಿಶ್, ಆವಕಾಡೊ ಮತ್ತು ನೈಸರ್ಗಿಕ ಡೈರಿ ಉತ್ಪನ್ನಗಳನ್ನು ಬಳಸುವುದನ್ನು ಮುಯಂದುವರಿಸಿ.</li><li><strong>ಕ್ಲಿನಿಕಲ್ ಮೇಲ್ವಿಚಾರಣೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ:</strong> ವೈಯಕ್ತಿಕ ಕಾರ್ಡಿಯೋವಾಸ್ಕುಲರ್, ಲಿಪಿಡ್ ಅಥವಾ ಮೆಟಬಾಲಿಕ್ ಸಮಸ್ಯೆಗಳಿಗಾಗಿ, ನಿಮ್ಮ ರಕ್ತದ ಬಯೋಮಾರ್ಕರ್‌ಗಳು, ಕೌಟುಂಬಿಕ ಇತಿಹಾಸ ಮತ್ತು ವೈಯಕ್ತಿಕ ಕ್ಲಿನಿಕಲ್ ಬೇಸ್‌ಲೈನ್ ಅನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡಲು ಯಾವಾಗಲೂ ಒಬ್ಬ ಅರ್ಹ ವೈದ್ಯರೊಂದಿಗೆ ಒಟ್ಟಿಗೆ ಕೆಲಸ ಮಾಡಿ.</li></ol>
+    </section>
+    <section class="lesson-section">
+      <span class="section-badge">📖 ವೈಜ್ಞಾನಿಕ ಪುರಾವೆಗಳು</span>
+      <div class="evidence-card">
+        <div class="evidence-title">Association of Dietary, Circulating, and Supplement Fatty Acids With Coronary Risk: A Systematic Review and Meta-analysis</div>
+        <div class="evidence-meta">Chowdhury R, Warnakula S, Kunutsor S, et al · <em>Annals of Internal Medicine</em> · 2014 · PMID 24723079</div>
+        <a class="evidence-link" href="https://pubmed.ncbi.nlm.nih.gov/24723079/" target="_blank" rel="noopener">PubMedನಲ್ಲಿ ತೆರೆಯಿರಿ →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attr"><strong>ಶ್ರೀನಿವಾಸ್ ಪಟೇಲ್ ಪುಣ್ಯಾಲ</strong><br><em>Evidence-Based Nutrition Scientist · AROGYA RATNA</em><br><em>Author, "Heal From The Root" · Founder, Zoro NutriDiet</em><br><em>Clinical Nutrition Expert · Lifestyle Coach · Cancer Nutrition</em></p>
+  </footer>
+
+</div>
+</body>
+</html>

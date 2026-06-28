@@ -7,6 +7,7 @@ import { Pricing } from './pages/Pricing';
 import { PaymentSuccess } from './pages/PaymentSuccess';
 import { PaymentFailed } from './pages/PaymentFailed';
 import { AdminDashboard } from './pages/AdminDashboard';
+import { AppointmentBooking } from './pages/AppointmentBooking';
 
 export const AuthGate: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { token, user, isSubscribed, loading } = useAuth();
@@ -14,13 +15,18 @@ export const AuthGate: React.FC<{ children: React.ReactNode }> = ({ children }) 
 
   if (loading && token) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white font-mono">
-        Validating cryptographic parameters...
+      <div className="min-h-screen flex items-center justify-center font-mono" style={{ background: '#0a0a0a', color: '#C9963A' }}>
+        <div className="flex items-center gap-3">
+          <svg className="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24">
+            <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+            <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z" />
+          </svg>
+          Authenticating...
+        </div>
       </div>
     );
   }
 
-  // Handle Explicit Gateway Public Route Structures
   if (path === '/login') return <Login />;
   if (path === '/register') return <Register />;
   if (path === '/forgot-password') return <ForgotPassword />;
@@ -28,16 +34,16 @@ export const AuthGate: React.FC<{ children: React.ReactNode }> = ({ children }) 
   if (path === '/payment-success') return token ? <PaymentSuccess /> : <Login />;
   if (path === '/payment-failed') return token ? <PaymentFailed /> : <Login />;
   if (path === '/admin') return (token && user?.role === 'Admin') ? <AdminDashboard /> : <Login />;
+  if (path === '/appointments') return token ? <AppointmentBooking /> : <Login />;
 
-  // Absolute Access Validation Route Enforcement
   if (!token) {
     window.history.replaceState({}, '', '/login');
     return <Login />;
   }
 
   if (user?.role === 'Admin') {
-     window.history.replaceState({}, '', '/admin');
-     return <AdminDashboard />;
+    window.history.replaceState({}, '', '/admin');
+    return <AdminDashboard />;
   }
 
   if (!isSubscribed) {
@@ -45,6 +51,5 @@ export const AuthGate: React.FC<{ children: React.ReactNode }> = ({ children }) 
     return <Pricing />;
   }
 
-  // Fallthrough safely preserves rendering context maps execution inside untouched existing app
   return <>{children}</>;
 };

@@ -1,43 +1,168 @@
 import React, { useState } from 'react';
 
+const GOLD = '#C9963A';
+const GREEN = '#3a7c52';
+
 export const Register: React.FC = () => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [msg, setMsg] = useState('');
+  const [isError, setIsError] = useState(false);
+  const [loading, setLoading] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setLoading(true);
+    setMsg('');
     try {
-      const res = await fetch('http://localhost:5000/api/auth/register', {
+      const res = await fetch('/api/auth/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name, email, password }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.message);
-      setMsg('Registration successful! Redirecting...');
-      setTimeout(() => window.location.href = '/login', 2000);
+      setIsError(false);
+      setMsg('Account created! Redirecting to login...');
+      setTimeout(() => (window.location.href = '/login'), 2000);
     } catch (err: any) {
+      setIsError(true);
       setMsg(err.message);
+    } finally {
+      setLoading(false);
     }
   };
 
+  const inputStyle: React.CSSProperties = {
+    width: '100%',
+    padding: '12px 12px 12px 40px',
+    borderRadius: 8,
+    border: '1px solid rgba(201,150,58,0.25)',
+    background: 'rgba(255,255,255,0.05)',
+    color: '#fff',
+    fontSize: 14,
+    outline: 'none',
+    boxSizing: 'border-box',
+    transition: 'border-color 0.2s',
+  };
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gray-900 px-4">
-      <div className="w-full max-w-md space-y-8 rounded-xl bg-gray-800 p-8 shadow-lg">
-        <h2 className="text-center text-3xl font-extrabold text-white">Create Platform Account</h2>
-        {msg && <div className="rounded bg-indigo-500/20 p-3 text-sm text-indigo-300">{msg}</div>}
-        <form className="mt-8 space-y-6" onSubmit={handleSubmit}>
-          <input type="text" placeholder="Full Name" required className="w-full rounded bg-gray-700 p-3 text-white focus:outline-none" onChange={e => setName(e.target.value)} />
-          <input type="email" placeholder="Email Address" required className="w-full rounded bg-gray-700 p-3 text-white focus:outline-none" onChange={e => setEmail(e.target.value)} />
-          <input type="password" placeholder="Password" required className="w-full rounded bg-gray-700 p-3 text-white focus:outline-none" onChange={e => setPassword(e.target.value)} />
-          <button type="submit" className="w-full rounded bg-emerald-600 py-3 font-semibold text-white hover:bg-emerald-700">Register</button>
-        </form>
-        <div className="text-center text-sm text-gray-400">
-          <a href="/login" className="hover:text-white">Already have an account? Log In</a>
+    <div style={{
+      minHeight: '100vh',
+      background: '#0a0a0a',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      padding: '24px 16px',
+      position: 'relative',
+      overflow: 'hidden',
+    }}>
+      <div style={{ position: 'absolute', top: 0, left: '50%', transform: 'translateX(-50%)', width: 600, height: 600, borderRadius: '50%', background: 'radial-gradient(circle, rgba(201,150,58,0.1) 0%, transparent 70%)', pointerEvents: 'none' }} />
+      <div style={{ position: 'absolute', bottom: 0, right: '25%', width: 400, height: 400, borderRadius: '50%', background: 'radial-gradient(circle, rgba(45,90,61,0.12) 0%, transparent 70%)', pointerEvents: 'none' }} />
+
+      <div style={{ width: '100%', maxWidth: 420, position: 'relative', zIndex: 1 }}>
+        <div style={{
+          borderRadius: 20,
+          padding: 36,
+          background: 'linear-gradient(145deg, #161616, #111111)',
+          border: '1px solid rgba(201,150,58,0.3)',
+          boxShadow: '0 25px 60px rgba(0,0,0,0.6)',
+        }}>
+
+          {/* Logo */}
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', marginBottom: 24 }}>
+            <div style={{ width: 90, height: 90, borderRadius: '50%', overflow: 'hidden', marginBottom: 12, border: '2px solid rgba(201,150,58,0.55)', background: '#000', flexShrink: 0, boxShadow: '0 4px 20px rgba(201,150,58,0.2)' }}>
+              <img src="/logo.png" alt="Zoro NutriDiet" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+            </div>
+            <h1 style={{ margin: 0, fontSize: 22, fontWeight: 900 }}>
+              <span style={{ color: GOLD }}>ZORO</span>
+              <span style={{ color: GREEN }}> NutriDiet</span>
+            </h1>
+            <p style={{ color: 'rgba(255,255,255,0.35)', fontSize: 12, fontStyle: 'italic', marginTop: 4 }}>— Fuel Your Best Self —</p>
+          </div>
+
+          {/* Divider */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 20 }}>
+            <div style={{ flex: 1, height: 1, background: 'linear-gradient(to right, transparent, rgba(201,150,58,0.35))' }} />
+            <span style={{ color: 'rgba(201,150,58,0.55)', fontSize: 11, fontWeight: 600, letterSpacing: '0.15em', textTransform: 'uppercase' }}>Create Account</span>
+            <div style={{ flex: 1, height: 1, background: 'linear-gradient(to left, transparent, rgba(201,150,58,0.35))' }} />
+          </div>
+
+          {/* Message */}
+          {msg && (
+            <div style={{ marginBottom: 14, padding: '10px 14px', borderRadius: 8, background: isError ? 'rgba(239,68,68,0.1)' : 'rgba(58,124,82,0.1)', border: `1px solid ${isError ? 'rgba(239,68,68,0.3)' : 'rgba(58,124,82,0.3)'}`, color: isError ? '#fca5a5' : '#86efac', fontSize: 13 }}>
+              {isError ? '⚠️' : '✅'} {msg}
+            </div>
+          )}
+
+          <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+            {/* Name */}
+            <div style={{ position: 'relative' }}>
+              <span style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)', color: 'rgba(201,150,58,0.55)', fontSize: 14 }}>👤</span>
+              <input type="text" placeholder="Full Name" required autoComplete="name" value={name} onChange={e => setName(e.target.value)}
+                style={inputStyle}
+                onFocus={e => e.currentTarget.style.borderColor = 'rgba(201,150,58,0.7)'}
+                onBlur={e => e.currentTarget.style.borderColor = 'rgba(201,150,58,0.25)'}
+              />
+            </div>
+
+            {/* Email */}
+            <div style={{ position: 'relative' }}>
+              <span style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)', color: 'rgba(201,150,58,0.55)', fontSize: 14 }}>✉</span>
+              <input type="email" placeholder="Email Address" required autoComplete="email" value={email} onChange={e => setEmail(e.target.value)}
+                style={inputStyle}
+                onFocus={e => e.currentTarget.style.borderColor = 'rgba(201,150,58,0.7)'}
+                onBlur={e => e.currentTarget.style.borderColor = 'rgba(201,150,58,0.25)'}
+              />
+            </div>
+
+            {/* Password */}
+            <div style={{ position: 'relative' }}>
+              <span style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)', color: 'rgba(201,150,58,0.55)', fontSize: 14 }}>🔒</span>
+              <input type={showPassword ? 'text' : 'password'} placeholder="Password" required autoComplete="new-password" value={password} onChange={e => setPassword(e.target.value)}
+                style={{ ...inputStyle, paddingRight: 42 }}
+                onFocus={e => e.currentTarget.style.borderColor = 'rgba(201,150,58,0.7)'}
+                onBlur={e => e.currentTarget.style.borderColor = 'rgba(201,150,58,0.25)'}
+              />
+              <button type="button" onClick={() => setShowPassword(!showPassword)} style={{ position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)', background: 'none', border: 'none', color: 'rgba(201,150,58,0.45)', cursor: 'pointer', fontSize: 14, padding: 0 }}>
+                {showPassword ? '🙈' : '👁'}
+              </button>
+            </div>
+
+            <button
+              type="submit"
+              disabled={loading}
+              style={{
+                width: '100%', padding: '13px', borderRadius: 8, border: 'none',
+                background: loading ? 'rgba(58,124,82,0.5)' : `linear-gradient(135deg, ${GREEN}, #4a9a66, ${GREEN})`,
+                color: '#fff', fontWeight: 800, fontSize: 13, letterSpacing: '0.12em',
+                textTransform: 'uppercase', cursor: loading ? 'not-allowed' : 'pointer',
+                boxShadow: loading ? 'none' : '0 4px 20px rgba(45,90,61,0.4)',
+                display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
+              }}
+            >
+              {loading ? (
+                <><span style={{ display: 'inline-block', width: 14, height: 14, border: '2px solid rgba(255,255,255,0.3)', borderTopColor: '#fff', borderRadius: '50%', animation: 'spin 0.8s linear infinite' }} />Creating Account...</>
+              ) : 'Create Account'}
+            </button>
+          </form>
+
+          <p style={{ marginTop: 20, textAlign: 'center', fontSize: 13, color: 'rgba(255,255,255,0.35)' }}>
+            Already have an account?{' '}
+            <a href="/login" style={{ color: GOLD, fontWeight: 700, textDecoration: 'none' }}
+              onMouseEnter={e => (e.currentTarget.style.color = '#e8b84b')}
+              onMouseLeave={e => (e.currentTarget.style.color = GOLD)}>
+              Sign In
+            </a>
+          </p>
         </div>
+        <p style={{ textAlign: 'center', marginTop: 14, fontSize: 11, color: 'rgba(255,255,255,0.18)' }}>
+          🔒 Secure &amp; Private · Your health data stays with you
+        </p>
       </div>
+      <style>{`@keyframes spin { to { transform: rotate(360deg); } }`}</style>
     </div>
   );
 };

@@ -47,7 +47,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       return;
     }
     try {
-      const res = await fetch('http://localhost:5000/api/auth/status', {
+      const res = await fetch('/api/auth/status', {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       if (res.ok) {

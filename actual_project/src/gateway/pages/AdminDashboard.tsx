@@ -32,19 +32,26 @@ interface Metrics {
 type Tab = 'overview' | 'users' | 'appointments' | 'logs';
 
 const GOLD = '#C9963A';
+const GREEN = '#3a7c52';
+const DARK_BG = '#0d0d0d';
+const CARD_BG = '#141414';
+const SIDEBAR_BG = '#0f0f0f';
+const BORDER = 'rgba(201,150,58,0.12)';
+
+const Badge: React.FC<{ label: string; color: string; bg: string }> = ({ label, color, bg }) => (
+  <span style={{ background: bg, color, padding: '2px 8px', borderRadius: 4, fontSize: 11, fontWeight: 700, textTransform: 'capitalize' as const }}>{label}</span>
+);
 
 const StatusBadge: React.FC<{ status: string }> = ({ status }) => {
-  const styles: Record<string, { bg: string; color: string }> = {
-    pending: { bg: 'rgba(234,179,8,0.15)', color: '#fde047' },
-    confirmed: { bg: 'rgba(58,124,82,0.15)', color: '#86efac' },
-    cancelled: { bg: 'rgba(239,68,68,0.15)', color: '#fca5a5' },
+  const map: Record<string, [string, string]> = {
+    pending: ['rgba(234,179,8,0.15)', '#fde047'],
+    confirmed: ['rgba(58,124,82,0.15)', '#86efac'],
+    cancelled: ['rgba(239,68,68,0.15)', '#fca5a5'],
+    active: ['rgba(58,124,82,0.15)', '#86efac'],
+    inactive: ['rgba(239,68,68,0.15)', '#fca5a5'],
   };
-  const s = styles[status] ?? { bg: 'rgba(255,255,255,0.1)', color: '#fff' };
-  return (
-    <span className="px-2 py-0.5 rounded text-xs font-bold capitalize" style={{ background: s.bg, color: s.color }}>
-      {status}
-    </span>
-  );
+  const [bg, color] = map[status] ?? ['rgba(255,255,255,0.08)', '#aaa'];
+  return <Badge label={status} bg={bg} color={color} />;
 };
 
 export const AdminDashboard: React.FC = () => {
@@ -54,9 +61,10 @@ export const AdminDashboard: React.FC = () => {
   const [activeTab, setActiveTab] = useState<Tab>('overview');
   const [loadingMetrics, setLoadingMetrics] = useState(true);
   const [loadingAppt, setLoadingAppt] = useState(true);
-  const [actionMsg, setActionMsg] = useState('');
+  const [toast, setToast] = useState('');
+  const [search, setSearch] = useState('');
 
-  const showMsg = (msg: string) => { setActionMsg(msg); setTimeout(() => setActionMsg(''), 3000); };
+  const showToast = (msg: string) => { setToast(msg); setTimeout(() => setToast(''), 3500); };
 
   const fetchMetrics = async () => {
     setLoadingMetrics(true);
@@ -82,14 +90,14 @@ export const AdminDashboard: React.FC = () => {
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ is_active: !current }),
     });
-    showMsg(`User ${current ? 'deactivated' : 'activated'} successfully`);
+    showToast(`User ${current ? 'deactivated' : 'activated'}`);
     fetchMetrics();
   };
 
   const deleteUser = async (id: number) => {
-    if (!confirm('Are you sure you want to delete this user?')) return;
+    if (!confirm('Delete this user permanently?')) return;
     await fetch(`/api/admin/users/${id}`, { method: 'DELETE', headers: { Authorization: `Bearer ${token}` } });
-    showMsg('User deleted successfully');
+    showToast('User deleted');
     fetchMetrics();
   };
 
@@ -99,244 +107,326 @@ export const AdminDashboard: React.FC = () => {
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ status }),
     });
-    showMsg(`Appointment marked as ${status}`);
+    showToast(`Appointment ${status}`);
     fetchAppointments();
   };
 
+  const filteredUsers = (metrics?.users ?? []).filter(u =>
+    u.name.toLowerCase().includes(search.toLowerCase()) ||
+    u.email.toLowerCase().includes(search.toLowerCase())
+  );
+
+  const navItems: { id: Tab; label: string; icon: React.ReactNode }[] = [
+    { id: 'overview', label: 'Overview', icon: <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 5a1 1 0 011-1h4a1 1 0 011 1v5a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm10 0a1 1 0 011-1h4a1 1 0 011 1v2a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zm0 8a1 1 0 011-1h4a1 1 0 011 1v7a1 1 0 01-1 1h-4a1 1 0 01-1-1v-7zM4 13a1 1 0 011-1h4a1 1 0 011 1v7a1 1 0 01-1 1H5a1 1 0 01-1-1v-7z" /></svg> },
+    { id: 'users', label: 'Users', icon: <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" /></svg> },
+    { id: 'appointments', label: 'Appointments', icon: <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg> },
+    { id: 'logs', label: 'Login Logs', icon: <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg> },
+  ];
+
   const statCards = [
-    { label: 'Total Users', value: metrics?.users.length ?? 0, icon: '👥', color: GOLD },
-    { label: 'Active Subscriptions', value: metrics?.activeSubscriptionsCount ?? 0, icon: '✅', color: '#3a7c52' },
-    { label: 'Total Revenue', value: `₹${Number(metrics?.revenue ?? 0).toFixed(2)}`, icon: '💰', color: '#e8b84b' },
-    { label: 'Appointments', value: appointments.length, icon: '📅', color: '#6366f1' },
+    { label: 'Total Users', value: metrics?.users.length ?? 0, sub: 'registered accounts', icon: '👥', color: GOLD, border: 'rgba(201,150,58,0.25)' },
+    { label: 'Active Subscriptions', value: metrics?.activeSubscriptionsCount ?? 0, sub: 'premium members', icon: '✅', color: '#86efac', border: 'rgba(58,124,82,0.25)' },
+    { label: 'Total Revenue', value: `₹${Number(metrics?.revenue ?? 0).toLocaleString('en-IN')}`, sub: 'lifetime earnings', icon: '💰', color: '#fde047', border: 'rgba(234,179,8,0.25)' },
+    { label: 'Appointments', value: appointments.length, sub: `${appointments.filter(a => a.status === 'pending').length} pending`, icon: '📅', color: '#a5b4fc', border: 'rgba(99,102,241,0.25)' },
   ];
 
-  const tabs: { id: Tab; label: string; icon: string }[] = [
-    { id: 'overview', label: 'Overview', icon: '📊' },
-    { id: 'users', label: 'Users', icon: '👥' },
-    { id: 'appointments', label: 'Appointments', icon: '📅' },
-    { id: 'logs', label: 'Login Logs', icon: '🔐' },
-  ];
-
-  const thStyle: React.CSSProperties = { color: 'rgba(255,255,255,0.35)' };
-  const tdStyle: React.CSSProperties = { borderBottom: '1px solid rgba(255,255,255,0.04)' };
+  const th = (label: string) => (
+    <th key={label} style={{ padding: '12px 20px', textAlign: 'left' as const, fontSize: 11, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase' as const, color: 'rgba(255,255,255,0.3)', whiteSpace: 'nowrap' as const, borderBottom: `1px solid ${BORDER}` }}>{label}</th>
+  );
+  const td: React.CSSProperties = { padding: '14px 20px', borderBottom: '1px solid rgba(255,255,255,0.04)', verticalAlign: 'middle' };
 
   return (
-    <div className="min-h-screen flex" style={{ background: '#0a0a0a', color: '#fff' }}>
-      {/* Sidebar */}
-      <aside className="w-60 shrink-0 flex flex-col" style={{ background: '#0f0f0f', borderRight: '1px solid rgba(201,150,58,0.15)' }}>
-        <div className="p-5 flex flex-col items-center" style={{ borderBottom: '1px solid rgba(201,150,58,0.15)' }}>
-          <div style={{ width: 56, height: 56, borderRadius: '50%', overflow: 'hidden', marginBottom: 8, border: '2px solid rgba(201,150,58,0.5)', background: '#000', flexShrink: 0 }}>
-            <img src="/logo.png" alt="Zoro NutriDiet" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+    <div style={{ display: 'flex', height: '100vh', background: DARK_BG, color: '#fff', fontFamily: 'system-ui, -apple-system, sans-serif', overflow: 'hidden' }}>
+
+      {/* ── SIDEBAR ── */}
+      <aside style={{ width: 240, flexShrink: 0, display: 'flex', flexDirection: 'column', background: SIDEBAR_BG, borderRight: `1px solid ${BORDER}` }}>
+        {/* Brand */}
+        <div style={{ padding: '24px 20px 20px', borderBottom: `1px solid ${BORDER}` }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 12 }}>
+            <div style={{ width: 44, height: 44, borderRadius: '50%', overflow: 'hidden', border: `2px solid rgba(201,150,58,0.5)`, background: '#000', flexShrink: 0 }}>
+              <img src="/logo.png" alt="logo" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+            </div>
+            <div>
+              <div style={{ fontSize: 14, fontWeight: 900, lineHeight: 1.1 }}>
+                <span style={{ color: GOLD }}>ZORO</span>
+                <span style={{ color: GREEN }}> NutriDiet</span>
+              </div>
+              <div style={{ fontSize: 10, color: 'rgba(255,255,255,0.35)', marginTop: 2 }}>Admin Console</div>
+            </div>
           </div>
-          <h1 className="text-sm font-black tracking-tight text-center">
-            <span style={{ color: GOLD }}>ZORO</span><span style={{ color: '#3a7c52' }}> NutriDiet</span>
-          </h1>
-          <div className="mt-1 px-2 py-0.5 rounded text-xs font-bold uppercase" style={{ background: 'rgba(201,150,58,0.15)', color: GOLD }}>
-            Admin Panel
+          <div style={{ padding: '4px 10px', borderRadius: 6, background: 'rgba(201,150,58,0.1)', border: '1px solid rgba(201,150,58,0.2)', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+            <div style={{ width: 6, height: 6, borderRadius: '50%', background: '#86efac', boxShadow: '0 0 6px #86efac' }} />
+            <span style={{ fontSize: 11, color: GOLD, fontWeight: 600 }}>System Online</span>
           </div>
         </div>
 
-        <nav className="flex-1 p-3 space-y-1">
-          {tabs.map(tab => (
-            <button key={tab.id} onClick={() => setActiveTab(tab.id)}
-              className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all text-left"
-              style={{
-                background: activeTab === tab.id ? 'rgba(201,150,58,0.12)' : 'transparent',
-                color: activeTab === tab.id ? GOLD : 'rgba(255,255,255,0.5)',
-                border: activeTab === tab.id ? '1px solid rgba(201,150,58,0.25)' : '1px solid transparent',
-              }}>
-              <span>{tab.icon}</span>{tab.label}
-            </button>
-          ))}
+        {/* Nav */}
+        <nav style={{ flex: 1, padding: '12px 10px', overflowY: 'auto' }}>
+          <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.2)', padding: '4px 10px 8px' }}>Navigation</div>
+          {navItems.map(item => {
+            const active = activeTab === item.id;
+            return (
+              <button key={item.id} onClick={() => setActiveTab(item.id)} style={{
+                width: '100%', display: 'flex', alignItems: 'center', gap: 10,
+                padding: '10px 12px', borderRadius: 8, marginBottom: 2,
+                background: active ? 'rgba(201,150,58,0.12)' : 'transparent',
+                color: active ? GOLD : 'rgba(255,255,255,0.45)',
+                border: active ? `1px solid rgba(201,150,58,0.2)` : '1px solid transparent',
+                cursor: 'pointer', textAlign: 'left', fontSize: 13, fontWeight: active ? 600 : 400,
+                transition: 'all 0.15s',
+              }}
+                onMouseEnter={e => { if (!active) { e.currentTarget.style.background = 'rgba(255,255,255,0.04)'; e.currentTarget.style.color = 'rgba(255,255,255,0.75)'; } }}
+                onMouseLeave={e => { if (!active) { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.color = 'rgba(255,255,255,0.45)'; } }}
+              >
+                <span style={{ opacity: active ? 1 : 0.6 }}>{item.icon}</span>
+                {item.label}
+                {item.id === 'appointments' && appointments.filter(a => a.status === 'pending').length > 0 && (
+                  <span style={{ marginLeft: 'auto', background: 'rgba(234,179,8,0.2)', color: '#fde047', borderRadius: 999, padding: '0 6px', fontSize: 10, fontWeight: 700 }}>
+                    {appointments.filter(a => a.status === 'pending').length}
+                  </span>
+                )}
+              </button>
+            );
+          })}
         </nav>
 
-        <div className="p-4" style={{ borderTop: '1px solid rgba(201,150,58,0.15)' }}>
-          <div className="mb-3 px-3 py-2 rounded-lg" style={{ background: 'rgba(255,255,255,0.04)' }}>
-            <p className="text-xs font-semibold truncate" style={{ color: GOLD }}>{user?.name}</p>
-            <p className="text-xs truncate" style={{ color: 'rgba(255,255,255,0.35)' }}>{user?.email}</p>
+        {/* User + Logout */}
+        <div style={{ padding: '12px 10px', borderTop: `1px solid ${BORDER}` }}>
+          <div style={{ padding: '10px 12px', borderRadius: 8, background: 'rgba(255,255,255,0.04)', marginBottom: 8 }}>
+            <div style={{ fontSize: 12, fontWeight: 600, color: GOLD, marginBottom: 2 }}>{user?.name}</div>
+            <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.3)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{user?.email}</div>
           </div>
-          <button onClick={logout}
-            className="w-full flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-all"
-            style={{ color: 'rgba(239,68,68,0.7)', border: '1px solid rgba(239,68,68,0.2)' }}
-            onMouseEnter={e => { e.currentTarget.style.background = 'rgba(239,68,68,0.1)'; }}
-            onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; }}>
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
-            </svg>
+          <button onClick={logout} style={{
+            width: '100%', display: 'flex', alignItems: 'center', gap: 8, padding: '9px 12px', borderRadius: 8,
+            background: 'transparent', border: '1px solid rgba(239,68,68,0.2)', color: 'rgba(239,68,68,0.7)',
+            cursor: 'pointer', fontSize: 13, fontWeight: 500, transition: 'all 0.15s',
+          }}
+            onMouseEnter={e => { e.currentTarget.style.background = 'rgba(239,68,68,0.08)'; e.currentTarget.style.color = '#fca5a5'; }}
+            onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.color = 'rgba(239,68,68,0.7)'; }}
+          >
+            <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" /></svg>
             Sign Out
           </button>
         </div>
       </aside>
 
-      {/* Main */}
-      <main className="flex-1 flex flex-col overflow-hidden">
-        <header className="px-8 py-4 flex items-center justify-between shrink-0" style={{ borderBottom: '1px solid rgba(201,150,58,0.1)' }}>
+      {/* ── MAIN CONTENT ── */}
+      <div style={{ flex: 1, display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
+
+        {/* Top Header */}
+        <header style={{ height: 60, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 32px', borderBottom: `1px solid ${BORDER}`, background: SIDEBAR_BG }}>
           <div>
-            <h2 className="text-lg font-bold">{tabs.find(t => t.id === activeTab)?.icon} {tabs.find(t => t.id === activeTab)?.label}</h2>
-            <p className="text-xs" style={{ color: 'rgba(255,255,255,0.35)' }}>
-              {new Date().toLocaleDateString('en-IN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}
-            </p>
-          </div>
-          {actionMsg && (
-            <div className="px-4 py-2 rounded-lg text-sm font-medium" style={{ background: 'rgba(58,124,82,0.15)', border: '1px solid rgba(58,124,82,0.3)', color: '#86efac' }}>
-              ✓ {actionMsg}
+            <div style={{ fontSize: 16, fontWeight: 700 }}>
+              {navItems.find(n => n.id === activeTab)?.label}
             </div>
-          )}
+            <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.3)', marginTop: 1 }}>
+              {new Date().toLocaleDateString('en-IN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}
+            </div>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+            {toast && (
+              <div style={{ padding: '7px 14px', borderRadius: 8, background: 'rgba(58,124,82,0.15)', border: '1px solid rgba(58,124,82,0.3)', color: '#86efac', fontSize: 13 }}>
+                ✓ {toast}
+              </div>
+            )}
+            <button onClick={() => { fetchMetrics(); fetchAppointments(); }} style={{ padding: '6px 14px', borderRadius: 7, border: `1px solid ${BORDER}`, background: 'rgba(255,255,255,0.04)', color: 'rgba(255,255,255,0.5)', cursor: 'pointer', fontSize: 12, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" /></svg>
+              Refresh
+            </button>
+          </div>
         </header>
 
-        <div className="flex-1 overflow-y-auto p-8">
+        {/* Scrollable body */}
+        <main style={{ flex: 1, overflowY: 'auto', padding: 32 }}>
 
-          {/* OVERVIEW */}
+          {/* ── OVERVIEW ── */}
           {activeTab === 'overview' && (
-            <div className="space-y-6">
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-                {statCards.map((card, i) => (
-                  <div key={i} className="rounded-xl p-5" style={{ background: '#141414', border: '1px solid rgba(255,255,255,0.06)' }}>
-                    <div className="flex items-center justify-between mb-3">
-                      <span className="text-2xl">{card.icon}</span>
-                      <div className="w-2 h-2 rounded-full" style={{ background: card.color }} />
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
+              {/* Stat Cards */}
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16 }}>
+                {statCards.map((c, i) => (
+                  <div key={i} style={{ background: CARD_BG, border: `1px solid ${c.border}`, borderRadius: 12, padding: 20 }}>
+                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 14 }}>
+                      <span style={{ fontSize: 22 }}>{c.icon}</span>
+                      <div style={{ width: 8, height: 8, borderRadius: '50%', background: c.color, boxShadow: `0 0 8px ${c.color}` }} />
                     </div>
-                    <div className="text-2xl font-black" style={{ color: card.color }}>{loadingMetrics ? '—' : card.value}</div>
-                    <div className="text-xs mt-1" style={{ color: 'rgba(255,255,255,0.4)' }}>{card.label}</div>
+                    <div style={{ fontSize: 28, fontWeight: 900, color: c.color, lineHeight: 1 }}>{loadingMetrics ? '—' : c.value}</div>
+                    <div style={{ fontSize: 12, fontWeight: 600, color: 'rgba(255,255,255,0.7)', marginTop: 6 }}>{c.label}</div>
+                    <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.3)', marginTop: 2 }}>{loadingMetrics ? '...' : c.sub}</div>
                   </div>
                 ))}
               </div>
 
-              {/* Recent Users */}
-              <div className="rounded-xl overflow-hidden" style={{ background: '#141414', border: '1px solid rgba(255,255,255,0.06)' }}>
-                <div className="px-6 py-4 flex items-center justify-between" style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-                  <h3 className="text-sm font-bold" style={{ color: GOLD }}>Recent Users</h3>
-                  <button onClick={() => setActiveTab('users')} className="text-xs" style={{ color: 'rgba(201,150,58,0.6)' }}>View all →</button>
-                </div>
-                <div className="overflow-x-auto">
-                  <table className="w-full text-sm">
-                    <thead><tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-                      {['Name', 'Email', 'Role', 'Status', 'Joined'].map(h => <th key={h} className="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider" style={thStyle}>{h}</th>)}
-                    </tr></thead>
+              {/* Two-column split */}
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20 }}>
+                {/* Recent Users */}
+                <div style={{ background: CARD_BG, border: `1px solid ${BORDER}`, borderRadius: 12, overflow: 'hidden' }}>
+                  <div style={{ padding: '16px 20px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: `1px solid ${BORDER}` }}>
+                    <span style={{ fontWeight: 700, fontSize: 13, color: GOLD }}>Recent Users</span>
+                    <button onClick={() => setActiveTab('users')} style={{ fontSize: 11, color: 'rgba(201,150,58,0.6)', background: 'none', border: 'none', cursor: 'pointer' }}>View all →</button>
+                  </div>
+                  <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}>
+                    <thead><tr>{['Name', 'Role', 'Status'].map(th)}</tr></thead>
                     <tbody>
-                      {(metrics?.users ?? []).slice(0, 5).map(u => (
-                        <tr key={u.id} style={tdStyle}>
-                          <td className="px-6 py-3 font-medium">{u.name}</td>
-                          <td className="px-6 py-3 text-xs" style={{ color: 'rgba(255,255,255,0.5)' }}>{u.email}</td>
-                          <td className="px-6 py-3"><span className="px-2 py-0.5 rounded text-xs font-bold" style={{ background: u.role === 'Admin' ? 'rgba(201,150,58,0.15)' : 'rgba(99,102,241,0.15)', color: u.role === 'Admin' ? GOLD : '#818cf8' }}>{u.role}</span></td>
-                          <td className="px-6 py-3"><span className="px-2 py-0.5 rounded text-xs font-bold" style={{ background: u.is_active ? 'rgba(58,124,82,0.15)' : 'rgba(239,68,68,0.15)', color: u.is_active ? '#86efac' : '#fca5a5' }}>{u.is_active ? 'Active' : 'Inactive'}</span></td>
-                          <td className="px-6 py-3 text-xs" style={{ color: 'rgba(255,255,255,0.4)' }}>{new Date(u.created_at).toLocaleDateString('en-IN')}</td>
+                      {loadingMetrics ? (
+                        <tr><td colSpan={3} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)', fontSize: 12 }}>Loading...</td></tr>
+                      ) : (metrics?.users ?? []).slice(0, 6).map(u => (
+                        <tr key={u.id}>
+                          <td style={td}>
+                            <div style={{ fontWeight: 600, fontSize: 13 }}>{u.name}</div>
+                            <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.35)' }}>{u.email}</div>
+                          </td>
+                          <td style={td}><Badge label={u.role} color={u.role === 'Admin' ? GOLD : '#818cf8'} bg={u.role === 'Admin' ? 'rgba(201,150,58,0.12)' : 'rgba(99,102,241,0.12)'} /></td>
+                          <td style={td}><StatusBadge status={u.is_active ? 'active' : 'inactive'} /></td>
                         </tr>
                       ))}
                     </tbody>
                   </table>
-                  {loadingMetrics && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>Loading...</div>}
+                </div>
+
+                {/* Recent Appointments */}
+                <div style={{ background: CARD_BG, border: `1px solid ${BORDER}`, borderRadius: 12, overflow: 'hidden' }}>
+                  <div style={{ padding: '16px 20px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: `1px solid ${BORDER}` }}>
+                    <span style={{ fontWeight: 700, fontSize: 13, color: GOLD }}>Recent Appointments</span>
+                    <button onClick={() => setActiveTab('appointments')} style={{ fontSize: 11, color: 'rgba(201,150,58,0.6)', background: 'none', border: 'none', cursor: 'pointer' }}>View all →</button>
+                  </div>
+                  <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}>
+                    <thead><tr>{['Patient', 'Date & Time', 'Status'].map(th)}</tr></thead>
+                    <tbody>
+                      {loadingAppt ? (
+                        <tr><td colSpan={3} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)', fontSize: 12 }}>Loading...</td></tr>
+                      ) : appointments.length === 0 ? (
+                        <tr><td colSpan={3} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)', fontSize: 12 }}>No appointments yet</td></tr>
+                      ) : appointments.slice(0, 6).map(a => (
+                        <tr key={a.id}>
+                          <td style={td}>
+                            <div style={{ fontWeight: 600 }}>{a.user_name}</div>
+                            <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.35)' }}>{a.reason}</div>
+                          </td>
+                          <td style={td}>
+                            <div style={{ fontSize: 12 }}>{new Date(a.appointment_date).toLocaleDateString('en-IN')}</div>
+                            <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.4)' }}>{a.appointment_time}</div>
+                          </td>
+                          <td style={td}><StatusBadge status={a.status} /></td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
                 </div>
               </div>
 
-              {/* Recent Appointments */}
-              <div className="rounded-xl overflow-hidden" style={{ background: '#141414', border: '1px solid rgba(255,255,255,0.06)' }}>
-                <div className="px-6 py-4 flex items-center justify-between" style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-                  <h3 className="text-sm font-bold" style={{ color: GOLD }}>Recent Appointments</h3>
-                  <button onClick={() => setActiveTab('appointments')} className="text-xs" style={{ color: 'rgba(201,150,58,0.6)' }}>View all →</button>
-                </div>
-                <div className="overflow-x-auto">
-                  <table className="w-full text-sm">
-                    <thead><tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-                      {['Patient', 'Date', 'Time', 'Reason', 'Status'].map(h => <th key={h} className="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider" style={thStyle}>{h}</th>)}
-                    </tr></thead>
-                    <tbody>
-                      {appointments.slice(0, 5).map(a => (
-                        <tr key={a.id} style={tdStyle}>
-                          <td className="px-6 py-3">
-                            <div className="font-medium">{a.user_name}</div>
-                            <div className="text-xs" style={{ color: 'rgba(255,255,255,0.4)' }}>{a.email}</div>
-                          </td>
-                          <td className="px-6 py-3 text-sm">{new Date(a.appointment_date).toLocaleDateString('en-IN')}</td>
-                          <td className="px-6 py-3">{a.appointment_time}</td>
-                          <td className="px-6 py-3 max-w-xs truncate text-sm" style={{ color: 'rgba(255,255,255,0.6)' }}>{a.reason}</td>
-                          <td className="px-6 py-3"><StatusBadge status={a.status} /></td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                  {loadingAppt && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>Loading...</div>}
-                  {!loadingAppt && appointments.length === 0 && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>No appointments yet</div>}
-                </div>
+              {/* Activity summary bar */}
+              <div style={{ background: CARD_BG, border: `1px solid ${BORDER}`, borderRadius: 12, padding: '16px 24px', display: 'flex', gap: 32, alignItems: 'center' }}>
+                <div style={{ fontSize: 13, fontWeight: 600, color: 'rgba(255,255,255,0.5)' }}>Appointment Summary</div>
+                {[
+                  { label: 'Pending', count: appointments.filter(a => a.status === 'pending').length, color: '#fde047' },
+                  { label: 'Confirmed', count: appointments.filter(a => a.status === 'confirmed').length, color: '#86efac' },
+                  { label: 'Cancelled', count: appointments.filter(a => a.status === 'cancelled').length, color: '#fca5a5' },
+                ].map(s => (
+                  <div key={s.label} style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                    <div style={{ width: 8, height: 8, borderRadius: '50%', background: s.color }} />
+                    <span style={{ color: 'rgba(255,255,255,0.5)', fontSize: 12 }}>{s.label}:</span>
+                    <span style={{ color: s.color, fontWeight: 700, fontSize: 14 }}>{s.count}</span>
+                  </div>
+                ))}
               </div>
             </div>
           )}
 
-          {/* USERS */}
+          {/* ── USERS ── */}
           {activeTab === 'users' && (
-            <div className="rounded-xl overflow-hidden" style={{ background: '#141414', border: '1px solid rgba(255,255,255,0.06)' }}>
-              <div className="px-6 py-4" style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-                <h3 className="text-sm font-bold" style={{ color: GOLD }}>All Users ({metrics?.users.length ?? 0})</h3>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+                <div style={{ fontSize: 13, color: 'rgba(255,255,255,0.4)' }}>{filteredUsers.length} users found</div>
+                <input
+                  placeholder="Search by name or email…"
+                  value={search}
+                  onChange={e => setSearch(e.target.value)}
+                  style={{ padding: '8px 14px', borderRadius: 8, border: `1px solid ${BORDER}`, background: 'rgba(255,255,255,0.04)', color: '#fff', fontSize: 13, outline: 'none', width: 260 }}
+                />
               </div>
-              <div className="overflow-x-auto">
-                <table className="w-full text-sm">
-                  <thead><tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-                    {['#', 'Name', 'Email', 'Role', 'Status', 'Joined', 'Actions'].map(h => <th key={h} className="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider" style={thStyle}>{h}</th>)}
-                  </tr></thead>
+              <div style={{ background: CARD_BG, border: `1px solid ${BORDER}`, borderRadius: 12, overflow: 'hidden' }}>
+                <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}>
+                  <thead><tr>{['#', 'Name', 'Email', 'Role', 'Status', 'Joined', 'Actions'].map(th)}</tr></thead>
                   <tbody>
-                    {(metrics?.users ?? []).map(u => (
-                      <tr key={u.id} style={tdStyle}>
-                        <td className="px-6 py-4 text-xs" style={{ color: 'rgba(255,255,255,0.3)' }}>#{u.id}</td>
-                        <td className="px-6 py-4 font-medium">{u.name}</td>
-                        <td className="px-6 py-4 text-xs" style={{ color: 'rgba(255,255,255,0.5)' }}>{u.email}</td>
-                        <td className="px-6 py-4"><span className="px-2 py-0.5 rounded text-xs font-bold" style={{ background: u.role === 'Admin' ? 'rgba(201,150,58,0.15)' : 'rgba(99,102,241,0.15)', color: u.role === 'Admin' ? GOLD : '#818cf8' }}>{u.role}</span></td>
-                        <td className="px-6 py-4"><span className="px-2 py-0.5 rounded text-xs font-bold" style={{ background: u.is_active ? 'rgba(58,124,82,0.15)' : 'rgba(239,68,68,0.15)', color: u.is_active ? '#86efac' : '#fca5a5' }}>{u.is_active ? 'Active' : 'Inactive'}</span></td>
-                        <td className="px-6 py-4 text-xs" style={{ color: 'rgba(255,255,255,0.4)' }}>{new Date(u.created_at).toLocaleDateString('en-IN')}</td>
-                        <td className="px-6 py-4">
-                          <div className="flex items-center gap-2">
-                            {u.role !== 'Admin' && <>
-                              <button onClick={() => toggleUserStatus(u.id, u.is_active)} className="px-2 py-1 rounded text-xs font-medium" style={{ background: u.is_active ? 'rgba(239,68,68,0.1)' : 'rgba(58,124,82,0.1)', color: u.is_active ? '#fca5a5' : '#86efac', border: `1px solid ${u.is_active ? 'rgba(239,68,68,0.2)' : 'rgba(58,124,82,0.2)'}` }}>
-                                {u.is_active ? 'Deactivate' : 'Activate'}
+                    {loadingMetrics ? (
+                      <tr><td colSpan={7} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)' }}>Loading users...</td></tr>
+                    ) : filteredUsers.length === 0 ? (
+                      <tr><td colSpan={7} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)' }}>No users found</td></tr>
+                    ) : filteredUsers.map(u => (
+                      <tr key={u.id} style={{ transition: 'background 0.1s' }}
+                        onMouseEnter={e => (e.currentTarget.style.background = 'rgba(255,255,255,0.02)')}
+                        onMouseLeave={e => (e.currentTarget.style.background = 'transparent')}
+                      >
+                        <td style={{ ...td, color: 'rgba(255,255,255,0.25)', fontSize: 11 }}>#{u.id}</td>
+                        <td style={{ ...td, fontWeight: 600 }}>{u.name}</td>
+                        <td style={{ ...td, color: 'rgba(255,255,255,0.45)', fontSize: 12 }}>{u.email}</td>
+                        <td style={td}><Badge label={u.role} color={u.role === 'Admin' ? GOLD : '#818cf8'} bg={u.role === 'Admin' ? 'rgba(201,150,58,0.12)' : 'rgba(99,102,241,0.12)'} /></td>
+                        <td style={td}><StatusBadge status={u.is_active ? 'active' : 'inactive'} /></td>
+                        <td style={{ ...td, fontSize: 12, color: 'rgba(255,255,255,0.35)' }}>{new Date(u.created_at).toLocaleDateString('en-IN')}</td>
+                        <td style={td}>
+                          {u.role !== 'Admin' && (
+                            <div style={{ display: 'flex', gap: 6 }}>
+                              <button onClick={() => toggleUserStatus(u.id, u.is_active)} style={{ padding: '4px 10px', borderRadius: 6, fontSize: 11, fontWeight: 600, cursor: 'pointer', background: u.is_active ? 'rgba(239,68,68,0.08)' : 'rgba(58,124,82,0.08)', color: u.is_active ? '#fca5a5' : '#86efac', border: `1px solid ${u.is_active ? 'rgba(239,68,68,0.2)' : 'rgba(58,124,82,0.2)'}` }}>
+                                {u.is_active ? 'Suspend' : 'Activate'}
                               </button>
-                              <button onClick={() => deleteUser(u.id)} className="px-2 py-1 rounded text-xs font-medium" style={{ background: 'rgba(239,68,68,0.1)', color: '#fca5a5', border: '1px solid rgba(239,68,68,0.2)' }}>Delete</button>
-                            </>}
-                          </div>
+                              <button onClick={() => deleteUser(u.id)} style={{ padding: '4px 10px', borderRadius: 6, fontSize: 11, fontWeight: 600, cursor: 'pointer', background: 'rgba(239,68,68,0.08)', color: '#fca5a5', border: '1px solid rgba(239,68,68,0.2)' }}>
+                                Delete
+                              </button>
+                            </div>
+                          )}
                         </td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
-                {loadingMetrics && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>Loading users...</div>}
-                {!loadingMetrics && (metrics?.users.length ?? 0) === 0 && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>No users found</div>}
               </div>
             </div>
           )}
 
-          {/* APPOINTMENTS */}
+          {/* ── APPOINTMENTS ── */}
           {activeTab === 'appointments' && (
-            <div className="rounded-xl overflow-hidden" style={{ background: '#141414', border: '1px solid rgba(255,255,255,0.06)' }}>
-              <div className="px-6 py-4 flex flex-wrap items-center gap-3 justify-between" style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-                <h3 className="text-sm font-bold" style={{ color: GOLD }}>All Appointments ({appointments.length})</h3>
-                <div className="flex gap-2 text-xs">
-                  {[
-                    { label: 'Pending', count: appointments.filter(a => a.status === 'pending').length, bg: 'rgba(234,179,8,0.15)', color: '#fde047' },
-                    { label: 'Confirmed', count: appointments.filter(a => a.status === 'confirmed').length, bg: 'rgba(58,124,82,0.15)', color: '#86efac' },
-                    { label: 'Cancelled', count: appointments.filter(a => a.status === 'cancelled').length, bg: 'rgba(239,68,68,0.15)', color: '#fca5a5' },
-                  ].map(s => <span key={s.label} className="px-2 py-1 rounded" style={{ background: s.bg, color: s.color }}>{s.label}: {s.count}</span>)}
-                </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+              {/* Status filter chips */}
+              <div style={{ display: 'flex', gap: 10 }}>
+                {[
+                  { label: 'All', count: appointments.length, color: 'rgba(255,255,255,0.5)', bg: 'rgba(255,255,255,0.06)' },
+                  { label: 'Pending', count: appointments.filter(a => a.status === 'pending').length, color: '#fde047', bg: 'rgba(234,179,8,0.1)' },
+                  { label: 'Confirmed', count: appointments.filter(a => a.status === 'confirmed').length, color: '#86efac', bg: 'rgba(58,124,82,0.1)' },
+                  { label: 'Cancelled', count: appointments.filter(a => a.status === 'cancelled').length, color: '#fca5a5', bg: 'rgba(239,68,68,0.1)' },
+                ].map(chip => (
+                  <div key={chip.label} style={{ padding: '6px 14px', borderRadius: 20, background: chip.bg, color: chip.color, fontSize: 12, fontWeight: 600, display: 'flex', gap: 6, alignItems: 'center' }}>
+                    {chip.label} <span style={{ fontWeight: 900 }}>{chip.count}</span>
+                  </div>
+                ))}
               </div>
-              <div className="overflow-x-auto">
-                <table className="w-full text-sm">
-                  <thead><tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-                    {['Patient', 'Email', 'Date', 'Time', 'Reason', 'Status', 'Actions'].map(h => <th key={h} className="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider" style={thStyle}>{h}</th>)}
-                  </tr></thead>
+
+              <div style={{ background: CARD_BG, border: `1px solid ${BORDER}`, borderRadius: 12, overflow: 'hidden' }}>
+                <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}>
+                  <thead><tr>{['Patient', 'Email', 'Date', 'Time', 'Reason', 'Status', 'Actions'].map(th)}</tr></thead>
                   <tbody>
-                    {appointments.map(a => (
-                      <tr key={a.id} style={tdStyle}>
-                        <td className="px-6 py-4 font-medium">{a.user_name}</td>
-                        <td className="px-6 py-4 text-xs" style={{ color: 'rgba(255,255,255,0.4)' }}>{a.email}</td>
-                        <td className="px-6 py-4">{new Date(a.appointment_date).toLocaleDateString('en-IN')}</td>
-                        <td className="px-6 py-4">{a.appointment_time}</td>
-                        <td className="px-6 py-4 max-w-xs text-sm" style={{ color: 'rgba(255,255,255,0.6)' }}>{a.reason}</td>
-                        <td className="px-6 py-4"><StatusBadge status={a.status} /></td>
-                        <td className="px-6 py-4">
-                          <div className="flex items-center gap-2">
-                            {a.status === 'pending' && <>
-                              <button onClick={() => updateApptStatus(a.id, 'confirmed')} className="px-2 py-1 rounded text-xs font-medium" style={{ background: 'rgba(58,124,82,0.1)', color: '#86efac', border: '1px solid rgba(58,124,82,0.2)' }}>Confirm</button>
-                              <button onClick={() => updateApptStatus(a.id, 'cancelled')} className="px-2 py-1 rounded text-xs font-medium" style={{ background: 'rgba(239,68,68,0.1)', color: '#fca5a5', border: '1px solid rgba(239,68,68,0.2)' }}>Cancel</button>
-                            </>}
-                            {a.status === 'confirmed' && (
-                              <button onClick={() => updateApptStatus(a.id, 'cancelled')} className="px-2 py-1 rounded text-xs font-medium" style={{ background: 'rgba(239,68,68,0.1)', color: '#fca5a5', border: '1px solid rgba(239,68,68,0.2)' }}>Cancel</button>
+                    {loadingAppt ? (
+                      <tr><td colSpan={7} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)' }}>Loading...</td></tr>
+                    ) : appointments.length === 0 ? (
+                      <tr><td colSpan={7} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)' }}>No appointments yet</td></tr>
+                    ) : appointments.map(a => (
+                      <tr key={a.id}
+                        onMouseEnter={e => (e.currentTarget.style.background = 'rgba(255,255,255,0.02)')}
+                        onMouseLeave={e => (e.currentTarget.style.background = 'transparent')}
+                      >
+                        <td style={{ ...td, fontWeight: 600 }}>{a.user_name}</td>
+                        <td style={{ ...td, color: 'rgba(255,255,255,0.4)', fontSize: 12 }}>{a.email}</td>
+                        <td style={{ ...td, fontSize: 12 }}>{new Date(a.appointment_date).toLocaleDateString('en-IN')}</td>
+                        <td style={{ ...td, fontSize: 12 }}>{a.appointment_time}</td>
+                        <td style={{ ...td, color: 'rgba(255,255,255,0.55)', maxWidth: 180, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{a.reason}</td>
+                        <td style={td}><StatusBadge status={a.status} /></td>
+                        <td style={td}>
+                          <div style={{ display: 'flex', gap: 6 }}>
+                            {a.status === 'pending' && (
+                              <button onClick={() => updateApptStatus(a.id, 'confirmed')} style={{ padding: '4px 10px', borderRadius: 6, fontSize: 11, fontWeight: 600, cursor: 'pointer', background: 'rgba(58,124,82,0.1)', color: '#86efac', border: '1px solid rgba(58,124,82,0.2)' }}>Confirm</button>
+                            )}
+                            {(a.status === 'pending' || a.status === 'confirmed') && (
+                              <button onClick={() => updateApptStatus(a.id, 'cancelled')} style={{ padding: '4px 10px', borderRadius: 6, fontSize: 11, fontWeight: 600, cursor: 'pointer', background: 'rgba(239,68,68,0.08)', color: '#fca5a5', border: '1px solid rgba(239,68,68,0.2)' }}>Cancel</button>
                             )}
                           </div>
                         </td>
@@ -344,40 +434,41 @@ export const AdminDashboard: React.FC = () => {
                     ))}
                   </tbody>
                 </table>
-                {loadingAppt && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>Loading appointments...</div>}
-                {!loadingAppt && appointments.length === 0 && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>No appointments booked yet</div>}
               </div>
             </div>
           )}
 
-          {/* LOGS */}
+          {/* ── LOGS ── */}
           {activeTab === 'logs' && (
-            <div className="rounded-xl overflow-hidden" style={{ background: '#141414', border: '1px solid rgba(255,255,255,0.06)' }}>
-              <div className="px-6 py-4" style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-                <h3 className="text-sm font-bold" style={{ color: GOLD }}>Recent Login Activity</h3>
+            <div style={{ background: CARD_BG, border: `1px solid ${BORDER}`, borderRadius: 12, overflow: 'hidden' }}>
+              <div style={{ padding: '16px 20px', borderBottom: `1px solid ${BORDER}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+                <span style={{ fontWeight: 700, fontSize: 13, color: GOLD }}>Login Activity</span>
+                <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.3)' }}>Last 100 events</span>
               </div>
-              <div className="overflow-x-auto">
-                <table className="w-full text-sm">
-                  <thead><tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-                    {['User Email', 'IP Address', 'Login Time'].map(h => <th key={h} className="px-6 py-3 text-left text-xs font-semibold uppercase tracking-wider" style={thStyle}>{h}</th>)}
-                  </tr></thead>
-                  <tbody>
-                    {(metrics?.logs ?? []).map((log: any, i: number) => (
-                      <tr key={i} style={tdStyle}>
-                        <td className="px-6 py-3">{log.email}</td>
-                        <td className="px-6 py-3 font-mono text-xs" style={{ color: 'rgba(255,255,255,0.5)' }}>{log.ip_address || '—'}</td>
-                        <td className="px-6 py-3 text-xs" style={{ color: 'rgba(255,255,255,0.4)' }}>{new Date(log.login_time).toLocaleString('en-IN')}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-                {loadingMetrics && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>Loading logs...</div>}
-                {!loadingMetrics && !(metrics?.logs.length) && <div className="px-6 py-8 text-center text-sm" style={{ color: 'rgba(255,255,255,0.3)' }}>No login logs</div>}
-              </div>
+              <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}>
+                <thead><tr>{['User Email', 'IP Address', 'Time'].map(th)}</tr></thead>
+                <tbody>
+                  {loadingMetrics ? (
+                    <tr><td colSpan={3} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)' }}>Loading...</td></tr>
+                  ) : !(metrics?.logs?.length) ? (
+                    <tr><td colSpan={3} style={{ ...td, textAlign: 'center', color: 'rgba(255,255,255,0.3)' }}>No login events recorded yet</td></tr>
+                  ) : (metrics?.logs ?? []).map((log: any, i: number) => (
+                    <tr key={i}
+                      onMouseEnter={e => (e.currentTarget.style.background = 'rgba(255,255,255,0.02)')}
+                      onMouseLeave={e => (e.currentTarget.style.background = 'transparent')}
+                    >
+                      <td style={{ ...td, fontWeight: 500 }}>{log.email}</td>
+                      <td style={{ ...td, fontFamily: 'monospace', fontSize: 12, color: 'rgba(255,255,255,0.4)' }}>{log.ip_address || '—'}</td>
+                      <td style={{ ...td, fontSize: 12, color: 'rgba(255,255,255,0.35)' }}>{new Date(log.login_time).toLocaleString('en-IN')}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           )}
-        </div>
-      </main>
+
+        </main>
+      </div>
     </div>
   );
 };

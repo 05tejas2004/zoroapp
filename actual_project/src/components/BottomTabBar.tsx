@@ -45,9 +45,9 @@ const TabItem: React.FC<TabItemProps> = ({ iconClass, label, active, onClick, is
         <div style={{
           width: '56px', height: '56px',
           borderRadius: '50%',
-          background: 'linear-gradient(135deg, var(--forest) 0%, var(--forest-dark) 100%)',
-          border: '3px solid var(--cream)',
-          boxShadow: '0 6px 18px rgba(45,90,61,0.42)',
+          background: 'linear-gradient(135deg, #C9963A 0%, #e8b84b 100%)',
+          border: '3px solid #0f0f0f',
+          boxShadow: '0 6px 18px rgba(201,150,58,0.45)',
           display: 'grid', placeItems: 'center',
           transition: 'transform 0.2s cubic-bezier(.22,1,.36,1), box-shadow 0.2s',
         }}
@@ -68,7 +68,7 @@ const TabItem: React.FC<TabItemProps> = ({ iconClass, label, active, onClick, is
       style={{
         flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
         gap: '3px', padding: '7px 4px', borderRadius: '12px', border: 'none', cursor: 'pointer',
-        background: active ? 'var(--forest-pale)' : 'transparent',
+        background: active ? 'rgba(201,150,58,0.12)' : 'transparent',
         transition: 'background 0.2s',
       }}
       aria-label={label}
@@ -76,14 +76,14 @@ const TabItem: React.FC<TabItemProps> = ({ iconClass, label, active, onClick, is
     >
       <i
         className={active ? `ph-fill ${iconClass}` : `ph ${iconClass}`}
-        style={{ fontSize: '21px', color: active ? 'var(--forest)' : 'var(--text-pale)', lineHeight: 1 }}
+        style={{ fontSize: '21px', color: active ? '#C9963A' : 'rgba(255,255,255,0.4)', lineHeight: 1 }}
         aria-hidden="true"
       />
       <span
         className="nav-label"
         style={{
           fontSize: '10.5px', fontWeight: 700, letterSpacing: '0.4px',
-          color: active ? 'var(--forest)' : 'var(--text-pale)',
+          color: active ? '#C9963A' : 'rgba(255,255,255,0.4)',
           fontFamily: 'var(--font-body)', lineHeight: 1,
         }}
       >
@@ -129,10 +129,10 @@ const BottomTabBar: React.FC<BottomTabBarProps> = ({ activeTab, onChange, onMePr
         position: 'fixed', bottom: 0, left: '50%', transform: 'translateX(-50%)',
         width: '100%', maxWidth: '440px',
         zIndex: 100,
-        background: 'rgba(247,243,236,0.96)',
+        background: 'rgba(10,10,10,0.96)',
         backdropFilter: 'blur(14px)',
         WebkitBackdropFilter: 'blur(14px)',
-        borderTop: '1px solid var(--cream-dark)',
+        borderTop: '1px solid rgba(201,150,58,0.2)',
         paddingBottom: 'env(safe-area-inset-bottom, 0px)',
       }}
       lang={lang}

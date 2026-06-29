@@ -8,34 +8,34 @@
      via Tailwind's hsl(var(--x)) references in tailwind.config.ts.
      Semantics: primary=forest, accent=gold, muted=cream, destructive=danger. */
   :root {
-    --background: 43 28% 95%;          /* cream   #F7F3EC */
-    --foreground: 0 0% 29%;            /* mid     #4A4A4A */
+    --background: 0 0% 4%;              /* black   #0a0a0a */
+    --foreground: 0 0% 96%;             /* off-white #f5f5f5 */
 
-    --muted: 43 28% 95%;                /* cream   #F7F3EC */
-    --muted-foreground: 0 0% 48%;        /* soft    #7A7A7A */
+    --muted: 0 0% 8%;                   /* dark card #141414 */
+    --muted-foreground: 0 0% 55%;       /* dim text  #8c8c8c */
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 10%;      /* dark    #1A1A1A */
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 96%;
 
-    --card: 0 0% 100%;                   /* white */
-    --card-foreground: 0 0% 10%;         /* dark    #1A1A1A */
+    --card: 0 0% 8%;                    /* dark card #141414 */
+    --card-foreground: 0 0% 96%;
 
-    --border: 40 17% 89%;               /* cream-dark #EDE7D9 */
-    --input: 40 17% 89%;                 /* cream-dark #EDE7D9 */
+    --border: 38 40% 22%;               /* dark gold border */
+    --input: 0 0% 10%;                  /* input bg */
 
-    --primary: 146 27% 33%;              /* forest #2D5A3D */
-    --primary-foreground: 0 0% 100%;     /* white */
+    --primary: 38 52% 50%;              /* gold #C9963A */
+    --primary-foreground: 0 0% 0%;      /* black */
 
-    --secondary: 146 27% 33%;            /* forest #2D5A3D */
-    --secondary-foreground: 0 0% 100%;   /* white */
+    --secondary: 0 0% 12%;              /* dark surface */
+    --secondary-foreground: 0 0% 80%;
 
-    --accent: 43 37% 71%;                /* gold-light #F0C96B */
-    --accent-foreground: 40 47% 47%;     /* gold #C9963A */
+    --accent: 38 52% 50%;               /* gold #C9963A */
+    --accent-foreground: 0 0% 0%;       /* black */
 
-    --destructive: 5 60% 48%;            /* danger #C0392B */
+    --destructive: 5 60% 48%;           /* danger #C0392B */
     --destructive-foreground: 0 0% 100%;
 
-    --ring: 146 27% 33%;                 /* forest #2D5A3D */
+    --ring: 38 52% 50%;                 /* gold #C9963A */
 
     --radius: 0.75rem;
   }
@@ -78,8 +78,7 @@
   }
   body {
     @apply text-foreground;
-    /* NutriRoot — warm cream background #F7F3EC */
-    background-color: #F7F3EC;
+    background-color: #0a0a0a;
     min-height: 100vh;
     font-feature-settings: "rlig" 1, "calt" 1;
     -webkit-font-smoothing: antialiased;
@@ -232,8 +231,8 @@
   100% { transform: scale(1) rotate(0);       opacity: 1; }
 }
 @keyframes voicePulse {
-  0%, 100% { box-shadow: 0 0 0 0   rgba(45,90,61,0.4); }
-  50%      { box-shadow: 0 0 0 20px rgba(45,90,61,0);   }
+  0%, 100% { box-shadow: 0 0 0 0   rgba(201,150,58,0.4); }
+  50%      { box-shadow: 0 0 0 20px rgba(201,150,58,0);   }
 }
 @keyframes confettiDrop {
   0%   { transform: translateY(-20px) rotate(0deg);   opacity: 1; }
@@ -332,7 +331,7 @@ html[lang="kn"] .text-base {
 
 /* Patch R60 (2026-05-27) — Focus indicators rules */
 *:focus-visible {
-  outline: 2px solid hsl(152 40% 30%);
+  outline: 2px solid #C9963A;
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -364,27 +363,27 @@ html[lang="kn"] .text-base {
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.tint-warm     { background: #FDF3DC;  border-color: #EDE7D9; }
-.tint-mint     { background: #E8F2EB;  border-color: #EDE7D9; }
-.tint-lavender { background: #E8F2EB;  border-color: #EDE7D9; }
-.tint-sepia    { background: #F7F3EC;  border-color: #EDE7D9; }
-.tint-rose     { background: #FDF3DC;  border-color: #EDE7D9; }
-.tint-sky      { background: #E8F2EB;  border-color: #EDE7D9; }
-.tint-amber    { background: #FDF3DC;  border-color: #EDE7D9; }
-.tint-coral    { background: #FDF3DC;  border-color: #EDE7D9; }
-.tint-emerald  { background: #E8F2EB;  border-color: #EDE7D9; }
-.tint-forest   { background: #E8F2EB;  border-color: #EDE7D9; }
-.tint-gold     { background: #FDF3DC;  border-color: #EDE7D9; }
-.tint-gold-dark { background: #F9E6B8; border-color: #EDE7D9; }
-.tint-danger   { background: #FDECEA;  border-color: #EDE7D9; }
+.tint-warm     { background: rgba(201,150,58,0.08);  border-color: rgba(201,150,58,0.2); }
+.tint-mint     { background: rgba(39,174,96,0.08);   border-color: rgba(39,174,96,0.2); }
+.tint-lavender { background: rgba(139,92,246,0.08);  border-color: rgba(139,92,246,0.2); }
+.tint-sepia    { background: rgba(201,150,58,0.06);  border-color: rgba(201,150,58,0.15); }
+.tint-rose     { background: rgba(236,72,153,0.08);  border-color: rgba(236,72,153,0.2); }
+.tint-sky      { background: rgba(14,165,233,0.08);  border-color: rgba(14,165,233,0.2); }
+.tint-amber    { background: rgba(245,158,11,0.08);  border-color: rgba(245,158,11,0.2); }
+.tint-coral    { background: rgba(249,115,22,0.08);  border-color: rgba(249,115,22,0.2); }
+.tint-emerald  { background: rgba(16,185,129,0.08);  border-color: rgba(16,185,129,0.2); }
+.tint-forest   { background: rgba(201,150,58,0.1);   border-color: rgba(201,150,58,0.2); }
+.tint-gold     { background: rgba(201,150,58,0.1);   border-color: rgba(201,150,58,0.25); }
+.tint-gold-dark { background: rgba(201,150,58,0.15); border-color: rgba(201,150,58,0.3); }
+.tint-danger   { background: rgba(192,57,43,0.1);    border-color: rgba(192,57,43,0.25); }
 
 .healing-banner {
   position: relative;
   overflow: hidden;
   border-radius: 0.5rem;
   padding: 1rem;
-  border: 1px solid hsl(45 55% 78%);
-  background: linear-gradient(135deg, #2D5A3D0F 0%, #FDF3DC80 100%);
+  border: 1px solid rgba(201,150,58,0.25);
+  background: linear-gradient(135deg, rgba(201,150,58,0.06) 0%, rgba(201,150,58,0.12) 100%);
 }
 .healing-banner > * { position: relative; z-index: 1; }
 .deco-leaves { position: relative; }
@@ -392,9 +391,9 @@ html[lang="kn"] .text-base {
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     ZORO TYPOGRAPHY SYSTEM v1 — 6 LOCKED TOKENS
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
-.z-section  { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #2D5A3D; }
-.z-card-eye { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #2D5A3D; background: #E8F2EB; padding: 2px 10px; border-radius: 999px; display: inline-block; line-height: 1.45; }
-.z-gold-eye { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #C9963A; background: #FDF3DC; padding: 2px 10px; border-radius: 999px; display: inline-block; line-height: 1.45; }
-.z-card-title { font-family: 'DM Sans', sans-serif; font-size: 17px; font-weight: 600; color: #1A3D28; line-height: 1.35; }
-.z-body      { font-size: 15px; color: #4A4A4A; line-height: 1.60; }
-.z-meta      { font-size: 13px; color: #7A7A7A; font-weight: 400; line-height: 1.55; }
+.z-section  { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #C9963A; }
+.z-card-eye { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #C9963A; background: rgba(201,150,58,0.1); padding: 2px 10px; border-radius: 999px; display: inline-block; line-height: 1.45; }
+.z-gold-eye { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #C9963A; background: rgba(201,150,58,0.1); padding: 2px 10px; border-radius: 999px; display: inline-block; line-height: 1.45; }
+.z-card-title { font-family: 'DM Sans', sans-serif; font-size: 17px; font-weight: 600; color: #f5f5f5; line-height: 1.35; }
+.z-body      { font-size: 15px; color: #d4d4d4; line-height: 1.60; }
+.z-meta      { font-size: 13px; color: #a3a3a3; font-weight: 400; line-height: 1.55; }

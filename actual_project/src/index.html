@@ -8,10 +8,10 @@
 
     <!-- PWA Metadata -->
     <link rel="manifest" href="/manifest.webmanifest" />
-    <meta name="theme-color" content="#2D5A3D" />
+    <meta name="theme-color" content="#C9963A" />
     <meta name="application-name" content="Zoro NutriDiet" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Zoro NutriDiet" />
     <meta name="mobile-web-app-capable" content="yes" />
 
@@ -46,20 +46,20 @@
         --font-telugu: 'Noto Sans Telugu', sans-serif;
         --font-kannada: 'Noto Sans Kannada', sans-serif;
 
-        /* Design Tokens: Brand Colors */
-        --forest: #2D5A3D;
-        --forest-light: #3D7A52;
-        --forest-dark: #1A3D28;
-        --forest-pale: #E8F2EB;
+        /* Design Tokens: Brand Colors — Black/Gold theme */
+        --forest: #C9963A;
+        --forest-light: #e8b84b;
+        --forest-dark: #a07828;
+        --forest-pale: rgba(201,150,58,0.1);
         --gold: #C9963A;
         --gold-light: #F0C96B;
-        --gold-pale: #FDF3DC;
-        --cream: #F7F3EC;
-        --cream-dark: #EDE7D9;
-        --text-dark: #1A1A1A;
-        --text-mid: #4A4A4A;
-        --text-soft: #7A7A7A;
-        --text-pale: #A8A8A8;
+        --gold-pale: rgba(201,150,58,0.08);
+        --cream: #0f0f0f;
+        --cream-dark: rgba(201,150,58,0.2);
+        --text-dark: #f5f5f5;
+        --text-mid: #d4d4d4;
+        --text-soft: #a3a3a3;
+        --text-pale: rgba(255,255,255,0.4);
         --white: #FFFFFF;
         --success: #27AE60;
         --warning: #E67E22;
@@ -89,17 +89,10 @@
         --radius-full: 999px;
 
         /* Specialized Shadows */
-        --shadow-sm: 0 2px 8px rgba(45,90,61,.08);
-        --shadow-md: 0 4px 20px rgba(45,90,61,.12);
-        --shadow-lg: 0 8px 40px rgba(45,90,61,.16);
-        --shadow-gold: 0 4px 20px rgba(201,150,58,.25);
-      }
-
-      .dark {
-        --color-text-heading: #f1f5f9;
-        --color-text-primary: #cbd5e1;
-        --color-text-secondary: #94a3b8;
-        --color-text-subtle: #64748b;
+        --shadow-sm: 0 2px 8px rgba(201,150,58,.08);
+        --shadow-md: 0 4px 20px rgba(201,150,58,.12);
+        --shadow-lg: 0 8px 40px rgba(201,150,58,.16);
+        --shadow-gold: 0 4px 20px rgba(201,150,58,.35);
       }
 
       body {
@@ -111,139 +104,50 @@
         padding: 0;
         -webkit-font-smoothing: antialiased;
         -moz-osx-font-smoothing: grayscale;
-        background-color: var(--cream);
-      }
-
-      .dark body {
-        color: var(--color-text-primary);
-        background-color: hsl(222 47% 6%);
-      }
-      
-      /* Dynamic, Responsive Header System */
-      header {
-        background: var(--forest) !important;
-        backdrop-filter: blur(8px) !important;
-        -webkit-backdrop-filter: blur(8px) !important;
-        border-bottom: 1px solid var(--forest-dark) !important;
-        color: var(--white);
-        padding: var(--space-4) var(--space-6);
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        box-shadow: var(--shadow-md);
-        box-sizing: border-box;
-        width: 100%;
-      }
-
-      .header-brand {
-        display: flex;
-        align-items: center;
-        gap: var(--space-3);
-      }
-
-      .header-logo {
-        width: 42px;
-        height: 42px;
-        background: linear-gradient(135deg, var(--forest-dark) 0%, var(--forest-light) 100%);
-        border-radius: var(--radius-md);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        box-shadow: var(--shadow-sm);
-        flex-shrink: 0;
-      }
-
-      .header-title-group {
-        display: flex;
-        flex-direction: column;
-      }
-
-      .header-title {
-        font-family: var(--font-display);
-        font-size: var(--text-xl);
-        font-weight: 700;
-        line-height: 1.1;
-        letter-spacing: -0.01em;
-        color: var(--white);
-        margin: 0;
-      }
-
-      .header-title span {
-        color: var(--gold-light);
-      }
-
-      .header-subtitle {
-        font-family: var(--font-body);
-        font-size: var(--text-xs);
-        font-weight: 500;
-        text-transform: uppercase;
-        letter-spacing: 0.05em;
-        color: var(--gold-light);
-        opacity: 0.85;
-        margin-top: 2px;
-      }
-
-      /* Media Queries for Responsive Adjustments */
-      @media (max-width: 640px) {
-        header {
-          flex-direction: column;
-          gap: var(--space-3);
-          text-align: center;
-          padding: var(--space-4);
-        }
-        .header-brand {
-          flex-direction: column;
-          gap: var(--space-2);
-        }
-        .header-title {
-          font-size: var(--text-lg);
-        }
+        background-color: #0a0a0a;
       }
 
       /* Custom Webkit Scrollbars */
-      ::-webkit-scrollbar { width: 12px; }
+      ::-webkit-scrollbar { width: 6px; }
       ::-webkit-scrollbar-track { background: transparent; }
       ::-webkit-scrollbar-thumb { 
-        background-color: rgba(0,0,0,0.2); 
+        background-color: rgba(201,150,58,0.25); 
         border-radius: 6px; 
-        border: 3px solid transparent; 
-        background-clip: content-box;
       }
-      ::-webkit-scrollbar-thumb:hover { background-color: rgba(0,0,0,0.4); }
+      ::-webkit-scrollbar-thumb:hover { background-color: rgba(201,150,58,0.45); }
 
       /* Global Layout Utility Styles */
       .hide-scrollbar::-webkit-scrollbar { display: none; }
       .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
       
       .soft-ui-card, .ui-card {
-        background: var(--white);
-        border: 1px solid var(--cream-dark);
+        background: #141414;
+        border: 1px solid rgba(201,150,58,0.15);
         box-shadow: var(--shadow-sm);
         border-radius: var(--radius-lg);
       }
 
       /* Native Elements & Buttons UI Core System */
       .ui-button-primary {
-        background-color: var(--forest);
-        color: var(--white);
-        font-weight: 500;
+        background-color: #C9963A;
+        color: #000;
+        font-weight: 600;
         border-radius: var(--radius-full);
         padding: 0.75rem 1.5rem;
         transition: all 0.2s ease-out;
         border: none;
-        box-shadow: var(--shadow-sm);
+        box-shadow: var(--shadow-gold);
         font-family: var(--font-body);
         font-size: var(--text-base);
       }
       .ui-button-primary:hover {
-        background-color: var(--forest-light);
-        box-shadow: var(--shadow-md);
+        background-color: #e8b84b;
+        box-shadow: 0 6px 24px rgba(201,150,58,.45);
       }
 
       .ui-input {
-        background: var(--white); 
-        border: 1.5px solid var(--cream-dark);
+        background: rgba(255,255,255,0.05);
+        border: 1.5px solid rgba(201,150,58,0.2);
         border-radius: var(--radius-md); 
         padding: 0.6rem 1rem;
         transition: all 0.2s ease-out;
@@ -253,8 +157,8 @@
       }
       .ui-input:focus {
         outline: none; 
-        border-color: var(--forest);
-        box-shadow: 0 0 0 3px rgba(45,90,61,.1);
+        border-color: rgba(201,150,58,0.7);
+        box-shadow: 0 0 0 3px rgba(201,150,58,.1);
       }
 
       .heading-1 { font-family: var(--font-display); font-size: var(--text-2xl); line-height: 1.2; font-weight: 700; color: var(--text-dark); }
@@ -277,40 +181,20 @@
     </style>
   </head>
   <body>
-    <!-- Top Persistent Global Header Component -->
-    <header>
-      <div class="header-brand">
-        <!-- Brand SVG Logo (Root Healing Asset) -->
-        <div class="header-logo">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--gold-light)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19.2 2.96c1.4 2.92.4 8.04-2.4 11.42-2.39 2.89-5.07 4.5-5.8 5.62Z"/>
-            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
-          </svg>
-        </div>
-        <div class="header-title-group">
-          <h1 class="header-title">Zoro <span>Nutrient Diet Planner</span></h1>
-          <div class="header-subtitle">Heal From The Root</div>
-        </div>
-      </div>
-    </header>
-
     <!-- App Entry Mounting Node with Branded LCP Loader -->
     <div id="root">
-      <div id="zoro-bootstrap-splash" style="position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--cream, #F7F3EC); z-index: 1;">
-        <div style="width: 80px; height: 80px; border-radius: 24px; background: linear-gradient(135deg, var(--forest, #2D5A3D) 0%, var(--forest-light, #3D7A52) 100%); box-shadow: 0 10px 25px rgba(45, 90, 61, 0.28); display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
-          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--gold, #C9963A)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19.2 2.96c1.4 2.92.4 8.04-2.4 11.42-2.39 2.89-5.07 4.5-5.8 5.62Z"/>
-            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
-          </svg>
+      <div id="zoro-bootstrap-splash" style="position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #0a0a0a; z-index: 1;">
+        <div style="width: 80px; height: 80px; border-radius: 50%; overflow: hidden; border: 2px solid rgba(201,150,58,0.5); margin-bottom: 20px;">
+          <img src="/logo.png" alt="Zoro NutriDiet" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.style.display='none'" />
         </div>
         <div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em;">
-          <span style="color: var(--forest, #2D5A3D);">Zoro</span><span style="color: var(--gold, #C9963A);">NutriDiet</span>
+          <span style="color: #C9963A;">ZORO</span> <span style="color: #fff;">NutriDiet</span>
         </div>
-        <div style="font-family: 'DM Sans', sans-serif; font-style: italic; font-weight: 500; font-size: 15px; color: var(--gold, #C9963A); margin-top: 4px;">
+        <div style="font-family: 'DM Sans', sans-serif; font-style: italic; font-weight: 500; font-size: 15px; color: #C9963A; margin-top: 4px;">
           Heal From The Root
         </div>
-        <div style="margin-top: 32px; width: 120px; height: 4px; background: rgba(45, 90, 61, 0.15); border-radius: 9999px; overflow: hidden;">
-          <div style="width: 40%; height: 100%; background: linear-gradient(90deg, var(--forest, #2D5A3D), var(--gold, #C9963A)); border-radius: 9999px; animation: zoro-pulse 1.4s ease-in-out infinite;"></div>
+        <div style="margin-top: 32px; width: 120px; height: 3px; background: rgba(201,150,58,0.15); border-radius: 9999px; overflow: hidden;">
+          <div style="width: 40%; height: 100%; background: linear-gradient(90deg, #C9963A, #e8b84b); border-radius: 9999px; animation: zoro-pulse 1.4s ease-in-out infinite;"></div>
         </div>
       </div>
     </div>

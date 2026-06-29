@@ -26,7 +26,8 @@ const Header: React.FC<HeaderProps> = ({ onOpenProfile, onOpenNotifications }) =
   // Patch R60 (2026-05-27) — Header touch targets 34px → 44px, hex → Tailwind
   return (
     <header
-      className="sticky top-0 z-30 backdrop-blur-md border-b border-[#2D5A3D] bg-[#2D5A3D] text-white"
+      className="sticky top-0 z-30 backdrop-blur-md border-b text-white"
+      style={{ background: '#0f0f0f', borderBottomColor: 'rgba(201,150,58,0.25)' }}
     >
       <div className="container mx-auto px-3">
         <div className="flex items-center justify-between py-1.5 gap-2">
@@ -106,7 +107,7 @@ const Header: React.FC<HeaderProps> = ({ onOpenProfile, onOpenNotifications }) =
             >
               <Bell className="h-[18px] w-[18px]" />
               {/* Red unread dot — ringed with forest so it reads on the header */}
-              <span className="absolute top-[8px] right-[8px] w-2 h-2 rounded-full bg-red-500 border-2 border-[#2D5A3D]" />
+              <span className="absolute top-[8px] right-[8px] w-2 h-2 rounded-full bg-red-500 border-2 border-[#0f0f0f]" />
             </button>
           </div>
         </div>

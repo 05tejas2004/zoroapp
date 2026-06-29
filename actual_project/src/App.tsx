@@ -866,7 +866,7 @@ export const App: React.FC = () => {
   const inMeHub = ME_HUB_IDS.includes(activeTab);
 
   return (
-    <div className={`min-h-screen bg-background text-foreground font-sans max-w-[440px] mx-auto border-x border-[#EDE7D9] shadow-[0_0_60px_rgba(45,90,61,0.06)]`}>
+    <div style={{ minHeight: '100vh', background: '#0a0a0a', color: '#f5f5f5', fontFamily: 'var(--font-body)', maxWidth: '440px', margin: '0 auto', borderLeft: '1px solid rgba(201,150,58,0.1)', borderRight: '1px solid rgba(201,150,58,0.1)', boxShadow: '0 0 60px rgba(201,150,58,0.06)' }}>
       {/* Patch R53 (2026-05-27) — Round 29 C6-F3 CRITICAL fix:
           Hyperkalemia (K+ > 6.0) blocking ER overlay. Renders at z-9999 above
           everything else when latest potassium reading exceeds 6.0 mEq/L
@@ -1010,7 +1010,7 @@ export const App: React.FC = () => {
           WCAG 2.4.1 Bypass Blocks compliance. */}
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-[#2D5A3D] focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg focus:font-bold"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-[#C9963A] focus:text-black focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg focus:font-bold"
       >
         {/* R66-F5: Localized skip-to-content text for WCAG 2.4.1 in 4 languages */}
         {currentLanguage === 'hi' ? 'मुख्य सामग्री पर जाएँ'
@@ -1029,8 +1029,8 @@ export const App: React.FC = () => {
       <div style={{
         display: 'flex', gap: '6px', alignItems: 'center', justifyContent: 'center',
         padding: '8px 24px 6px',
-        background: 'var(--cream)',
-        borderBottom: '1px solid var(--cream-dark)',
+        background: '#0f0f0f',
+        borderBottom: '1px solid rgba(201,150,58,0.15)',
         position: 'sticky', top: '56px', zIndex: 29,
       }}>
         {(['en', 'hi', 'te', 'kn'] as const).map((lang) => {
@@ -1058,9 +1058,9 @@ export const App: React.FC = () => {
                 fontWeight: 700,
                 fontFamily: 'var(--font-body)',
                 letterSpacing: '0.3px',
-                border: isActive ? '1.5px solid var(--forest)' : '1.5px solid var(--cream-dark)',
-                background: isActive ? 'var(--forest)' : 'transparent',
-                color: isActive ? '#FFFFFF' : 'var(--text-soft)',
+                border: isActive ? '1.5px solid #C9963A' : '1.5px solid rgba(255,255,255,0.12)',
+                background: isActive ? '#C9963A' : 'transparent',
+                color: isActive ? '#000000' : 'rgba(255,255,255,0.45)',
                 cursor: 'pointer',
                 transition: 'all 0.18s ease',
                 minHeight: '28px',
